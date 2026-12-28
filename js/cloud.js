@@ -1,5 +1,6 @@
 // Usuarios, ranking y retos con Firebase (Auth + Firestore). Las reglas están en firestore.rules.
 import cfg from './config.js';
+import {L} from './i18n.js';
 export const on=!!cfg;
 export const MAX=15;
 let F,auth,db;
@@ -10,25 +11,25 @@ export const slugOf=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLower
 const fail=m=>Object.assign(new Error(m),{user:1});
 const code=e=>e?.code||'';
 export const denied=e=>/permission-denied/.test(code(e));
-const say=e=>{if(e.user)return e;const c=code(e);return fail(/network|unavailable|deadline/.test(c)?'No hay conexión. Inténtalo de nuevo.':/too-many/.test(c)?'Demasiados intentos. Espera unos minutos.':/invalid-credential|wrong-password|user-not-found/.test(c)?'El PIN no es correcto.':'No se ha podido completar. Inténtalo de nuevo.')};
+const say=e=>{if(e.user)return e;const c=code(e);return fail(/network|unavailable|deadline/.test(c)?L('No hay conexión. Inténtalo de nuevo.','You are offline. Try again.'):/too-many/.test(c)?L('Demasiados intentos. Espera unos minutos.','Too many attempts. Wait a few minutes.'):/invalid-credential|wrong-password|user-not-found/.test(c)?L('El PIN no es correcto.','The PIN is not correct.'):L('No se ha podido completar. Inténtalo de nuevo.','It could not be completed. Try again.'))};
 export async function start(){if(!on)return null;F=await import('../vendor/firebase.js');const app=F.initializeApp(cfg);auth=F.initializeAuth(app,{persistence:[F.indexedDBLocalPersistence,F.browserLocalPersistence]});db=F.getFirestore(app);
  if(cfg.emulator){F.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});F.connectFirestoreEmulator(db,'127.0.0.1',8080)}
  await auth.authStateReady();return me()}
 export const me=()=>auth?.currentUser?.email?.split('.')[0]||null;
-async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;while(used.has(String(n)))n++;if(n>MAX)throw fail('Ya hay 15 usuarios. Pide al administrador que libere una plaza.');
+async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;while(used.has(String(n)))n++;if(n>MAX)throw fail(L('Ya hay 15 usuarios. Pide al administrador que libere una plaza.','There are already 15 users. Ask the administrator to free a place.'));
  const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
 export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s+/g,' ');const slug=slugOf(nick);
- if(nick.length<3||nick.length>16||slug.length<3)throw fail('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.');
- if(!/^\d{4}$/.test(pin))throw fail('El PIN debe tener 4 cifras.');if(!invite.trim())throw fail('Falta el código de invitación.');
+ if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
+ if(!/^\d{4}$/.test(pin))throw fail(L('El PIN debe tener 4 cifras.','The PIN must have 4 digits.'));if(!invite.trim())throw fail(L('Falta el código de invitación.','The invitation code is missing.'));
  let made=null;try{
-  if((await F.getDoc(ref('nicks',slug))).exists())throw fail('Ese nickname ya existe. Elige otro o entra con tu PIN.');
+  if((await F.getDoc(ref('nicks',slug))).exists())throw fail(L('Ese nickname ya existe. Elige otro o entra con tu PIN.','That nickname already exists. Choose another or log in with your PIN.'));
   try{made=(await F.createUserWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))).user}
-  catch(e){if(!/email-already/.test(code(e)))throw e;try{await F.signInWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))}catch(x){throw /invalid|wrong/.test(code(x))?fail('Ese nickname no está disponible. Elige otro.'):x}}
-  try{await join(slug,nick,invite.trim(),sum)}catch(e){if(!denied(e))throw e;try{await join(slug,nick,invite.trim(),sum)}catch(x){throw denied(x)?fail('El código de invitación no es correcto.'):x}}
+  catch(e){if(!/email-already/.test(code(e)))throw e;try{await F.signInWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))}catch(x){throw /invalid|wrong/.test(code(x))?fail(L('Ese nickname no está disponible. Elige otro.','That nickname is not available. Choose another.')):x}}
+  try{await join(slug,nick,invite.trim(),sum)}catch(e){if(!denied(e))throw e;try{await join(slug,nick,invite.trim(),sum)}catch(x){throw denied(x)?fail(L('El código de invitación no es correcto.','The invitation code is not correct.')):x}}
   return slug}
  catch(e){try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw say(e)}}
-export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)throw fail('Escribe tu nickname.');if(!/^\d{4}$/.test(pin))throw fail('El PIN debe tener 4 cifras.');
- try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail('No existe ningún usuario con ese nickname.');const{v,open}=n.data();
+export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!/^\d{4}$/.test(pin))throw fail(L('El PIN debe tener 4 cifras.','The PIN must have 4 digits.'));
+ try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail(L('No existe ningún usuario con ese nickname.','There is no user with that nickname.'));const{v,open}=n.data();
   if(open){try{await F.createUserWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}await F.updateDoc(ref('nicks',slug),{open:false})}
   else await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));return slug}catch(e){throw say(e)}}
 export const logout=()=>F.signOut(auth);

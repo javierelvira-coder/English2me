@@ -7,6 +7,12 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161d" media="(prefers-color-scheme: dark)">
+<script>
+// Aplica el tema guardado antes de pintar, para que no parpadee.
+window.e2theme=v=>{const r=document.documentElement;if(v=='light'||v=='dark')r.dataset.theme=v;else delete r.dataset.theme;
+ document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>{m.dataset.own??=m.content;m.content=v=='light'?'#fbfbfd':v=='dark'?'#14161d':m.dataset.own})};
+try{e2theme(localStorage.getItem('e2-theme'))}catch{}
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -16,6 +22,7 @@
 <header class="top"><div class="wrap top-in">
   <a class="brand" href="#inicio">English2me</a>
   <p class="status" id="status" aria-live="polite"></p>
+  <a class="gear" id="gear" href="#ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></a>
   <nav class="nav" id="nav" aria-label="Principal"></nav>
 </div></header>
 <main class="wrap" id="view"><p class="muted">Cargando…</p></main>

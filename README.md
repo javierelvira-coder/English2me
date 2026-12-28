@@ -8,6 +8,7 @@ Web app para practicar inglés de 1º de Bachillerato: gramática, reading, list
 | `fonts/` | Tipografías, con su licencia |
 | `css/styles.css` | Estilos, con las variables al principio |
 | `js/app.js` | Pantallas y eventos |
+| `js/i18n.js` | Idioma y tema de cada dispositivo |
 | `js/store.js` | Lógica de juego y progreso |
 | `js/cloud.js`, `js/config.js` | Usuarios, ranking y retos (Firebase) |
 | `firestore.rules` | Seguridad de la base de datos |
@@ -22,7 +23,8 @@ Web app para practicar inglés de 1º de Bachillerato: gramática, reading, list
 
 1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t`: `mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir. Son 12 expresiones por unidad.
 2. Añade sus audios en `audio/`. En `vocab`, `c` es el inicio y el fin de cada expresión, en segundos.
-3. Añade el identificador a `UNITS` en `js/store.js` y los ficheros a `FILES` en `sw.js`, y sube `VERSION`.
+3. Crea su versión inglesa en `units/en/`: mismas posiciones que el original, con `[explicación, pista]` cuando el ejercicio lleva pista.
+4. Añade el identificador a `UNITS` en `js/store.js` y los ficheros a `FILES` en `sw.js`, y sube `VERSION`.
 
 Los identificadores de los ejercicios dependen de su posición: añade los nuevos al final para no alterar el progreso guardado.
 

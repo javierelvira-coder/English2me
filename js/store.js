@@ -1,4 +1,5 @@
 // Lógica de juego y progreso. No toca la pantalla ni la red.
+import {L} from './i18n.js';
 export const UNITS=['u1','u2','u3','u4'];
 export const SECTIONS={grammar:['Gramática','g'],reading:['Reading','r'],listening:['Listening','l'],video:['Vídeo','w'],words:['Expresiones','v']};
 export const LEVELS=[0,300,800,1600,2800,4500,7000];
@@ -47,7 +48,7 @@ export const due=()=>items(0,i=>S.p.i[i.id]&&S.p.i[i.id].d<=day());
 export const record=()=>{const r={w:0,l:0,t:0};for(const d of Object.values(S.p.du))if(d.w in r)r[d.w]++;return r};
 export const summary=()=>{const r=record();return{xp:xp(),wk:week(),week:monday(),stars:allStars(),streak:streak(),last:day(),cd:day() in S.p.ch?day():'',cs:S.p.ch[day()]??0,...r}};
 const kind=(k,n)=>items(0,i=>k.includes(i.k)&&done(i)).length>=n;
-export const BADGES=[['Primer acierto','Resuelve un ejercicio',()=>items(0,done).length>0],['Constancia','3 días seguidos',()=>streak()>=3],['Semana completa','7 días seguidos',()=>streak()>=7],['Nivel alto','10 ejercicios de ★★★',()=>items(0,i=>i.s==3&&done(i)).length>=10],['Oído fino','15 aciertos en listening o vídeo',()=>kind('lw',15)],['Lectura atenta','15 aciertos en reading',()=>kind('r',15)],['Vocabulario','40 aciertos en expresiones',()=>kind('v',40)],['Prueba superada','Supera una prueba final',()=>Object.keys(S.p.bo).length>0],['Curso completo','Supera las cuatro pruebas finales',()=>Object.keys(S.p.bo).length>=4],['Doce estrellas','Consigue todas las estrellas',()=>allStars()>=12],['Rival','Gana un reto',()=>record().w>0]];
+export const badges=()=>[[L('Primer acierto','First success'),L('Resuelve un ejercicio','Solve an exercise'),()=>items(0,done).length>0],[L('Constancia','Consistency'),L('3 días seguidos','3 days in a row'),()=>streak()>=3],[L('Semana completa','Full week'),L('7 días seguidos','7 days in a row'),()=>streak()>=7],[L('Nivel alto','High level'),L('10 ejercicios de ★★★','10 ★★★ exercises'),()=>items(0,i=>i.s==3&&done(i)).length>=10],[L('Oído fino','Sharp ear'),L('15 aciertos en listening o vídeo','15 correct in listening or video'),()=>kind('lw',15)],[L('Lectura atenta','Careful reader'),L('15 aciertos en reading','15 correct in reading'),()=>kind('r',15)],[L('Vocabulario','Vocabulary'),L('40 aciertos en expresiones','40 correct in expressions'),()=>kind('v',40)],[L('Prueba superada','Test passed'),L('Supera una prueba final','Pass a final test'),()=>Object.keys(S.p.bo).length>0],[L('Curso completo','Course completed'),L('Supera las cuatro pruebas finales','Pass all four final tests'),()=>Object.keys(S.p.bo).length>=4],[L('Doce estrellas','Twelve stars'),L('Consigue todas las estrellas','Earn every star'),()=>allStars()>=12],[L('Rival','Rival'),L('Gana un reto','Win a duel'),()=>record().w>0]];
 export const give=x=>{if(x){const k=day()+'_'+dev;S.p.x[k]=(S.p.x[k]||0)+x}};
 // q: 1 a la primera, .5 a la segunda, 0 fallo. Devuelve el XP ganado.
 export const answer=(it,q,combo,duel)=>{const e=S.p.i[it.id],full=!e||e.d<=day(),x=q?(full?Math.round(it.s*10*q)+(combo>2?5:0):2):0,b=q==1?(full?(e?.b??-1)+1:e.b):0;
@@ -58,12 +59,18 @@ export const duelPoints=id=>Object.values(S.p.dd[id]||{}).reduce((a,b)=>a+b,0);
 // Premio: 50 XP al ganador, 25 en empate; uno al día como máximo contra el mismo rival.
 export const settle=(id,w,rival,d)=>{if(S.p.du[id])return 0;const paid=Object.values(S.p.du).some(o=>o.r==rival&&o.d==d&&o.x>0),x=paid?0:{w:50,t:25}[w]||0;S.p.du[id]={x,d,r:rival,w};delete S.p.dd[id];keep();return x};
 const initials=s=>s.split(' ').map(w=>w.length<3?w:w[0]+'…').join(' ');
-export const loadUnit=d=>{const u=d.id;U[u]=d;const add=(k,a)=>(a||[]).forEach((q,n)=>{const id=`${u}-${k}${n}`;IT[id]={...q,id,u,k}});
+const RAW={};
+export const addUnit=(d,en)=>{RAW[d.id]={d,en}};
+// Contenido en el idioma elegido. En inglés, units/en/ sustituye solo las explicaciones, pistas y significados.
+export const loadUnits=()=>{Object.assign(SECTIONS.grammar,[L('Gramática','Grammar')]);Object.assign(SECTIONS.video,[L('Vídeo','Video')]);Object.assign(SECTIONS.words,[L('Expresiones','Expressions')]);
+ for(const u of UNITS){const{d,en}=RAW[u],q=(a,b)=>a.map((x,i)=>{const[w,h]=[b[i]].flat();return{...x,w,...(x.h?{h}:{})}});
+  loadUnit(L(d,{...d,topic:en.topic,theory:d.theory.map((x,i)=>({...x,...en.theory[i]})),grammar:q(d.grammar,en.grammar),reading:{...d.reading,qs:q(d.reading.qs,en.reading)},listening:{...d.listening,qs:q(d.listening.qs,en.listening)},video:{...d.video,who:en.who,qs:q(d.video.qs,en.video)},vocab:d.vocab.map((x,i)=>({...x,m:en.vocab[i]}))}))}};
+const loadUnit=d=>{const u=d.id;U[u]=d;const add=(k,a)=>(a||[]).forEach((q,n)=>{const id=`${u}-${k}${n}`;IT[id]={...q,id,u,k}});
  add('g',d.grammar);add('r',d.reading.qs);add('l',d.listening.qs);add('w',d.video?.qs);
  d.vocab.forEach((v,n)=>{const bl=v.x.match(/\[(.+?)\]/)[1],b={u,k:'v',w:`${v.e}: ${v.m}. ${v.x.replace(/[\[\]]/g,'')}`},id=`${u}-v${n}-`,a=[...new Set([v.e,bl,...(v.a||[])])],c=bl.split(' ').length;
-  IT[id+1]={...b,id:id+1,s:1,t:'mc',q:`¿Cómo se dice «${v.m}»?`,o:[v.e,...[3,6,9].map(z=>d.vocab[(n+z)%d.vocab.length].e)]};
-  IT[id+2]={...b,id:id+2,s:2,t:'gap',q:v.x.replace(/\[.+?\]/,'___'),sub:`${v.m} · ${initials(bl)}`,a,h:`Tiene ${c} ${c>1?'palabras':'palabra'}. Revisa la ortografía.`};
-  IT[id+3]={...b,id:id+3,s:3,t:'gap',q:`Di «${v.i}» con una expresión más natural.`,sub:v.m,a,h:'Empieza así: '+initials(bl)}})};
+  IT[id+1]={...b,id:id+1,s:1,t:'mc',q:L(`¿Cómo se dice «${v.m}»?`,`Which expression means “${v.m}”?`),o:[v.e,...[3,6,9].map(z=>d.vocab[(n+z)%d.vocab.length].e)]};
+  IT[id+2]={...b,id:id+2,s:2,t:'gap',q:v.x.replace(/\[.+?\]/,'___'),sub:`${v.m} · ${initials(bl)}`,a,h:L(`Tiene ${c} ${c>1?'palabras':'palabra'}. Revisa la ortografía.`,`It has ${c} ${c>1?'words':'word'}. Check your spelling.`)};
+  IT[id+3]={...b,id:id+3,s:3,t:'gap',q:L(`Di «${v.i}» con una expresión más natural.`,`Say “${v.i}” with a more natural expression.`),sub:v.m,a,h:L('Empieza así: ','It starts like this: ')+initials(bl)}})};
 const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"“”…]/g,' ').replace(/-/g,' ').replace(/can't|can not/g,'cannot').replace(/won't/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/\s+/g,' ').trim();
 export const isRight=(it,v)=>{v=norm(v);const s=it.st&&norm(it.st)+' ';if(s&&v.startsWith(s))v=v.slice(s.length);return it.a.some(a=>norm(a)==v)};
 const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};

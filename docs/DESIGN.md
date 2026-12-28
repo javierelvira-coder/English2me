@@ -31,6 +31,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |
+| `#ajustes` | Idioma (español o inglés) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
 | `#perfil` | Datos, logros, administración y cuenta |
 
 La sesión de ejercicios ocupa `#view` sin cambiar el hash.
@@ -38,6 +39,8 @@ La sesión de ejercicios ocupa `#view` sin cambiar el hash.
 ## Qué no se debe romper
 
 - Los atributos `data-*` y los `id` de formularios y campos: los eventos dependen de ellos. En las opciones, `data-o="0"` es siempre la correcta.
+- `L('español','English')` en todo texto visible: cada cadena nueva necesita los dos idiomas.
+- El tema usa `light-dark()` y `data-theme` en `<html>`: ningún color fijo fuera de las variables, ni `prefers-color-scheme` en el CSS.
 - `esc()` en todo dato que venga de otros usuarios.
 - `lang="en"` en los textos en inglés, `aria-live`, `aria-current`, las etiquetas de los campos y el foco visible.
 - Tema claro y oscuro, 360 px de ancho sin desplazamiento horizontal y zonas táctiles de 44 px.
