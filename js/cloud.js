@@ -1,0 +1,51 @@
+// Usuarios, ranking y retos con Firebase (Auth + Firestore). Las reglas están en firestore.rules.
+import cfg from './config.js';
+export const on=!!cfg;
+export const MAX=15;
+let F,auth,db;
+const HOST='@english2me.example.com'; // dominio reservado: no existe ni recibe correo
+const mail=(s,v)=>`${s}.${v}${HOST}`,pass=(s,p)=>`e2-${s}-${p}`;
+const ref=(...p)=>F.doc(db,...p);
+export const slugOf=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const fail=m=>Object.assign(new Error(m),{user:1});
+const code=e=>e?.code||'';
+export const denied=e=>/permission-denied/.test(code(e));
+const say=e=>{if(e.user)return e;const c=code(e);return fail(/network|unavailable|deadline/.test(c)?'No hay conexión. Inténtalo de nuevo.':/too-many/.test(c)?'Demasiados intentos. Espera unos minutos.':/invalid-credential|wrong-password|user-not-found/.test(c)?'El PIN no es correcto.':'No se ha podido completar. Inténtalo de nuevo.')};
+export async function start(){if(!on)return null;F=await import('../vendor/firebase.js');const app=F.initializeApp(cfg);auth=F.initializeAuth(app,{persistence:[F.indexedDBLocalPersistence,F.browserLocalPersistence]});db=F.getFirestore(app);
+ if(cfg.emulator){F.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});F.connectFirestoreEmulator(db,'127.0.0.1',8080)}
+ await auth.authStateReady();return me()}
+export const me=()=>auth?.currentUser?.email?.split('.')[0]||null;
+async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;while(used.has(String(n)))n++;if(n>MAX)throw fail('Ya hay 15 usuarios. Pide al administrador que libere una plaza.');
+ const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
+export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s+/g,' ');const slug=slugOf(nick);
+ if(nick.length<3||nick.length>16||slug.length<3)throw fail('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.');
+ if(!/^\d{4}$/.test(pin))throw fail('El PIN debe tener 4 cifras.');if(!invite.trim())throw fail('Falta el código de invitación.');
+ let made=null;try{
+  if((await F.getDoc(ref('nicks',slug))).exists())throw fail('Ese nickname ya existe. Elige otro o entra con tu PIN.');
+  try{made=(await F.createUserWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))).user}
+  catch(e){if(!/email-already/.test(code(e)))throw e;try{await F.signInWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))}catch(x){throw /invalid|wrong/.test(code(x))?fail('Ese nickname no está disponible. Elige otro.'):x}}
+  try{await join(slug,nick,invite.trim(),sum)}catch(e){if(!denied(e))throw e;try{await join(slug,nick,invite.trim(),sum)}catch(x){throw denied(x)?fail('El código de invitación no es correcto.'):x}}
+  return slug}
+ catch(e){try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw say(e)}}
+export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)throw fail('Escribe tu nickname.');if(!/^\d{4}$/.test(pin))throw fail('El PIN debe tener 4 cifras.');
+ try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail('No existe ningún usuario con ese nickname.');const{v,open}=n.data();
+  if(open){try{await F.createUserWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}await F.updateDoc(ref('nicks',slug),{open:false})}
+  else await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));return slug}catch(e){throw say(e)}}
+export const logout=()=>F.signOut(auth);
+export async function load(s){const d=await F.getDoc(ref('progress',s));return d.exists()?JSON.parse(d.data().j):null}
+export async function save(s,p,sum){const b=F.writeBatch(db);b.set(ref('progress',s),{j:JSON.stringify(p)});b.update(ref('users',s),sum);await b.commit()}
+export async function users(){return(await F.getDocs(F.collection(db,'users'))).docs.map(d=>({s:d.id,...d.data()}))}
+const ms=t=>t?.toMillis?.()||0,H=36e5;
+export async function duels(){const q=F.query(F.collection(db,'duels'),F.where('at','>',F.Timestamp.fromMillis(Date.now()-14*24*H)),F.orderBy('at','desc'),F.limit(200));
+ return(await F.getDocs(q)).docs.map(d=>{const x=d.data(),at=ms(x.at),s=ms(x.start);return{...x,id:d.id,at,start:s,end:s?s+x.h*H:0,st:x.st=='pend'&&Date.now()>at+24*H?'late':x.st}})}
+export const challenge=(a,b,h)=>F.addDoc(F.collection(db,'duels'),{a,b,h,st:'pend',pa:0,pb:0,at:F.serverTimestamp()}).catch(e=>{throw say(e)});
+export const reply=(id,yes)=>F.updateDoc(ref('duels',id),yes?{st:'on',start:F.serverTimestamp()}:{st:'no'}).catch(e=>{throw say(e)});
+export const points=(id,k,n)=>F.updateDoc(ref('duels',id),{[k]:n});
+export const finish=async id=>{const d=(await F.getDoc(ref('duels',id))).data();if(d.st=='on')await F.updateDoc(ref('duels',id),{st:'end',win:d.pa>d.pb?'a':d.pb>d.pa?'b':d.pa?'=':''})};
+async function wipe(s,slot){const b=F.writeBatch(db);for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
+export async function removeMe(s,pin){try{const n=(await F.getDoc(ref('nicks',s))).data();const u=(await F.signInWithEmailAndPassword(auth,mail(s,n.v),pass(s,pin))).user;await wipe(s,n.slot);await F.deleteUser(u)}catch(e){throw say(e)}}
+export const admin={
+ async code(){try{return(await F.getDoc(ref('config','invite'))).data()?.code??null}catch{return null}},
+ setCode:c=>F.updateDoc(ref('config','invite'),{code:c}).catch(e=>{throw say(e)}),
+ async resetPin(s){try{const n=(await F.getDoc(ref('nicks',s))).data();await F.updateDoc(ref('nicks',s),{v:n.v+1,open:true})}catch(e){throw say(e)}},
+ async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}}};

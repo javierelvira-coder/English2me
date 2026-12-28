@@ -1,0 +1,89 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // Cada usuario entra con un identificador interno: nickname.versión@dominio reservado
+    function mail(s, v) { return s + '.' + string(v) + '@english2me.example.com'; }
+    function signed() { return request.auth != null && request.auth.token.email != null; }
+    function me() { return request.auth.token.email.split('[.]')[0]; }
+    function nick(s) { return get(/databases/$(db)/documents/nicks/$(s)).data; }
+    function conf() { return get(/databases/$(db)/documents/config/invite).data; }
+    function own(s) { return signed() && request.auth.token.email == mail(s, nick(s).v); }
+    function fresh(s) { return signed() && request.auth.token.email == mail(s, 1); }
+    function member() { return signed() && own(me()); }
+    function admin() { return member() && me() == conf().admin; }
+    function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+
+    match /config/invite {
+      allow get: if admin();
+      allow update: if admin() && changed().hasOnly(['code'])
+        && request.resource.data.code is string && request.resource.data.code.size() >= 6 && request.resource.data.code.size() <= 40;
+    }
+
+    // Alta: las cuatro fichas se crean juntas, con código válido y plaza libre (1 a 15)
+    match /joins/{s} {
+      allow create: if fresh(s) && request.resource.data.keys().hasOnly(['code']) && request.resource.data.code == conf().code;
+      allow delete: if own(s) || admin();
+    }
+    match /slots/{n} {
+      allow read: if signed();
+      allow create: if signed() && n.matches('([1-9]|1[0-5])') && request.resource.data.keys().hasOnly(['s'])
+        && request.resource.data.s == me() && fresh(me())
+        && !exists(/databases/$(db)/documents/nicks/$(me()))
+        && getAfter(/databases/$(db)/documents/nicks/$(me())).data.slot == int(n);
+      allow delete: if own(resource.data.s) || admin();
+    }
+    match /nicks/{s} {
+      allow get: if true;
+      allow create: if fresh(s) && s.matches('[a-z0-9]{3,16}')
+        && request.resource.data.keys().hasOnly(['v', 'open', 'slot'])
+        && request.resource.data.v == 1 && request.resource.data.open == false && request.resource.data.slot is int
+        && getAfter(/databases/$(db)/documents/joins/$(s)).data.code == conf().code
+        && getAfter(/databases/$(db)/documents/slots/$(string(request.resource.data.slot))).data.s == s
+        && existsAfter(/databases/$(db)/documents/users/$(s));
+      allow update: if (admin() && changed().hasOnly(['v', 'open']) && request.resource.data.v == resource.data.v + 1 && request.resource.data.open == true)
+        || (own(s) && changed().hasOnly(['open']) && resource.data.open == true && request.resource.data.open == false);
+      allow delete: if own(s) || admin();
+    }
+    function num(k, top) { return request.resource.data[k] is int && request.resource.data[k] >= 0 && request.resource.data[k] <= top; }
+    function okUser() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['nick', 'xp', 'wk', 'week', 'stars', 'streak', 'last', 'cd', 'cs', 'w', 'l', 't'])
+        && d.nick is string && d.nick.size() >= 3 && d.nick.size() <= 16
+        && num('xp', 1000000) && num('wk', 100000) && num('stars', 300) && num('streak', 5000) && num('cs', 10)
+        && num('w', 10000) && num('l', 10000) && num('t', 10000)
+        && d.week is string && d.week.size() == 10 && d.last is string && d.last.size() == 10 && d.cd is string && d.cd.size() <= 10;
+    }
+    match /users/{s} {
+      allow read: if member();
+      allow create: if fresh(s) && okUser() && !exists(/databases/$(db)/documents/nicks/$(s)) && existsAfter(/databases/$(db)/documents/nicks/$(s));
+      allow update: if own(s) && okUser() && request.resource.data.nick == resource.data.nick;
+      allow delete: if own(s) || admin();
+    }
+    match /progress/{s} {
+      allow read: if own(s);
+      allow create, update: if own(s) && request.resource.data.keys().hasOnly(['j']) && request.resource.data.j is string && request.resource.data.j.size() < 300000;
+      allow delete: if own(s) || admin();
+    }
+
+    // Retos: pend → on (acepta el rival) → end; o pend → no
+    match /duels/{id} {
+      function part() { return me() == resource.data.a || me() == resource.data.b; }
+      function over() { return request.time >= resource.data.start + duration.value(resource.data.h, 'h'); }
+      function winner() { return resource.data.pa > resource.data.pb ? 'a' : (resource.data.pb > resource.data.pa ? 'b' : (resource.data.pa > 0 ? '=' : '')); }
+      function rises(k) { return request.resource.data[k] is int && request.resource.data[k] > resource.data[k] && request.resource.data[k] <= 20000; }
+      allow read: if member();
+      allow create: if member() && request.resource.data.keys().hasOnly(['a', 'b', 'h', 'st', 'pa', 'pb', 'at'])
+        && request.resource.data.a == me() && request.resource.data.b != me()
+        && exists(/databases/$(db)/documents/users/$(request.resource.data.b))
+        && request.resource.data.h in [1, 6, 24] && request.resource.data.st == 'pend'
+        && request.resource.data.pa == 0 && request.resource.data.pb == 0 && request.resource.data.at == request.time;
+      allow update: if member() && part() && (
+        (resource.data.st == 'pend' && me() == resource.data.b && changed().hasOnly(['st', 'start']) && request.resource.data.st == 'on'
+          && request.resource.data.start == request.time && request.time < resource.data.at + duration.value(24, 'h'))
+        || (resource.data.st == 'pend' && changed().hasOnly(['st']) && request.resource.data.st == 'no')
+        || (resource.data.st == 'on' && !over() && me() == resource.data.a && changed().hasOnly(['pa']) && rises('pa'))
+        || (resource.data.st == 'on' && !over() && me() == resource.data.b && changed().hasOnly(['pb']) && rises('pb'))
+        || (resource.data.st == 'on' && over() && changed().hasOnly(['st', 'win']) && request.resource.data.st == 'end' && request.resource.data.win == winner()));
+    }
+  }
+}

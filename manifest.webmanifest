@@ -1,13 +1,13 @@
 {
  "name": "English2me",
  "short_name": "English2me",
- "description": "Inglés de Bachillerato en forma de juego",
+ "description": "Práctica de inglés para Bachillerato",
  "lang": "es",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#d3142a",
- "theme_color": "#d3142a",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "icons/icon-192.png",

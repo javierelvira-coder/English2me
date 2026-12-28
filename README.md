@@ -1,18 +1,28 @@
 # English2me
 
-Juego web para practicar inglés de 1º de Bachillerato: gramática, reading, listening, vídeos y expresiones, con ejercicios de una a tres estrellas.
+Web app para practicar inglés de 1º de Bachillerato: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos entre un máximo de 15 usuarios. Sin compilación: se publica tal cual en GitHub Pages.
 
-- `index.html`: la app completa, sin dependencias ni compilación.
-- `units/u1.json` … `u4.json`: el contenido de cada unidad.
-- `audio/`: listening y pronunciación de las expresiones (voces sintéticas Piper).
-- `sw.js`: funcionamiento sin conexión.
+| Ruta | Qué contiene |
+|---|---|
+| `index.html` | Estructura |
+| `css/styles.css` | Estilos, con las variables al principio |
+| `js/app.js` | Pantallas y eventos |
+| `js/store.js` | Lógica de juego y progreso |
+| `js/cloud.js`, `js/config.js` | Usuarios, ranking y retos (Firebase) |
+| `firestore.rules` | Seguridad de la base de datos |
+| `units/`, `audio/` | Contenido y audios (voces sintéticas Piper) |
+| `vendor/firebase.js` | SDK de Firebase 13.5.1 (auth + firestore/lite), empaquetado con esbuild |
+| `sw.js` | Funcionamiento sin conexión |
+
+- Activar usuarios, ranking y retos: [docs/SETUP.md](docs/SETUP.md)
+- Rediseño: [docs/DESIGN.md](docs/DESIGN.md)
 
 ## Añadir una unidad
 
-1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t` (`mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir).
-2. Añade sus audios en `audio/` (`c` marca el inicio y el fin de cada expresión, en segundos).
-3. Añade el identificador a `UN` en `index.html` y los ficheros a `FILES` en `sw.js`, y sube `VERSION`.
+1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t`: `mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir. Son 12 expresiones por unidad.
+2. Añade sus audios en `audio/`. En `vocab`, `c` es el inicio y el fin de cada expresión, en segundos.
+3. Añade el identificador a `UNITS` en `js/store.js` y los ficheros a `FILES` en `sw.js`, y sube `VERSION`.
 
-El autobús de la portada tiene cuatro ventanas: a partir de la quinta unidad hay que ampliarlo.
+Los identificadores de los ejercicios dependen de su posición: añade los nuevos al final para no alterar el progreso guardado.
 
-Los nombres y el progreso se guardan solo en cada navegador. No hay datos personales en el repositorio. Los vídeos se enlazan a elllo.org y no se copian aquí.
+Los vídeos se enlazan a elllo.org y no se copian aquí.
