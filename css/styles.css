@@ -82,6 +82,8 @@ progress{appearance:none;display:block;width:100%;height:8px;border:0;border-rad
 progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--text);border-radius:4px}progress::-moz-progress-bar{background:var(--text);border-radius:4px}
 .phrase{border-top:1px solid var(--line);padding-top:var(--s3)}
 .phrase blockquote{margin:0 0 var(--s2);font-family:var(--serif);font-size:clamp(28px,4.4vw,46px);line-height:1.28;letter-spacing:-.015em;max-width:26ch}
+/* Portada: usa la composición de Hoy */
+.landing .next h1{font-size:clamp(40px,11.5vw,56px);letter-spacing:-.03em}.landing .line>:last-child{font-weight:400;font-size:16px;color:var(--muted);text-align:right}
 /* 6. Unidades y porcentajes */
 .pc{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;font-size:21px;color:var(--text)!important}
 .pc.zero{font-weight:400;color:var(--muted)!important}
@@ -172,7 +174,7 @@ audio{width:100%;margin-block:var(--s2)}
   .nav{position:static;display:flex;gap:28px;border:0;padding:0;margin-right:auto;background:none;order:1}.status{order:2}
   .nav a{height:48px;font-size:17px;color:var(--text)}.nav a[aria-current]{color:var(--accent)}
   .today{grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);column-gap:88px;align-items:center;padding-top:var(--s4)}
-  .next h1{font-size:clamp(64px,7.4vw,104px)}.next p{font-size:21px}
+  .next h1{font-size:clamp(64px,7.4vw,104px)}.next p{font-size:21px}.landing .next h1{font-size:clamp(52px,5.6vw,80px)}
   .phrase{grid-column:1/-1;display:flex;align-items:end;justify-content:space-between;gap:var(--s4)}
   .wide{display:table}.narrow{display:none}
   .units th,.units td{padding:16px 12px 16px 0}.units td .pc{font-size:23px}.units td:nth-child(2) .pc:not(.zero){font-size:30px;line-height:1.1;color:var(--accent)!important}

@@ -9,7 +9,9 @@ const other=d=>d.a==me?d.b:d.a,name=s=>users.find(u=>u.s==s)?.nick||s;
 const left=t=>{const m=Math.max(0,Math.ceil((t-Date.now())/6e4));return m>=60?`${Math.floor(m/60)} h ${m%60} min`:`${m} min`};
 // ---------- sincronización
 let timer,saving=false,dirty=false,err='';
-const status=()=>{const l=S.p&&G.levelOf(G.xp());$('#status').textContent=l&&(me||!C.on)?`${C.on&&!online?'Sin conexión. ':''}Nivel ${l.n}, racha ${G.streak()}`:''};
+// Visitante: sin sesión o, sin base de datos, alguien que aún no ha empezado. La prueba no guarda nada.
+const DEMO='e2-demo',visitor=()=>S.key==DEMO||(C.on?!me:!G.ls.get('e2-seen')&&!G.xp());
+const status=()=>{const l=S.p&&G.levelOf(G.xp());$('#status').textContent=l&&!visitor()?`${C.on&&!online?'Sin conexión. ':''}Nivel ${l.n}, racha ${G.streak()}`:''};
 const later=()=>{status();if(!me)return;dirty=true;clearTimeout(timer);timer=setTimeout(push,3000)};
 async function push(){if(!me||!dirty||saving)return;saving=true;dirty=false;const s=me;try{await C.save(s,S.p,G.summary());online=true;await sendPoints()}catch(e){dirty=true;if(C.denied(e))await check(s);else{online=false;clearTimeout(timer);timer=setTimeout(push,20000)}}saving=false;status()}
 // Un permiso denegado significa que se ha cambiado el PIN o se ha borrado el usuario.
@@ -24,7 +26,7 @@ async function refresh(){if(!me)return;const s=me;try{[users,duels]=await Promis
 async function enter(s){me=s;err='';G.open(s);try{const p=await C.load(s);if(p)G.absorb(p)}catch(e){if(C.denied(e)){if(!await check(s))return}online=false}dirty=true;await refresh();push();invite=await C.admin.code();isAdmin=invite!=null}
 // ---------- pantallas
 const NAV=[['inicio','Hoy'],['unidades','Unidades'],['retos','Retos'],['ranking','Ranking'],['perfil','Perfil']],LV=['','Fácil','Media','Difícil'];
-const nav=h=>{$('#nav').innerHTML=C.on&&!me?'':NAV.map(([k,n])=>`<a href="#${k}" ${k==h||(k=='unidades'&&U[h])?'aria-current="page"':''}>${n}${k=='retos'&&duels.some(d=>d.st=='pend'&&d.b==me)?'<b aria-label="1 reto recibido">1</b>':''}</a>`).join('')};
+const nav=h=>{$('#nav').innerHTML=visitor()?'':NAV.map(([k,n])=>`<a href="#${k}" ${k==h||(k=='unidades'&&U[h])?'aria-current="page"':''}>${n}${k=='retos'&&duels.some(d=>d.st=='pend'&&d.b==me)?'<b aria-label="1 reto recibido">1</b>':''}</a>`).join('')};
 const mode=(m='')=>{document.body.className=m};
 const pending=t=>`<h1>${t}</h1><p class="notice">Disponible cuando se conecte la base de datos. Mientras tanto, tu progreso se guarda en este dispositivo.</p>`;
 // Porcentaje de ejercicios resueltos. Nunca dice 0 si has empezado ni 100 si falta alguno.
@@ -47,11 +49,15 @@ function next(){const d=G.due().length,u=current(),n=UNITS.indexOf(u)+1,m=k=>`Un
 const points=a=>[a?Math.max(G.duelPoints(a.id),a.a==me?a.pa:a.pb):0,a?(a.a==me?a.pb:a.pa):0];
 const versus=([m,h])=>m>h?`Ganas ${m} a ${h}`:m<h?`Pierdes ${m} a ${h}`:`Empate a ${m}`;
 const score=(a,slim='')=>{const[m,h]=points(a),t=m+h||1;return`<div class="score ${slim}" role="group" aria-label="Marcador"><div style="flex-grow:${Math.max(.36,m/t||.5)}">${slim?'Tú':esc(nick||'Tú')}<b>${m}</b></div><div style="flex-grow:${Math.max(.36,h/t||.5)}">${esc(name(other(a)))}<b>${h}</b></div></div>`};
-function access(mode='new'){V.innerHTML=`<h1>${mode=='new'?'Crear usuario':'Entrar'}</h1><p class="muted">${mode=='new'?'Necesitas el código de invitación. Elige un nickname que no sea tu nombre completo: lo verán los demás usuarios.':'Con tu nickname y tu PIN.'}</p>
+function landing(){V.innerHTML=`<div class="today landing"><section class="next"><h1>Inglés de Bachillerato, diez minutos al día</h1><p>Practica gramática, reading, listening y expresiones, y repasa solo lo que fallas.</p>
+ <div class="row">${C.on?'<a class="button primary big" href="#crear">Crear usuario</a><a class="button big" href="#entrar">Ya tengo usuario</a>':'<button class="primary big" data-begin>Empezar</button>'}</div></section>
+ <ul class="lines"><li><button data-go="demo"><span>Probar tres ejercicios</span><span>${C.on?'Sin usuario':'1 minuto'}</span></button></li><li class="line"><span>Tres dificultades</span><span>244 ejercicios</span></li>${C.on?'<li class="line"><span>Ranking y retos</span><span>Hasta 15 amigos</span></li><li class="line"><span>Sin correo</span><span>Nickname y PIN</span></li>':'<li class="line"><span>Reto del día</span><span>10 preguntas</span></li><li class="line"><span>Sin registro</span><span>Se guarda en tu móvil</span></li>'}</ul>
+ <section class="phrase"><div><h2 class="small muted" style="margin:0 0 12px;font-weight:400;letter-spacing:0">Una de las 48 expresiones</h2><blockquote lang="en">${marked(U.u1.vocab[7].x)}</blockquote><p>Cogerle el truco</p></div><button data-say="7" data-u="u1">Escuchar</button></section></div>`}
+function access(mode='new'){V.innerHTML=`<a class="back" href="#inicio">Volver</a><h1>${mode=='new'?'Crear usuario':'Entrar'}</h1><p class="muted">${mode=='new'?'Necesitas el código de invitación. Elige un nickname que no sea tu nombre completo: lo verán los demás usuarios.':'Con tu nickname y tu PIN.'}</p>
  <form class="form" id="${mode=='new'?'f-new':'f-in'}" style="margin-top:24px"><label>Nickname<input id="nick" maxlength="16" autocomplete="username" autocapitalize="off" required></label>
  <label>PIN de 4 cifras<input id="pin" type="password" inputmode="numeric" maxlength="4" autocomplete="${mode=='new'?'new-password':'current-password'}" required></label>
  ${mode=='new'?'<p class="muted small">No uses el PIN del móvil ni el del banco.</p><label>Código de invitación<input id="invite" autocomplete="off" autocapitalize="off" maxlength="40" required></label>':''}
- <p class="error" role="alert">${esc(err)}</p><button class="primary big">${mode=='new'?'Crear usuario':'Entrar'}</button></form><p style="margin-top:24px"><button data-access="${mode=='new'?'in':'new'}">${mode=='new'?'Ya tengo usuario':'Crear un usuario nuevo'}</button></p>`}
+ <p class="error" role="alert">${esc(err)}</p><button class="primary big">${mode=='new'?'Crear usuario':'Entrar'}</button></form><p style="margin-top:16px"><a class="back" href="#${mode=='new'?'entrar':'crear'}">${mode=='new'?'Ya tengo usuario':'Crear un usuario nuevo'}</a></p>`}
 function home(){const t=G.today(),x=next(),c=S.p.ch[G.day()],n=Math.floor(Date.now()/864e5),du=UNITS[n%UNITS.length],vi=n%12,v=U[du].vocab[vi],a=active(),inc=duels.filter(d=>d.st=='pend'&&d.b==me),u=current(),sec=['reading','listening','video'].find(k=>pct(part(u,SECTIONS[k][1]))<100),q=sec&&part(u,SECTIONS[sec][1]);
  V.innerHTML=`<div class="today"><section class="next"><h1>${x.t}</h1><p>${x.p}</p>${x.b}</section>
  <div><h2 class="muted small" style="margin:0 0 8px;font-weight:400;letter-spacing:0">O elige otra cosa</h2><ul class="lines">${inc.length?`<li><a href="#retos"><span>${esc(name(inc[0].a))} te reta</span><span>Responder</span></a></li>`:''}${a?`<li><a href="#retos"><span>Reto con ${esc(name(other(a)))}</span><span>${versus(points(a))}</span></a></li>`:''}
@@ -122,15 +128,19 @@ function resolve(q,own){if(cur.done)return;cur.done=1;const it=cur.it;R.co=q==1?
  $('#fb').innerHTML=`<div class="feedback"><p><b class="${q?'good':'bad'}">${q?`${q==1?'Correcto':'Correcto al segundo intento'}, +${x} XP`:'No es correcto'}</b></p>${it.t=='mc'||q==1?'':`<p>Solución: <b lang="en">${sol}</b></p>`}<p>${it.w}</p>${seen?'<p class="muted small">Lo tienes marcado en el texto.</p>':''}<div class="row" style="margin-top:16px"><button class="primary" data-next>Continuar</button>${!q&&own?'<button data-mine>Mi respuesta también es válida</button>':''}</div></div>`;$('[data-next]').focus({preventScroll:true});$('#fb').scrollIntoView({block:'nearest'})}
 function finish(q){const n=R.ids.length,pass=R.li!==0;if(!R.end){R.end=1;if(R.kind=='final'&&pass){S.p.bo[R.u]=1;G.give(100);R.xp+=100}if(R.kind=='daily')S.p.ch[G.day()]??=R.ok;G.keep();later()}
  q.innerHTML=`<div class="exercise"><h2 style="margin-top:0">${R.kind=='final'?pass?'Prueba superada':'Prueba no superada':'Sesión terminada'}</h2><p class="${R.inline?'lead':'result'}">${R.ok} de ${n}</p><p>Has ganado ${R.xp} XP.${R.ok<n?' Los fallos volverán en el repaso de mañana.':''}</p><div class="row" style="margin-top:24px"><a class="button primary" href="${R.inline?'#'+R.u:'#inicio'}">${R.inline?'Seguir con la unidad':'Volver a Hoy'}</a><button data-again>${R.kind=='daily'?'Ver ranking':R.kind=='duel'?'Ver marcador':'Repetir'}</button></div></div>`;
+ if(R.kind=='demo')q.innerHTML=`<div class="exercise"><p class="result">${R.ok} de ${n}</p><p>Así es la práctica. Dentro se guardan tus puntos y los fallos vuelven en el repaso.</p><div class="row" style="margin-top:24px">${C.on?'<a class="button primary" href="#crear">Crear usuario</a>':'<button class="primary" data-begin>Empezar</button>'}<a class="button" href="#inicio" data-quit>Volver</a></div></div>`;
  const tr=$('#tr');if(tr)tr.innerHTML=`<h2>Transcripción</h2><div class="text" lang="en">${U[R.u].listening.lines.map(([v,x])=>`<p>${x}</p>`).join('')}</div>`}
 // ---------- navegación
 const here=()=>location.hash.slice(1)||'inicio';
-function route(){const h=here(),[u,s='']=h.split('-');mode();status();nav(u);if(C.on&&!me)return access(err?'in':'new');if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile()}[u]||home)()}
+function route(){const h=here(),[u,s='']=h.split('-');if(S.key==DEMO){try{localStorage.removeItem(DEMO)}catch{}S.key=S.p=null;if(!C.on)G.open('local')}mode();status();nav(u);if(visitor())return C.on&&(err||h=='entrar')?access('in'):C.on&&h=='crear'?access():landing();if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile()}[u]||home)()}
+const go=()=>{if(['crear','entrar'].includes(here()))history.replaceState(null,'','#inicio');route();scrollTo(0,0)};
 const live=()=>['ranking','retos'].includes(here())&&!R;
 async function reload(){if(!me)return;await refresh();if(!R&&me&&['ranking','retos','inicio','unidades'].includes(here())&&!V.contains(document.activeElement?.closest('form')))route();else nav(here().split('-')[0])}
 const act=async(b,f)=>{b.disabled=true;try{await f()}catch(e){const p=$('.error');if(p)p.textContent=e.user?e.message:'No se ha podido completar. Inténtalo de nuevo.';b.disabled=false}};
 document.addEventListener('click',e=>{const t=e.target.closest('button,a,summary');if(!t)return;const d=t.dataset;
- if(d.access){err='';access(d.access)}
+ if(['#crear','#inicio'].includes(t.getAttribute('href')))err='';
+ if('begin'in d){G.ls.set('e2-seen',1);R=null;route();scrollTo(0,0)}
+ else if(d.go=='demo'){S.key=DEMO;S.p=G.clean(null);start({title:'Prueba',kind:'demo',ids:['u1-g0','u1-v9-1','u2-g10'],back:'#inicio'})}
  else if(d.tab){e.preventDefault();tab=d.tab;ranking()}
  else if(d.go=='due')start({title:'Repaso',ids:G.shuffle(G.due()).slice(0,12).map(i=>i.id),back:'#inicio'});
  else if(d.go=='unit')start({title:`Unidad ${UNITS.indexOf(d.u)+1}`,ids:left10(d.u,+d.s).map(i=>i.id),back:'#inicio'});
@@ -154,8 +164,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,a,summary
  else if(t.getAttribute('href')=='#'+here()&&!('tab'in d)){R=null;route()}});
 document.addEventListener('submit',e=>{e.preventDefault();const f=e.target.id,b=e.submitter||e.target.querySelector('button'),val=i=>$('#'+i).value;
  if(f=='f-ans'){const v=val('a');if(!v.trim()||cur.done)return;if(G.isRight(cur.it,v))resolve(cur.tr?.5:1);else if(!cur.tr){cur.tr=1;$('#fb').innerHTML=`<div class="feedback"><b class="bad">Todavía no. Te queda un intento</b><p style="margin:4px 0 0">${cur.it.h||cur.it.w}</p></div>`;$('#a').focus()}else resolve(0,cur.it.t=='re')}
- else if(f=='f-new')act(b,async()=>{G.open('local');await enter(await C.register(val('nick'),val('pin'),val('invite'),G.summary()));route()});
- else if(f=='f-in')act(b,async()=>{await enter(await C.login(val('nick'),val('pin')));route()});
+ else if(f=='f-new')act(b,async()=>{G.open('local');await enter(await C.register(val('nick'),val('pin'),val('invite'),G.summary()));go()});
+ else if(f=='f-in')act(b,async()=>{await enter(await C.login(val('nick'),val('pin')));go()});
  else if(f=='f-duel')act(b,async()=>{const r=val('rival'),h=+val('hours');await refresh();if(duels.some(x=>x.st=='on'&&Date.now()<x.end&&(x.a==r||x.b==r)))throw Object.assign(new Error('Ese usuario ya tiene un reto en curso.'),{user:1});await C.challenge(me,r,h);await refresh();route()});
  else if(f=='f-code')act(b,async()=>{await C.admin.setCode(val('code').trim());invite=val('code').trim();profile('');$('.error').textContent='Código guardado.'});
  else if(f=='f-del')act(b,async()=>{const s=me;await C.removeMe(s,val('pin'));me=null;isAdmin=false;try{localStorage.removeItem('e2-s-'+s)}catch{}err='';location.hash='#inicio';route()})});

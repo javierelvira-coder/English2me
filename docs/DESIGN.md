@@ -16,14 +16,15 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 ## Dónde tocar
 
 - `css/styles.css`: sección 1, variables de color, tipografía, espacio y radio. Las demás secciones agrupan componentes.
-- `js/app.js`: el HTML de cada pantalla está en su función: `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
+- `js/app.js`: el HTML de cada pantalla está en su función: `landing`, `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
 - No hace falta tocar `store.js`, `cloud.js` ni `firestore.rules`.
 
 ## Pantallas
 
 | Hash | Contenido |
 |---|---|
-| (sin sesión) | Crear usuario o entrar |
+| (sin sesión) | Portada: qué es la app, crear usuario, entrar o probar tres ejercicios sin guardar nada. Con sesión no se ve |
+| `#crear`, `#entrar` | Registro y acceso |
 | `#inicio` | Siguiente paso, alternativas, objetivo diario y expresión del día |
 | `#unidades` | Porcentaje por unidad y sección |
 | `#u1` … `#u4` | Resumen de la unidad, niveles y prueba final |
@@ -44,4 +45,4 @@ La sesión de ejercicios ocupa `#view` sin cambiar el hash.
 
 ## Estados que hay que cubrir
 
-Sin conexión, sin repasos pendientes, ranking vacío, reto recibido, enviado, en curso, cerrándose, rechazado y caducado, 15 plazas ocupadas, PIN o código incorrectos, y modo local (`js/config.js` con `null`).
+Sin conexión, sin repasos pendientes, ranking vacío, reto recibido, enviado, en curso, cerrándose, rechazado y caducado, 15 plazas ocupadas, PIN o código incorrectos, y modo local (`js/config.js` con `null`), donde la portada muestra «Empezar» y solo sale la primera vez.
