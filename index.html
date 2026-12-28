@@ -5,13 +5,14 @@
 <title>English2me</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14161d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101612" media="(prefers-color-scheme: dark)">
 <script>
-// Aplica el tema guardado antes de pintar, para que no parpadee.
-window.e2theme=v=>{const r=document.documentElement;if(v=='light'||v=='dark')r.dataset.theme=v;else delete r.dataset.theme;
- document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>{m.dataset.own??=m.content;m.content=v=='light'?'#fbfbfd':v=='dark'?'#14161d':m.dataset.own})};
-try{e2theme(localStorage.getItem('e2-theme'))}catch{}
+// Aplica el color y el tema guardados antes de pintar, para que no parpadee.
+window.e2look=(color,theme)=>{const r=document.documentElement,dark=color=='rosa'?'#1a1015':'#101612';r.dataset.color=color=='rosa'?'rosa':'salvia';
+ if(theme=='light'||theme=='dark')r.dataset.theme=theme;else delete r.dataset.theme;
+ document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>{m.content=theme=='light'?'#ffffff':theme=='dark'?dark:i?dark:'#ffffff'})};
+try{e2look(localStorage.getItem('e2-color'),localStorage.getItem('e2-theme'))}catch{e2look()}
 </script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">

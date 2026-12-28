@@ -3,14 +3,19 @@
 @font-face{font-family:"Source Serif 4";src:url(../fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#fbfbfd,#14161d);
-  --surface:light-dark(#ffffff,#1d202a);
-  --text:light-dark(#14161b,#eef0f5);
-  --muted:light-dark(#5a5f6b,#a9afbd);
-  --line:light-dark(#dfe0e8,#31353f);
-  --field:light-dark(#858b99,#767d8d);
-  --accent:light-dark(#2a37d8,#a9b2ff);
-  --on-accent:light-dark(#ffffff,#14161b);
+  /* Color por defecto: Salvia. Fondo blanco, un solo tono pastel */
+  --bg:light-dark(#ffffff,#101612);
+  --surface:light-dark(#f6fbf8,#18211b);
+  --soft:light-dark(#eef8f1,#1b2a21);
+  --text:light-dark(#1c3326,#e8f3eb);
+  --muted:light-dark(#51655a,#a3b5a9);
+  --line:light-dark(#dcebe1,#2a3a30);
+  --field:light-dark(#7a9183,#6f8578);
+  --accent:light-dark(#2a7850,#8fd3a8);
+  --on-accent:light-dark(#ffffff,#101612);
+  --fill:#cbe8d3;
+  --fill-line:light-dark(#a9d4b7,#cbe8d3);
+  --on-fill:#1c3326;
   --ok:light-dark(#0f6b45,#7fd6ad);
   --ok-bg:light-dark(#e6f4ed,#17342a);
   --bad:light-dark(#a8321c,#ffb09f);
@@ -27,6 +32,21 @@
   --pad:20px;
   --width:1180px;
   --nav:68px;
+}
+/* Color Rosa: se elige en Ajustes */
+:root[data-color=rosa]{
+  --bg:light-dark(#ffffff,#1a1015);
+  --surface:light-dark(#fff6fa,#251820);
+  --soft:light-dark(#fff0f6,#32202a);
+  --text:light-dark(#4d1631,#fbe9f1);
+  --muted:light-dark(#7b5568,#c9a9b8);
+  --line:light-dark(#f5dfe8,#3d2a34);
+  --field:light-dark(#a07f90,#8c6e7c);
+  --accent:light-dark(#b63a74,#f08fb8);
+  --on-accent:light-dark(#ffffff,#1a1015);
+  --fill:#fad2e2;
+  --fill-line:light-dark(#efb4cd,#fad2e2);
+  --on-fill:#4d1631;
 }
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 /* 2. Base */
@@ -60,11 +80,11 @@ main{padding-block:var(--s3) calc(var(--nav) + 40px + env(safe-area-inset-bottom
 .back{display:inline-block;padding:10px 0;font-weight:600;text-decoration:none}
 /* 4. Controles */
 button,.button{font:600 17px/1.25 var(--font);min-height:48px;padding:10px 20px;border:1px solid var(--field);border-radius:var(--radius);background:var(--surface);color:var(--text);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.primary{background:var(--fill);border-color:var(--fill-line);color:var(--on-fill);font-weight:700}
 .big{min-height:64px;border-radius:16px;font-size:20px;width:100%}
 .danger{color:var(--bad);border-color:var(--bad)}
 button:disabled{cursor:default;opacity:.55}
-@media (hover:hover){button:not(:disabled):hover,.button:hover{border-color:var(--text)}.primary:not(:disabled):hover{border-color:var(--accent);filter:brightness(1.1)}}
+@media (hover:hover){button:not(:disabled):hover,.button:hover{border-color:var(--text)}.primary:not(:disabled):hover{border-color:var(--accent);filter:brightness(.97)}}
 label{display:block;font-size:16px;color:var(--muted)}
 input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:1px solid var(--field);border-radius:var(--radius);background:var(--surface);color:var(--text);font:18px var(--font)}
 .form{display:grid;gap:var(--s2);max-width:380px}
@@ -74,7 +94,9 @@ input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10p
 .choice div{display:flex;flex-wrap:wrap;gap:8px}.choice label{position:relative;flex:1 1 100px;max-width:220px}
 .choice input{position:absolute;inset:0;margin:0;min-height:0;height:100%;opacity:0;cursor:pointer}
 .choice span{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 14px;border:1px solid var(--field);border-radius:var(--radius);background:var(--surface);color:var(--text);font-size:17px;font-weight:600;text-align:center}
-.choice input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}.choice input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.choice input:checked+span{background:var(--soft);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.sw{flex:none;width:24px;height:24px;margin-right:10px;border-radius:50%;border:1px solid var(--accent)}.sw.salvia{background:#cbe8d3}.sw.rosa{background:#fad2e2}
+.choice input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
 /* 5. Hoy */
 .today{display:grid;gap:var(--s4)}
 .next h1{font-size:clamp(46px,12.5vw,56px);line-height:1;letter-spacing:-.035em;margin:var(--s3) 0 var(--s2)}
@@ -89,7 +111,7 @@ input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10p
 @media (hover:hover){.lines a:hover>:first-child,.lines button:hover>:first-child{color:var(--accent)}}
 .goal{display:grid;gap:10px;margin-top:var(--s3)}.next .goal{max-width:460px}.next .goal p{font-size:15px;margin:0}.goal p{margin:0}.goal div{display:flex;justify-content:space-between;gap:12px;font-size:16px}
 progress{appearance:none;display:block;width:100%;height:8px;border:0;border-radius:4px;overflow:hidden;background:var(--line)}
-progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--text);border-radius:4px}progress::-moz-progress-bar{background:var(--text);border-radius:4px}
+progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--accent);border-radius:4px}progress::-moz-progress-bar{background:var(--accent);border-radius:4px}
 .duel{display:block;margin-bottom:var(--s3);text-decoration:none}
 .phrase{border-top:1px solid var(--line);padding-top:var(--s3)}
 .phrase blockquote{margin:0 0 var(--s2);font-family:var(--serif);font-size:clamp(28px,4.4vw,46px);line-height:1.28;letter-spacing:-.015em;max-width:26ch}
