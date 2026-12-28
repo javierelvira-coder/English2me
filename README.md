@@ -5,6 +5,7 @@ Web app para practicar inglés de 1º de Bachillerato: gramática, reading, list
 | Ruta | Qué contiene |
 |---|---|
 | `index.html` | Estructura |
+| `fonts/` | Tipografías, con su licencia |
 | `css/styles.css` | Estilos, con las variables al principio |
 | `js/app.js` | Pantallas y eventos |
 | `js/store.js` | Lógica de juego y progreso |
