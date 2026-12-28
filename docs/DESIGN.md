@@ -6,7 +6,10 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 
 - **Hoy propone una sola cosa.** `next()` elige: repasos pendientes, siguiente dificultad de la unidad actual o sección que falta. El resto va en una lista discreta.
 - **El inglés se lee en Source Serif 4; la interfaz, en Schibsted Grotesk.** Las dos están en `fonts/` con su licencia (OFL).
-- **El amarillo es lo tuyo**: la expresión que aprendes, la frase que da la respuesta, tus puntos y tu fila del ranking. No se usa para nada más.
+- **La frase se completa.** Al responder, el hueco se rellena con la solución marcada en amarillo, y la explicación sale en un panel. En móvil el panel queda fijo abajo y «Continuar» no cambia de sitio.
+- **Al terminar se ve lo que has fallado**, con la frase corregida y un botón para repetir solo esos ejercicios.
+- **Las filas con flecha se abren**; las que no la llevan solo informan.
+- **El amarillo es lo tuyo**: la expresión que aprendes, la solución, la frase que da la respuesta, tus puntos y tu fila del ranking. No se usa para nada más.
 - **El avance se da en porcentajes** sobre todos los ejercicios (`pct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
 - **Durante una sesión desaparece el menú.**
@@ -25,7 +28,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 |---|---|
 | (sin sesión) | Portada: qué es la app, crear usuario, entrar o probar tres ejercicios sin guardar nada. Con sesión no se ve |
 | `#crear`, `#entrar` | Registro y acceso |
-| `#inicio` | Siguiente paso, alternativas, objetivo diario y expresión del día |
+| `#inicio` | Siguiente paso, objetivo diario y racha, marcador del reto en curso, alternativas y expresión del día |
 | `#unidades` | Porcentaje por unidad y sección |
 | `#u1` … `#u4` | Resumen de la unidad, niveles y prueba final |
 | `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
@@ -34,7 +37,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#ajustes` | Idioma (español o inglés) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
 | `#perfil` | Datos, logros, administración y cuenta |
 
-La sesión de ejercicios ocupa `#view` sin cambiar el hash.
+La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día guarda cada respuesta en el dispositivo (`e2-day-…`) y se retoma por la siguiente: no se puede empezar de nuevo.
 
 ## Qué no se debe romper
 
