@@ -1,0 +1,530 @@
+{
+ "id": "u4",
+ "title": "Whoever did it…",
+ "topic": "Relativas y modales de deducción",
+ "theory": [
+  {
+   "t": "Who, which, that, whose, where",
+   "p": "Who: personas. Which: cosas. That: ambas, en relativas especificativas. Whose: posesión. Where: lugares. Puedes omitir el relativo si no es el sujeto.",
+   "x": [
+    "The girl who won is my cousin.",
+    "The scientist whose work changed everything…",
+    "The film (that) we saw was great."
+   ],
+   "w": "The girl what won ✗. What significa “lo que”: What I need is a break."
+  },
+  {
+   "t": "Relativas entre comas",
+   "p": "Añaden información extra. Nunca llevan that y el relativo no se puede omitir. Which puede referirse a toda la frase anterior.",
+   "x": [
+    "My brother, who lives in Cork, is a nurse.",
+    "He passed, which surprised everybody."
+   ],
+   "w": "My brother, that lives in Cork ✗."
+  },
+  {
+   "t": "Deducir sobre el presente",
+   "p": "must + infinitivo: seguro que sí. can't + infinitivo: seguro que no. might, may, could: quizá.",
+   "x": [
+    "He must be asleep.",
+    "That can't be Tom: he's in Paris.",
+    "She might be at the library."
+   ],
+   "w": "Lo contrario de must en deducción es can't, no mustn't (que prohíbe)."
+  },
+  {
+   "t": "Deducir sobre el pasado",
+   "p": "modal + have + participio, igual para todas las personas.",
+   "x": [
+    "It must have rained.",
+    "They can't have seen us.",
+    "She might have forgotten."
+   ],
+   "w": "She must has forgotten ✗. Detrás de un modal, siempre have."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The girl ___ sits next to me is from Dublin.",
+   "o": [
+    "who",
+    "which",
+    "whose",
+    "what"
+   ],
+   "w": "Persona y sujeto: who (o that)."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The town ___ I grew up is tiny.",
+   "o": [
+    "where",
+    "which",
+    "that",
+    "what"
+   ],
+   "w": "Lugar en el que ocurre algo: where, o in which."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He's not answering. He ___ be asleep: it's midnight.",
+   "o": [
+    "must",
+    "can't",
+    "mustn't",
+    "would"
+   ],
+   "w": "Hay indicios claros: must."
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "The book ___ I am reading is about space. (which / who)",
+   "a": [
+    "which",
+    "that"
+   ],
+   "h": "Un libro es una cosa.",
+   "w": "Cosas: which o that. Aquí también podrías omitirlo."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "That's the scientist ___ work changed everything.",
+   "o": [
+    "whose",
+    "who",
+    "which",
+    "who's"
+   ],
+   "w": "Su trabajo: posesión, whose. Who's = who is."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My brother, ___ lives in Cork, is visiting us.",
+   "o": [
+    "who",
+    "that",
+    "which",
+    "whom"
+   ],
+   "w": "Entre comas no puede ir that."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ I need is a good night's sleep.",
+   "o": [
+    "What",
+    "That",
+    "Which",
+    "Whose"
+   ],
+   "w": "Lo que = what."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "That ___ be Tom: he's in Paris this week.",
+   "o": [
+    "can't",
+    "mustn't",
+    "must",
+    "might"
+   ],
+   "w": "Seguro que no: can't. Mustn't expresa prohibición."
+  },
+  {
+   "s": 3,
+   "t": "gap",
+   "q": "The ground is wet. It must ___ (rain) last night.",
+   "a": [
+    "have rained"
+   ],
+   "h": "Deducción sobre el pasado: modal + ¿…?",
+   "w": "must have + participio."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure they didn't see us.",
+   "st": "They can't",
+   "a": [
+    "have seen us"
+   ],
+   "h": "El infinitivo pasa a ser perfecto.",
+   "w": "Seguro que no, en pasado: can't have + participio."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Perhaps she forgot the meeting.",
+   "st": "She might",
+   "a": [
+    "have forgotten the meeting",
+    "have forgotten about the meeting"
+   ],
+   "h": "Perhaps + pasado. Cuidado con el participio.",
+   "w": "might have + forgotten."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This is the laptop. I told you about it.",
+   "st": "This is the laptop",
+   "a": [
+    "i told you about",
+    "that i told you about",
+    "which i told you about",
+    "about which i told you"
+   ],
+   "h": "Al unir las frases desaparece it, pero no la preposición.",
+   "w": "La preposición se queda al final. El relativo es opcional."
+  }
+ ],
+ "reading": {
+  "title": "The computer from the bottom of the sea",
+  "text": [
+   "In 1901, among the statues and jars recovered from an ancient shipwreck near the Greek island of Antikythera, there was a lump of corroded bronze that nobody found very interesting. It was taken to a museum in Athens, where it was more or less ignored. Then someone noticed something that should not have been there: a gear wheel.",
+   "The object, which is now known as the Antikythera mechanism, is about two thousand years old. Modern X-ray techniques have shown that it contained at least thirty bronze gears, whose teeth had been cut by hand with remarkable precision. By turning a handle, its owner could follow the movements of the Sun and the Moon and even predict eclipses. For this reason, it is often described as the oldest known analogue computer.",
+   "Who built it remains a mystery. The maker must have had a deep knowledge of astronomy, and it can't have been a first attempt, because the design is far too sophisticated. There might have been other machines like it, but bronze was valuable and was often melted down and used again.",
+   "What puzzles historians most is what happened next. As far as we know, nothing of similar complexity appeared for more than a thousand years. The mechanism is a reminder that progress does not always move in a straight line, and that knowledge which is not passed on can sink without trace."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where was the mechanism found?",
+    "o": [
+     "in a sunken ship",
+     "in a museum in Athens",
+     "inside a statue",
+     "in a temple"
+    ],
+    "w": "“…recovered from an ancient shipwreck.” Al museo la llevaron después."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Experts immediately realised how important the object was.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Nobody found [it] very interesting” y en el museo fue casi ignorada."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “confuses”.",
+    "a": [
+     "puzzles"
+    ],
+    "h": "Está en la primera frase, y también es un juego.",
+    "w": "Puzzle como verbo = dejar perplejo, confundir."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why do we have so few machines like this one?",
+    "o": [
+     "The metal was probably reused.",
+     "They were made of wood.",
+     "They were destroyed in wars.",
+     "Their makers hid them."
+    ],
+    "w": "“Bronze was valuable and was often melted down and used again.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does “it can't have been a first attempt” suggest?",
+    "o": [
+     "The maker had probably built or known earlier versions.",
+     "The maker was not allowed to try again.",
+     "The machine did not work well.",
+     "It was a copy of a modern design."
+    ],
+    "w": "Es demasiado avanzada para ser la primera: tuvo que haber experiencia previa."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The missing trophy",
+  "lines": [
+   [
+    "m",
+    "Have you heard? The chess trophy has disappeared from the hall!"
+   ],
+   [
+    "f",
+    "You're joking. It was there on Thursday. Someone must have taken it."
+   ],
+   [
+    "m",
+    "But who? The cabinet wasn't broken, so it must have been opened with a key."
+   ],
+   [
+    "f",
+    "There are only two people who have a key: Mrs Collins and the caretaker."
+   ],
+   [
+    "m",
+    "It can't have been the caretaker. He's been on holiday since Monday."
+   ],
+   [
+    "f",
+    "And Mrs Collins, who gave us the trophy in the first place, would never steal it."
+   ],
+   [
+    "m",
+    "Wait a minute. What about the name? Last year's winner still isn't on it."
+   ],
+   [
+    "f",
+    "That's true! You mean it might have been taken to be engraved?"
+   ],
+   [
+    "m",
+    "Exactly. Does the name Baxter's ring a bell? It's the shop where they engrave our medals. And I saw Mrs Collins outside it yesterday afternoon."
+   ],
+   [
+    "f",
+    "So nobody stole anything! Good thing we didn't call the police."
+   ],
+   [
+    "m",
+    "I know. Let's not tell anyone we were worried."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has disappeared?",
+    "o": [
+     "a chess trophy",
+     "a key",
+     "a medal",
+     "a cabinet"
+    ],
+    "w": "“The chess trophy has disappeared from the hall!”"
+   },
+   {
+    "s": 1,
+    "t": "gap",
+    "q": "Only ___ people have a key.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "h": "Se menciona cuántas personas y quiénes son.",
+    "w": "“There are only two people who have a key.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why can't it have been the caretaker?",
+    "o": [
+     "He is away on holiday.",
+     "He has lost his key.",
+     "He is a friend of Mrs Collins.",
+     "He was in the hall with them."
+    ],
+    "w": "“He's been on holiday since Monday.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What kind of shop is Baxter's?",
+    "o": [
+     "one that engraves medals",
+     "one that sells chess sets",
+     "one that repairs cabinets",
+     "one that copies keys"
+    ],
+    "w": "“It's the shop where they engrave our medals.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do they finally think has happened?",
+    "o": [
+     "Mrs Collins has had a name added to the trophy.",
+     "Mrs Collins has sold the trophy.",
+     "The winner has taken the trophy home.",
+     "The police have the trophy."
+    ],
+    "w": "Falta el nombre del último ganador y vieron a Mrs Collins junto a la tienda de grabados."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "ring a bell",
+   "m": "sonar de algo, resultar familiar",
+   "x": "Does the name Ada Lovelace [ring a bell]?",
+   "i": "be familiar",
+   "c": [
+    0.2,
+    3.91
+   ]
+  },
+  {
+   "e": "put two and two together",
+   "m": "atar cabos",
+   "x": "He saw the balloons and [put two and two together].",
+   "i": "understand what happened",
+   "c": [
+    4.36,
+    10.25
+   ]
+  },
+  {
+   "e": "a needle in a haystack",
+   "m": "una aguja en un pajar",
+   "x": "Finding that photo is like looking for [a needle in a haystack].",
+   "i": "very difficult to find",
+   "c": [
+    10.7,
+    16.45
+   ]
+  },
+  {
+   "e": "out of the blue",
+   "m": "de repente, sin previo aviso",
+   "x": "She called me [out of the blue] after three years.",
+   "i": "suddenly",
+   "c": [
+    16.9,
+    21.89
+   ]
+  },
+  {
+   "e": "get to the bottom of",
+   "m": "llegar al fondo de",
+   "x": "The police want to [get to the bottom of] the mystery.",
+   "i": "discover the truth about",
+   "c": [
+    22.34,
+    26.67
+   ]
+  },
+  {
+   "e": "see eye to eye",
+   "m": "estar de acuerdo",
+   "x": "My sister and I don't always [see eye to eye].",
+   "i": "agree",
+   "c": [
+    27.12,
+    31.97
+   ]
+  },
+  {
+   "e": "keep an eye on",
+   "m": "vigilar, echar un ojo a",
+   "x": "Could you [keep an eye on] my bag for a minute?",
+   "i": "watch",
+   "c": [
+    32.42,
+    35.86
+   ]
+  },
+  {
+   "e": "beat around the bush",
+   "m": "andarse por las ramas",
+   "x": "Don't [beat around the bush]: tell me what happened.",
+   "i": "not say it directly",
+   "c": [
+    36.31,
+    41.75
+   ]
+  },
+  {
+   "e": "let the cat out of the bag",
+   "m": "descubrir el pastel, irse de la lengua",
+   "x": "It's a surprise party, so don't [let the cat out of the bag].",
+   "i": "tell the secret",
+   "c": [
+    42.2,
+    47.46
+   ]
+  },
+  {
+   "e": "be on the same wavelength",
+   "m": "estar en la misma onda",
+   "x": "Good teammates need to [be on the same wavelength].",
+   "i": "think the same",
+   "c": [
+    47.91,
+    53.67
+   ]
+  },
+  {
+   "e": "the odd one out",
+   "m": "el que no encaja en el grupo",
+   "x": "Everyone wore black, so in my red coat I was [the odd one out].",
+   "i": "different from the others",
+   "c": [
+    54.12,
+    59.47
+   ]
+  },
+  {
+   "e": "read between the lines",
+   "m": "leer entre líneas",
+   "x": "She said she was fine, but you had to [read between the lines].",
+   "i": "understand what is not said",
+   "c": [
+    59.92,
+    66.5
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your favourite saying?",
+  "who": "Un hablante argentino, 1 min 10 s",
+  "url": "https://elllo.org/video/B2INT/B2-012-JUAN-ARGENTINA-FAVORITE-IDIOM.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is his favourite saying about?",
+    "o": [
+     "taking risks",
+     "saving money",
+     "being patient",
+     "telling the truth"
+    ],
+    "w": "Habla de atreverse para conseguir algo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Complete the saying: “Nothing ventured, nothing ___.”",
+    "a": [
+     "gained"
+    ],
+    "h": "Es el participio de un verbo que significa ganar u obtener.",
+    "w": "Nothing ventured, nothing gained = quien no arriesga, no gana."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which of these would he probably agree with?",
+    "o": [
+     "You must act even if you might be rejected.",
+     "It is wiser to wait until things get easier.",
+     "Other people's opinions should guide you.",
+     "Goals are only a question of luck."
+    ],
+    "w": "Dice que ni el rechazo, ni el miedo, ni lo que diga la gente deben frenarte."
+   }
+  ]
+ }
+}

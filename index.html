@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>English2me Bachillerato</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#d3142a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Cabin;font-weight:400;font-display:swap;src:url(fonts/cabin-latin-400-normal.woff2)}
+@font-face{font-family:Cabin;font-weight:600;font-display:swap;src:url(fonts/cabin-latin-600-normal.woff2)}
+@font-face{font-family:Cabin;font-weight:700;font-display:swap;src:url(fonts/cabin-latin-700-normal.woff2)}
+@font-face{font-family:"Hammersmith One";font-display:swap;src:url(fonts/hammersmith-one-latin-400-normal.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a2b);--ink:light-dark(#14213a,#eef3fb);--mut:light-dark(#4c5870,#b3c0d6);--sky:light-dark(#a9dcf5,#16305a);--soft:light-dark(#e8f5fc,#1a2a44);--line:light-dark(#c4d6e4,#34476a);--red:#d3142a;--sun:#ffc62b;--ok:light-dark(#0a6b4a,#6fe0b0);--bad:light-dark(#b01024,#ff98a2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Cabin,"Gill Sans",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Hammersmith One","Gill Sans",sans-serif;font-weight:400;line-height:1.1;margin:0 0 12px;text-wrap:balance}h1{font-size:clamp(32px,6vw,46px)}h2{font-size:28px;margin-top:40px}h3{font-size:20px}p{margin:0 0 12px;max-width:68ch}
+.w{max-width:1000px;margin:auto;padding-inline:max(16px,3vw)}a{color:inherit}
+button,.b{font:700 17px/1.25 Cabin,sans-serif;min-height:48px;padding:11px 18px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.pri{background:var(--red);border-color:var(--red);color:#fff}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+input{font:17px Cabin,sans-serif;width:100%;min-height:50px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.mut{color:var(--mut)}.st{color:light-dark(#a86400,#ffc62b);letter-spacing:1px;white-space:nowrap}.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--red);border-radius:9px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header{background:var(--red);color:#fff}header .w{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-block:10px}header a{font:24px "Hammersmith One",sans-serif;text-decoration:none;margin-right:auto}#who button{min-height:44px;padding:8px 14px;background:transparent;border-color:#ffffff80;color:#fff}#who button[aria-pressed=true]{background:#fff;color:#a30d1f;border-color:#fff}#who{display:flex;gap:6px}#stat span{white-space:nowrap}#stat{display:flex;flex-wrap:wrap;gap:2px 14px;width:100%;font-weight:700;font-size:16px}
+main{padding-bottom:72px}.hero{background:var(--sky)}.hero svg{display:block;width:100%;max-width:860px;margin:auto}.road{height:14px;background:#2b3446}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.u{border:2px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;display:block}.u:hover{border-color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}.c{background:var(--soft);border-radius:16px;padding:18px}.c em{display:block;font-style:normal;font-weight:700;margin-bottom:4px}.warn{color:var(--bad);font-weight:600;margin:10px 0 0}
+.duel{display:grid;grid-template-columns:auto 1fr auto;gap:8px 12px;align-items:center}.bad{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.bad div{border:2px dashed var(--line);border-radius:14px;padding:12px;font-size:15px;color:var(--mut)}.bad .on{border:2px solid var(--sun);background:light-dark(#fff6d8,#3a3216);color:var(--ink)}.bad b{display:block;font-size:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px}.tabs a{flex:none;padding:10px 14px;border-radius:99px;background:var(--soft);text-decoration:none;font-weight:700}.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.q{border:2px solid var(--line);border-radius:18px;padding:18px;margin-top:18px}.q .big{font-size:20px;font-weight:600;line-height:1.4}.op{display:grid;gap:10px}.op button{justify-content:flex-start;text-align:left;font-weight:600}.op .y{border-color:var(--ok);color:var(--ok);opacity:1}.op .n{border-color:var(--bad);color:var(--bad);opacity:1}.fb{margin-top:14px;padding:14px;border-radius:14px;background:var(--soft)}.fb b.y{color:var(--ok)}.fb b.n{color:var(--bad)}
+.txt{background:var(--soft);border-radius:16px;padding:18px;margin-top:14px}.v{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}.v b{font-size:19px}.v p{margin:0;grid-column:1/-1}audio{width:100%;margin:8px 0}.pop{animation:p .35s}@keyframes p{40%{transform:scale(1.05)}}</style>
+<header><div class="w"><a href="#inicio">English2me</a><div id="who" role="group" aria-label="Jugador"></div><div id="stat"></div></div></header>
+<main id="m"><div class="w"><p style="padding-top:24px">Cargando unidades…</p></div></main>
+<script>
+{
+const UN=['u1','u2','u3','u4'],P={p1:'Jugador 1',p2:'Jugador 2'},$=s=>document.querySelector(s),m=$('#m');
+const S3=n=>`<span class="st" role="img" aria-label="Dificultad ${n} de 3">${'★'.repeat(n)}${'☆'.repeat(3-n)}</span>`;
+const SEC={grammar:'Gramática',reading:'Reading',listening:'Listening',video:'Vídeo real',words:'Expresiones'};
+const LV=[['Rookie',0],['Explorer',300],['Storyteller',800],['Debater',1600],['Wordsmith',2800],['Mastermind',4500],['Legend',7000]];
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const day=(o=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()+o);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let dev=store.get('e2-dev');if(!dev){dev=Math.random().toString(36).slice(2,8);store.set('e2-dev',dev)}
+for(const p in P)P[p]=store.get('e2-n-'+p)||P[p];
+let who=store.get('e2-who');if(!P[who])who='p1';
+const U={},IT={};let R=null;
+// ---------- progreso: se fusiona sin perder nada entre dispositivos
+const clean=o=>{const r={i:{},x:{},ch:{},bo:{}};o=o||{};
+ for(const k in o.i||{})if(/^u\d+-[a-z]\d+(-\d)?$/.test(k)){const a=o.i[k];r.i[k]={b:+a.b||0,d:/^\d{4}-\d\d-\d\d$/.test(a.d)?a.d:day(),r:+a.r||0,t:+a.t||0}}
+ for(const k in o.x||{})if(/^\d{4}-\d\d-\d\d_\w+$/.test(k))r.x[k]=+o.x[k]||0;
+ for(const k in o.ch||{})if(/^\d{4}-\d\d-\d\d$/.test(k))r.ch[k]=+o.ch[k]||0;
+ for(const k in o.bo||{})if(/^u\d+$/.test(k))r.bo[k]=1;return r};
+const merge=(a,b)=>{const r=clean(a);b=clean(b);for(const k in b.i){const c=r.i[k];if(!c||b.i[k].t>c.t)r.i[k]={...b.i[k],r:Math.max(b.i[k].r,c?.r||0)};else c.r=Math.max(c.r,b.i[k].r)}
+ for(const k in b.x)r.x[k]=Math.max(r.x[k]||0,b.x[k]);for(const k in b.ch)if(!(k in r.ch))r.ch[k]=b.ch[k];Object.assign(r.bo,b.bo);return r};
+const parse=s=>{try{return JSON.parse(s)}catch{return null}};
+const D={};for(const p in P)D[p]=clean(parse(store.get('e2-'+p)));
+const J=o=>JSON.stringify(o,(k,v)=>v&&typeof v=='object'?Object.fromEntries(Object.keys(v).sort().map(x=>[x,v[x]])):v);
+const save=()=>store.set('e2-'+who,J(D[who]));
+const sum=(p,f=()=>1)=>Object.entries(D[p].x).reduce((a,[k,v])=>a+(f(k.slice(0,10))?v:0),0);
+const level=p=>{const x=sum(p);let n=0;while(LV[n+1]&&x>=LV[n+1][1])n++;return{n,x,name:LV[n][0],next:LV[n+1]?.[1]}};
+const streak=p=>{let n=0,o=sum(p,k=>k==day())>=30?0:-1;while(sum(p,k=>k==day(o))>=30){n++;o--}return n};
+const monday=()=>day(-((new Date().getDay()+6)%7));
+const items=(u,f=()=>1)=>Object.values(IT).filter(i=>(!u||i.u==u)&&f(i));
+const mast=(p,u,s)=>{const a=items(u,i=>i.s==s),n=a.filter(i=>D[p].i[i.id]?.r>0).length,need=Math.ceil(a.length*.8);return{n,need,won:n>=need}};
+const stars=(p,u)=>[1,2,3].map(s=>mast(p,u,s).won);
+const allStars=p=>UN.reduce((a,u)=>a+stars(p,u).filter(Boolean).length,0);
+const due=p=>items(0,i=>D[p].i[i.id]&&D[p].i[i.id].d<=day());
+const BAD=[['Primera parada','Acierta tu primer ejercicio',p=>Object.values(D[p].i).some(i=>i.r)],['Tres en raya','3 días seguidos',p=>streak(p)>=3],['Semana perfecta','7 días seguidos',p=>streak(p)>=7],['Valiente','Acierta 10 ejercicios ★★★',p=>items(0,i=>i.s==3&&D[p].i[i.id]?.r).length>=10],['Buen oído','Acierta 15 de listening o vídeo',p=>items(0,i=>'lw'.includes(i.k)&&D[p].i[i.id]?.r).length>=15],['Ratón de biblioteca','Acierta 15 de reading',p=>items(0,i=>i.k=='r'&&D[p].i[i.id]?.r).length>=15],['Native vibes','Domina 40 retos de expresiones',p=>items(0,i=>i.k=='v'&&D[p].i[i.id]?.r).length>=40],['Cazajefes','Vence a un jefe final',p=>Object.keys(D[p].bo).length>0],['Leyenda','Vence a los cuatro jefes',p=>Object.keys(D[p].bo).length>=4],['Constelación','Gana las 12 estrellas',p=>allStars(p)>=12]];
+// ---------- utilidades
+const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shuf=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"“”…]/g,' ').replace(/-/g,' ').replace(/can't|can not/g,'cannot').replace(/won't/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/\s+/g,' ').trim();
+const good=(it,v)=>{v=norm(v);const s=it.st&&norm(it.st)+' ';if(s&&v.startsWith(s))v=v.slice(s.length);return it.a.some(a=>norm(a)==v)};
+const ini=s=>s.split(' ').map(w=>w.length<3?w:w[0]+'…').join(' ');
+function load(d){const u=d.id;U[u]=d;const add=(k,a)=>(a||[]).forEach((q,n)=>{const id=`${u}-${k}${n}`;IT[id]={...q,id,u,k}});
+ add('g',d.grammar);add('r',d.reading.qs);add('l',d.listening.qs);add('w',d.video?.qs);
+ d.vocab.forEach((v,n)=>{const bl=v.x.match(/\[(.+?)\]/)[1],b={u,k:'v',n,w:`${v.e}: ${v.m}. ${v.x.replace(/[\[\]]/g,'')}`},id=`${u}-v${n}-`,a=[...new Set([v.e,bl,...(v.a||[])])];
+  IT[id+1]={...b,id:id+1,s:1,t:'mc',q:`¿Cómo se dice «${v.m}»?`,o:[v.e,...[3,6,9].map(z=>d.vocab[(n+z)%12].e)]};
+  IT[id+2]={...b,id:id+2,s:2,t:'gap',q:v.x.replace(/\[.+?\]/,'___'),sub:`${v.m} · ${ini(bl)}`,a,h:`Tiene ${bl.split(' ').length} ${bl.includes(' ')?'palabras':'palabra'}. Revisa la ortografía y las palabras pequeñas.`};
+  IT[id+3]={...b,id:id+3,s:3,t:'gap',q:`Sube de nivel: di «${v.i}» con una expresión.`,sub:v.m,a,h:'Empieza así: '+ini(bl)}})}
+// ---------- cabecera e inicio
+function head(){const l=level(who),s=streak(who),t=sum(who,k=>k==day());$('#who').innerHTML=Object.entries(P).map(([k,n])=>`<button data-who="${k}" aria-pressed="${k==who}">${esc(n)}</button>`).join('');$('#stat').innerHTML=`<span>Nv. ${l.n+1} ${l.name}</span><span>${l.x} XP</span><span>Racha ${s}</span><span style="margin-left:auto">Hoy ${t}</span>`}
+function bus(){const di=Math.floor(Date.now()/864e5),v=U[UN[di%4]]?.vocab[di%12]||U.u1.vocab[0],l=level(who),b=v.e.length>24?v.e.length>31?17:21:27;
+ const win=UN.map((u,i)=>{const st=stars(who,u),x=178+i*132,tot=items(u).length,n=items(u,q=>D[who].i[q.id]?.r).length,h=Math.round(78*n/tot);return`<a href="#${u}" aria-label="Unidad ${i+1}: ${st.filter(Boolean).length} de 3 estrellas"><rect x="${x}" y="78" width="118" height="78" rx="9" fill="#21385c"/><rect x="${x}" y="${156-h}" width="118" height="${h}" fill="#ffc62b" opacity=".55"/><rect x="${x}" y="78" width="118" height="78" rx="9" fill="none" stroke="#8d0b1b" stroke-width="4"/><text x="${x+59}" y="111" text-anchor="middle" fill="#fff" font-size="21" font-family="Hammersmith One">Unidad ${i+1}</text><text x="${x+59}" y="142" text-anchor="middle" fill="#fff" font-size="25">${st.map(z=>z?'★':'☆').join('')}</text></a>`}).join('');
+ return`<div class="hero"><svg viewBox="0 0 800 372" role="group" aria-label="Autobús con tu progreso por unidad"><g fill="light-dark(#8cc8e6,#21457a)"><path d="M0 372V210h70v-40h46v202zM116 372V236h60v136zM700 372V150l20-60 20 60v222zM740 372V230h60v142z"/></g><circle cx="86" cy="66" r="30" fill="light-dark(#ffe28a,#e9eefb)"/>
+ <rect x="110" y="44" width="620" height="282" rx="26" fill="#d3142a"/><path d="M110 296h620v4a26 26 0 0 1-26 26H136a26 26 0 0 1-26-26z" fill="#a30d1f"/><rect x="122" y="52" width="596" height="7" rx="3" fill="#f05264"/>${win}
+ <rect x="124" y="78" width="40" height="78" rx="9" fill="#21385c"/><rect x="110" y="168" width="620" height="9" fill="#fff"/>
+ <rect x="178" y="188" width="448" height="54" rx="7" fill="#11151d"/><text x="402" y="224" text-anchor="middle" fill="#fff" font-family="Hammersmith One" font-size="${b}">${esc(v.e)}</text>
+ <rect x="640" y="188" width="74" height="54" rx="7" fill="#11151d"/><text x="677" y="226" text-anchor="middle" fill="#ffc62b" font-family="Hammersmith One" font-size="34">${l.n+1}</text>
+ <rect x="124" y="188" width="42" height="112" rx="7" fill="#21385c"/><text x="402" y="276" text-anchor="middle" fill="#fff" font-family="Cabin" font-weight="600" font-size="22">${esc(v.m)}</text>
+ <rect x="700" y="262" width="26" height="16" rx="6" fill="#ffe9a3"/>${[230,600].map(x=>`<circle cx="${x}" cy="326" r="40" fill="#1a2130"/><circle cx="${x}" cy="326" r="18" fill="#c3ccd8"/><circle cx="${x}" cy="326" r="6" fill="#59657a"/>`).join('')}</svg><div class="road"></div></div>`}
+function home(){const l=level(who),d=due(who).length,o=who=='p1'?'p2':'p1',mo=monday(),w=p=>sum(p,k=>k>=mo),mx=Math.max(w(who),w(o),1),c=D[who].ch[day()],co=D[o].ch[day()];
+ m.innerHTML=bus()+`<div class="w"><h1 style="margin-top:24px">${sum(who,k=>k==day())>=100?'¡Objetivo de hoy cumplido, '+esc(P[who])+'!':'Hoy toca sumar 100 XP, '+esc(P[who])}</h1><div class="bar" style="margin-bottom:8px"><i style="width:${Math.min(100,sum(who,k=>k==day()))}%"></i></div><p class="mut">${l.next?`Te faltan ${l.next-l.x} XP para ser ${LV[l.n+1][0]}.`:'Has llegado al nivel máximo.'} La expresión del día va en el cartel del autobús.</p>
+ <div class="row"><button class="pri" data-go="due" ${d?'':'disabled'}>Repasar${d?` (${d})`:': nada pendiente'}</button><button data-go="ch" ${c!=null?'disabled':''}>${c!=null?`Reto de hoy: ${c}/10`:'Reto del día'}</button><span class="mut">${co!=null?`${esc(P[o])} ha sacado ${co}/10.`:'Las mismas 10 preguntas para los dos.'}</span></div>
+ <h2>Unidades</h2><div class="units">${UN.map((u,i)=>{const a=stars(who,u);return`<a class="u" href="#${u}"><h3>${i+1}. ${U[u].title}</h3><p class="mut">${U[u].topic}</p>${[1,2,3].map(s=>{const z=mast(who,u,s);return`<div class="row" style="margin-top:6px;flex-wrap:nowrap">${S3(s)}<div class="bar" style="flex:1"><i style="width:${Math.min(100,100*z.n/z.need)}%"></i></div><span style="font-size:15px;width:66px;text-align:right">${z.won?'¡Ganada!':z.n+'/'+z.need}</span></div>`}).join('')}</a>`}).join('')}</div>
+ <h2>Duelo de la semana</h2><div class="duel">${[who,o].map(p=>`<b>${esc(P[p])}</b><div class="bar" style="height:22px"><i style="width:${100*w(p)/mx}%"></i></div><b>${w(p)} XP</b>`).join('')}</div>
+ <h2>Insignias</h2><div class="bad">${BAD.map(([n,t,f])=>`<div class="${f(who)?'on':''}"><b>${n}</b>${t}</div>`).join('')}</div>
+ <h2>Más práctica fuera</h2><p>Vídeos cortos con transcripción: <a href="https://elllo.org/video/B2INT/index.htm" target="_blank" rel="noopener">elllo.org, nivel B2</a>. Listening por niveles: <a href="https://learnenglish.britishcouncil.org/free-resources/listening/b2" target="_blank" rel="noopener">British Council B2</a>.</p>
+ <h2>Jugadores y progreso</h2><p>Los nombres y los puntos se guardan solo en este dispositivo.</p><div class="units">${Object.keys(P).map((p,i)=>`<label>Nombre del jugador ${i+1}<input id="n-${p}" data-name="${p}" maxlength="14" value="${esc(P[p])}"></label>`).join('')}</div>
+ <h3 style="margin-top:24px">Pasar los puntos a otro dispositivo</h3><p>Copia el código, envíalo y pégalo en el otro. Los progresos se suman sin borrar nada.</p><div class="row"><button data-exp>Copiar código</button></div><label style="display:block;margin-top:12px">Código recibido<input id="imp" autocomplete="off"></label><div class="row" style="margin-top:10px"><button data-imp>Añadir progreso</button><span id="msg" role="status"></span></div></div>`}
+// ---------- unidad
+const url={};async function snd(f){if(!url[f]){const r=await fetch(f);if(!r.ok)throw 0;url[f]=URL.createObjectURL(await r.blob())}return url[f]}
+let clip=null,ct;async function say(u,c){try{clip??=new Audio();const s=await snd('audio/'+u+'-vocab.mp3');if(clip.src!=s)clip.src=s;clearTimeout(ct);const go=()=>{clip.currentTime=c[0];clip.play().catch(()=>{});ct=setTimeout(()=>clip.pause(),(c[1]-c[0])*1000)};clip.readyState?go():clip.onloadedmetadata=()=>{clip.onloadedmetadata=null;go()}}catch{}}
+const diff=k=>`<div class="row" style="margin-top:16px">${[1,2,3].map(s=>`<button data-run="${k}" data-s="${s}">${S3(s)} ${['','Fácil','Medio','Difícil'][s]}</button>`).join('')}<button class="pri" data-run="${k}" data-s="0">Todo</button></div>`;
+function unit(u,s){const d=U[u],a=stars(who,u);let h=`<div class="w"><nav class="tabs" aria-label="Secciones">${[['','Unidad'],...Object.entries(SEC)].map(([k,n])=>`<a href="#${u}${k?'-'+k:''}" ${k==s?'aria-current="page"':''}>${n}</a>`).join('')}</nav><h1 style="margin-top:18px">${s?SEC[s]:d.title}</h1>`;
+ if(!s)h+=`<p>${d.topic}. Ganas cada estrella al dominar el 80 % de los ejercicios de esa dificultad. Un ★ vale 10 XP, un ★★ 20 y un ★★★ 30; al segundo intento, la mitad.</p>${diff('')}<div class="units" style="margin-top:22px">${Object.entries(SEC).map(([k,n])=>{const z=items(u,i=>i.k==({grammar:'g',reading:'r',listening:'l',video:'w',words:'v'})[k]),r=z.filter(i=>D[who].i[i.id]?.r).length;return`<a class="u" href="#${u}-${k}"><h3>${n}</h3><div class="bar"><i style="width:${100*r/z.length}%"></i></div><span class="mut">${r} de ${z.length} superados</span></a>`}).join('')}</div>
+ <div class="c" style="margin-top:22px"><h3>Jefe final</h3><p>10 preguntas de ★★ y ★★★ con solo 3 vidas. Premio: 100 XP y una insignia.</p><button class="pri" data-go="boss" data-u="${u}" ${a[0]?'':'disabled'}>${D[who].bo[u]?'Vencido. ¿Revancha?':a[0]?'Enfrentarte al jefe':'Se abre con tu estrella ★'}</button></div>`;
+ if(s=='grammar')h+=`<div class="cards">${d.theory.map(t=>`<div class="c"><h3>${t.t}</h3><p>${t.p}</p>${t.x.map(x=>`<em lang="en">${x}</em>`).join('')}<p class="warn">Ojo: ${t.w}</p></div>`).join('')}</div>${diff('g')}`;
+ if(s=='reading')h+=`<h3 lang="en">${d.reading.title}</h3><div class="txt" lang="en">${d.reading.text.map(p=>`<p>${p}</p>`).join('')}</div><div id="q"></div>`;
+ if(s=='listening')h+=`<h3 lang="en">${d.listening.title}</h3><p class="mut">Escúchalo dos veces, como en un examen. La transcripción aparece al terminar. Voces sintéticas británicas.</p><audio id="au" controls></audio><div class="row">${[.8,.9,1,1.15].map(r=>`<button data-r="${r}" aria-pressed="${r==1}">${r}×</button>`).join('')}</div><div id="q"></div><div id="tr"></div>`;
+ if(s=='video')h+=`<h3 lang="en">${d.video.title}</h3><p>${d.video.who}. El vídeo se abre en elllo.org, donde también está la transcripción: míralo primero sin leerla y vuelve aquí a responder.</p><a class="b pri" href="${d.video.url}" target="_blank" rel="noopener">Ver el vídeo en elllo.org</a><div id="q"></div>`;
+ if(s=='words')h+=`<p>Doce expresiones para sonar más natural. Escúchalas, apréndelas y ponte a prueba.</p>${diff('v')}<div style="margin-top:14px">${d.vocab.map((v,i)=>`<div class="v"><b lang="en">${v.e}</b><button data-say="${i}" aria-label="Escuchar ${esc(v.e)}">Oír</button><p>${v.m}</p><p lang="en">${v.x.replace('[','<strong>').replace(']','</strong>')}</p><p class="mut">Mejor que: ${v.i}</p></div>`).join('')}</div>`;
+ m.innerHTML=h+'</div>';
+ if(s=='listening')snd('audio/'+u+'-listening.mp3').then(x=>{const a=$('#au');if(a)a.src=x}).catch(()=>{const a=$('#au');if(a)a.src='audio/'+u+'-listening.mp3'});
+ const k={reading:'r',listening:'l',video:'w'}[s];if(k){if(!(R&&R.key==u+k&&R.i<R.ids.length))R={key:u+k,ids:items(u,i=>i.k==k).map(i=>i.id),i:0,ok:0,co:0,xp:0,in:1};ask()}}
+// ---------- motor de preguntas
+const start=(o)=>{if(!o.ids.length)return;R={i:0,ok:0,co:0,xp:0,...o};frame()};
+function frame(){m.innerHTML=`<div class="w"><h1 style="margin-top:22px">${R.title}</h1><div id="q"></div><p style="margin-top:20px"><a href="${R.back}" data-quit>Volver</a></p></div>`;ask();scrollTo(0,0)}
+let cur;
+function ask(){const q=$('#q');if(!q)return;if(R.i>=R.ids.length||R.li===0)return end(q);const it=IT[R.ids[R.i]];cur={it,tr:0,done:0};
+ const body=it.t=='mc'?`<div class="op">${shuf(it.o.map((x,i)=>[x,i])).map(([x,i])=>`<button data-o="${i}">${x}</button>`).join('')}</div>`:`<form id="f">${it.st?`<label for="a"><b lang="en">${it.st}…</b></label>`:'<label for="a" class="mut">Tu respuesta</label>'}<input id="a" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="en"><div class="row" style="margin-top:12px"><button class="pri">Comprobar</button><button type="button" data-idk>No lo sé</button></div></form>`;
+ q.innerHTML=`<div class="q"><div class="row" style="justify-content:space-between;margin-bottom:10px"><span>${S3(it.s)} <b>${it.s*10} XP</b></span>${R.li!=null?`<b>Vidas: ${R.li}</b>`:''}${R.co>2?`<b class="pop">Combo ×${R.co}</b>`:''}<span class="mut">${R.i+1}/${R.ids.length}</span></div><div class="bar" style="margin-bottom:16px"><i style="width:${100*R.i/R.ids.length}%"></i></div>${it.t=='re'?'<p class="mut">Reescribe la frase sin cambiar el significado</p>':''}<p class="big">${it.q.replace('___','_____')}</p>${it.sub?`<p class="mut">${it.sub}</p>`:''}${body}<div id="fb" aria-live="polite"></div></div>`}
+function finish(ql,msg,self){const it=cur.it,s=D[who],e=s.i[it.id],full=!e||e.d<=day();if(cur.done)return;cur.done=1;R.co=ql==1?R.co+1:0;let x=ql?full?it.s*10*ql+(R.co>2?5:0):2:0;x=Math.round(x);
+ const b=ql==1?full?(e?.b??-1)+1:e.b:0,iv=[1,3,7,16,35][Math.min(b,4)];s.i[it.id]={b:Math.min(b,4),d:ql==1&&!full?e.d:day(iv),r:(e?.r||0)+(ql?1:0),t:Date.now()};give(x);if(ql)R.ok++;else if(R.li!=null)R.li--;
+ const sol=it.t=='mc'?it.o[0]:(it.st?it.st+' ':'')+it.a[0].replace(/\bi\b/g,'I').replace(/\bgerman\b/,'German').replace(/\blaura\b/,'Laura').replace(/\bjune\b/,'June');
+ document.querySelectorAll('#q .op button,#f button,#f input').forEach(z=>z.disabled=true);
+ $('#fb').innerHTML=`<div class="fb pop"><b class="${ql?'y':'n'}">${ql?['¡Bien, a la segunda!','¡Correcto!'][+(ql==1)]+` +${x} XP`:'Esta vez no'}</b>${ql==1&&it.t=='mc'?'':`<p style="margin-top:6px">Solución: <b lang="en">${sol}</b></p>`}<p>${it.w}</p><div class="row"><button class="pri" data-next>Continuar</button>${!ql&&self?'<button data-mine>Mi respuesta también vale</button>':''}</div></div>`;$('[data-next]').focus({preventScroll:true});$('#fb').scrollIntoView({block:'nearest'})}
+const give=x=>{if(!x)return;const k=day()+'_'+dev;D[who].x[k]=(D[who].x[k]||0)+x;R.xp+=x};
+const after=()=>{save();head()};
+function end(q){const n=R.ids.length,won=R.li==null||R.li>0;let t=R.ok==n?'¡Pleno!':R.ok>=n*.8?'¡Muy bien!':'Sesión terminada';
+ if(!R.end){R.end=1;if(R.kind=='boss'&&won){D[who].bo[R.u]=1;give(100)}if(R.kind=='ch'&&D[who].ch[day()]==null)D[who].ch[day()]=R.ok;after()}
+ if(R.kind=='boss')t=won?'¡Jefe vencido!':'El jefe ha ganado esta vez';
+ q.innerHTML=`<div class="q pop"><h2 style="margin-top:0">${t}</h2><p class="big">${R.ok} de ${n} · +${R.xp} XP</p><p>Los fallos volverán en tu repaso de mañana.</p><div class="row"><button class="pri" data-again>${R.kind=='ch'?'Volver al inicio':'Repetir'}</button><a class="b" href="#inicio">Inicio</a></div></div>`;
+ const tr=$('#tr');if(tr){const u=R.key.slice(0,2);tr.innerHTML=`<h2>Transcripción</h2><div class="txt" lang="en">${U[u].listening.lines.map(([v,x])=>`<p>${x}</p>`).join('')}</div>`}}
+function route(){const h=location.hash.slice(1).replace('inicio',''),[u,s='']=h.split('-');head();if(U[u]&&(!s||SEC[s]))unit(u,s);else home()}
+// ---------- eventos
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+ if(d.who){if(who!=d.who){who=d.who;store.set('e2-who',who);R=null;route()}}
+ else if('exp'in d){const c='E2-'+btoa(JSON.stringify(D));navigator.clipboard?.writeText(c).then(()=>$('#msg').textContent='Copiado',()=>{$('#imp').value=c;$('#imp').select();$('#msg').textContent='Cópialo del recuadro'})}
+ else if('imp'in d){let o=null;try{o=JSON.parse(atob($('#imp').value.trim().replace(/^E2-/,'')))}catch{}if(!o||!o.p1){$('#msg').textContent='Ese código no es válido o está incompleto.';return}for(const p in P){D[p]=merge(D[p],o[p]);store.set('e2-'+p,J(D[p]))}route();$('#msg').textContent='Progreso añadido'}
+ else if(d.go=='due')start({title:'Repaso',ids:shuf(due(who)).slice(0,12).map(i=>i.id),back:'#inicio'});
+ else if(d.go=='ch'){const r=rnd(+day().replace(/-/g,'')),pk=(s,n)=>shuf(items(0,i=>i.s==s&&'gv'.includes(i.k)).sort((a,b)=>a.id<b.id?-1:1),r).slice(0,n);start({title:'Reto del día',kind:'ch',ids:[...pk(1,4),...pk(2,3),...pk(3,3)].map(i=>i.id),back:'#inicio'})}
+ else if(d.go=='boss')start({title:'Jefe final',kind:'boss',u:d.u,li:3,ids:shuf(items(d.u,i=>i.s>1&&'gv'.includes(i.k))).slice(0,10).map(i=>i.id),back:'#'+d.u});
+ else if(d.run!=null){const u=location.hash.slice(1,3),s=+d.s,k=d.run,a=shuf(items(u,i=>(!s||i.s==s)&&(k?i.k==k:'gv'.includes(i.k)))).sort((x,y)=>(D[who].i[x.id]?.r?1:0)-(D[who].i[y.id]?.r?1:0)).slice(0,12).sort((x,y)=>x.s-y.s);start({title:(k?SEC[k=='g'?'grammar':'words']:'Práctica mixta')+(s?' '+'★'.repeat(s):''),ids:a.map(i=>i.id),back:location.hash})}
+ else if(d.o!=null&&!cur.done){const ok=d.o==0;t.classList.add(ok?'y':'n');if(!ok)$('[data-o="0"]').classList.add('y');finish(ok?1:0);after()}
+ else if('idk'in d){finish(0);after()}
+ else if('mine'in d){const s=D[who].i[cur.it.id];s.r++;R.ok++;if(R.li!=null)R.li++;give(cur.it.s*5);t.disabled=true;t.textContent='Contada como buena';after()}
+ else if('next'in d){R.i++;ask();$('#a')?.focus({preventScroll:true})}
+ else if('again'in d){if(R.kind=='ch'){R=null;location.hash='#inicio';route()}else if(R.in){R=null;route()}else start({...R,i:0,ok:0,co:0,xp:0,end:0,li:R.kind=='boss'?3:undefined,ids:shuf(R.ids)})}
+ else if('quit'in d){R=null;if(location.hash==t.hash||!location.hash)route()}
+ else if(d.r){$('#au').playbackRate=+d.r;document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b==t))}
+ else if(d.say!=null){const u=location.hash.slice(1,3);say(u,U[u].vocab[d.say].c)}
+ else if(t.getAttribute('href')=='#inicio'&&['#inicio',''].includes(location.hash)){R=null;route()}});
+document.addEventListener('change',e=>{const p=e.target.dataset.name;if(P[p]){P[p]=e.target.value.trim()||(p=='p1'?'Jugador 1':'Jugador 2');store.set('e2-n-'+p,P[p]);route()}});
+document.addEventListener('submit',e=>{e.preventDefault();const v=$('#a').value;if(!v.trim()||cur.done)return;const it=cur.it;if(good(it,v)){finish(cur.tr?.5:1);after()}else if(!cur.tr){cur.tr=1;$('#fb').innerHTML=`<div class="fb"><b class="n">Casi. Te queda un intento</b><p style="margin:6px 0 0">Pista: ${it.h||it.w}</p></div>`;$('#a').focus()}else{finish(0,'',it.t=='re');after()}});
+addEventListener('hashchange',()=>{if(R&&!R.in)R=null;route();scrollTo(0,0)});
+// ---------- arranque
+async function boot(st){try{for(const d of await Promise.all(UN.map(async u=>{const r=await fetch('units/'+u+'.json');if(!r.ok)throw 0;return r.json()})))load(d)}catch{m.innerHTML='<div class="w"><p style="padding-top:24px">No se han podido cargar las unidades. Comprueba la conexión y vuelve a abrir la página.</p></div>';return}
+ if(st?.R&&st.who==who&&st.R.ids?.every(i=>IT[i])){R=st.R;R.in?route():(head(),frame());const a=$('#a');if(a&&st.v)a.value=st.v}else route();
+}
+boot();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script></body></html>

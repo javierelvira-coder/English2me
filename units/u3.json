@@ -1,0 +1,499 @@
+{
+ "id": "u3",
+ "title": "It is said that…",
+ "topic": "Pasiva y estilo indirecto",
+ "theory": [
+  {
+   "t": "La pasiva: be + participio",
+   "p": "El verbo be lleva el tiempo de la frase activa y el participio no cambia. Úsala cuando importa lo que se hizo, no quién.",
+   "x": [
+    "They built it in 1992. → It was built in 1992.",
+    "They are repairing it. → It is being repaired.",
+    "They will publish it. → It will be published."
+   ],
+   "w": "English is speaking here ✗ → English is spoken here."
+  },
+  {
+   "t": "Pasiva para subir nota",
+   "p": "Para “se dice que” hay dos estructuras formales que quedan muy bien en un texto.",
+   "x": [
+    "It is said that he is a genius.",
+    "He is said to be a genius."
+   ],
+   "w": "La segunda lleva to + infinitivo, no that."
+  },
+  {
+   "t": "Estilo indirecto: un paso atrás",
+   "p": "Si el verbo introductor está en pasado, retrocede un tiempo: present → past, past → past perfect, will → would, can → could. Cambian también today → that day, tomorrow → the next day, here → there.",
+   "x": [
+    "“I am tired,” she said. → She said that she was tired."
+   ],
+   "w": "She said me ✗ → She told me, o she said to me."
+  },
+  {
+   "t": "Preguntas y órdenes",
+   "p": "Preguntas: orden de frase afirmativa, sin do ni inversión; if o whether si se responde con sí o no. Órdenes: tell/ask + persona + (not) to + infinitivo.",
+   "x": [
+    "He asked me where I lived.",
+    "She asked if I had finished.",
+    "They told us not to touch it."
+   ],
+   "w": "He asked me where did I live ✗."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "This bridge ___ (build) in 1992.",
+   "a": [
+    "was built"
+   ],
+   "h": "El puente no construye. Y es pasado.",
+   "w": "Pasiva en past simple: was + participio."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Spanish ___ in more than twenty countries.",
+   "o": [
+    "is spoken",
+    "is speaking",
+    "speaks",
+    "is spoke"
+   ],
+   "w": "Pasiva en presente: is + spoken."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She ___ me that she was tired.",
+   "o": [
+    "told",
+    "said",
+    "explained",
+    "spoke"
+   ],
+   "w": "Tell lleva la persona directamente; say y explain necesitan to."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I like jazz,” he said. → He said that he ___ jazz.",
+   "o": [
+    "liked",
+    "likes to",
+    "is liking",
+    "had like"
+   ],
+   "w": "Un paso atrás: present simple → past simple."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My laptop ___ at the moment, so I'm using my dad's.",
+   "o": [
+    "is being repaired",
+    "is repairing",
+    "has repaired",
+    "is been repaired"
+   ],
+   "w": "Presente continuo en pasiva: is being + participio."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The results ___ tomorrow morning.",
+   "o": [
+    "will be published",
+    "will publish",
+    "are publishing",
+    "will been published"
+   ],
+   "w": "Futuro en pasiva: will be + participio."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“I am working,” he said. → He said that he ___ (work).",
+   "a": [
+    "was working"
+   ],
+   "h": "Presente continuo, un paso atrás.",
+   "w": "am working → was working."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "He asked me where ___.",
+   "o": [
+    "I lived",
+    "did I live",
+    "do I live",
+    "lived I"
+   ],
+   "w": "En pregunta indirecta el orden es el de una afirmación."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Someone has stolen my bike.",
+   "st": "My bike",
+   "a": [
+    "has been stolen"
+   ],
+   "h": "El verbo be va en present perfect.",
+   "w": "has stolen → has been stolen. By someone sobra."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Did you finish the project?” Ana asked me.",
+   "st": "Ana asked me",
+   "a": [
+    "if i had finished the project",
+    "whether i had finished the project",
+    "if i finished the project",
+    "whether i finished the project"
+   ],
+   "h": "Se responde con sí o no, y did retrocede un tiempo.",
+   "w": "if/whether + sujeto + past perfect."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Don't touch that cable,” the technician told us.",
+   "st": "The technician told us",
+   "a": [
+    "not to touch that cable",
+    "not to touch the cable"
+   ],
+   "h": "Es una orden negativa: ¿dónde va not?",
+   "w": "tell + persona + not to + infinitivo."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People say that he is a genius.",
+   "st": "He is",
+   "a": [
+    "said to be a genius"
+   ],
+   "h": "Pasiva de say más un infinitivo.",
+   "w": "He is said to be…: estructura formal que sube el nivel de un texto."
+  }
+ ],
+ "reading": {
+  "title": "Brilliant mistakes",
+  "text": [
+   "We like to think that inventions are the result of careful planning. In fact, some of the objects around you were created by people who were looking for something else entirely.",
+   "Take the microwave oven. In the 1940s, an American engineer called Percy Spencer was working with radar equipment when he noticed that a chocolate bar in his pocket had melted. Instead of simply changing his trousers, he wondered why. He tested the effect on other foods, including popcorn, and a new way of cooking was born. The first commercial models were enormous: they were almost as tall as an adult and were mainly bought by restaurants and ships.",
+   "Something similar happened with sticky notes. In 1968, Spencer Silver, a chemist, was trying to develop a very strong glue. What he got was the opposite: an adhesive so weak that it could be peeled off without leaving a mark. For years, nobody knew what to do with it. Then a colleague, Art Fry, who was fed up with losing the bookmarks in his hymn book, realised that Silver's useless glue was exactly what he needed.",
+   "It would be easy to conclude that these men were just lucky. But accidents happen in laboratories every day, and most of them are cleaned up and forgotten. What made the difference was curiosity: faced with an unexpected result, they asked a question instead of throwing it away."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What made Percy Spencer curious?",
+    "o": [
+     "Some chocolate had melted in his pocket.",
+     "His radar equipment had stopped working.",
+     "A restaurant had asked for his help.",
+     "His popcorn had burnt."
+    ],
+    "w": "“A chocolate bar in his pocket had melted.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Spencer Silver was trying to make a weak glue.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Quería un pegamento muy fuerte y le salió lo contrario."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find TWO WORDS in paragraph 3 that mean “tired of, annoyed”, before the word “with”.",
+    "a": [
+     "fed up"
+    ],
+    "h": "Es una expresión con up.",
+    "w": "Be fed up with = estar harto de. Va seguida de -ing."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "The first microwave ovens were…",
+    "o": [
+     "very large and used mostly by businesses.",
+     "small but too expensive for restaurants.",
+     "designed for family kitchens.",
+     "sold together with radar equipment."
+    ],
+    "w": "Casi tan altos como un adulto y comprados sobre todo por restaurantes y barcos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the writer's main point?",
+    "o": [
+     "Luck is not enough: you have to be curious about mistakes.",
+     "Most inventions are the result of careful planning.",
+     "Laboratories should keep every failed experiment.",
+     "Accidents are more useful than hard work."
+    ],
+    "w": "Último párrafo: “What made the difference was curiosity.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Local news: the school that makes its own energy",
+  "lines": [
+   [
+    "f",
+    "Good evening. A secondary school in the north of England has hit the headlines this week after its students designed a system that has cut the school's electricity bill by almost a third."
+   ],
+   [
+    "f",
+    "The project was started two years ago by a group of physics students. Small sensors were placed in every classroom to find out where energy was being wasted. The results surprised everyone. It wasn't the computers that used the most electricity at night, but the drinks machines in the corridors."
+   ],
+   [
+    "m",
+    "We were asked to look at lights and heating, but the data told a different story. We were told not to jump to conclusions, so we repeated the measurements for a whole month. Then we showed them to the head teacher, and the machines were connected to a timer the very next day."
+   ],
+   [
+    "f",
+    "Solar panels have also been installed on the roof of the sports hall. The head teacher told us that the money saved would be spent on new laboratory equipment. Next month, the students will be interviewed by a national science magazine."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who started the project?",
+    "o": [
+     "physics students",
+     "the head teacher",
+     "an electricity company",
+     "a science magazine"
+    ],
+    "w": "“…started two years ago by a group of physics students.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What wasted a surprising amount of electricity at night?",
+    "o": [
+     "the drinks machines",
+     "the computers",
+     "the lights",
+     "the heating"
+    ],
+    "w": "“…but the drinks machines in the corridors.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They repeated the measurements for a whole ___.",
+    "a": [
+     "month"
+    ],
+    "h": "Es un periodo de tiempo.",
+    "w": "“We repeated the measurements for a whole month.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How will the school use the money it saves?",
+    "o": [
+     "to buy laboratory equipment",
+     "to install more solar panels",
+     "to repair the sports hall",
+     "to pay the students"
+    ],
+    "w": "“The money saved would be spent on new laboratory equipment.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did the students repeat the measurements?",
+    "o": [
+     "To make sure their first results were reliable.",
+     "Because the sensors had failed.",
+     "Because the magazine asked for them.",
+     "To check the solar panels."
+    ],
+    "w": "Les dijeron que no sacaran conclusiones precipitadas: querían confirmar los datos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "raise awareness",
+   "m": "concienciar",
+   "x": "The campaign wants to [raise awareness] of climate change.",
+   "i": "make people know about it",
+   "c": [
+    0.2,
+    5.2
+   ]
+  },
+  {
+   "e": "state-of-the-art",
+   "m": "de última generación",
+   "x": "The hospital has [state-of-the-art] equipment.",
+   "i": "very modern",
+   "c": [
+    5.65,
+    10.61
+   ]
+  },
+  {
+   "e": "jump to conclusions",
+   "m": "sacar conclusiones precipitadas",
+   "x": "Listen to both sides before you [jump to conclusions].",
+   "i": "think something too fast",
+   "c": [
+    11.06,
+    15.78
+   ]
+  },
+  {
+   "e": "take it with a pinch of salt",
+   "m": "no creérselo del todo",
+   "x": "It's only a rumour, so [take it with a pinch of salt].",
+   "i": "don't believe everything",
+   "c": [
+    16.23,
+    22.41
+   ]
+  },
+  {
+   "e": "hit the headlines",
+   "m": "saltar a los titulares",
+   "x": "The discovery is certain to [hit the headlines] tomorrow.",
+   "i": "be in the news",
+   "c": [
+    22.86,
+    27.94
+   ]
+  },
+  {
+   "e": "the tip of the iceberg",
+   "m": "solo la parte visible de un problema",
+   "x": "These complaints are just [the tip of the iceberg].",
+   "i": "a small part of the problem",
+   "c": [
+    28.39,
+    33.56
+   ]
+  },
+  {
+   "e": "play a key role in",
+   "m": "desempeñar un papel clave en",
+   "x": "Teachers [play a key role in] our education.",
+   "i": "be important for",
+   "c": [
+    34.01,
+    38.51
+   ]
+  },
+  {
+   "e": "shed light on",
+   "m": "arrojar luz sobre",
+   "x": "The new study may [shed light on] the causes of the disease.",
+   "i": "explain",
+   "c": [
+    38.96,
+    44.49
+   ]
+  },
+  {
+   "e": "it goes without saying that",
+   "m": "ni que decir tiene que",
+   "x": "[It goes without saying that] honesty is essential.",
+   "i": "obviously",
+   "c": [
+    44.94,
+    49.96
+   ]
+  },
+  {
+   "e": "a double-edged sword",
+   "m": "un arma de doble filo",
+   "x": "Social media is [a double-edged sword]: it connects us, but it also distracts us.",
+   "i": "good and bad",
+   "c": [
+    50.41,
+    58.54
+   ]
+  },
+  {
+   "e": "by and large",
+   "m": "en términos generales",
+   "x": "There were a few problems, but [by and large] the trip was a success.",
+   "i": "in general",
+   "c": [
+    58.99,
+    64.99
+   ]
+  },
+  {
+   "e": "at the cutting edge",
+   "m": "a la vanguardia",
+   "x": "This laboratory is [at the cutting edge] of robotics.",
+   "i": "very advanced",
+   "c": [
+    65.44,
+    71.15
+   ]
+  }
+ ],
+ "video": {
+  "title": "Is life better or worse in this digital era?",
+  "who": "Billie, de Camerún, 1 min 18 s",
+  "url": "https://elllo.org/video/B2INT/B2-016-BILLIE-LIFE-BETTER-WORSE-DIGITAL-ERA.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What example of a positive effect does Billie give?",
+    "o": [
+     "making and watching this video",
+     "shopping from home",
+     "working fewer hours",
+     "finding old friends"
+    ],
+    "w": "Empieza por ahí: puede grabar el vídeo y tú puedes verlo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Billie think has got worse?",
+    "o": [
+     "the quality of our relationships",
+     "the price of technology",
+     "the speed of the internet",
+     "the number of friends we have"
+    ],
+    "w": "Habla de calidad, no de cantidad: amistades, conexiones y entretenimiento."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which sentence best describes Billie's opinion?",
+    "o": [
+     "Technology has advantages, but it makes real happiness harder.",
+     "Technology has improved every part of life.",
+     "We should stop using technology.",
+     "Digital life is only a problem for young people."
+    ],
+    "w": "Es una opinión matizada. Fíjate en cómo encadena although y however: te sirve para un essay."
+   }
+  ]
+ }
+}

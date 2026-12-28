@@ -1,0 +1,515 @@
+{
+ "id": "u1",
+ "title": "Time to look back",
+ "topic": "Pasados y present perfect",
+ "theory": [
+  {
+   "t": "Past simple o present perfect",
+   "p": "Past simple: acción terminada en un momento cerrado (yesterday, in 2024, last week). Present perfect: algo que conecta con el presente (ever, never, already, yet, since, for).",
+   "x": [
+    "I finished the project yesterday.",
+    "I have already finished the project."
+   ],
+   "w": "I have finished it yesterday ✗. Con yesterday, siempre past simple."
+  },
+  {
+   "t": "Past continuous y past perfect",
+   "p": "Past continuous: lo que estaba en marcha cuando pasó otra cosa. Past perfect: lo que ocurrió antes que otra acción pasada.",
+   "x": [
+    "We were having dinner when the lights went out.",
+    "When I arrived, the film had already started."
+   ],
+   "w": "No uses past perfect para todo: solo si necesitas marcar cuál pasó antes."
+  },
+  {
+   "t": "Present perfect continuous",
+   "p": "have/has been + -ing. Pone el foco en la duración o en la actividad, a menudo con un resultado visible ahora. Con verbos de estado (know, be, like) usa la forma simple.",
+   "x": [
+    "I have been studying for three hours.",
+    "I have known him since 2020."
+   ],
+   "w": "I study here since three years ✗ → I have been studying here for three years."
+  },
+  {
+   "t": "Used to y would",
+   "p": "Used to + infinitivo: hábitos o estados pasados que ya no son. Would + infinitivo: solo hábitos repetidos, nunca estados.",
+   "x": [
+    "I used to live in Cádiz. (estado)",
+    "Every summer we would go fishing. (hábito)"
+   ],
+   "w": "En negativa y pregunta se pierde la -d: I didn't use to like it."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ my phone yesterday, so I can't call you.",
+   "o": [
+    "lost",
+    "have lost",
+    "was losing",
+    "had been losing"
+   ],
+   "w": "Yesterday es un momento cerrado: past simple."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ each other since primary school.",
+   "o": [
+    "have known",
+    "know",
+    "are knowing",
+    "knew"
+   ],
+   "w": "Since une el pasado con ahora: present perfect. Know es verbo de estado, sin -ing."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Have you finished your homework ___?",
+   "o": [
+    "yet",
+    "already yet",
+    "since",
+    "ever"
+   ],
+   "w": "Yet va al final en preguntas y negativas."
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "I ___ (see) that film last weekend.",
+   "a": [
+    "saw"
+   ],
+   "h": "Last weekend: momento cerrado. Y el verbo es irregular.",
+   "w": "Past simple de see: saw."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "When the teacher came in, we ___ (argue) about the project.",
+   "a": [
+    "were arguing"
+   ],
+   "h": "La discusión estaba en marcha cuando entró.",
+   "w": "Acción en curso interrumpida por otra: past continuous."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "By the time we got to the station, the train ___ (leave).",
+   "a": [
+    "had left",
+    "had already left"
+   ],
+   "h": "¿Qué pasó antes: llegar o irse el tren?",
+   "w": "By the time + pasado: lo anterior va en past perfect."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "She looks exhausted. She ___ maths all afternoon.",
+   "o": [
+    "has been studying",
+    "studies",
+    "studied since",
+    "had studied"
+   ],
+   "w": "Actividad reciente con resultado visible ahora: present perfect continuous."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My granddad ___ have a motorbike, but he sold it.",
+   "o": [
+    "used to",
+    "would",
+    "was used to",
+    "use to"
+   ],
+   "w": "Tener una moto es un estado: would no sirve. Be used to significa estar acostumbrado a."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I started learning the guitar two years ago.",
+   "st": "I have",
+   "a": [
+    "been learning the guitar for two years",
+    "been learning to play the guitar for two years"
+   ],
+   "h": "Sigue aprendiendo ahora, y tienes que decir cuánto tiempo lleva.",
+   "w": "start + ago → have been + -ing + for."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The last time I saw Laura was in June.",
+   "st": "I haven't",
+   "a": [
+    "seen laura since june"
+   ],
+   "h": "Desde un punto concreto: ¿for o since?",
+   "w": "The last time… was in → haven't + participio + since."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's the first time I have flown.",
+   "st": "I have never",
+   "a": [
+    "flown before"
+   ],
+   "h": "Te falta el participio y una palabra más al final.",
+   "w": "It's the first time I have… = I have never… before."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "First we ate, and then they arrived.",
+   "st": "By the time they arrived, we",
+   "a": [
+    "had eaten",
+    "had already eaten"
+   ],
+   "h": "Comer fue lo primero de las dos acciones.",
+   "w": "La acción anterior va en past perfect: had eaten."
+  }
+ ],
+ "reading": {
+  "title": "Thirty days without a smartphone",
+  "text": [
+   "Last September, sixteen-year-old Dan Harris did something his classmates found hard to believe: he put his smartphone in a drawer and replaced it with an old mobile that could only make calls and send texts. The plan was to survive for thirty days. He had been thinking about it since the spring, when he discovered that he was spending almost five hours a day looking at a screen.",
+   "The first week was awful. Dan kept reaching for his pocket every few minutes, and he missed two football practices because the team only used a group chat to announce changes. “I felt as if everybody was at a party and nobody had told me where it was,” he says. He nearly gave up on day six.",
+   "Then something changed. Without videos to fill every spare moment, he started noticing how long the evenings were. He finished three novels, repaired his sister's bicycle and slept better than he had in years. His friends, who had laughed at first, began phoning him to talk, and he realised that a ten-minute call was often worth more than a hundred messages.",
+   "When the month was over, Dan switched his smartphone on again, but he did not go back to his old habits. He has deleted three apps and now leaves the device outside his bedroom at night. “I'm not against technology,” he insists. “I want to be an engineer. I just want to be the one who decides when to use it.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Dan decide to change his phone?",
+    "o": [
+     "He found out how much time he spent on it.",
+     "His old smartphone had stopped working.",
+     "His football team had asked him to do it.",
+     "His classmates had already tried it."
+    ],
+    "w": "Primer párrafo: descubrió que pasaba casi cinco horas al día ante la pantalla."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Dan missed some training because he was not in the group chat.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“He missed two football practices because the team only used a group chat to announce changes.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Dan mean by the party comparison?",
+    "o": [
+     "He felt left out.",
+     "He was invited to fewer parties.",
+     "He was tired of his friends.",
+     "He preferred going out."
+    ],
+    "w": "Todos comparten algo de lo que él no se entera: se siente excluido, left out."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “fixed”.",
+    "a": [
+     "repaired"
+    ],
+    "h": "Es algo que hizo con la bicicleta de su hermana.",
+    "w": "Repaired = fixed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which sentence best sums up Dan's attitude now?",
+    "o": [
+     "Technology is fine as long as he controls it.",
+     "Technology is harmful for future engineers.",
+     "Smartphones should be banned at night.",
+     "Phone calls should replace all messages."
+    ],
+    "w": "Dice que no está en contra: quiere ser él quien decida cuándo usarla."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The robot that wouldn't turn left",
+  "lines": [
+   [
+    "f",
+    "Welcome back to School Stories. With me today is Leo, whose team has just come second in a national robotics competition. Leo, how did it all start?"
+   ],
+   [
+    "m",
+    "Well, to be honest, by accident. I had signed up for the photography club, but it was full, so I ended up in robotics. I didn't know anything about programming, so I had to learn the ropes from scratch."
+   ],
+   [
+    "f",
+    "And how long did you work on the robot?"
+   ],
+   [
+    "m",
+    "We'd been building it for about five months before the competition. Everything was going well until the night before, when we noticed that it wouldn't turn left. It just went round in circles."
+   ],
+   [
+    "f",
+    "Oh no! So what did you do?"
+   ],
+   [
+    "m",
+    "At first we thought it was the software, so we checked the code for hours. In the end, it was a tiny loose cable. My friend Sara found it at two in the morning."
+   ],
+   [
+    "f",
+    "And would you do it again?"
+   ],
+   [
+    "m",
+    "Definitely. We didn't win, but I've learnt that when something fails, you should check the simple things first. Next year we want to build a robot that can help older people pick things up from the floor."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Leo's team finish?",
+    "o": [
+     "second",
+     "first",
+     "third",
+     "last"
+    ],
+    "w": "“…has just come second in a national robotics competition.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Leo join the robotics club?",
+    "o": [
+     "Another club had no places left.",
+     "He was already good at programming.",
+     "Sara persuaded him.",
+     "He wanted to win a competition."
+    ],
+    "w": "El club de fotografía estaba lleno: “it was full, so I ended up in robotics”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They had been building the robot for about ___ months.",
+    "a": [
+     "five",
+     "5"
+    ],
+    "h": "Escucha la respuesta a “how long”.",
+    "w": "“We'd been building it for about five months.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was really wrong with the robot?",
+    "o": [
+     "a loose cable",
+     "an error in the code",
+     "an empty battery",
+     "a broken wheel"
+    ],
+    "w": "Creían que era el software, pero era “a tiny loose cable”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What lesson has Leo learnt?",
+    "o": [
+     "Start by checking the obvious things.",
+     "Never work late at night.",
+     "Always test the software first.",
+     "Winning matters more than learning."
+    ],
+    "w": "“When something fails, you should check the simple things first.” Obvious parafrasea simple."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "hit the books",
+   "m": "ponerse a estudiar en serio",
+   "x": "The exam is on Friday, so it's time to [hit the books].",
+   "i": "study a lot",
+   "c": [
+    0.2,
+    5.0
+   ]
+  },
+  {
+   "e": "pull an all-nighter",
+   "m": "pasar la noche en vela trabajando o estudiando",
+   "x": "I had to [pull an all-nighter] to finish the essay.",
+   "i": "not sleep",
+   "c": [
+    5.45,
+    10.69
+   ]
+  },
+  {
+   "e": "learn the ropes",
+   "m": "aprender cómo funciona algo nuevo",
+   "x": "It took me a month to [learn the ropes] at my new job.",
+   "i": "learn how to do it",
+   "c": [
+    11.14,
+    15.73
+   ]
+  },
+  {
+   "e": "from scratch",
+   "m": "desde cero",
+   "x": "We built the robot [from scratch].",
+   "i": "from the beginning",
+   "c": [
+    16.18,
+    20.43
+   ]
+  },
+  {
+   "e": "a steep learning curve",
+   "m": "un aprendizaje rápido y difícil al principio",
+   "x": "Coding was [a steep learning curve], but I enjoyed it.",
+   "i": "very difficult to learn",
+   "c": [
+    20.88,
+    25.65
+   ]
+  },
+  {
+   "e": "in the long run",
+   "m": "a la larga",
+   "x": "Reading every day will help you [in the long run].",
+   "i": "in the future",
+   "c": [
+    26.1,
+    31.02
+   ]
+  },
+  {
+   "e": "be out of your depth",
+   "m": "que algo te venga grande",
+   "x": "I didn't want to [be out of my depth] in the advanced class.",
+   "a": [
+    "be out of my depth"
+   ],
+   "i": "not understand anything",
+   "c": [
+    31.47,
+    36.44
+   ]
+  },
+  {
+   "e": "get the hang of it",
+   "m": "cogerle el truco",
+   "x": "Driving is hard at first, but you'll soon [get the hang of it].",
+   "i": "learn it",
+   "c": [
+    36.89,
+    42.82
+   ]
+  },
+  {
+   "e": "come a long way",
+   "m": "haber avanzado mucho",
+   "x": "Mobile phones have [come a long way] since the 1990s.",
+   "i": "improve a lot",
+   "c": [
+    43.27,
+    48.77
+   ]
+  },
+  {
+   "e": "make headway",
+   "m": "avanzar, hacer progresos",
+   "x": "We are finally starting to [make headway] with the project.",
+   "i": "advance",
+   "c": [
+    49.22,
+    54.22
+   ]
+  },
+  {
+   "e": "once in a blue moon",
+   "m": "muy de vez en cuando",
+   "x": "I hate shopping, so I only go [once in a blue moon].",
+   "i": "almost never",
+   "c": [
+    54.67,
+    59.7
+   ]
+  },
+  {
+   "e": "lose track of time",
+   "m": "perder la noción del tiempo",
+   "x": "When I play chess, I always [lose track of time].",
+   "i": "forget what time it is",
+   "c": [
+    60.15,
+    65.92
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever been lost?",
+  "who": "Bianca, de Estados Unidos, 1 min 47 s",
+  "url": "https://elllo.org/video/B2INT/B2-023-Bianca-Lost.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How is Bianca's sense of direction today?",
+    "o": [
+     "Better than in the past",
+     "Worse than in the past",
+     "It has always been excellent",
+     "She doesn't say"
+    ],
+    "w": "Insiste varias veces en que ha mejorado. Fíjate en used to para comparar con el pasado."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she do the day before an important event?",
+    "o": [
+     "She tries the route in advance.",
+     "She asks a friend for a lift.",
+     "She books a hotel nearby.",
+     "She cancels her other plans."
+    ],
+    "w": "Hace un ensayo del trayecto: a dry run."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "In her country, being late is “frowned upon”. What does that mean?",
+    "o": [
+     "People disapprove of it.",
+     "People find it funny.",
+     "It is against the law.",
+     "Nobody pays attention to it."
+    ],
+    "w": "Be frowned upon = estar mal visto. Es una pasiva muy útil para nota."
+   }
+  ]
+ }
+}

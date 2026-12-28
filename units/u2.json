@@ -1,0 +1,529 @@
+{
+ "id": "u2",
+ "title": "What if…?",
+ "topic": "Condicionales y wish",
+ "theory": [
+  {
+   "t": "Tipos 0 y 1: lo real",
+   "p": "Tipo 0, hechos: if + presente, presente. Tipo 1, posible: if + presente, will + infinitivo.",
+   "x": [
+    "If you heat ice, it melts.",
+    "If it rains, we will stay in."
+   ],
+   "w": "If it will rain ✗. Detrás de if no va will."
+  },
+  {
+   "t": "Tipo 2: lo imaginario",
+   "p": "if + past simple, would + infinitivo. Hablas de ahora o del futuro, aunque el verbo esté en pasado. En registro cuidado, were para todas las personas.",
+   "x": [
+    "If I were you, I would tell her.",
+    "If we had more time, we could visit York."
+   ],
+   "w": "If I would have more time ✗ → If I had more time."
+  },
+  {
+   "t": "Tipo 3: lo que ya no tiene remedio",
+   "p": "if + past perfect, would have + participio. El hecho real fue justo el contrario.",
+   "x": [
+    "If we had left earlier, we wouldn't have missed the bus."
+   ],
+   "w": "Al transformar, cambia el signo: I didn't study → If I had studied."
+  },
+  {
+   "t": "Unless, wish e if only",
+   "p": "Unless = if not. Wish + past simple: quejas sobre el presente. Wish + past perfect: arrepentirse del pasado. If only es lo mismo con más fuerza.",
+   "x": [
+    "Unless you hurry, you'll be late.",
+    "I wish I had more time.",
+    "If only I had listened to you!"
+   ],
+   "w": "Unless you don't hurry ✗. Unless ya es negativo."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "If you ___ (mix) blue and yellow, you get green.",
+   "a": [
+    "mix"
+   ],
+   "h": "Es un hecho que siempre se cumple.",
+   "w": "Condicional 0: presente en las dos partes."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If it ___ tomorrow, we'll stay at home.",
+   "o": [
+    "rains",
+    "will rain",
+    "rained",
+    "would rain"
+   ],
+   "w": "Condicional 1: presente detrás de if, aunque hable de mañana."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ a drone, I would film the beach.",
+   "o": [
+    "had",
+    "have",
+    "would have",
+    "had had"
+   ],
+   "w": "Condicional 2: past simple detrás de if."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You won't pass ___ you start revising now.",
+   "o": [
+    "unless",
+    "if",
+    "provided that",
+    "as long as"
+   ],
+   "w": "Unless = if you don't."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If I ___ (be) you, I would talk to her.",
+   "a": [
+    "were",
+    "was"
+   ],
+   "h": "Situación imaginaria: yo no soy tú.",
+   "w": "If I were you. Was se oye, pero were es lo recomendable en un examen."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If we had left earlier, we ___ (not miss) the bus.",
+   "a": [
+    "wouldn't have missed",
+    "would not have missed"
+   ],
+   "h": "Pasado sin remedio: would + ¿qué más?",
+   "w": "Condicional 3: would(n't) have + participio."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I wish I ___ more time for sport these days.",
+   "o": [
+    "had",
+    "have",
+    "would have",
+    "have had"
+   ],
+   "w": "Queja sobre el presente: wish + past simple."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "If only I ___ to your advice! Now it's too late.",
+   "o": [
+    "had listened",
+    "listened",
+    "would listen",
+    "have listened"
+   ],
+   "w": "Arrepentirse del pasado: past perfect."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't study, so I failed the test.",
+   "st": "If I had studied, I",
+   "a": [
+    "wouldn't have failed the test",
+    "would have passed the test",
+    "would not have failed the test",
+    "wouldn't have failed",
+    "wouldn't have failed it",
+    "would have passed",
+    "would have passed it"
+   ],
+   "h": "Cambia el signo del resultado.",
+   "w": "Hecho negativo → condicional 3 con el resultado contrario."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sorry I can't speak German.",
+   "st": "I wish I",
+   "a": [
+    "could speak german",
+    "were able to speak german",
+    "was able to speak german"
+   ],
+   "h": "Lamento sobre el presente: baja un tiempo el verbo can.",
+   "w": "can't → wish + could."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If you don't hurry, you'll be late.",
+   "st": "Unless",
+   "a": [
+    "you hurry you'll be late",
+    "you hurry up you'll be late"
+   ],
+   "h": "Unless ya lleva la negación dentro.",
+   "w": "If you don't hurry = Unless you hurry."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She didn't take the job, and now she regrets it.",
+   "st": "She wishes she",
+   "a": [
+    "had taken the job",
+    "had taken it"
+   ],
+   "h": "Se arrepiente de algo pasado.",
+   "w": "Regret sobre el pasado → wish + past perfect."
+  }
+ ],
+ "reading": {
+  "title": "A day without satellites",
+  "text": [
+   "Imagine that you wake up tomorrow and every navigation satellite has stopped working. At first, you might not notice. Your alarm would still ring and there would be hot water in the shower. The first sign of trouble would probably come when you opened a map on your phone and the blue dot refused to appear.",
+   "Getting lost, however, would be the least of our worries. Satellites such as those of GPS and Galileo do not only tell us where we are; they also tell our machines exactly what time it is. Each satellite carries extremely accurate atomic clocks, and many phone networks, power grids and banks rely on that signal to keep their systems synchronised.",
+   "Some experts believe that we have put too many eggs in one basket. If the signals disappeared for a few hours, most services would cope, since they have backup clocks. If the problem lasted for weeks, those clocks would slowly drift apart, and tiny errors would turn into serious ones.",
+   "That is why several countries are developing alternatives, from radio systems on the ground to devices that can navigate without any external signal. Meanwhile, some sailors are being taught an older skill again: finding their position by looking at the stars. It may sound old-fashioned, but the stars have one great advantage. Nobody can switch them off."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What would people probably notice first?",
+    "o": [
+     "Their phone map would not show their position.",
+     "Their alarm clocks would not ring.",
+     "There would be no hot water.",
+     "Their bank cards would stop working."
+    ],
+    "w": "El “blue dot” del mapa no aparecería."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Navigation satellites are also used to measure time.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“They also tell our machines exactly what time it is.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find TWO WORDS in paragraph 2 that mean “depend on”.",
+    "a": [
+     "rely on"
+    ],
+    "h": "Es un phrasal verb: verbo + on.",
+    "w": "Rely on = depend on. Muy útil también en tus textos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Put too many eggs in one basket” here means that we…",
+    "o": [
+     "depend too much on a single system.",
+     "have launched too many satellites.",
+     "spend too much on technology.",
+     "ignore what experts say."
+    ],
+    "w": "Jugárselo todo a una carta: depender de un único sistema."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the writer mention the stars at the end?",
+    "o": [
+     "Because they are a guide that cannot fail as a machine can.",
+     "Because sailors do not trust modern science.",
+     "Because they give the exact time.",
+     "Because satellites are disappearing."
+    ],
+    "w": "“Nobody can switch them off”: fiables porque no dependen de un sistema humano."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Choosing what comes next",
+  "lines": [
+   [
+    "f",
+    "Hi Ben. You look worried. What's up?"
+   ],
+   [
+    "m",
+    "I have to choose my degree and I'm still on the fence. I like physics, but my parents think I should do computer engineering."
+   ],
+   [
+    "f",
+    "And what do you want?"
+   ],
+   [
+    "m",
+    "That's the problem. If I chose physics, I'd enjoy the lectures, but I'm not sure about the jobs. If I did engineering, I'd probably find work sooner."
+   ],
+   [
+    "f",
+    "Have you talked to anyone who has actually studied either of them?"
+   ],
+   [
+    "m",
+    "Not really. I wish I had gone to the open day last month, but I was ill."
+   ],
+   [
+    "f",
+    "Well, my cousin Emma is in her third year of physics, and she's doing an internship at a software company. I could give you her number."
+   ],
+   [
+    "m",
+    "Really? I didn't know physicists did that kind of thing."
+   ],
+   [
+    "f",
+    "Lots of them do. And there's another open day on the fourteenth of March. If you want, I'll go with you."
+   ],
+   [
+    "m",
+    "That would be brilliant. If you hadn't told me, I would have missed it again!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Ben have to decide?",
+    "o": [
+     "what to study at university",
+     "which school to go to",
+     "where to work this summer",
+     "whether to move house"
+    ],
+    "w": "“I have to choose my degree.” Degree = carrera; no confundir con career."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do Ben's parents prefer?",
+    "o": [
+     "computer engineering",
+     "physics",
+     "medicine",
+     "an internship"
+    ],
+    "w": "“My parents think I should do computer engineering.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why didn't Ben go to the last open day?",
+    "o": [
+     "He was ill.",
+     "He forgot the date.",
+     "He wasn't invited.",
+     "He had an exam."
+    ],
+    "w": "“I wish I had gone… but I was ill.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The next open day is on the ___ of March.",
+    "a": [
+     "fourteenth",
+     "14th",
+     "14"
+    ],
+    "h": "Es un número ordinal. Ojo con confundir -teen y -ty.",
+    "w": "“The fourteenth of March.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the girl mention Emma's internship?",
+    "o": [
+     "To show that physics can lead to different jobs.",
+     "To suggest that Ben should apply for it.",
+     "To explain why Emma left physics.",
+     "To prove that engineering is easier."
+    ],
+    "w": "Emma estudia física y hace prácticas en software: responde a la duda de Ben sobre el empleo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "think outside the box",
+   "m": "pensar de forma original",
+   "x": "To solve this puzzle you need to [think outside the box].",
+   "i": "be creative",
+   "c": [
+    0.2,
+    5.5
+   ]
+  },
+  {
+   "e": "weigh up the pros and cons",
+   "m": "sopesar ventajas e inconvenientes",
+   "x": "Before you decide, [weigh up the pros and cons].",
+   "i": "think about it",
+   "c": [
+    5.95,
+    12.01
+   ]
+  },
+  {
+   "e": "be on the fence",
+   "m": "estar indeciso",
+   "x": "You can't [be on the fence] forever: make a decision.",
+   "i": "not know what to choose",
+   "c": [
+    12.46,
+    16.81
+   ]
+  },
+  {
+   "e": "take it for granted",
+   "m": "darlo por hecho, no valorarlo",
+   "x": "We have clean water, but we often [take it for granted].",
+   "i": "think it is normal",
+   "c": [
+    17.26,
+    22.83
+   ]
+  },
+  {
+   "e": "play it by ear",
+   "m": "improvisar sobre la marcha",
+   "x": "I haven't made any plans, so let's just [play it by ear].",
+   "i": "improvise",
+   "c": [
+    23.28,
+    28.24
+   ]
+  },
+  {
+   "e": "a blessing in disguise",
+   "m": "no hay mal que por bien no venga",
+   "x": "Missing that flight was [a blessing in disguise]: I met my best friend at the airport.",
+   "i": "something good in the end",
+   "c": [
+    28.69,
+    36.54
+   ]
+  },
+  {
+   "e": "bite the bullet",
+   "m": "hacer de tripas corazón",
+   "x": "I hate the dentist, but I'll have to [bite the bullet] and go.",
+   "i": "do something unpleasant",
+   "c": [
+    36.99,
+    42.28
+   ]
+  },
+  {
+   "e": "miss the boat",
+   "m": "perder la oportunidad",
+   "x": "Apply today or you'll [miss the boat].",
+   "i": "be too late",
+   "c": [
+    42.73,
+    47.2
+   ]
+  },
+  {
+   "e": "better safe than sorry",
+   "m": "más vale prevenir que curar",
+   "x": "Take an umbrella: [better safe than sorry].",
+   "i": "be careful",
+   "c": [
+    47.65,
+    52.07
+   ]
+  },
+  {
+   "e": "have second thoughts",
+   "m": "empezar a dudar de una decisión",
+   "x": "I agreed to sing, but now I'm starting to [have second thoughts].",
+   "i": "not be sure now",
+   "c": [
+    52.52,
+    58.74
+   ]
+  },
+  {
+   "e": "go the extra mile",
+   "m": "hacer un esfuerzo adicional",
+   "x": "Good teachers always [go the extra mile] for their students.",
+   "i": "work more than necessary",
+   "c": [
+    59.19,
+    64.18
+   ]
+  },
+  {
+   "e": "cross that bridge when we come to it",
+   "m": "ya nos preocuparemos cuando llegue el momento",
+   "x": "What if we lose? We'll [cross that bridge when we come to it].",
+   "i": "think about it later",
+   "c": [
+    64.63,
+    71.6
+   ]
+  }
+ ],
+ "video": {
+  "title": "Talents and abilities",
+  "who": "Gyri, de Noruega, y Viyasan, de Canadá",
+  "url": "https://elllo.org/english/1451/1496-Gyri-Viyasan-Abilities-Wish.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What talent does Viyasan wish he had first of all?",
+    "o": [
+     "a better memory",
+     "a better voice",
+     "more patience",
+     "more strength"
+    ],
+    "w": "Quiere memoria fotográfica. Escucha cómo usan wish + pasado."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is Gyri a little annoyed with her father?",
+    "o": [
+     "He didn't take her skiing often enough.",
+     "He made her ski every weekend.",
+     "He never learnt to ski.",
+     "He sold her skis."
+    ],
+    "w": "Él esquiaba profesionalmente, pero la llevó poco. Lo cuenta con una condicional sobre el pasado."
+   },
+   {
+    "s": 3,
+    "t": "gap",
+    "q": "Complete with the verb: Viyasan is good at basketball, but he can't ___ the ball on a standard net.",
+    "a": [
+     "dunk",
+     "dunk it"
+    ],
+    "h": "Es un movimiento de baloncesto: machacar.",
+    "w": "Dunk = hacer un mate."
+   }
+  ]
+ }
+}
