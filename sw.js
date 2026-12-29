@@ -74,4 +74,6 @@ self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.al
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||u.pathname==BASE+'js/version.js'&&u.search||!DEV&&u.pathname.startsWith(BASE+'dev/'))return;
  const fixed=/\.(mp3|png|webp|woff2)$|\/vendor\//.test(u.pathname);
  const net=()=>fetch(e.request,fixed?{}:{cache:'no-cache'}).then(r=>{if(r.status==200){const c=r.clone();e.waitUntil(caches.open(VERSION).then(x=>x.put(e.request,c)))}return r});
- e.respondWith(fixed?caches.match(e.request).then(r=>r||net()):net().catch(()=>caches.match(e.request,{ignoreSearch:true}).then(r=>r||Response.error())))});
+ const saved=()=>caches.match(e.request,{ignoreSearch:true});
+ // GitHub puede dar un error unos segundos mientras publica: se usa la copia guardada. clave.json no, porque su 404 significa «cerrada».
+ e.respondWith(fixed?caches.match(e.request).then(r=>r||net()):net().then(async r=>r.status>=400&&!u.pathname.endsWith('/clave.json')&&await saved()||r,()=>saved().then(r=>r||Response.error())))});
