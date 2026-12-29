@@ -2,16 +2,17 @@
 import {L} from './i18n.js';
 // Versión del texto. Súbela solo si cambia lo que se guarda, para qué o quién lo ve: todos los usuarios tendrán que aceptarlo de nuevo.
 export const TERMS='2026-12-29';
-// Persona responsable de los datos. Vacío mientras se decide: no publicar en main sin rellenarlo.
-const OWNER='';
+// Persona responsable de los datos. La ley pide identificarla: no valen las iniciales.
+const OWNER='Javier Elvira Camara';
 export const MAIL='english2me.support@gmail.com';
 const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`,ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 const day=()=>new Date(TERMS+'T12:00').toLocaleDateString(L('es','en-GB'),{day:'numeric',month:'long',year:'numeric'});
 const privacy=()=>`<p><b>${L('English2me es una app personal, gratuita y sin ánimo de lucro.','English2me is a personal, free, non-profit app.')}</b> ${L('El registro es solo por invitación y para mayores de 14 años.','Sign-up is by invitation only and for people aged 14 or over.')}</p>
  <p>${L('Tus datos no se venden, no se ceden ni se explotan. No hay publicidad, ni perfiles comerciales, ni herramientas de análisis o seguimiento. Solo se guarda lo necesario para que la app funcione.','Your data is not sold, shared or exploited. There is no advertising, no commercial profiling and no analytics or tracking tools. Only what the app needs to work is stored.')}</p>
- <h3>${L('Responsable','Who is responsible')}</h3><p>${OWNER||L('[Nombre pendiente de confirmar]','[Name to be confirmed]')}. ${L('Para consultas sobre tus datos','For questions about your data')}: ${mail}. ${L('Los problemas de la app se reportan desde Perfil.','Problems with the app are reported from Profile.')}</p>
+ <h3>${L('Responsable','Who is responsible')}</h3><p>${OWNER}. ${L('Para consultas sobre tus datos','For questions about your data')}: ${mail}. ${L('Los problemas de la app se reportan desde Perfil.','Problems with the app are reported from Profile.')}</p>
  <h3>${L('Qué se guarda','What is stored')}</h3>${ul([
-  L('Tu nickname y un PIN, que gestiona Firebase y nadie puede ver.','Your nickname and a PIN, which Firebase manages and nobody can see.'),
+  L('Tu nickname, que ven los demás usuarios.','Your nickname, which other users can see.'),
+  L('Tu PIN, que gestiona Firebase y nadie puede ver.','Your PIN, which Firebase manages and nobody can see.'),
   L('Tu progreso, puntos, racha, retos y último día de uso.','Your progress, points, streak, duels and last day of use.'),
   L('Los problemas que reportes, con el ejercicio, tu respuesta y el tipo de dispositivo y navegador.','The problems you report, with the exercise, your answer and the type of device and browser.'),
   L('La fecha en que aceptaste este texto y, si el administrador limita tu usuario, ese bloqueo.','The date you accepted this text and, if the administrator restricts your user, that restriction.'),

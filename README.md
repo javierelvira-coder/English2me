@@ -40,7 +40,7 @@ En las explicaciones en español, el inglés va entre `<i lang="en">` y `</i>` p
 
 ## Privacidad y créditos
 
-El texto está en `js/privacy.js`, en español e inglés. `TERMS` es su versión: si cambia lo que se guarda, para qué o quién lo ve, súbela y todos los usuarios tendrán que aceptarlo de nuevo. Al guardar un dato nuevo, actualiza el texto y bórralo también en `wipe()` (`js/cloud.js`). Antes de publicar en `main`, rellena `OWNER`.
+El texto está en `js/privacy.js`, en español e inglés. `TERMS` es su versión: si cambia lo que se guarda, para qué o quién lo ve, súbela y todos los usuarios tendrán que aceptarlo de nuevo. Al guardar un dato nuevo, actualiza el texto y bórralo también en `wipe()` (`js/cloud.js`). `OWNER` es la persona responsable.
 
 ## Revisar contenido
 
