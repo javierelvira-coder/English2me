@@ -1,0 +1,98 @@
+{
+ "id": "u13",
+ "topic": "Emphatic inversion",
+ "who": "Saif, from Pakistan, about 1 minute",
+ "theory": [
+  {
+   "t": "Never, rarely, seldom at the start",
+   "p": "If a negative or limiting word opens the sentence, the auxiliary goes before the subject, as in a question. If there is no auxiliary, use do, does or did. It sounds formal or emphatic.",
+   "w": "Rarely we see results this good ✗. The auxiliary is missing: Rarely do we see results this good."
+  },
+  {
+   "t": "Not only… but also",
+   "p": "Inversion happens only in the first half. The second half keeps the normal order, with but… also.",
+   "w": "Not only he apologised ✗. Say: Not only did he apologise."
+  },
+  {
+   "t": "Hardly… when, no sooner… than",
+   "p": "They tell two events that follow each other almost at once: the first goes in the past perfect with inversion and the second in the past simple. Hardly and scarcely go with when; no sooner, with than.",
+   "w": "No sooner had we left when it rained ✗. No sooner is a comparative: than."
+  },
+  {
+   "t": "Only when, not until, under no circumstances",
+   "p": "With only when, only after and not until, inversion goes in the main clause, not in the part after when or until. Under no circumstances and on no account express a prohibition.",
+   "w": "Only when did I get home I noticed ✗. The order changes in the second part: did I notice."
+  }
+ ],
+ "grammar": [
+  "Never at the start: auxiliary + subject + past participle.",
+  "Inversion with did in the first half.",
+  "Under no circumstances + modal + subject.",
+  "No sooner… than; hardly… when.",
+  [
+   "A present habit with she: does she lose.",
+   "Build it like a question in the present."
+  ],
+  "Inversion goes in the main clause, not after not until.",
+  [
+   "With be you do not need do: the verb itself moves forward.",
+   "Be needs no auxiliary. Look at the tense in the second half."
+  ],
+  "Hardly + past perfect with inversion.",
+  [
+   "Have moves forward: it is already an auxiliary.",
+   "You already have an auxiliary: have."
+  ],
+  [
+   "As soon as + past = no sooner had… than.",
+   "Past perfect with inversion, and then than."
+  ],
+  [
+   "Not only does she speak…, but she also teaches…",
+   "Start with does she and join with but she also."
+  ],
+  [
+   "Inversion comes in the second half: did I understand.",
+   "You need did before I."
+  ]
+ ],
+ "reading": [
+  "“It has moved to the ring road, past my shop and past the primary school.”",
+  "Colin worries about his area, “never consulted”; Aisha, about patients for whom a car is “a pair of legs”.",
+  [
+   "Scarce = in short supply: “Road space is scarce”.",
+   "It describes road space."
+  ],
+  "She prefers “giving the space back”: recovering something, not forbidding it.",
+  "“Prices work”, but they are not visible: a politician cannot open one in public."
+ ],
+ "listening": [
+  "“We've both coached school debating teams for years.”",
+  "He fears producing “charming people who never actually defend anything”.",
+  [
+   "They must explain it so well that an opponent says “exactly”.",
+   "It is an adverb you use to agree completely."
+  ],
+  "She argues it is not about winning, and it turns out “they win rather a lot”.",
+  "Each sees the result as proof of their own view: “Let's call it a draw”."
+ ],
+ "video": [
+  "He thinks the happiness is brief if positive reactions do not last.",
+  "Mood goes up or down with likes, comments and shares.",
+  "People show only the exciting or impressive parts."
+ ],
+ "vocab": [
+  "disagree politely",
+  "say something that is partly true or sensible",
+  "a question with no clear answer, or one that no longer matters",
+  "make something completely clear, often by repeating it",
+  "refuse to change your opinion or give in",
+  "admit that somebody is right about one thing",
+  "the most important part of a problem",
+  "not be decided or certain",
+  "be the opposite of what is accepted or expected",
+  "seem true or logical when you examine it",
+  "a claim that is too general",
+  "not at all"
+ ]
+}

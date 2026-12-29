@@ -53,7 +53,8 @@
     "much light",
     "the lightest"
    ],
-   "w": "Comparativo corto con -er; much lo refuerza. More y -er no van juntos."
+   "w": "Comparativo corto con -er; much lo refuerza. More y -er no van juntos.",
+   "n": 0
   },
   {
    "s": 1,
@@ -65,7 +66,8 @@
     "lots",
     "a lot"
    ],
-   "w": "People es contable y plural: many."
+   "w": "People es contable y plural: many.",
+   "n": 2
   },
   {
    "s": 1,
@@ -77,7 +79,8 @@
     "However",
     "Because of"
    ],
-   "w": "Le sigue una frase con verbo: although."
+   "w": "Le sigue una frase con verbo: although.",
+   "n": 3
   },
   {
    "s": 1,
@@ -87,7 +90,8 @@
     "best"
    ],
    "w": "Superlativo irregular: good, better, best.",
-   "h": "Es irregular."
+   "h": "Es irregular.",
+   "n": 0
   },
   {
    "s": 2,
@@ -99,7 +103,8 @@
     "However",
     "Even"
    ],
-   "w": "Solo hay un nombre detrás: despite."
+   "w": "Solo hay un nombre detrás: despite.",
+   "n": 3
   },
   {
    "s": 2,
@@ -109,7 +114,8 @@
     "easier"
    ],
    "w": "The + comparativo en las dos partes.",
-   "h": "Tiene que ser un comparativo, y cambia la y."
+   "h": "Tiene que ser un comparativo, y cambia la y.",
+   "n": 1
   },
   {
    "s": 2,
@@ -121,7 +127,8 @@
     "because of",
     "for"
    ],
-   "w": "Finalidad con sujeto y verbo: so that."
+   "w": "Finalidad con sujeto y verbo: so that.",
+   "n": 3
   },
   {
    "s": 2,
@@ -133,7 +140,8 @@
     "a few",
     "few"
    ],
-   "w": "Time es incontable y el sentido es positivo: a little."
+   "w": "Time es incontable y el sentido es positivo: a little.",
+   "n": 2
   },
   {
    "s": 3,
@@ -146,7 +154,8 @@
     "as good as the first film"
    ],
    "w": "Not as + adjetivo + as.",
-   "h": "Compara con as… as y el adjetivo good."
+   "h": "Compara con as… as y el adjetivo good.",
+   "n": 0
   },
   {
    "s": 3,
@@ -159,7 +168,8 @@
     "his tiredness, he finished the race"
    ],
    "w": "In spite of + -ing.",
-   "h": "Of es preposición: ¿qué forma del verbo be va detrás?"
+   "h": "Of es preposición: ¿qué forma del verbo be va detrás?",
+   "n": 3
   },
   {
    "s": 3,
@@ -171,7 +181,8 @@
     "such an easy test everyone passed"
    ],
    "w": "So + adjetivo → such + a/an + adjetivo + nombre.",
-   "h": "Con un nombre no va so, sino…"
+   "h": "Con un nombre no va so, sino…",
+   "n": 3
   },
   {
    "s": 3,
@@ -184,7 +195,8 @@
     "you leave, the sooner you arrive"
    ],
    "w": "The + comparativo…, the + comparativo.",
-   "h": "Repite the delante del segundo comparativo."
+   "h": "Repite the delante del segundo comparativo.",
+   "n": 1
   }
  ],
  "reading": {

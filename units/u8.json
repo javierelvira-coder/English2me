@@ -1,0 +1,570 @@
+{
+ "id": "u8",
+ "title": "My kind of weekend",
+ "topic": "Presentes y verbos de estado",
+ "theory": [
+  {
+   "t": "Present simple: hábitos",
+   "p": "Para lo que haces normalmente y para lo que siempre es verdad. Con he, she e it se añade -s. Las preguntas y negaciones llevan do o does.",
+   "x": [
+    "I play tennis on Saturdays.",
+    "She doesn't eat meat.",
+    "Do you like football?"
+   ],
+   "w": "She play tennis ✗. Con he, she e it: She plays tennis."
+  },
+  {
+   "t": "Present continuous: ahora",
+   "p": "Am, is o are + verbo en -ing. Para lo que pasa en este momento o estos días. Suele ir con now, at the moment o this week.",
+   "x": [
+    "I'm reading a great book at the moment.",
+    "They're staying with us this week."
+   ],
+   "w": "I reading a book ✗. No olvides el verbo be: I'm reading."
+  },
+  {
+   "t": "Verbos de estado: like, know, want…",
+   "p": "Expresan gustos, ideas, deseos o posesión, no acciones: like, love, hate, know, believe, want, need, understand. Van en present simple aunque hables de ahora mismo.",
+   "x": [
+    "I want a drink now.",
+    "I don't understand this question."
+   ],
+   "w": "I am liking this game ✗. Se dice: I like this game."
+  },
+  {
+   "t": "Always, usually, never: dónde van",
+   "p": "Los adverbios de frecuencia van delante del verbo principal, pero detrás de be. Every day, once a week y otros grupos largos van al final.",
+   "x": [
+    "I usually get up late on Sundays.",
+    "He is always hungry.",
+    "We go swimming twice a week."
+   ],
+   "w": "I go always by bus ✗. Delante del verbo: I always go by bus."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ the guitar in a band.",
+   "o": [
+    "plays",
+    "play",
+    "is play",
+    "playing"
+   ],
+   "w": "Es un hábito y el sujeto es she: plays, con -s.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ at home on Friday evenings.",
+   "o": [
+    "usually stay",
+    "stay usually",
+    "are usually stay",
+    "usually are stay"
+   ],
+   "w": "El adverbio va delante del verbo principal: usually stay.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Be quiet, please! The baby ___.",
+   "o": [
+    "is sleeping",
+    "sleeps",
+    "sleeping",
+    "sleep"
+   ],
+   "w": "Está pasando ahora mismo: is + verbo en -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "I ___ (not know) the answer. Ask Leo.",
+   "a": [
+    "don't know"
+   ],
+   "w": "Know es un verbo de estado: present simple.",
+   "h": "Know no se usa en -ing. Necesitas don't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ your parents work at weekends?",
+   "o": [
+    "Do",
+    "Are",
+    "Does",
+    "Is"
+   ],
+   "w": "Your parents = they, así que la pregunta lleva do.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Sorry, I can't talk now. We ___ (have) lunch.",
+   "a": [
+    "are having",
+    "'re having"
+   ],
+   "w": "Aquí have lunch es una acción que ocurre ahora: are having.",
+   "h": "Está pasando en este momento. Son dos palabras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This soup is delicious. I ___ it!",
+   "o": [
+    "love",
+    "am loving",
+    "loving",
+    "loves"
+   ],
+   "w": "Love es un verbo de estado: present simple aunque hables de ahora.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Dan normally walks to school, but this week he ___ the bus.",
+   "o": [
+    "is taking",
+    "takes",
+    "take",
+    "is take"
+   ],
+   "w": "This week indica algo temporal, distinto de lo habitual: present continuous.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "What is the meaning of this word?",
+   "st": "What does",
+   "a": [
+    "this word mean"
+   ],
+   "w": "Mean es un verbo de estado. Con does, el verbo va sin -s.",
+   "h": "Usa el verbo mean, sin -s porque ya está does.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I am late for class every single time.",
+   "st": "I",
+   "a": [
+    "am always late for class",
+    "'m always late for class"
+   ],
+   "w": "Always va detrás de be: I am always late.",
+   "h": "Usa always. ¿Va delante o detrás de am?",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Mia started a drawing course this month and it hasn't finished.",
+   "st": "This month Mia",
+   "a": [
+    "is doing a drawing course",
+    "is taking a drawing course",
+    "is attending a drawing course"
+   ],
+   "w": "Es algo temporal que sigue en marcha: is doing.",
+   "h": "El curso sigue en marcha: usa is y un verbo en -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My brother is a member of a chess club and he goes there every Monday.",
+   "st": "My brother",
+   "a": [
+    "goes to a chess club every Monday",
+    "goes to a chess club on Mondays",
+    "goes to the chess club every Monday",
+    "goes to his chess club every Monday"
+   ],
+   "w": "Un hábito con he: goes. Every Monday va al final.",
+   "h": "Empieza con goes to y deja el día para el final.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "No screens until Sunday",
+  "text": [
+   "On Friday evening, three friends put their phones in a kitchen drawer in Nora's flat and closed it. The plan was simple: no screens until Sunday morning. “We always say that we don't have time for anything,” says Nora. “We wanted to know if that was really true.”",
+   "Nora is the sporty one, so on Saturday she got up early and went running by the river. “I usually listen to music when I run,” she explains. “Without it, I noticed the birds and the smell of fresh bread from the bakery. I even stopped to buy some!” She came back with breakfast for everyone.",
+   "For Omar, the morning was harder. He plays online games every weekend, and at first he didn't know what to do. Then he found an old recipe book and decided to make soup for lunch. It took three hours and it had too much salt, but nobody complained. “I'm not a good cook,” he laughs, “but I'm thinking about trying again.”",
+   "Ellie, who loves taking photos, drew the people in the park instead. In the evening, the three friends played cards and talked until midnight. On Sunday they opened the drawer and found 214 messages. “Only two were important,” says Ellie. Now they are planning another weekend like this one, but next time they want to buy bread and soup."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did the friends leave their phones?",
+    "o": [
+     "In a drawer",
+     "At school",
+     "In the park",
+     "At a bakery"
+    ],
+    "w": "Los guardaron en “a kitchen drawer”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Nora usually runs without music.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“I usually listen to music when I run.” Ese sábado fue distinto."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the problem with Omar's soup?",
+    "o": [
+     "It was too salty.",
+     "It was cold.",
+     "There wasn't enough for everyone.",
+     "He forgot the vegetables."
+    ],
+    "w": "La sopa “had too much salt”, aunque nadie se quejó."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “said that they were not happy about something”.",
+    "a": [
+     "complained"
+    ],
+    "w": "Complain = quejarse. En el texto: “nobody complained”.",
+    "h": "Está cerca de nobody."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why do they want to buy soup next time?",
+    "o": [
+     "They probably didn't enjoy cooking for so long.",
+     "The soup shop is near the river.",
+     "Omar doesn't want to come again.",
+     "Ellie doesn't like bread."
+    ],
+    "w": "Es una broma: la sopa “took three hours” y salió salada. Hay que deducirlo."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Which club?",
+  "lines": [
+   [
+    "f",
+    "Hi, Max. Are you looking at the list of school clubs?"
+   ],
+   [
+    "m",
+    "Yes, I need to choose one before Thursday. I'm thinking about climbing or drama."
+   ],
+   [
+    "f",
+    "Those are very different! Do you like acting?"
+   ],
+   [
+    "m",
+    "I don't really know. I'm quite shy, but my brother says drama helps with that."
+   ],
+   [
+    "f",
+    "And what about climbing? I go every Tuesday and I love it. The wall is ten metres high."
+   ],
+   [
+    "m",
+    "Ten metres? I hate high places!"
+   ],
+   [
+    "f",
+    "Everybody says that at first. You wear a rope, so you can't fall. How much is the drama club?"
+   ],
+   [
+    "m",
+    "It's free. Climbing costs fifteen pounds a month, because you need special shoes."
+   ],
+   [
+    "f",
+    "True. Look, both clubs have a free class this week. Why don't you try them and then decide?"
+   ],
+   [
+    "m",
+    "Good idea. Drama is on Wednesday, so I can do climbing with you tomorrow."
+   ],
+   [
+    "f",
+    "Great! Bring comfortable clothes, and don't look down."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Max have to choose a club?",
+    "o": [
+     "Before Thursday",
+     "Before Tuesday",
+     "Before Wednesday",
+     "Next month"
+    ],
+    "w": "“I need to choose one before Thursday.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much does the drama club cost?",
+    "o": [
+     "Nothing",
+     "Ten pounds a month",
+     "Fifteen pounds a month",
+     "Fifteen pounds a year"
+    ],
+    "w": "“It's free.” Las quince libras al mes son de escalada."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Climbing is more expensive because you need special ___.",
+    "a": [
+     "shoes"
+    ],
+    "w": "“You need special shoes.”",
+    "h": "Te los pones en los pies."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Max's brother think about drama?",
+    "o": [
+     "It can help shy people.",
+     "It is boring.",
+     "It is more fun than climbing.",
+     "It takes a lot of time."
+    ],
+    "w": "Max es tímido, y su hermano “says drama helps with that”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What day is it today?",
+    "o": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "w": "Ella escala “every Tuesday” y él irá con ella “tomorrow”: hoy es lunes."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be into",
+   "p": "bi ˈɪntuː",
+   "m": "gustarte mucho algo",
+   "x": "My cousins [are into] board games.",
+   "i": "like something a lot",
+   "c": [
+    0.2,
+    3.21
+   ]
+  },
+  {
+   "e": "be keen on",
+   "p": "bi ˈkiːn ɒn",
+   "m": "ser aficionado a algo",
+   "x": "I [am keen on] photography.",
+   "i": "be very interested in",
+   "a": [
+    "'m keen on"
+   ],
+   "c": [
+    3.66,
+    6.8
+   ]
+  },
+  {
+   "e": "take up",
+   "p": "ˌteɪk ˈʌp",
+   "m": "empezar una afición",
+   "x": "My dad wants to [take up] yoga.",
+   "i": "start a new hobby",
+   "c": [
+    7.25,
+    9.91
+   ]
+  },
+  {
+   "e": "hang out with",
+   "p": "ˌhæŋ ˈaʊt wɪð",
+   "m": "pasar el rato con",
+   "x": "On Saturdays I [hang out with] my friends in the park.",
+   "i": "spend free time with",
+   "c": [
+    10.36,
+    14.86
+   ]
+  },
+  {
+   "e": "have a good time",
+   "p": "ˌhæv ə ˌɡʊd ˈtaɪm",
+   "m": "pasarlo bien",
+   "x": "We always [have a good time] at the beach.",
+   "i": "enjoy yourself",
+   "a": [
+    "have a great time"
+   ],
+   "c": [
+    15.31,
+    18.56
+   ]
+  },
+  {
+   "e": "from time to time",
+   "p": "frəm ˌtaɪm tə ˈtaɪm",
+   "m": "de vez en cuando",
+   "x": "I see my old neighbours [from time to time].",
+   "i": "sometimes",
+   "c": [
+    19.01,
+    22.6
+   ]
+  },
+  {
+   "e": "be good at",
+   "p": "bi ˈɡʊd ət",
+   "m": "dársele bien algo a alguien",
+   "x": "You [are good at] drawing. Can you help me?",
+   "i": "be able to do well",
+   "a": [
+    "'re good at"
+   ],
+   "c": [
+    23.05,
+    26.46
+   ]
+  },
+  {
+   "e": "can't stand",
+   "p": "ˌkɑːnt ˈstænd",
+   "m": "no soportar",
+   "x": "I [can't stand] loud music in the morning.",
+   "i": "hate",
+   "a": [
+    "cannot stand"
+   ],
+   "c": [
+    26.91,
+    30.29
+   ]
+  },
+  {
+   "e": "feel like",
+   "p": "ˈfiːl laɪk",
+   "m": "apetecerle algo a alguien",
+   "x": "I don't [feel like] going out tonight.",
+   "i": "want to have or do",
+   "c": [
+    30.74,
+    33.54
+   ]
+  },
+  {
+   "e": "stay in",
+   "p": "ˌsteɪ ˈɪn",
+   "m": "quedarse en casa",
+   "x": "It's raining, so let's [stay in] and watch a film.",
+   "i": "not go out",
+   "a": [
+    "stay at home"
+   ],
+   "c": [
+    33.99,
+    38.09
+   ]
+  },
+  {
+   "e": "join a club",
+   "p": "ˌdʒɔɪn ə ˈklʌb",
+   "m": "apuntarse a un club",
+   "x": "If you want to meet people, [join a club].",
+   "i": "become a member of a group",
+   "c": [
+    38.54,
+    41.82
+   ]
+  },
+  {
+   "e": "in my free time",
+   "p": "ɪn maɪ ˌfriː ˈtaɪm",
+   "m": "en mi tiempo libre",
+   "x": "[In my free time] I read comics.",
+   "i": "when I have nothing to do",
+   "c": [
+    42.27,
+    45.44
+   ]
+  }
+ ],
+ "video": {
+  "title": "What sports do you like to play?",
+  "who": "Rocio, de Colombia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-046-Rocio-Sports.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which sport did Rocio play as a child?",
+    "o": [
+     "A game similar to baseball, played with the feet",
+     "Beach tennis",
+     "Ice hockey",
+     "Basketball"
+    ],
+    "w": "Se parece al béisbol, pero la pelota se golpea con el pie."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she do to stay fit now?",
+    "o": [
+     "She trains at the gym.",
+     "She plays volleyball every day.",
+     "She runs on the beach.",
+     "She doesn't do any exercise."
+    ],
+    "w": "Ahora va al gimnasio: pesas y entrenamiento funcional."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is her opinion about exercise?",
+    "o": [
+     "It is one of the best things you can do for your health.",
+     "It is only useful when you are young.",
+     "It is less important than food.",
+     "It should always be competitive."
+    ],
+    "w": "Cree que moverse es de lo mejor que puedes hacer por ti y por tu salud."
+   }
+  ]
+ }
+}

@@ -51,7 +51,8 @@
     "was losing",
     "had been losing"
    ],
-   "w": "Yesterday es un momento cerrado: past simple."
+   "w": "Yesterday es un momento cerrado: past simple.",
+   "n": 0
   },
   {
    "s": 1,
@@ -63,7 +64,8 @@
     "are knowing",
     "knew"
    ],
-   "w": "Since une el pasado con ahora: present perfect. Know es verbo de estado, sin -ing."
+   "w": "Since une el pasado con ahora: present perfect. Know es verbo de estado, sin -ing.",
+   "n": 0
   },
   {
    "s": 1,
@@ -75,7 +77,8 @@
     "since",
     "ever"
    ],
-   "w": "Yet va al final en preguntas y negativas."
+   "w": "Yet va al final en preguntas y negativas.",
+   "n": 0
   },
   {
    "s": 1,
@@ -85,7 +88,8 @@
     "saw"
    ],
    "h": "Last weekend: momento cerrado. Y el verbo es irregular.",
-   "w": "Past simple de see: saw."
+   "w": "Past simple de see: saw.",
+   "n": 0
   },
   {
    "s": 2,
@@ -95,7 +99,8 @@
     "were arguing"
    ],
    "h": "La discusión estaba en marcha cuando entró.",
-   "w": "Acción en curso interrumpida por otra: past continuous."
+   "w": "Acción en curso interrumpida por otra: past continuous.",
+   "n": 1
   },
   {
    "s": 2,
@@ -106,7 +111,8 @@
     "had already left"
    ],
    "h": "¿Qué pasó antes: llegar o irse el tren?",
-   "w": "By the time + pasado: lo anterior va en past perfect."
+   "w": "By the time + pasado: lo anterior va en past perfect.",
+   "n": 1
   },
   {
    "s": 2,
@@ -118,7 +124,8 @@
     "studied since",
     "had studied"
    ],
-   "w": "Actividad reciente con resultado visible ahora: present perfect continuous."
+   "w": "Actividad reciente con resultado visible ahora: present perfect continuous.",
+   "n": 2
   },
   {
    "s": 2,
@@ -130,7 +137,8 @@
     "was used to",
     "use to"
    ],
-   "w": "Tener una moto es un estado: would no sirve. Be used to significa estar acostumbrado a."
+   "w": "Tener una moto es un estado: would no sirve. Be used to significa estar acostumbrado a.",
+   "n": 3
   },
   {
    "s": 3,
@@ -142,7 +150,8 @@
     "been learning to play the guitar for two years"
    ],
    "h": "Sigue aprendiendo ahora, y tienes que decir cuánto tiempo lleva.",
-   "w": "start + ago → have been + -ing + for."
+   "w": "start + ago → have been + -ing + for.",
+   "n": 2
   },
   {
    "s": 3,
@@ -153,7 +162,8 @@
     "seen laura since june"
    ],
    "h": "Desde un punto concreto: ¿for o since?",
-   "w": "The last time… was in → haven't + participio + since."
+   "w": "The last time… was in → haven't + participio + since.",
+   "n": 0
   },
   {
    "s": 3,
@@ -164,7 +174,8 @@
     "flown before"
    ],
    "h": "Te falta el participio y una palabra más al final.",
-   "w": "It's the first time I have… = I have never… before."
+   "w": "It's the first time I have… = I have never… before.",
+   "n": 0
   },
   {
    "s": 3,
@@ -176,7 +187,8 @@
     "had already eaten"
    ],
    "h": "Comer fue lo primero de las dos acciones.",
-   "w": "La acción anterior va en past perfect: had eaten."
+   "w": "La acción anterior va en past perfect: had eaten.",
+   "n": 1
   }
  ],
  "reading": {

@@ -4,14 +4,14 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 
 ## Ideas que sostienen el diseño
 
-- **Hoy propone una sola cosa.** `next()` elige: repasos pendientes, siguiente dificultad de la unidad actual o sección que falta. El resto va en una lista discreta.
+- **Hoy propone una sola cosa.** `next()` elige el siguiente paso del path activo: ejercicios nuevos, fallos por recuperar o, al terminar, otro path. El repaso y el resto van en una lista discreta.
 - **El inglés se lee en Source Serif 4; la interfaz, en Schibsted Grotesk.** Las dos están en `fonts/` con su licencia (OFL).
 - **La frase se completa.** Al responder, el hueco se rellena con la solución marcada en amarillo, y la explicación sale en un panel. En móvil el panel queda fijo abajo y «Continuar» no cambia de sitio.
-- **Al terminar se ve lo que has fallado**, con la frase corregida y un botón para repetir solo esos ejercicios.
+- **Al terminar se ve lo que has fallado**, con la frase corregida. No se repiten en el momento: vuelven tras otros 10 ejercicios.
 - **Las filas con flecha se abren**; las que no la llevan solo informan.
 - **El amarillo marca lo que aprendes y lo tuyo**: la expresión, la solución, la frase que da la respuesta, los XP ganados y tu fila del ranking. El marcador de retos usa los colores de cada diseño.
 - **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
-- **El avance se da en porcentajes** sobre todos los ejercicios (`pct`). Las estrellas van aparte y piden el 80 %.
+- **El avance se da en porcentajes** sobre los ejercicios resueltos, sin contar el vídeo (`upct`, `ppct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
 - **El saludo de Hoy va siempre en inglés**, con el nickname y un solo dato. Los textos y sus condiciones están en `js/greetings.js`; en pruebas se ven todos en `#saludos`.
 - **Durante una sesión desaparece el menú.**
@@ -22,8 +22,9 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 
 - `css/styles.css`: tipografía, espacio y componentes comunes a los tres diseños.
 - `css/designs.css`: variables de color y radio de cada diseño, imagen de fondo y composición propia (secciones 6, 7 y 8).
-- `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (unidades 1 a 4; las 5 a 7 las reutilizan con otro tono), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
+- `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (unidades 1 a 4; las demás las reutilizan con otro tono), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
 - `js/app.js`: el HTML de cada pantalla está en su función: `landing`, `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
+- `js/paths.js`: textos de los paths.
 - No hace falta tocar `store.js`, `cloud.js` ni `firestore.rules`.
 
 ## Pantallas
@@ -33,8 +34,11 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | (sin sesión) | Portada: qué es la app, crear usuario, entrar o probar tres ejercicios sin guardar nada. Con sesión no se ve |
 | `#crear`, `#entrar` | Registro y acceso |
 | `#inicio` | Siguiente paso, objetivo diario y racha, marcador del reto en curso, alternativas y expresión del día |
-| `#unidades` | Porcentaje por unidad y sección |
-| `#u1` … `#u7` | Resumen de la unidad, niveles y prueba final |
+| `#unidades` | Path activo: unidades, las que están «Próximamente» y las opcionales |
+| `#paths` | Elegir o cambiar de path. Sale sola si no hay ninguno elegido |
+| `#path-b1` | Unidades de otro path |
+| `#guia`, `#guia-b1` | Ficha y reglas. La primera vez que se entra en un path sale en Hoy, con «Entendido» |
+| `#u1` … `#u15` | Estado de la unidad, siguiente paso y repaso por dificultad |
 | `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |

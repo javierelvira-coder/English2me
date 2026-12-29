@@ -1,0 +1,573 @@
+{
+ "id": "u15",
+ "title": "What really sells",
+ "topic": "Oraciones escindidas y énfasis",
+ "theory": [
+  {
+   "t": "What… is y all… is",
+   "p": "Ponen lo importante al final. What = lo que. All = lo único que. El verbo to be une las dos partes y no se repite el sujeto con it.",
+   "x": [
+    "What I need is more time.",
+    "All he did was smile.",
+    "What happened was that we got lost."
+   ],
+   "w": "What I need it is more time ✗. Sobra it: What I need is more time."
+  },
+  {
+   "t": "It is… that",
+   "p": "Destaca un elemento concreto: quién, cuándo, dónde o por qué. Con personas puedes usar who. El tiempo de be suele seguir al de la frase.",
+   "x": [
+    "It was Ana who called.",
+    "It was in 2019 that they met.",
+    "It's the price that worries me."
+   ],
+   "w": "It was in Paris where we met ✗. En inglés cuidado: It was in Paris that we met."
+  },
+  {
+   "t": "Do, does y did para insistir",
+   "p": "En afirmativas, do + infinitivo refuerza o corrige lo que otro ha dicho. En la lengua hablada se pronuncia con más fuerza.",
+   "x": [
+    "I do like it, honestly.",
+    "She did warn us.",
+    "Do sit down."
+   ],
+   "w": "She did warned us ✗. Tras did, forma base: She did warn us."
+  },
+  {
+   "t": "Adelantar información",
+   "p": "Puedes llevar al principio un objeto o un complemento para enlazar con lo anterior o crear contraste. El sujeto y el verbo mantienen su orden, salvo con expresiones de lugar y verbos de posición o movimiento.",
+   "x": [
+    "The first advert I loved; the second I couldn't finish.",
+    "On the wall hung an enormous poster."
+   ],
+   "w": "On the wall did hang a poster ✗. Con lugar y verbos como hang, stand o come no hace falta do."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ surprised me was the price.",
+   "o": [
+    "What",
+    "That",
+    "It",
+    "Which"
+   ],
+   "w": "What = lo que: What surprised me was…",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I know you don't believe me, but I ___ send that email.",
+   "o": [
+    "did",
+    "was",
+    "had",
+    "have"
+   ],
+   "w": "Did + infinitivo para insistir en algo que se pone en duda.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It was the music ___ made the advert famous.",
+   "o": [
+    "that",
+    "what",
+    "who",
+    "it"
+   ],
+   "w": "It was + elemento destacado + that.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "At the top of the hill ___ a tiny white church.",
+   "o": [
+    "stood",
+    "did stand",
+    "it stood",
+    "was stood"
+   ],
+   "w": "Lugar al principio + verbo de posición + sujeto, sin do.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ I want is a straight answer. Nothing else.",
+   "a": [
+    "All"
+   ],
+   "w": "All = lo único que. Nothing else lo confirma.",
+   "h": "Significa «lo único que». Tres letras.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "It ___ until I saw the ad again that I noticed the mistake.",
+   "o": [
+    "wasn't",
+    "didn't",
+    "hadn't",
+    "isn't"
+   ],
+   "w": "It wasn't until… that: no fue hasta que.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He may look unfriendly, but he ___ (care) about his clients.",
+   "a": [
+    "does care"
+   ],
+   "w": "Presente con he: does + care para insistir.",
+   "h": "Insiste con un auxiliar en presente.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Did you like both campaigns?” “___. The second was awful.”",
+   "o": [
+    "The first I liked",
+    "The first did I like",
+    "I the first liked",
+    "It was liked the first"
+   ],
+   "w": "El objeto se adelanta para contrastar; sujeto y verbo no cambian de orden.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I only asked a question.",
+   "st": "All I",
+   "a": [
+    "did was ask a question",
+    "did was to ask a question",
+    "asked was a question"
+   ],
+   "w": "All I did was + infinitivo, con o sin to.",
+   "h": "Usa did was y después el verbo.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The slogan annoyed people, not the photo.",
+   "st": "It was",
+   "a": [
+    "the slogan that annoyed people, not the photo",
+    "the slogan that annoyed people not the photo",
+    "the slogan, not the photo, that annoyed people",
+    "the slogan and not the photo that annoyed people",
+    "the slogan which annoyed people, not the photo"
+   ],
+   "w": "It was + the slogan + that…",
+   "h": "Destaca the slogan y une con that.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You're wrong: she told us about the fee.",
+   "st": "She",
+   "a": [
+    "did tell us about the fee"
+   ],
+   "w": "Did + forma base para corregir a alguien.",
+   "h": "Añade did. ¿Qué le pasa entonces a told?",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The lack of imagination worries me.",
+   "st": "What",
+   "a": [
+    "worries me is the lack of imagination",
+    "worries me is lack of imagination"
+   ],
+   "w": "What + verbo + is + lo importante, al final.",
+   "h": "Empieza por worries me is.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The honest advert",
+  "text": [
+   "The first thing you learn about the Harrow kettle, according to the company that makes it, is that it is slow. “It takes four minutes,” says the poster, in plain black letters. “Go and look out of the window.” Beneath, in smaller type, is a list of other shortcomings: it comes in one colour, it is heavier than it looks, and the lid squeaks for the first month.",
+   "What nobody at Harrow expected was that people would queue for it. The firm, which employs nineteen people in an old sock factory, had no budget for a conventional campaign, and it was out of exhaustion rather than strategy that its founder, Dee Marlow, typed out the kettle's faults one evening and sent them to the printer. Within a year, sales had tripled.",
+   "Psychologists have a tidy explanation. Admit a small weakness, and whatever you say next is more readily believed; a product with no flaws, like a guest with no opinions, makes us uneasy. But there is a condition attached. The weakness has to be real, and it must not be the one that matters. A slow kettle is endearing. A slow ambulance is not. Nor, one suspects, would the poster have worked had it mentioned a tendency to catch fire.",
+   "Inevitably, larger brands have taken note, and the streets are now full of companies confessing to things they are secretly proud of: we are too generous, our biscuits are gone too soon. Marlow finds this funny up to a point. What does irritate her is being asked for the formula. “There isn't one,” she says. “We fixed the lid, by the way. So now we've had to change the poster.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the poster do?",
+    "o": [
+     "It lists the kettle's faults.",
+     "It compares several kettles.",
+     "It offers a discount.",
+     "It explains how to repair the lid."
+    ],
+    "w": "Presenta “a list of other shortcomings”, además de que es lento."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Dee Marlow write the advert like that?",
+    "o": [
+     "She was tired and had no money for a campaign.",
+     "A psychologist had recommended it.",
+     "She was copying a larger brand.",
+     "She wanted to stop selling the kettle."
+    ],
+    "w": "“It was out of exhaustion rather than strategy”, y sin presupuesto."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “likeable, easy to feel affection for”.",
+    "a": [
+     "endearing"
+    ],
+    "w": "Endearing = entrañable: “A slow kettle is endearing”.",
+    "h": "Describe un hervidor lento."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What point does the ambulance example make?",
+    "o": [
+     "Admitting a fault works only if it isn't an essential one.",
+     "People don't believe adverts about health.",
+     "Slow products are always cheaper.",
+     "Every product should admit its faults."
+    ],
+    "w": "La debilidad “must not be the one that matters”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the writer think of the larger brands' adverts?",
+    "o": [
+     "Their confessions are really boasts.",
+     "They are more honest than Harrow's.",
+     "They are too expensive.",
+     "They explain the formula clearly."
+    ],
+    "w": "Confiesan cosas de las que “they are secretly proud”: no son defectos de verdad."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Behind the slogan",
+  "lines": [
+   [
+    "m",
+    "You've won just about every prize in advertising, Joanna, and yet what you always talk about is the yoghurt."
+   ],
+   [
+    "f",
+    "It's the yoghurt that taught me my job! I was twenty-six, and I'd written what I honestly believed was the best line of my life: “Nothing tastes like Alba.”"
+   ],
+   [
+    "m",
+    "It sounds perfectly good to me."
+   ],
+   [
+    "f",
+    "It did to us as well. We'd tested it, we'd printed it on eight hundred buses. What we hadn't done was read it aloud slowly. “Nothing tastes like Alba.” So what does Alba taste like?"
+   ],
+   [
+    "m",
+    "Oh dear. Nothing."
+   ],
+   [
+    "f",
+    "Nothing! It took a nine-year-old on the number twelve bus about four seconds. Her mother posted it, and by lunchtime people were sending us photographs of water."
+   ],
+   [
+    "m",
+    "Did you try to explain?"
+   ],
+   [
+    "f",
+    "That was the second mistake. We put out a statement. All a statement does is tell people there's a joke they've missed."
+   ],
+   [
+    "m",
+    "So what should you have done?"
+   ],
+   [
+    "f",
+    "Laughed, and laughed first. In the end it was the client who saved us. He was a farmer, not a man of many words. He rang and said, “Send the little girl some yoghurt and ask her what it tastes like.”"
+   ],
+   [
+    "m",
+    "And?"
+   ],
+   [
+    "f",
+    "She said it tasted like the inside of a cloud. We used it for six years."
+   ],
+   [
+    "m",
+    "So a disaster turned into a success."
+   ],
+   [
+    "f",
+    "People love telling it that way. I do think that's too neat, though. We lost two other clients that month, and somebody lost their job. What I took from it was quite modest: before you publish anything, find the person in the building who isn't afraid of you, and read it to them."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with the slogan?",
+    "o": [
+     "It could mean that the yoghurt had no taste.",
+     "It was too long for the buses.",
+     "Another brand had used it.",
+     "It had a spelling mistake."
+    ],
+    "w": "“So what does Alba taste like?” Nothing: se podía entender que no sabe a nada."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Joanna think about the statement they published?",
+    "o": [
+     "It only drew attention to the joke.",
+     "It should have been longer.",
+     "It helped people understand the slogan.",
+     "It was the client's idea."
+    ],
+    "w": "“All a statement does is tell people there's a joke they've missed.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The girl said the yoghurt tasted like the inside of a ___.",
+    "a": [
+     "cloud"
+    ],
+    "w": "“It tasted like the inside of a cloud”: la frase que usaron seis años.",
+    "h": "Está en el cielo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Joanna react when the story is called a success?",
+    "o": [
+     "She thinks that leaves out the damage it did.",
+     "She agrees completely.",
+     "She is offended.",
+     "She says it was all planned."
+    ],
+    "w": "“I do think that's too neat, though”: perdieron clientes y alguien, su trabajo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why should you read your work to someone “who isn't afraid of you”?",
+    "o": [
+     "They will tell you honestly what they notice.",
+     "They will be impressed more easily.",
+     "They have more experience.",
+     "They won't repeat it to others."
+    ],
+    "w": "Se deduce: quien no te teme se atreve a señalar el fallo, como hizo la niña."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "grab someone's attention",
+   "p": "ˌɡræb ˌsʌmwʌnz əˈtenʃn",
+   "m": "captar la atención de alguien",
+   "x": "You have three seconds to [grab people's attention].",
+   "i": "make people notice",
+   "a": [
+    "grab people's attention"
+   ],
+   "c": [
+    0.2,
+    5.05
+   ]
+  },
+  {
+   "e": "word of mouth",
+   "p": "ˌwɜːd əv ˈmaʊθ",
+   "m": "el boca a boca",
+   "x": "Most of our customers come through [word of mouth].",
+   "i": "people telling other people",
+   "c": [
+    5.5,
+    9.25
+   ]
+  },
+  {
+   "e": "go viral",
+   "p": "ˌɡəʊ ˈvaɪrəl",
+   "m": "hacerse viral",
+   "x": "Nobody can predict which video will [go viral].",
+   "i": "spread quickly online",
+   "c": [
+    9.7,
+    13.53
+   ]
+  },
+  {
+   "e": "jump on the bandwagon",
+   "p": "ˌdʒʌmp ɒn ðə ˈbændwæɡən",
+   "m": "subirse al carro",
+   "x": "Every brand wants to [jump on the bandwagon].",
+   "i": "join in because it is fashionable",
+   "c": [
+    13.98,
+    17.91
+   ]
+  },
+  {
+   "e": "strike a chord",
+   "p": "ˌstraɪk ə ˈkɔːd",
+   "m": "tocar la fibra",
+   "x": "Her speech seemed to [strike a chord] with young voters.",
+   "i": "cause an emotional reaction",
+   "c": [
+    18.36,
+    22.46
+   ]
+  },
+  {
+   "e": "a household name",
+   "p": "ə ˌhaʊshəʊld ˈneɪm",
+   "m": "una marca o persona muy conocida",
+   "x": "Within five years, the shop was [a household name].",
+   "i": "known by everybody",
+   "c": [
+    22.91,
+    27.2
+   ]
+  },
+  {
+   "e": "blow out of proportion",
+   "p": "ˌbləʊ aʊt əv prəˈpɔːʃn",
+   "m": "sacar las cosas de quicio",
+   "x": "It was a tiny mistake, so don't [blow it out of proportion].",
+   "i": "exaggerate it",
+   "c": [
+    27.65,
+    32.52
+   ]
+  },
+  {
+   "e": "a gimmick",
+   "p": "ə ˈɡɪmɪk",
+   "m": "un truco publicitario",
+   "x": "The free balloon is just [a gimmick].",
+   "i": "a trick to attract customers",
+   "c": [
+    32.97,
+    35.89
+   ]
+  },
+  {
+   "e": "read the small print",
+   "p": "ˌriːd ðə ˈsmɔːl prɪnt",
+   "m": "leer la letra pequeña",
+   "x": "Before you sign, [read the small print].",
+   "i": "check the details of the contract",
+   "c": [
+    36.34,
+    40.32
+   ]
+  },
+  {
+   "e": "be taken in by",
+   "p": "bi ˌteɪkən ˈɪn baɪ",
+   "m": "dejarse engañar por",
+   "x": "Don't [be taken in by] the pretty packaging.",
+   "i": "be deceived by",
+   "c": [
+    40.77,
+    44.37
+   ]
+  },
+  {
+   "e": "in the public eye",
+   "p": "ɪn ðə ˌpʌblɪk ˈaɪ",
+   "m": "expuesto a la opinión pública",
+   "x": "She has been [in the public eye] since she was twelve.",
+   "i": "famous and often in the news",
+   "c": [
+    44.82,
+    49.06
+   ]
+  },
+  {
+   "e": "speak volumes",
+   "p": "ˌspiːk ˈvɒljuːmz",
+   "m": "decir mucho sin palabras",
+   "x": "He said nothing, but his face [spoke volumes].",
+   "i": "show a lot without words",
+   "c": [
+    49.51,
+    53.58
+   ]
+  }
+ ],
+ "video": {
+  "title": "What movie had an ending that you hated?",
+  "who": "Grace, de Sudáfrica, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-015-GRACE-BAD-MOVIE-ENDING.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Grace think of the film as a whole, apart from the ending?",
+    "o": [
+     "It is brilliant.",
+     "It is too short.",
+     "It is badly acted.",
+     "It is a poor copy of the book."
+    ],
+    "w": "Le parece una película brillante; lo que no soporta es el final."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is her main complaint about the ending?",
+    "o": [
+     "It is boring and goes on far too long.",
+     "It is too violent.",
+     "It explains everything.",
+     "It is too sad."
+    ],
+    "w": "Se alarga demasiado y, para ella, estropea el resto."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does she find fascinating about the film?",
+    "o": [
+     "Some of the technology it imagined now exists.",
+     "It was made with very little money.",
+     "The actors wrote the script.",
+     "It was never shown in cinemas."
+    ],
+    "w": "Acertó en cosas como las videollamadas."
+   }
+  ]
+ }
+}

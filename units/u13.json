@@ -1,0 +1,568 @@
+{
+ "id": "u13",
+ "title": "Rarely do we agree",
+ "topic": "Inversión enfática",
+ "theory": [
+  {
+   "t": "Never, rarely, seldom al principio",
+   "p": "Si una palabra negativa o restrictiva abre la frase, el auxiliar pasa delante del sujeto, como en una pregunta. Si no hay auxiliar, usa do, does o did. Suena formal o enfático.",
+   "x": [
+    "Never have I heard such nonsense.",
+    "Rarely does she complain.",
+    "Seldom did they agree."
+   ],
+   "w": "Rarely we see results this good ✗. Falta el auxiliar: Rarely do we see results this good."
+  },
+  {
+   "t": "Not only… but also",
+   "p": "La inversión va solo en la primera parte. La segunda mantiene el orden normal, con but… also.",
+   "x": [
+    "Not only did he apologise, but he also paid for the damage.",
+    "Not only is it cheap, but it also works."
+   ],
+   "w": "Not only he apologised ✗. Se dice: Not only did he apologise."
+  },
+  {
+   "t": "Hardly… when, no sooner… than",
+   "p": "Cuentan dos hechos casi seguidos: el primero va en past perfect con inversión y el segundo, en past simple. Hardly y scarcely van con when; no sooner, con than.",
+   "x": [
+    "Hardly had I sat down when the phone rang.",
+    "No sooner had we left than it began to rain."
+   ],
+   "w": "No sooner had we left when it rained ✗. No sooner es un comparativo: than."
+  },
+  {
+   "t": "Only when, not until, under no circumstances",
+   "p": "Con only when, only after y not until, la inversión va en la oración principal, no en la que sigue a when o until. Under no circumstances y on no account expresan prohibición.",
+   "x": [
+    "Only when I got home did I notice.",
+    "Not until midnight did the talks end.",
+    "Under no circumstances should you open it."
+   ],
+   "w": "Only when did I get home I noticed ✗. El orden cambia en la segunda parte: did I notice."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Never ___ such a convincing speech.",
+   "o": [
+    "have I heard",
+    "I have heard",
+    "I heard",
+    "have heard I"
+   ],
+   "w": "Never al principio: auxiliar + sujeto + participio.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Not only ___ late, but he also forgot the documents.",
+   "o": [
+    "did he arrive",
+    "he arrived",
+    "he did arrive",
+    "arrived he"
+   ],
+   "w": "Inversión con did en la primera parte.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Under no circumstances ___ this door be left open.",
+   "o": [
+    "should",
+    "it should",
+    "does",
+    "to"
+   ],
+   "w": "Under no circumstances + modal + sujeto.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "No sooner had the debate begun ___ the lights went out.",
+   "o": [
+    "than",
+    "when",
+    "that",
+    "as"
+   ],
+   "w": "No sooner… than; hardly… when.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Rarely ___ (she / lose) her temper, but today was an exception.",
+   "a": [
+    "does she lose"
+   ],
+   "w": "Hábito en presente con she: does she lose.",
+   "h": "Hazlo como si fuera una pregunta en presente.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Not until the votes had been counted twice ___ the result.",
+   "o": [
+    "did they announce",
+    "they announced",
+    "they did announce",
+    "had announced they"
+   ],
+   "w": "La inversión va en la oración principal, no tras not until.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Not only ___ (be) the plan expensive, but it is also impossible to carry out.",
+   "a": [
+    "is"
+   ],
+   "w": "Con be no hace falta do: el propio verbo se adelanta.",
+   "h": "Be no necesita auxiliar. Mira el tiempo de la segunda parte.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Hardly ___ the microphone when the audience began to shout.",
+   "o": [
+    "had she picked up",
+    "she had picked up",
+    "did she picked up",
+    "she picked up"
+   ],
+   "w": "Hardly + past perfect con inversión.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I have seldom read a more balanced report.",
+   "st": "Seldom",
+   "a": [
+    "have I read a more balanced report"
+   ],
+   "w": "Se adelanta have, que ya es auxiliar.",
+   "h": "Ya tienes un auxiliar: have.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "As soon as we reached an agreement, they changed their minds.",
+   "st": "No sooner",
+   "a": [
+    "had we reached an agreement than they changed their minds",
+    "had we reached agreement than they changed their minds"
+   ],
+   "w": "As soon as + pasado = no sooner had… than.",
+   "h": "Past perfect con inversión, y luego than.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She speaks five languages and she also teaches two of them.",
+   "st": "Not only",
+   "a": [
+    "does she speak five languages, but she also teaches two of them",
+    "does she speak five languages but she also teaches two of them",
+    "does she speak five languages, but she teaches two of them too",
+    "does she speak five languages, but she teaches two of them as well"
+   ],
+   "w": "Not only does she speak…, but she also teaches…",
+   "h": "Empieza con does she y une con but she also.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I only understood his point when I read the transcript.",
+   "st": "Only when I read the transcript",
+   "a": [
+    "did I understand his point"
+   ],
+   "w": "La inversión llega en la segunda parte: did I understand.",
+   "h": "Necesitas did delante de I.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Should cities ban cars?",
+  "text": [
+   "MARTA, URBAN PLANNER. Rarely do we ask what a street is for. We ask how many vehicles it can carry, which is a different question and a much duller one. Where cars have been removed from the centre, shops have not collapsed, as their owners had predicted; footfall has gone up. I would not call it a ban, though. You ban something harmful. What we are doing is giving the space back.",
+   "COLIN, SHOPKEEPER. I have no quarrel with trees and benches. My quarrel is with the word “centre”, as if the city ended where the pretty buildings do. The traffic has not vanished: it has moved to the ring road, past my shop and past the primary school. Not only do we breathe what the centre no longer has to, but we were never consulted either. If that is progress, it has been very unevenly shared.",
+   "AISHA, DOCTOR. The evidence on air quality is overwhelming, and I am tired of hearing it described as a matter of opinion. That said, half my patients are over seventy, and for some of them a car is not a luxury but a pair of legs. Any scheme that forgets this will lose the argument, and deserve to. Restrict cars by all means, but only once there is something better waiting at the kerb.",
+   "TOM, ECONOMIST. Everybody in this debate talks about cars, when the real subject is price. Road space is scarce, and we hand it out free of charge to whoever turns up first. Charge for it properly, spend the money on buses, and you will find that hardly anybody needs to be forbidden from doing anything. Bans are popular with politicians because they are visible. Prices work, but nobody has ever cut a ribbon in front of one."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which speaker says that traffic has simply gone somewhere else?",
+    "o": [
+     "Colin",
+     "Marta",
+     "Aisha",
+     "Tom"
+    ],
+    "w": "“It has moved to the ring road, past my shop and past the primary school.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do Colin and Aisha have in common?",
+    "o": [
+     "Both think some people are being overlooked.",
+     "Both believe the air has not improved.",
+     "Both want the scheme to be abandoned.",
+     "Both live in the city centre."
+    ],
+    "w": "A Colin le preocupa su barrio, “never consulted”; a Aisha, los pacientes para los que el coche es “a pair of legs”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in Tom's text that means “not enough for everybody”.",
+    "a": [
+     "scarce"
+    ],
+    "w": "Scarce = escaso: “Road space is scarce”.",
+    "h": "Describe el espacio de las calles."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Marta object to the word “ban”?",
+    "o": [
+     "It presents the change as a loss instead of a gain.",
+     "It is not legally accurate.",
+     "It has already been used by shopkeepers.",
+     "It makes politicians nervous."
+    ],
+    "w": "Prefiere decir “giving the space back”: recuperar algo, no prohibirlo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Tom imply with his remark about cutting a ribbon?",
+    "o": [
+     "Effective measures can be unattractive to politicians.",
+     "Politicians should attend more openings.",
+     "New roads are a waste of money.",
+     "Bans are more effective than prices."
+    ],
+    "w": "“Prices work”, pero no lucen: un político no puede inaugurarlos."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The art of disagreeing",
+  "lines": [
+   [
+    "f",
+    "We've both coached school debating teams for years, Neil, and I don't think we've ever agreed on what it's for."
+   ],
+   [
+    "m",
+    "It's for winning, Grace. Politely, if possible."
+   ],
+   [
+    "f",
+    "There we go. You see, I think that's precisely the trouble. Not once have I seen anyone change their mind because they lost an argument."
+   ],
+   [
+    "m",
+    "Granted. But the person who loses isn't the one you're talking to. You're talking to the audience."
+   ],
+   [
+    "f",
+    "In a competition, yes. At the kitchen table there is no audience. What our students need is to be able to say, “You may be right about that,” without feeling they've died a little."
+   ],
+   [
+    "m",
+    "I'd go along with that up to a point. My worry is that you end up with charming people who never actually defend anything. Conviction isn't a disease."
+   ],
+   [
+    "f",
+    "Nor am I suggesting it is. I make mine argue the side they can't stand. Only when they can explain it so well that an opponent says “exactly” do I let them attack it."
+   ],
+   [
+    "m",
+    "Now that I'd happily steal. How long does it take them?"
+   ],
+   [
+    "f",
+    "Weeks. They hate it. Then one day somebody goes quiet in the middle of a sentence, and you know something has shifted."
+   ],
+   [
+    "m",
+    "And do they win?"
+   ],
+   [
+    "f",
+    "Annoyingly for my theory, they win rather a lot. It turns out that people listen to you once they feel they've been heard."
+   ],
+   [
+    "m",
+    "So being fair is the best tactic of all. You do realise you've just made my point for me?"
+   ],
+   [
+    "f",
+    "I knew you'd say that. Let's call it a draw."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do Grace and Neil do?",
+    "o": [
+     "They coach debating teams.",
+     "They are politicians.",
+     "They present a TV show.",
+     "They are lawyers."
+    ],
+    "w": "“We've both coached school debating teams for years.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Neil worried about?",
+    "o": [
+     "Students who are pleasant but don't stand up for anything",
+     "Students who argue at home",
+     "Students who lose too often",
+     "Students who shout at the audience"
+    ],
+    "w": "Teme formar “charming people who never actually defend anything”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Grace makes her students explain the other side until an opponent says “___”.",
+    "a": [
+     "exactly"
+    ],
+    "w": "Tienen que explicarlo tan bien que el rival diga “exactly”.",
+    "h": "Es un adverbio que usas para dar la razón del todo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Grace say “annoyingly for my theory”?",
+    "o": [
+     "Her method, which isn't about winning, helps them win.",
+     "Her students lose most competitions.",
+     "Neil copied her method.",
+     "The method takes too long."
+    ],
+    "w": "Defiende que no se trata de ganar, y resulta que “they win rather a lot”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the conversation end?",
+    "o": [
+     "With both feeling partly right",
+     "With Grace changing her mind completely",
+     "With Neil refusing to continue",
+     "With an argument"
+    ],
+    "w": "Cada uno ve en el resultado su propia tesis: “Let's call it a draw”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "beg to differ",
+   "p": "ˌbeɡ tə ˈdɪfə",
+   "m": "discrepar, con cortesía",
+   "x": "You say it's impossible; I [beg to differ].",
+   "i": "disagree",
+   "c": [
+    0.2,
+    3.85
+   ]
+  },
+  {
+   "e": "have a point",
+   "p": "ˌhæv ə ˈpɔɪnt",
+   "m": "tener algo de razón",
+   "x": "I hate to admit it, but you [have a point].",
+   "i": "say something sensible",
+   "c": [
+    4.3,
+    7.74
+   ]
+  },
+  {
+   "e": "a moot point",
+   "p": "ə ˌmuːt ˈpɔɪnt",
+   "m": "una cuestión discutible o ya irrelevante",
+   "x": "Whether the law helped at all is [a moot point].",
+   "i": "a question with no clear answer",
+   "c": [
+    8.19,
+    11.98
+   ]
+  },
+  {
+   "e": "drive a point home",
+   "p": "ˌdraɪv ə ˌpɔɪnt ˈhəʊm",
+   "m": "dejar algo muy claro",
+   "x": "She used three examples to [drive the point home].",
+   "i": "make it completely clear",
+   "a": [
+    "drive her point home"
+   ],
+   "c": [
+    12.43,
+    16.77
+   ]
+  },
+  {
+   "e": "stand your ground",
+   "p": "ˌstænd jɔː ˈɡraʊnd",
+   "m": "mantenerse firme",
+   "x": "They'll put pressure on you, so [stand your ground].",
+   "i": "refuse to give in",
+   "c": [
+    17.22,
+    21.52
+   ]
+  },
+  {
+   "e": "concede a point",
+   "p": "kənˌsiːd ə ˈpɔɪnt",
+   "m": "dar la razón en algo concreto",
+   "x": "A good debater knows when to [concede a point].",
+   "i": "admit the other person is right",
+   "c": [
+    21.97,
+    26.22
+   ]
+  },
+  {
+   "e": "the crux of the matter",
+   "p": "ðə ˌkrʌks əv ðə ˈmætə",
+   "m": "el quid de la cuestión",
+   "x": "Who is going to pay? That is [the crux of the matter].",
+   "i": "the most important part",
+   "c": [
+    26.67,
+    31.61
+   ]
+  },
+  {
+   "e": "be up for debate",
+   "p": "bi ˌʌp fə dɪˈbeɪt",
+   "m": "estar abierto a discusión",
+   "x": "The date is fixed, but the place [is up for debate].",
+   "i": "not be decided",
+   "a": [
+    "'s up for debate"
+   ],
+   "c": [
+    32.06,
+    36.71
+   ]
+  },
+  {
+   "e": "fly in the face of",
+   "p": "ˌflaɪ ɪn ðə ˈfeɪs əv",
+   "m": "ir en contra de",
+   "x": "His claims [fly in the face of] all the evidence.",
+   "i": "go completely against",
+   "c": [
+    37.16,
+    41.88
+   ]
+  },
+  {
+   "e": "hold water",
+   "p": "ˌhəʊld ˈwɔːtə",
+   "m": "sostenerse, ser convincente",
+   "x": "That excuse simply doesn't [hold water].",
+   "i": "seem true",
+   "c": [
+    42.33,
+    45.63
+   ]
+  },
+  {
+   "e": "a sweeping statement",
+   "p": "ə ˌswiːpɪŋ ˈsteɪtmənt",
+   "m": "una generalización excesiva",
+   "x": "“Nobody reads any more” is [a sweeping statement].",
+   "i": "a claim that is too general",
+   "c": [
+    46.08,
+    50.38
+   ]
+  },
+  {
+   "e": "by no means",
+   "p": "baɪ ˌnəʊ ˈmiːnz",
+   "m": "de ningún modo",
+   "x": "The result is [by no means] certain.",
+   "i": "not at all",
+   "c": [
+    50.83,
+    54.11
+   ]
+  }
+ ],
+ "video": {
+  "title": "Does social media make people more happy or less happy?",
+  "who": "Saif, de Pakistán, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-033-Saif-Social-Media.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What kind of happiness does Saif associate with social media?",
+    "o": [
+     "Short-lived",
+     "Deep",
+     "Shared with the family",
+     "Impossible to measure"
+    ],
+    "w": "Cree que la felicidad dura poco si las reacciones positivas no se mantienen."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does a user's mood largely depend on?",
+    "o": [
+     "The reactions to their posts",
+     "The time they spend online",
+     "The people they follow",
+     "The news they read"
+    ],
+    "w": "El ánimo sube o baja según los me gusta, comentarios y veces que se comparte."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does he suggest about what people post?",
+    "o": [
+     "It shows only the impressive side of their lives.",
+     "It is usually invented.",
+     "It is mostly about politics.",
+     "It helps them know themselves better."
+    ],
+    "w": "La gente enseña solo lo emocionante o lo que impresiona."
+   }
+  ]
+ }
+}

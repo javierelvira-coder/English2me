@@ -108,6 +108,16 @@ tr.me>*{font-weight:700;background:var(--mark);color:var(--ink)}
 .levels button{justify-content:space-between;min-height:56px}.levels .primary{justify-content:center}
 .levels small{font-size:15px;font-weight:400;color:var(--muted)}
 .stars{letter-spacing:1px;white-space:nowrap;font-weight:400}
+/* Paths: selector, ficha con reglas y unidades por llegar */
+.lead-in{font-size:18px}.links{gap:4px 24px}.links a,.more-link{padding:10px 0;font-weight:600}
+.uh .state{display:block;font-weight:600}
+.line br+.small{font-weight:400}.after .line>span{text-align:left}
+.paths{display:grid;gap:var(--s2)}.path{display:flex;flex-direction:column;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.path h3{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:21px;font-weight:700}.path .row{margin-top:auto;padding-top:12px;gap:8px 20px}
+.path summary{display:inline-block;padding:10px 0;cursor:pointer;color:var(--accent);font-weight:600}.path summary::before{content:"+ "}.path [open]>summary::before{content:"− "}
+.path details ul{margin:0;padding-left:20px;font:400 18px/1.5 var(--serif)}.path details li{margin-bottom:6px}
+.rules{margin:0 0 var(--s3);padding-left:24px;max-width:66ch}.rules li{margin-bottom:12px;padding-left:4px}
+.act-unit{margin-block:var(--s2)}
 /* 7. Contenido: columna principal y lateral */
 .split{display:grid;gap:var(--s3)}
 .theory{padding:var(--s3) 0;border-top:1px solid var(--line)}.theory em{display:block;font:400 20px/1.5 var(--serif)}
@@ -159,7 +169,7 @@ audio{width:100%;margin-block:var(--s2)}
 .lead{font-size:clamp(25px,4vw,36px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:var(--s3) 0;max-width:24ch}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:var(--s3) var(--s2);margin:var(--s3) 0}
 .stats b{display:block;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
-.badges{list-style:none;padding:0;margin:0}.badges li{display:flex;justify-content:space-between;gap:var(--s2);padding:14px 0;border-top:1px solid var(--line)}.badges .off{color:var(--muted)}
+.badges{list-style:none;padding:0;margin:0}.badges li{display:flex;justify-content:space-between;gap:var(--s2);padding:14px 0;border-top:1px solid var(--line)}.badges .off{color:var(--muted)}.badges li>span:nth-child(2){flex:none}
 .badges .person{flex-wrap:wrap;align-items:center}
 /* Reportes y administración */
 .flag{display:block;min-height:44px;margin-top:var(--s2);padding:10px 0;border:0;background:none;box-shadow:none;color:var(--muted);font-size:15px;font-weight:400;text-decoration:underline;text-underline-offset:3px}
@@ -181,7 +191,7 @@ textarea{display:block;width:100%;margin:6px 0 8px;padding:10px 14px;border:1px 
   .issues td:nth-child(2){grid-column:2}.issues td:nth-child(3){grid-column:2;grid-row:3!important}.issues td:nth-child(6){grid-column:3}
   .issues td a{display:block;padding:4px 0}
 }
-@media (min-width:760px){.trio{grid-template-columns:repeat(3,1fr);column-gap:40px}}
+@media (min-width:760px){.paths{grid-template-columns:1fr 1fr}.trio{grid-template-columns:repeat(3,1fr);column-gap:40px}}
 /* 10. Lectura en móvil: el texto queda a la vista y la pregunta sube desde abajo */
 .dock{display:none}
 /* El menú fijo no debe tapar «Continuar» fuera de la sesión */
@@ -214,6 +224,7 @@ textarea{display:block;width:100%;margin:6px 0 8px;padding:10px 14px;border:1px 
 }
 /* 12. Ordenador */
 @media (min-width:960px){
+  .path .primary{min-width:200px}.act-unit .big,.rules~.big{width:auto;min-width:240px}
   :root{--pad:48px}
   main{padding-bottom:64px}
   .top-in{min-height:76px}.brand{margin-right:var(--s2);font-size:20px}

@@ -54,7 +54,8 @@
     "whose",
     "what"
    ],
-   "w": "Persona y sujeto: who (o that)."
+   "w": "Persona y sujeto: who (o that).",
+   "n": 0
   },
   {
    "s": 1,
@@ -66,7 +67,8 @@
     "that",
     "what"
    ],
-   "w": "Lugar en el que ocurre algo: where, o in which."
+   "w": "Lugar en el que ocurre algo: where, o in which.",
+   "n": 0
   },
   {
    "s": 1,
@@ -78,7 +80,8 @@
     "mustn't",
     "would"
    ],
-   "w": "Hay indicios claros: must."
+   "w": "Hay indicios claros: must.",
+   "n": 2
   },
   {
    "s": 1,
@@ -89,7 +92,8 @@
     "that"
    ],
    "h": "Un libro es una cosa.",
-   "w": "Cosas: which o that. Aquí también podrías omitirlo."
+   "w": "Cosas: which o that. Aquí también podrías omitirlo.",
+   "n": 0
   },
   {
    "s": 2,
@@ -101,7 +105,8 @@
     "which",
     "who's"
    ],
-   "w": "Su trabajo: posesión, whose. Who's = who is."
+   "w": "Su trabajo: posesión, whose. Who's = who is.",
+   "n": 0
   },
   {
    "s": 2,
@@ -113,7 +118,8 @@
     "which",
     "whom"
    ],
-   "w": "Entre comas no puede ir that."
+   "w": "Entre comas no puede ir that.",
+   "n": 1
   },
   {
    "s": 2,
@@ -125,7 +131,8 @@
     "Which",
     "Whose"
    ],
-   "w": "Lo que = what."
+   "w": "Lo que = what.",
+   "n": 0
   },
   {
    "s": 2,
@@ -137,7 +144,8 @@
     "must",
     "might"
    ],
-   "w": "Seguro que no: can't. Mustn't expresa prohibición."
+   "w": "Seguro que no: can't. Mustn't expresa prohibición.",
+   "n": 2
   },
   {
    "s": 3,
@@ -147,7 +155,8 @@
     "have rained"
    ],
    "h": "Deducción sobre el pasado: modal + ¿…?",
-   "w": "must have + participio."
+   "w": "must have + participio.",
+   "n": 3
   },
   {
    "s": 3,
@@ -158,7 +167,8 @@
     "have seen us"
    ],
    "h": "El infinitivo pasa a ser perfecto.",
-   "w": "Seguro que no, en pasado: can't have + participio."
+   "w": "Seguro que no, en pasado: can't have + participio.",
+   "n": 3
   },
   {
    "s": 3,
@@ -170,7 +180,8 @@
     "have forgotten about the meeting"
    ],
    "h": "Perhaps + pasado. Cuidado con el participio.",
-   "w": "might have + forgotten."
+   "w": "might have + forgotten.",
+   "n": 3
   },
   {
    "s": 3,
@@ -184,7 +195,8 @@
     "about which i told you"
    ],
    "h": "Al unir las frases desaparece it, pero no la preposición.",
-   "w": "La preposición se queda al final. El relativo es opcional."
+   "w": "La preposición se queda al final. El relativo es opcional.",
+   "n": 0
   }
  ],
  "reading": {

@@ -50,7 +50,8 @@
     "was built"
    ],
    "h": "El puente no construye. Y es pasado.",
-   "w": "Pasiva en past simple: was + participio."
+   "w": "Pasiva en past simple: was + participio.",
+   "n": 0
   },
   {
    "s": 1,
@@ -62,7 +63,8 @@
     "speaks",
     "is spoke"
    ],
-   "w": "Pasiva en presente: is + spoken."
+   "w": "Pasiva en presente: is + spoken.",
+   "n": 0
   },
   {
    "s": 1,
@@ -74,7 +76,8 @@
     "explained",
     "spoke"
    ],
-   "w": "Tell lleva la persona directamente; say y explain necesitan to."
+   "w": "Tell lleva la persona directamente; say y explain necesitan to.",
+   "n": 2
   },
   {
    "s": 1,
@@ -86,7 +89,8 @@
     "is liking",
     "had like"
    ],
-   "w": "Un paso atrás: present simple → past simple."
+   "w": "Un paso atrás: present simple → past simple.",
+   "n": 2
   },
   {
    "s": 2,
@@ -98,7 +102,8 @@
     "has repaired",
     "is been repaired"
    ],
-   "w": "Presente continuo en pasiva: is being + participio."
+   "w": "Presente continuo en pasiva: is being + participio.",
+   "n": 0
   },
   {
    "s": 2,
@@ -110,7 +115,8 @@
     "are publishing",
     "will been published"
    ],
-   "w": "Futuro en pasiva: will be + participio."
+   "w": "Futuro en pasiva: will be + participio.",
+   "n": 0
   },
   {
    "s": 2,
@@ -120,7 +126,8 @@
     "was working"
    ],
    "h": "Presente continuo, un paso atrás.",
-   "w": "am working → was working."
+   "w": "am working → was working.",
+   "n": 2
   },
   {
    "s": 2,
@@ -132,7 +139,8 @@
     "do I live",
     "lived I"
    ],
-   "w": "En pregunta indirecta el orden es el de una afirmación."
+   "w": "En pregunta indirecta el orden es el de una afirmación.",
+   "n": 3
   },
   {
    "s": 3,
@@ -143,7 +151,8 @@
     "has been stolen"
    ],
    "h": "El verbo be va en present perfect.",
-   "w": "has stolen → has been stolen. By someone sobra."
+   "w": "has stolen → has been stolen. By someone sobra.",
+   "n": 0
   },
   {
    "s": 3,
@@ -157,7 +166,8 @@
     "whether i finished the project"
    ],
    "h": "Se responde con sí o no, y did retrocede un tiempo.",
-   "w": "if/whether + sujeto + past perfect."
+   "w": "if/whether + sujeto + past perfect.",
+   "n": 3
   },
   {
    "s": 3,
@@ -169,7 +179,8 @@
     "not to touch the cable"
    ],
    "h": "Es una orden negativa: ¿dónde va not?",
-   "w": "tell + persona + not to + infinitivo."
+   "w": "tell + persona + not to + infinitivo.",
+   "n": 3
   },
   {
    "s": 3,
@@ -180,7 +191,8 @@
     "said to be a genius"
    ],
    "h": "Pasiva de say más un infinitivo.",
-   "w": "He is said to be…: estructura formal que sube el nivel de un texto."
+   "w": "He is said to be…: estructura formal que sube el nivel de un texto.",
+   "n": 1
   }
  ],
  "reading": {

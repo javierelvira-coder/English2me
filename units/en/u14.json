@@ -1,0 +1,98 @@
+{
+ "id": "u14",
+ "topic": "Mixed and inverted conditionals",
+ "who": "Preah, from Belize, about 1 minute",
+ "theory": [
+  {
+   "t": "Mixed conditionals",
+   "p": "They combine two times. A past event with a present result: if + past perfect, would + infinitive. A permanent feature with a past result: if + past simple, would have + past participle.",
+   "w": "If I would have known, I had called ✗. Would does not go after if: If I had known, I would have called."
+  },
+  {
+   "t": "Without if: had I, were I, should you",
+   "p": "In formal style you drop if and move the auxiliary forward. Should you… means if you happen to… In the negative, not stays after the subject.",
+   "w": "Hadn't I known ✗. The negative is not contracted: Had I not known."
+  },
+  {
+   "t": "But for, provided that, otherwise",
+   "p": "But for + noun: if it had not been for. Provided that and as long as: only if. Otherwise: if not, and it goes in the next sentence.",
+   "w": "But for he helped me ✗. It takes a noun: But for his help."
+  },
+  {
+   "t": "If only, I'd rather, it's time",
+   "p": "All three take a past tense to talk about the present, and the past perfect for the past. I'd rather + another person + past; if the subject is the same, use the infinitive.",
+   "w": "It's time we leave ✗. Say: It's time we left."
+  }
+ ],
+ "grammar": [
+  "Past cause, present result (now): would + infinitive.",
+  "Should you have… = if you have…, in formal style.",
+  "But for + noun = if it had not been for.",
+  "It's (high) time + past, although you mean the present.",
+  [
+   "A permanent feature with a past result: would have + past participle.",
+   "The result was yesterday: would have…"
+  ],
+  "Were it not for = if it weren't for.",
+  "I'd rather + another person + past tense.",
+  [
+   "As long as = on condition that.",
+   "Three words: as … as. The middle one is missing."
+  ],
+  [
+   "Without if, had moves to the start and the rest stays the same.",
+   "Drop if and leave everything else."
+  ],
+  [
+   "Past cause and a result today: mixed conditional.",
+   "The result is today: would + infinitive."
+  ],
+  [
+   "But for already expresses the condition; the result takes would have.",
+   "It is past and the condition is unreal: would not have…"
+  ],
+  [
+   "Regret about a past event: if only + past perfect.",
+   "The regret is about the past: had + past participle."
+  ]
+ ],
+ "reading": [
+  "They are stories in which genius “trips over something in the dark”.",
+  "His merit was “pausing before he reached for the bin”.",
+  [
+   "Footnote = a note at the bottom of a page; here, something minor: “remained a footnote”.",
+   "Literally, something at the bottom of a page."
+  ],
+  "It takes someone who “knows what ought to have happened”.",
+  "Controlling every hour can “plan them out of existence”: prevent useful accidents."
+ ],
+ "listening": [
+  "“It was ten past two, and we had agreed to turn round at two.”",
+  [
+   "“You conclude that the rule was silly.” That is the trap.",
+   "A softer word for stupid."
+  ],
+  "“Precisely because we knew that up there we'd be stupid”: there is little oxygen.",
+  "“You can't judge a decision by how it happens to turn out.”",
+  "“Same mountain, same time limit”, but leaving half an hour earlier."
+ ],
+ "video": [
+  "The question is a little surprising, but the opinion is a strong one.",
+  "Preah would tell the truth about what can really be done.",
+  "Many promise things that are not possible or realistic in order to win votes."
+ ],
+ "vocab": [
+  "a risk you take after thinking about the consequences",
+  "trying different ways until one works",
+  "be more careful than you may need to be",
+  "an action whose results you cannot predict",
+  "decide that something is not possible",
+  "be something you could lose",
+  "have the opposite effect to the one you wanted",
+  "very close to doing or experiencing something",
+  "make it possible for something to happen later",
+  "be the thing that decides the result",
+  "it is likely that",
+  "a result that is certain before it happens"
+ ]
+}

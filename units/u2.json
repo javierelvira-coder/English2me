@@ -49,7 +49,8 @@
     "mix"
    ],
    "h": "Es un hecho que siempre se cumple.",
-   "w": "Condicional 0: presente en las dos partes."
+   "w": "Condicional 0: presente en las dos partes.",
+   "n": 0
   },
   {
    "s": 1,
@@ -61,7 +62,8 @@
     "rained",
     "would rain"
    ],
-   "w": "Condicional 1: presente detrás de if, aunque hable de mañana."
+   "w": "Condicional 1: presente detrás de if, aunque hable de mañana.",
+   "n": 0
   },
   {
    "s": 1,
@@ -73,7 +75,8 @@
     "would have",
     "had had"
    ],
-   "w": "Condicional 2: past simple detrás de if."
+   "w": "Condicional 2: past simple detrás de if.",
+   "n": 1
   },
   {
    "s": 1,
@@ -85,7 +88,8 @@
     "provided that",
     "as long as"
    ],
-   "w": "Unless = if you don't."
+   "w": "Unless = if you don't.",
+   "n": 3
   },
   {
    "s": 2,
@@ -96,7 +100,8 @@
     "was"
    ],
    "h": "Situación imaginaria: yo no soy tú.",
-   "w": "If I were you. Was se oye, pero were es lo recomendable en un examen."
+   "w": "If I were you. Was se oye, pero were es lo recomendable en un examen.",
+   "n": 1
   },
   {
    "s": 2,
@@ -107,7 +112,8 @@
     "would not have missed"
    ],
    "h": "Pasado sin remedio: would + ¿qué más?",
-   "w": "Condicional 3: would(n't) have + participio."
+   "w": "Condicional 3: would(n't) have + participio.",
+   "n": 2
   },
   {
    "s": 2,
@@ -119,7 +125,8 @@
     "would have",
     "have had"
    ],
-   "w": "Queja sobre el presente: wish + past simple."
+   "w": "Queja sobre el presente: wish + past simple.",
+   "n": 3
   },
   {
    "s": 2,
@@ -131,7 +138,8 @@
     "would listen",
     "have listened"
    ],
-   "w": "Arrepentirse del pasado: past perfect."
+   "w": "Arrepentirse del pasado: past perfect.",
+   "n": 3
   },
   {
    "s": 3,
@@ -148,7 +156,8 @@
     "would have passed it"
    ],
    "h": "Cambia el signo del resultado.",
-   "w": "Hecho negativo → condicional 3 con el resultado contrario."
+   "w": "Hecho negativo → condicional 3 con el resultado contrario.",
+   "n": 2
   },
   {
    "s": 3,
@@ -161,7 +170,8 @@
     "was able to speak german"
    ],
    "h": "Lamento sobre el presente: baja un tiempo el verbo can.",
-   "w": "can't → wish + could."
+   "w": "can't → wish + could.",
+   "n": 3
   },
   {
    "s": 3,
@@ -173,7 +183,8 @@
     "you hurry up you'll be late"
    ],
    "h": "Unless ya lleva la negación dentro.",
-   "w": "If you don't hurry = Unless you hurry."
+   "w": "If you don't hurry = Unless you hurry.",
+   "n": 3
   },
   {
    "s": 3,
@@ -185,7 +196,8 @@
     "had taken it"
    ],
    "h": "Se arrepiente de algo pasado.",
-   "w": "Regret sobre el pasado → wish + past perfect."
+   "w": "Regret sobre el pasado → wish + past perfect.",
+   "n": 3
   }
  ],
  "reading": {

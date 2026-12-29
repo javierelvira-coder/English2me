@@ -1,0 +1,575 @@
+{
+ "id": "u14",
+ "title": "Had I known",
+ "topic": "Condicionales mixtos e invertidos",
+ "theory": [
+  {
+   "t": "Condicionales mixtos",
+   "p": "Combinan dos tiempos. Pasado que afecta al presente: if + past perfect, would + infinitivo. Rasgo permanente que afecta al pasado: if + past simple, would have + participio.",
+   "x": [
+    "If I had taken that job, I would be in Oslo now.",
+    "If she were more careful, she wouldn't have crashed."
+   ],
+   "w": "If I would have known, I had called ✗. Would no va detrás de if: If I had known, I would have called."
+  },
+  {
+   "t": "Sin if: had I, were I, should you",
+   "p": "En registro formal se quita if y se adelanta el auxiliar. Should you… equivale a if you happen to… En negativo, not queda detrás del sujeto.",
+   "x": [
+    "Had I known, I would have stayed.",
+    "Were I in charge, things would change.",
+    "Should you need help, call me."
+   ],
+   "w": "Hadn't I known ✗. La negación no se contrae: Had I not known."
+  },
+  {
+   "t": "But for, provided that, otherwise",
+   "p": "But for + sustantivo: si no hubiera sido por. Provided that y as long as: siempre que. Otherwise: de lo contrario, y va en la frase siguiente.",
+   "x": [
+    "But for the rope, he would have fallen.",
+    "You can go provided that you call me.",
+    "Leave now; otherwise you'll miss it."
+   ],
+   "w": "But for he helped me ✗. Lleva un sustantivo: But for his help."
+  },
+  {
+   "t": "If only, I'd rather, it's time",
+   "p": "Los tres piden pasado para hablar del presente y past perfect para el pasado. I'd rather + otra persona + pasado; si el sujeto es el mismo, infinitivo.",
+   "x": [
+    "If only I spoke Finnish.",
+    "I'd rather you didn't smoke here.",
+    "It's time we left."
+   ],
+   "w": "It's time we leave ✗. Se dice: It's time we left."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you had slept last night, you ___ so tired now.",
+   "o": [
+    "wouldn't be",
+    "wouldn't have been",
+    "won't be",
+    "hadn't been"
+   ],
+   "w": "Causa pasada, resultado presente (now): would + infinitivo.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ you have any questions, please contact the office.",
+   "o": [
+    "Should",
+    "Would",
+    "Had",
+    "If should"
+   ],
+   "w": "Should you have… = if you have…, en registro formal.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ for your advice, I would have made a terrible decision.",
+   "o": [
+    "But",
+    "Except",
+    "Only",
+    "If"
+   ],
+   "w": "But for + sustantivo = si no hubiera sido por.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's high time we ___ something about it.",
+   "o": [
+    "did",
+    "do",
+    "will do",
+    "have done"
+   ],
+   "w": "It's (high) time + pasado, aunque hables del presente.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If I weren't afraid of heights, I ___ (go) up the tower with you yesterday.",
+   "a": [
+    "would have gone",
+    "'d have gone"
+   ],
+   "w": "Rasgo permanente con efecto en el pasado: would have + participio.",
+   "h": "El resultado es de ayer: would have…",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ not for the noise, this would be a lovely flat.",
+   "o": [
+    "Were it",
+    "Was it",
+    "If were it",
+    "Would it be"
+   ],
+   "w": "Were it not for = if it weren't for.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'd rather you ___ anyone about this yet.",
+   "o": [
+    "didn't tell",
+    "don't tell",
+    "not tell",
+    "won't tell"
+   ],
+   "w": "I'd rather + otra persona + pasado.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You can borrow the car as ___ as you fill the tank.",
+   "a": [
+    "long"
+   ],
+   "w": "As long as = siempre que, con la condición de que.",
+   "h": "Tres palabras: as … as. Falta la del centro.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If I had realised how ill he was, I would have come sooner.",
+   "st": "Had",
+   "a": [
+    "I realised how ill he was, I would have come sooner",
+    "I realised how ill he was I would have come sooner",
+    "I realised how ill he was, I'd have come sooner"
+   ],
+   "w": "Sin if, had pasa al principio y el resto no cambia.",
+   "h": "Quita if y no toques lo demás.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't study medicine, so I'm not a doctor today.",
+   "st": "If I had studied medicine, I",
+   "a": [
+    "would be a doctor today",
+    "'d be a doctor today",
+    "might be a doctor today",
+    "could be a doctor today"
+   ],
+   "w": "Causa pasada y resultado de hoy: condicional mixto.",
+   "h": "El resultado es de today: would + infinitivo.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The team only survived because of the radio.",
+   "st": "But for the radio, the team",
+   "a": [
+    "would not have survived",
+    "wouldn't have survived",
+    "would have died"
+   ],
+   "w": "But for ya expresa la condición; el resultado va en would have.",
+   "h": "Es pasado, y la condición no se dio: would not have…",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I regret not listening to her.",
+   "st": "If only I",
+   "a": [
+    "had listened to her",
+    "'d listened to her"
+   ],
+   "w": "Lamentar un hecho pasado: if only + past perfect.",
+   "h": "El pesar es por algo pasado: had + participio.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The accident that worked",
+  "text": [
+   "We are fond of stories in which genius trips over something in the dark. A dirty laboratory dish gives the world penicillin; a chocolate bar melts in an engineer's pocket and the microwave oven is born; a glue that refuses to stick properly ends up on the back of a small yellow note. Had the dish been washed, the story goes, millions would have died. It is a charming idea, and it is only half true.",
+   "Consider the dish. Bacteria had been spoiled by mould in laboratories all over the world, and researchers had been throwing the results in the bin for decades. Alexander Fleming's distinction lay not in having bad luck with his cultures, but in pausing before he reached for the bin. Even then, but for the chemists who took up the problem ten years later, his observation might have remained a footnote.",
+   "The word usually applied to such moments is serendipity, and it is often used as though it were a synonym for luck. It is not. Luck happens to anybody; serendipity needs someone who knows what ought to have happened, and is therefore in a position to be surprised. An untrained eye would have seen a dirty dish. Surprise, in other words, has to be earned.",
+   "This has awkward consequences for the way research is paid for. Funding bodies like to know in advance what will be discovered, and by when. A scientist who writes “I shall see what turns up” should not expect a cheque. Yet were every hour of laboratory time to be accounted for, nobody would have the leisure to wonder why the glue didn't stick. Accidents cannot be planned. It is perfectly possible, however, to plan them out of existence."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do the three examples in paragraph 1 have in common?",
+    "o": [
+     "They are presented as discoveries made by accident.",
+     "They were made by the same person.",
+     "They all happened in a hospital.",
+     "They were commercial failures."
+    ],
+    "w": "Son historias en las que el genio “trips over something in the dark”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "According to paragraph 2, what made Fleming different?",
+    "o": [
+     "He stopped to look at what others had thrown away.",
+     "His laboratory was dirtier than most.",
+     "He was the first to see mould on a dish.",
+     "He worked with a team of chemists."
+    ],
+    "w": "Su mérito fue “pausing before he reached for the bin”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a minor detail that few people would remember”.",
+    "a": [
+     "footnote"
+    ],
+    "w": "Footnote = nota a pie de página; aquí, algo secundario: “remained a footnote”.",
+    "h": "Literalmente, algo que va al pie de una página."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the writer mean by “surprise has to be earned”?",
+    "o": [
+     "You need knowledge to notice that something is unusual.",
+     "Scientists deserve better salaries.",
+     "Discoveries come only after many failures.",
+     "Luck is more common among hard workers."
+    ],
+    "w": "Hace falta alguien que “knows what ought to have happened”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the writer's main criticism in the last paragraph?",
+    "o": [
+     "Demanding predictable results can prevent discoveries.",
+     "Scientists waste too much time.",
+     "Research is too expensive.",
+     "Funding bodies trust scientists too much."
+    ],
+    "w": "Controlar cada hora puede “plan them out of existence”: impedir los accidentes útiles."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Plan B",
+  "lines": [
+   [
+    "m",
+    "In May, the climber Ines Duarte turned round a hundred metres below the summit of a mountain she had been dreaming about for eleven years. Ines, had you been feeling ill?"
+   ],
+   [
+    "f",
+    "Not at all, and that's what people find hard to understand. I'd never felt stronger. The weather was perfect. But it was ten past two, and we had agreed to turn round at two."
+   ],
+   [
+    "m",
+    "Ten minutes! Couldn't you have made an exception?"
+   ],
+   [
+    "f",
+    "Of course. And had I done so, I'd probably be sitting here telling you how wonderful the view was. That's the trap. You break the rule, nothing happens, and you conclude that the rule was silly."
+   ],
+   [
+    "m",
+    "Whereas in fact you were just lucky."
+   ],
+   [
+    "f",
+    "Exactly. The rule isn't there for the day when everything goes well. We'd written it down at sea level, with a cup of tea, precisely because we knew that up there we'd be stupid."
+   ],
+   [
+    "m",
+    "Stupid?"
+   ],
+   [
+    "f",
+    "There's a third of the oxygen. You feel brilliant and you can't count backwards from twenty. If I trusted my judgement at that height, I wouldn't have reached the age of forty."
+   ],
+   [
+    "m",
+    "What was the walk down like?"
+   ],
+   [
+    "f",
+    "Miserable. I cried for an hour, and I was furious with my partner for being right. Then, at about five, the cloud came in and we couldn't see our own boots."
+   ],
+   [
+    "m",
+    "So it was the right decision."
+   ],
+   [
+    "f",
+    "It would have been the right decision even if the sky had stayed blue. That's what I'd like people to take away. You can't judge a decision by how it happens to turn out."
+   ],
+   [
+    "m",
+    "Will you go back?"
+   ],
+   [
+    "f",
+    "Next spring. Same mountain, same time limit. My partner has suggested we leave half an hour earlier."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Ines turn round?",
+    "o": [
+     "They had passed the time they had agreed on.",
+     "She was feeling ill.",
+     "The weather had got worse.",
+     "Her partner was hurt."
+    ],
+    "w": "“It was ten past two, and we had agreed to turn round at two.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Ines says that people who break a rule without consequences conclude that the rule was ___.",
+    "a": [
+     "silly"
+    ],
+    "w": "“You conclude that the rule was silly.” Esa es la trampa.",
+    "h": "Un sinónimo suave de stupid."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why had they written the rule down at sea level?",
+    "o": [
+     "They knew they wouldn't think clearly higher up.",
+     "They needed official permission.",
+     "Her partner didn't trust her.",
+     "It is a tradition among climbers."
+    ],
+    "w": "“Precisely because we knew that up there we'd be stupid”: falta oxígeno."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Ines's view on judging decisions?",
+    "o": [
+     "The result alone doesn't show whether a decision was good.",
+     "A good decision always leads to a good result.",
+     "Decisions are better when made quickly.",
+     "Only experts can judge them."
+    ],
+    "w": "“You can't judge a decision by how it happens to turn out.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does her partner's suggestion tell us?",
+    "o": [
+     "They will keep the rule but give themselves more time.",
+     "They have decided to ignore the rule.",
+     "They no longer trust each other.",
+     "They will choose an easier mountain."
+    ],
+    "w": "“Same mountain, same time limit”, pero saliendo media hora antes."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "a calculated risk",
+   "p": "ə ˌkælkjuleɪtɪd ˈrɪsk",
+   "m": "un riesgo calculado",
+   "x": "Leaving her job was [a calculated risk].",
+   "i": "a risk she had thought about carefully",
+   "c": [
+    0.2,
+    4.53
+   ]
+  },
+  {
+   "e": "trial and error",
+   "p": "ˌtraɪəl ənd ˈerə",
+   "m": "ensayo y error",
+   "x": "I learnt to bake by [trial and error].",
+   "i": "trying until something works",
+   "c": [
+    4.98,
+    8.53
+   ]
+  },
+  {
+   "e": "err on the side of caution",
+   "p": "ˌɜːr ɒn ðə ˌsaɪd əv ˈkɔːʃn",
+   "m": "pecar de prudente",
+   "x": "If you aren't sure about the dose, [err on the side of caution].",
+   "i": "be more careful than necessary",
+   "c": [
+    8.98,
+    13.7
+   ]
+  },
+  {
+   "e": "a leap in the dark",
+   "p": "ə ˌliːp ɪn ðə ˈdɑːk",
+   "m": "un salto al vacío",
+   "x": "Moving abroad without a job felt like [a leap in the dark].",
+   "i": "something with unknown consequences",
+   "c": [
+    14.15,
+    18.83
+   ]
+  },
+  {
+   "e": "rule out",
+   "p": "ˌruːl ˈaʊt",
+   "m": "descartar",
+   "x": "The police haven't [ruled out] an accident.",
+   "i": "exclude",
+   "c": [
+    19.28,
+    22.6
+   ]
+  },
+  {
+   "e": "be at stake",
+   "p": "bi ət ˈsteɪk",
+   "m": "estar en juego",
+   "x": "Think carefully: your reputation [is at stake].",
+   "i": "be in danger of being lost",
+   "a": [
+    "'s at stake"
+   ],
+   "c": [
+    23.05,
+    27.52
+   ]
+  },
+  {
+   "e": "backfire",
+   "p": "ˌbækˈfaɪə",
+   "m": "salir el tiro por la culata",
+   "x": "The plan to frighten them could easily [backfire].",
+   "i": "have the opposite effect",
+   "c": [
+    27.97,
+    31.49
+   ]
+  },
+  {
+   "e": "on the verge of",
+   "p": "ɒn ðə ˈvɜːdʒ əv",
+   "m": "al borde de",
+   "x": "The company was [on the verge of] collapse.",
+   "i": "very close to",
+   "c": [
+    31.94,
+    35.51
+   ]
+  },
+  {
+   "e": "pave the way for",
+   "p": "ˌpeɪv ðə ˈweɪ fə",
+   "m": "allanar el camino a",
+   "x": "Her research could [pave the way for] a new treatment.",
+   "i": "make possible",
+   "c": [
+    35.96,
+    39.83
+   ]
+  },
+  {
+   "e": "tip the balance",
+   "p": "ˌtɪp ðə ˈbæləns",
+   "m": "inclinar la balanza",
+   "x": "One good interview may [tip the balance] in your favour.",
+   "i": "be the deciding factor",
+   "c": [
+    40.28,
+    44.3
+   ]
+  },
+  {
+   "e": "the odds are that",
+   "p": "ði ˈɒdz ə ðət",
+   "m": "lo más probable es que",
+   "x": "[The odds are that] nobody will notice.",
+   "i": "it is very likely that",
+   "c": [
+    44.75,
+    48.16
+   ]
+  },
+  {
+   "e": "a foregone conclusion",
+   "p": "ə ˌfɔːɡɒn kənˈkluːʒn",
+   "m": "un resultado cantado",
+   "x": "With that team, victory was [a foregone conclusion].",
+   "i": "certain from the beginning",
+   "c": [
+    48.61,
+    53.27
+   ]
+  }
+ ],
+ "video": {
+  "title": "If you were the leader of your country, what would you do?",
+  "who": "Preah, de Belice, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-041-Preah-Leader-Country-Actions.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Preah react to the question?",
+    "o": [
+     "With slight surprise, but with a clear opinion",
+     "With anger",
+     "With complete indifference",
+     "By refusing to answer"
+    ],
+    "w": "La pregunta le sorprende un poco, pero tiene una opinión muy formada."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What would Preah do as leader?",
+    "o": [
+     "Be honest about what can be achieved",
+     "Promise more than other politicians",
+     "Lower the taxes",
+     "Ask other countries for advice"
+    ],
+    "w": "Diría la verdad sobre lo que de verdad se puede hacer."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What criticism of politicians is made?",
+    "o": [
+     "They exaggerate to win votes.",
+     "They work too slowly.",
+     "They don't know their country.",
+     "They never answer questions."
+    ],
+    "w": "Muchos prometen cosas que no son posibles ni realistas para ganar votos."
+   }
+  ]
+ }
+}

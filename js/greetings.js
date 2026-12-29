@@ -4,7 +4,7 @@
 // pri 1 es lo que no puede esperar y pri 2 lo importante; el resto se turna. duel añade un enlace para retar a {r}.
 const G=(id,es,pri,when,lines,o={})=>({id,es,pri,when,lines,...o});
 export const GREETINGS=[
-G('first','Primer día',1,c=>c.first,['Welcome{,n}. Let\'s {u1.2:learn the ropes} with something short.','Good to have you here{,n}. Your first exercise takes a minute.','Hello{,n}. Start anywhere: every unit begins with something easy.']),
+G('first','Primer día',1,c=>c.first,['Welcome{,n}. Let\'s {u1.2:learn the ropes} with something short.','Good to have you here{,n}. Your first exercise takes a minute.','Hello{,n}. One step at a time: the first ones are easy.']),
 G('newyear','Año Nuevo',1,c=>c.md=='01-01',['Happy New Year{,n}. First session of {y}?','{y} starts here{,n}. {u5.10:The sky\'s the limit}.']),
 G('received','Te han retado',1,c=>c.inc,['{r} has challenged you{,n}. Are you in?','{n,}there\'s a new duel from {r}. Don\'t {u5.7:get cold feet}.','{r} wants to test you{,n}. The clock starts when you accept.']),
 G('closingAhead','Reto a punto de acabar, ganas',1,c=>c.duel?.min<60&&c.duel.diff>0,['{m} min left and you\'re ahead of {r}{,n}. {u5.3:Stick to the plan}.','{n,}you lead by {k} with {m} min to go. Don\'t {u2.3:take it for granted}.']),
@@ -42,7 +42,7 @@ G('morning','Por la mañana',3,c=>c.hour>=5&&c.hour<12&&!c.today,['Morning{,n}. 
 G('afternoon','Por la tarde',3,c=>c.hour>=12&&c.hour<20&&!c.today,['Good afternoon{,n}. Time for a short session?','Hi{,n}. What shall we practise today?','Afternoon{,n}. It\'s easy to {u1.11:lose track of time}, so let\'s begin.']),
 G('evening','Por la noche',3,c=>c.hour>=20&&c.hour<23&&!c.today,['Good evening{,n}. Ten minutes before you {u5.9:call it a day}?','Evening{,n}. A quiet moment for some reading?']),
 G('late','De madrugada',2,c=>c.hour>=23||c.hour<5,['Still up{,n}? No need to {u1.1:pull an all-nighter}.','It\'s late{,n}. One quick review, then get some sleep.']),
-G('any','Cualquier día, con una expresión',3,c=>!c.first&&c.today<100,['Let\'s {u2.4:play it by ear} today{,n}. Pick any unit.','Reading, listening or grammar{,n}? {u5.11:Make up your mind}.','Small steps{,n}. They all add up {u7.3:at the end of the day}.','If a word doesn\'t {u4.0:ring a bell} today, it will tomorrow{,n}.','No plan for today{,n}? {u6.4:Figure out} what you got wrong last time.'])
+G('any','Cualquier día, con una expresión',3,c=>!c.first&&c.today<100,['Let\'s {u2.4:play it by ear} today{,n}. One step, and then we\'ll see.','Reading, listening or grammar{,n}? {u5.11:Make up your mind}.','Small steps{,n}. They all add up {u7.3:at the end of the day}.','If a word doesn\'t {u4.0:ring a bell} today, it will tomorrow{,n}.','No plan for today{,n}? {u6.4:Figure out} what you got wrong last time.'])
 ];
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 // El mismo saludo se mantiene durante cada tramo del día; al cambiar la situación, cambia.

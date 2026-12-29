@@ -1,0 +1,567 @@
+{
+ "id": "u10",
+ "title": "Been there, done that",
+ "topic": "Present perfect",
+ "theory": [
+  {
+   "t": "Present perfect: experiencias",
+   "p": "Have o has + participio. Para lo que has hecho alguna vez, sin decir cuándo. Ever va en preguntas y never niega.",
+   "x": [
+    "I've been to Portugal twice.",
+    "Have you ever eaten sushi?",
+    "She's never seen snow."
+   ],
+   "w": "Have you ever saw…? ✗. Con have va el participio: Have you ever seen…?"
+  },
+  {
+   "t": "For y since",
+   "p": "Para lo que empezó antes y sigue ahora. For va con la duración: for two years. Since va con el momento en que empezó: since 2024, since Monday.",
+   "x": [
+    "I've lived here for ten years.",
+    "We've been friends since primary school."
+   ],
+   "w": "I live here since 2020 ✗. Se dice: I've lived here since 2020."
+  },
+  {
+   "t": "Already, yet y just",
+   "p": "Already: ya, en afirmativas. Yet: ya en preguntas y todavía no en negativas, siempre al final. Just: algo que acaba de pasar.",
+   "x": [
+    "I've already packed.",
+    "Have you finished yet?",
+    "The train has just left."
+   ],
+   "w": "I have yet finished ✗. Para «ya» en afirmativas: I've already finished."
+  },
+  {
+   "t": "¿Present perfect o past simple?",
+   "p": "Si dices cuándo pasó (yesterday, last year, in 2023), usa past simple. Si no lo dices o el periodo no ha terminado, present perfect.",
+   "x": [
+    "I went to London last year.",
+    "I've been to London.",
+    "When did you arrive?"
+   ],
+   "w": "I have been to London last year ✗. Con last year: I went to London last year."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Have you ever ___ a horse?",
+   "o": [
+    "ridden",
+    "rode",
+    "ride",
+    "riding"
+   ],
+   "w": "Have + participio: ride, rode, ridden.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I've known Sam ___ five years.",
+   "o": [
+    "for",
+    "since",
+    "during",
+    "from"
+   ],
+   "w": "Five years es una duración: for.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Don't make lunch for me. I've ___ eaten.",
+   "o": [
+    "already",
+    "yet",
+    "ever",
+    "still"
+   ],
+   "w": "Already, en frases afirmativas, significa «ya».",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ to Italy last summer.",
+   "o": [
+    "went",
+    "have been",
+    "have gone",
+    "go"
+   ],
+   "w": "Last summer dice cuándo: past simple.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She ___ (never / be) on a plane. Tomorrow is the first time.",
+   "a": [
+    "has never been",
+    "'s never been"
+   ],
+   "w": "Una experiencia que no ha tenido: has never been.",
+   "h": "Never va entre has y el participio de be.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You've missed him. He has ___ left.",
+   "o": [
+    "just",
+    "yet",
+    "ever",
+    "since"
+   ],
+   "w": "Just: acaba de ocurrir.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "They've lived in that house ___ I was born.",
+   "o": [
+    "since",
+    "for",
+    "when",
+    "ago"
+   ],
+   "w": "I was born marca el momento en que empezó: since.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "When ___ (you / buy) that jacket? I love it.",
+   "a": [
+    "did you buy"
+   ],
+   "w": "When pregunta por un momento concreto: past simple.",
+   "h": "When pide past simple: empieza por did.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I moved to Seville in 2022 and I still live there.",
+   "st": "I have lived in Seville",
+   "a": [
+    "since 2022"
+   ],
+   "w": "2022 es el momento en que empezó: since.",
+   "h": "¿For o since? 2022 es un punto de partida.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This is my first visit to Paris.",
+   "st": "I have never",
+   "a": [
+    "been to Paris before",
+    "visited Paris before",
+    "been to Paris",
+    "visited Paris"
+   ],
+   "w": "Primera vez = nunca antes: have never been to… before.",
+   "h": "Usa been to y el nombre de la ciudad.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We have been to that museum. It was in May.",
+   "st": "We",
+   "a": [
+    "went to that museum in May",
+    "visited that museum in May"
+   ],
+   "w": "Al decir cuándo, in May, pasa a past simple: went.",
+   "h": "Ahora dices cuándo: usa el pasado de go.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The film started a minute ago.",
+   "st": "The film",
+   "a": [
+    "has just started",
+    "'s just started",
+    "has just begun",
+    "'s just begun"
+   ],
+   "w": "Hace un momento = just con present perfect.",
+   "h": "Usa has, just y el participio.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "Thirty countries by train",
+  "text": [
+   "Rosa and Peter have not been on a plane since 2023. When they stopped working, their children gave them two train tickets to Vienna. “We loved it so much that we didn't want to go home,” says Rosa. Since then, the couple have visited thirty countries, always by train, bus or ship.",
+   "They travel with two small backpacks and a notebook. In it, Peter has written the number of every train they have taken: 412 so far. “Planes show you two airports,” he says. “Trains show you everything in between.” They have crossed mountains in the snow, and in Finland they saw a bear from the window of the restaurant car.",
+   "Not everything has been easy. Last winter they missed the last train in a small Polish town and there were no hotels. A teacher who was waiting for her daughter invited them to stay the night. They have written to each other every month since then, and in June the teacher came to visit them.",
+   "Is it cheap? Not really, Rosa admits. They spend more on tickets than most tourists, but they often sleep on night trains, so they save money on hotels. They have not decided on the next trip yet. Their grandchildren have asked them to stay for Christmas, and for once the notebook is on the shelf. “But I've already looked at the map,” says Peter."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did Rosa and Peter get their first tickets?",
+    "o": [
+     "Their children gave them the tickets.",
+     "They won them.",
+     "They bought them in Vienna.",
+     "A teacher sent them."
+    ],
+    "w": "“Their children gave them two train tickets to Vienna.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? They never travel by ship.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Viajan “always by train, bus or ship”: lo que no usan es el avión."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Peter mean about trains?",
+    "o": [
+     "You see much more on the journey.",
+     "They are faster than planes.",
+     "They are always on time.",
+     "They stop at every airport."
+    ],
+    "w": "“Trains show you everything in between”: ves todo lo que hay por el camino."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “not spend”.",
+    "a": [
+     "save"
+    ],
+    "w": "Save money = ahorrar: “they save money on hotels”.",
+    "h": "Va delante de money."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What will Peter probably want to do after Christmas?",
+    "o": [
+     "Travel again",
+     "Sell the notebook",
+     "Start working",
+     "Buy a plane ticket"
+    ],
+    "w": "“I've already looked at the map”: ya está pensando en el siguiente viaje."
+   }
+  ]
+ },
+ "listening": {
+  "title": "First time abroad",
+  "lines": [
+   [
+    "f",
+    "Hi, Dad! Sorry I haven't called before. It's been a busy week."
+   ],
+   [
+    "m",
+    "Don't worry, Carla! How's Dublin? Have you made any friends yet?"
+   ],
+   [
+    "f",
+    "Yes, two! There's a girl from Brazil in my class, and I've joined the basketball team."
+   ],
+   [
+    "m",
+    "Already? That's great. And how's the family?"
+   ],
+   [
+    "f",
+    "They're lovely. They've got a dog called Biscuit. But they have dinner at six o'clock! I'm always hungry at ten."
+   ],
+   [
+    "m",
+    "Ha! Have you had any problems with the language?"
+   ],
+   [
+    "f",
+    "On Monday I didn't understand anything on the bus. The driver spoke so fast! But it has got better every day."
+   ],
+   [
+    "m",
+    "What about the weather?"
+   ],
+   [
+    "f",
+    "It has rained every day since I arrived, and I've lost my umbrella."
+   ],
+   [
+    "m",
+    "Do you want me to send you one?"
+   ],
+   [
+    "f",
+    "No, thanks. I've just bought a good raincoat. What I really need is olive oil."
+   ],
+   [
+    "m",
+    "I posted two bottles yesterday. Your mother thinks of everything."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long has Carla been in Dublin?",
+    "o": [
+     "About a week",
+     "About a month",
+     "Since yesterday",
+     "For a year"
+    ],
+    "w": "“It's been a busy week.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does the family have dinner?",
+    "o": [
+     "At six",
+     "At eight",
+     "At ten",
+     "At seven"
+    ],
+    "w": "“They have dinner at six o'clock!” A las diez es cuando ella tiene hambre."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Carla has lost her ___.",
+    "a": [
+     "umbrella"
+    ],
+    "w": "“I've lost my umbrella.” Por eso se compró un chubasquero.",
+    "h": "La necesitas cuando llueve."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was difficult for her on Monday?",
+    "o": [
+     "Understanding the bus driver",
+     "Finding her school",
+     "Playing basketball",
+     "Talking to the family"
+    ],
+    "w": "“The driver spoke so fast!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we know about the olive oil?",
+    "o": [
+     "It is on its way to Dublin.",
+     "Carla bought some.",
+     "Her parents forgot it.",
+     "The family doesn't like it."
+    ],
+    "w": "“I posted two bottles yesterday”: ya va de camino."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "so far",
+   "p": "ˌsəʊ ˈfɑː",
+   "m": "hasta ahora",
+   "x": "I've read fifty pages [so far].",
+   "i": "until now",
+   "c": [
+    0.2,
+    3.03
+   ]
+  },
+  {
+   "e": "for ages",
+   "p": "fər ˈeɪdʒɪz",
+   "m": "desde hace mucho tiempo",
+   "x": "I haven't seen Marta [for ages].",
+   "i": "for a very long time",
+   "c": [
+    3.48,
+    6.56
+   ]
+  },
+  {
+   "e": "once in a lifetime",
+   "p": "ˌwʌns ɪn ə ˈlaɪftaɪm",
+   "m": "una vez en la vida",
+   "x": "A trip like this happens [once in a lifetime].",
+   "i": "only one time in your life",
+   "c": [
+    7.01,
+    11.22
+   ]
+  },
+  {
+   "e": "set off",
+   "p": "ˌset ˈɒf",
+   "m": "ponerse en camino",
+   "x": "We should [set off] before eight.",
+   "i": "start the journey",
+   "c": [
+    11.67,
+    14.36
+   ]
+  },
+  {
+   "e": "get on",
+   "p": "ˌɡet ˈɒn",
+   "m": "subir a un tren o autobús",
+   "x": "Hurry up! We have to [get on] the train now.",
+   "i": "enter a train or bus",
+   "c": [
+    14.81,
+    18.46
+   ]
+  },
+  {
+   "e": "get back",
+   "p": "ˌɡet ˈbæk",
+   "m": "volver",
+   "x": "What time did you [get back] last night?",
+   "i": "return",
+   "c": [
+    18.91,
+    21.7
+   ]
+  },
+  {
+   "e": "look around",
+   "p": "ˌlʊk əˈraʊnd",
+   "m": "echar un vistazo",
+   "x": "Let's [look around] the old town.",
+   "i": "visit and see",
+   "a": [
+    "look round"
+   ],
+   "c": [
+    22.15,
+    25.2
+   ]
+  },
+  {
+   "e": "try something new",
+   "p": "ˌtraɪ ˌsʌmθɪŋ ˈnjuː",
+   "m": "probar algo nuevo",
+   "x": "Every summer I [try something new].",
+   "i": "do a thing for the first time",
+   "c": [
+    25.65,
+    28.78
+   ]
+  },
+  {
+   "e": "be worth it",
+   "p": "bi ˈwɜːθ ɪt",
+   "m": "merecer la pena",
+   "x": "The ticket is expensive, but the view [is worth it].",
+   "i": "be good enough for the price",
+   "a": [
+    "'s worth it"
+   ],
+   "c": [
+    29.23,
+    33.13
+   ]
+  },
+  {
+   "e": "go sightseeing",
+   "p": "ˌɡəʊ ˈsaɪtsiːɪŋ",
+   "m": "hacer turismo",
+   "x": "On the first day we want to [go sightseeing].",
+   "i": "visit the famous places",
+   "c": [
+    33.58,
+    37.15
+   ]
+  },
+  {
+   "e": "miss home",
+   "p": "ˌmɪs ˈhəʊm",
+   "m": "echar de menos casa",
+   "x": "I [miss home] when I'm away for a long time.",
+   "i": "feel sad because you are far from home",
+   "c": [
+    37.6,
+    40.97
+   ]
+  },
+  {
+   "e": "make friends",
+   "p": "ˌmeɪk ˈfrendz",
+   "m": "hacer amigos",
+   "x": "It's easy to [make friends] in a small class.",
+   "i": "meet people and like them",
+   "c": [
+    41.42,
+    45.08
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever taken a road trip before?",
+  "who": "Preah, de Belice, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-006-PREAH-ROAD-TRIP.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Preah's family go?",
+    "o": [
+     "To Cancun, in Mexico",
+     "To Belize City",
+     "To a small town in Spain",
+     "To the mountains"
+    ],
+    "w": "Fueron en coche hasta Cancún, en México."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How long was the journey by car?",
+    "o": [
+     "Eight hours",
+     "Two hours",
+     "A whole weekend",
+     "Two weeks"
+    ],
+    "w": "El viaje duró ocho horas. Dos semanas es el tiempo que había pasado desde entonces."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What happened on the way back?",
+    "o": [
+     "Some wild animals were on the road.",
+     "The car broke down.",
+     "They lost their passports.",
+     "They ran out of petrol."
+    ],
+    "w": "Un caimán y un tapir les cortaron el paso."
+   }
+  ]
+ }
+}

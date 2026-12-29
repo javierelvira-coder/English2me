@@ -53,7 +53,8 @@
     "repair",
     "to repairing"
    ],
-   "w": "Enjoy siempre lleva -ing."
+   "w": "Enjoy siempre lleva -ing.",
+   "n": 0
   },
   {
    "s": 1,
@@ -65,7 +66,8 @@
     "take",
     "to taking"
    ],
-   "w": "Decide lleva to + infinitivo."
+   "w": "Decide lleva to + infinitivo.",
+   "n": 1
   },
   {
    "s": 1,
@@ -77,7 +79,8 @@
     "staying",
     "stayed"
    ],
-   "w": "Let + persona + infinitivo sin to."
+   "w": "Let + persona + infinitivo sin to.",
+   "n": 1
   },
   {
    "s": 1,
@@ -87,7 +90,8 @@
     "solving"
    ],
    "w": "Detrás de una preposición (at), -ing.",
-   "h": "Hay una preposición justo antes."
+   "h": "Hay una preposición justo antes.",
+   "n": 0
   },
   {
    "s": 2,
@@ -99,7 +103,8 @@
     "buy",
     "for buying"
    ],
-   "w": "Pararon con ese propósito: stop to + infinitivo. Stop buying sería dejar de comprar."
+   "w": "Pararon con ese propósito: stop to + infinitivo. Stop buying sería dejar de comprar.",
+   "n": 2
   },
   {
    "s": 2,
@@ -109,7 +114,8 @@
     "seeing"
    ],
    "w": "Es un recuerdo: forget + -ing.",
-   "h": "No es una tarea pendiente, sino un recuerdo."
+   "h": "No es una tarea pendiente, sino un recuerdo.",
+   "n": 2
   },
   {
    "s": 2,
@@ -121,7 +127,8 @@
     "putting it off",
     "put off to it"
    ],
-   "w": "El pronombre va en medio: put it off."
+   "w": "El pronombre va en medio: put it off.",
+   "n": 3
   },
   {
    "s": 2,
@@ -131,7 +138,8 @@
     "worrying"
    ],
    "w": "It's no use + -ing: no sirve de nada.",
-   "h": "Funciona igual que be worth."
+   "h": "Funciona igual que be worth.",
+   "n": 0
   },
   {
    "s": 3,
@@ -144,7 +152,8 @@
     "that I didn't listen to you"
    ],
    "w": "Regret + -ing para algo pasado; la negación va delante: not listening.",
-   "h": "La negación va delante del verbo en -ing."
+   "h": "La negación va delante del verbo en -ing.",
+   "n": 0
   },
   {
    "s": 3,
@@ -155,7 +164,8 @@
     "to join the team"
    ],
    "w": "Encourage + persona + to + infinitivo.",
-   "h": "Mismo patrón que ask o tell."
+   "h": "Mismo patrón que ask o tell.",
+   "n": 1
   },
   {
    "s": 3,
@@ -167,7 +177,8 @@
     "to waking up early now"
    ],
    "w": "Be used to + -ing: estar acostumbrado. Aquí to es preposición.",
-   "h": "Ese to es una preposición: ¿qué forma va detrás?"
+   "h": "Ese to es una preposición: ¿qué forma va detrás?",
+   "n": 0
   },
   {
    "s": 3,
@@ -179,7 +190,8 @@
     "the concert off because of the storm"
    ],
    "w": "Call off = cancelar. Con un nombre, el objeto va en medio o al final.",
-   "h": "Call y una partícula que significa «fuera»."
+   "h": "Call y una partícula que significa «fuera».",
+   "n": 3
   }
  ],
  "reading": {

@@ -1,0 +1,558 @@
+{
+ "id": "u9",
+ "title": "You won't believe this",
+ "topic": "Past simple y past continuous",
+ "theory": [
+  {
+   "t": "Past simple: lo que pasó",
+   "p": "Acciones terminadas. Los verbos regulares añaden -ed y los irregulares se aprenden: go, went; see, saw. Con did y didn't, el verbo vuelve a su forma base.",
+   "x": [
+    "We walked home.",
+    "I saw a fox last night.",
+    "Did you hear that?"
+   ],
+   "w": "I didn't went ✗. Con didn't, forma base: I didn't go."
+  },
+  {
+   "t": "Past continuous: la escena de fondo",
+   "p": "Was o were + verbo en -ing. Para lo que estaba en marcha en un momento del pasado.",
+   "x": [
+    "At ten o'clock I was sleeping.",
+    "It was raining and people were running."
+   ],
+   "w": "They was waiting ✗. Con we, you y they: were waiting."
+  },
+  {
+   "t": "When y while",
+   "p": "La acción larga va en past continuous y la corta que la interrumpe, en past simple. While suele ir con la larga y when con la corta.",
+   "x": [
+    "While I was walking home, I saw a fox.",
+    "I was having a shower when the phone rang."
+   ],
+   "w": "While I walked home, I was seeing a fox ✗. Ver el zorro es la acción corta: I saw."
+  },
+  {
+   "t": "Ordenar una historia",
+   "p": "First, then, after that y finally ordenan los hechos. Suddenly introduce una sorpresa. So da el resultado y because, la causa.",
+   "x": [
+    "First we got on the wrong bus. Then it broke down.",
+    "I was tired, so I went to bed."
+   ],
+   "w": "After of that ✗. Se dice: after that."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ a strange noise last night.",
+   "o": [
+    "heard",
+    "hear",
+    "heared",
+    "were hear"
+   ],
+   "w": "Hear es irregular: heard.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I didn't ___ my keys anywhere.",
+   "o": [
+    "see",
+    "saw",
+    "seen",
+    "seeing"
+   ],
+   "w": "Después de didn't, forma base: see.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "At eight o'clock this morning they ___ breakfast.",
+   "o": [
+    "were having",
+    "was having",
+    "having",
+    "were have"
+   ],
+   "w": "They + were + -ing: la acción estaba en marcha a las ocho.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The lift wasn't working, ___ we took the stairs.",
+   "o": [
+    "so",
+    "because",
+    "but",
+    "while"
+   ],
+   "w": "So da el resultado: no funcionaba, así que subieron andando.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I ___ (cook) dinner when the lights went out.",
+   "a": [
+    "was cooking"
+   ],
+   "w": "La acción larga, interrumpida por el apagón: was cooking.",
+   "h": "Es la acción larga. Son dos palabras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "What ___ at midnight? I heard music.",
+   "o": [
+    "were you doing",
+    "did you doing",
+    "was you doing",
+    "were you do"
+   ],
+   "w": "Pregunta por algo en marcha a esa hora: were you doing.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ we were waiting for the train, it started to snow.",
+   "o": [
+    "While",
+    "During",
+    "So",
+    "Until"
+   ],
+   "w": "While va con la acción larga. During necesita un sustantivo: during the journey.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She ___ (leave) her bag on the bus and had to go back.",
+   "a": [
+    "left"
+   ],
+   "w": "Leave es irregular: left.",
+   "h": "Es irregular y empieza por l.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I was in the shower. The phone rang.",
+   "st": "The phone rang while I",
+   "a": [
+    "was having a shower",
+    "was in the shower",
+    "was taking a shower"
+   ],
+   "w": "While introduce la acción larga: was having a shower.",
+   "h": "Tras while va la acción larga, con was.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Where was your last holiday?",
+   "st": "Where did you",
+   "a": [
+    "go on your last holiday",
+    "go on holiday last time",
+    "go for your last holiday",
+    "spend your last holiday"
+   ],
+   "w": "Con did, el verbo va en forma base: go.",
+   "h": "Tras did, usa go sin cambiarlo.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "During our walk in the forest, we found a small cat.",
+   "st": "While we",
+   "a": [
+    "were walking in the forest, we found a small cat",
+    "were walking in the forest we found a small cat"
+   ],
+   "w": "During + sustantivo = while + frase con verbo.",
+   "h": "Convierte walk en verbo: were…",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He stayed at home because he had a cold.",
+   "st": "He had a cold, so",
+   "a": [
+    "he stayed at home",
+    "he stayed home"
+   ],
+   "w": "Because da la causa y so, el resultado: cambia el orden.",
+   "h": "So introduce el resultado: ¿qué hizo?",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The wrong suitcase",
+  "text": [
+   "It was nearly midnight when Lucía arrived at her hotel in Edinburgh. She was tired, her shoes were wet and she was dreaming about her pyjamas. She put her blue suitcase on the bed, opened it and stopped smiling. Inside there were six hats, a pair of enormous red shoes and a plastic chicken.",
+   "“At first I thought it was a joke,” she says. Then she understood. While she was looking for her passport at the airport, somebody took her case by accident, and she picked up the one that was next to it. They were exactly the same colour.",
+   "There was no name on the suitcase, but Lucía found a small card in one of the hats. It said “Mr Bubbles, children's parties” and there was a phone number. She called immediately. A man answered. He was sitting in a different hotel, in front of a suitcase full of dresses and physics books, and he was very worried: he had a show at ten the next morning.",
+   "They met at a café at eight. Mr Bubbles, whose real name was Alan, brought the case and a box of biscuits. He also invited Lucía to the party. She was only planning to stay for ten minutes, but in the end she stayed for two hours. “I held the chicken,” she says. “It was the best part of my trip.” Now she has a yellow ribbon on her suitcase."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Lucía find in the suitcase?",
+    "o": [
+     "Things for a children's show",
+     "Wet clothes",
+     "Physics books",
+     "A passport"
+    ],
+    "w": "Había “six hats, a pair of enormous red shoes and a plastic chicken”: cosas de payaso."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The two suitcases were the same colour.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“They were exactly the same colour.” Por eso se confundieron."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did Lucía find the owner?",
+    "o": [
+     "She found a phone number on a card.",
+     "She went back to the airport.",
+     "There was a name on the suitcase.",
+     "The hotel called him."
+    ],
+    "w": "Dentro de un sombrero había “a small card” con un teléfono."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “at once, without waiting”.",
+    "a": [
+     "immediately"
+    ],
+    "w": "Immediately = inmediatamente: “She called immediately”.",
+    "h": "Dice cómo llamó Lucía."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Lucía have a ribbon on her suitcase now?",
+    "o": [
+     "To recognise it easily",
+     "To remember the party",
+     "Because Alan gave it to her",
+     "Because the case is broken"
+    ],
+    "w": "El texto no lo dice: se deduce, porque las maletas eran “exactly the same colour”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Locked in the library",
+  "lines": [
+   [
+    "f",
+    "Ben, why weren't you at football practice yesterday?"
+   ],
+   [
+    "m",
+    "You won't believe this. I was locked in the library!"
+   ],
+   [
+    "f",
+    "What? How did that happen?"
+   ],
+   [
+    "m",
+    "I was studying for the history exam in the reading room upstairs. It was warm and quiet, so I fell asleep."
+   ],
+   [
+    "f",
+    "Didn't anybody see you?"
+   ],
+   [
+    "m",
+    "No. I was sitting on the floor behind a shelf. When I woke up, it was dark and it was half past nine."
+   ],
+   [
+    "f",
+    "So what did you do? Did you call the police?"
+   ],
+   [
+    "m",
+    "I couldn't. My phone had no battery. First I shouted, but nobody came. Then I saw a phone on the librarian's desk."
+   ],
+   [
+    "f",
+    "Lucky you! Who did you call?"
+   ],
+   [
+    "m",
+    "My mum. It's the only number I know! She called the school, and the caretaker opened the door at ten."
+   ],
+   [
+    "f",
+    "Was he angry?"
+   ],
+   [
+    "m",
+    "No, he was laughing. He said it was the first time a student didn't want to leave."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Ben studying?",
+    "o": [
+     "History",
+     "Maths",
+     "Science",
+     "English"
+    ],
+    "w": "“I was studying for the history exam.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time was it when Ben woke up?",
+    "o": [
+     "Half past nine",
+     "Nine o'clock",
+     "Ten o'clock",
+     "Half past ten"
+    ],
+    "w": "“It was half past nine.” A las diez le abrieron la puerta."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Nobody saw Ben because he was sitting behind a ___.",
+    "a": [
+     "shelf"
+    ],
+    "w": "“I was sitting on the floor behind a shelf.” Shelf = estantería.",
+    "h": "En una biblioteca, ahí están los libros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did he call his mother?",
+    "o": [
+     "He didn't know any other number.",
+     "She works at the school.",
+     "The police didn't answer.",
+     "She had the key."
+    ],
+    "w": "“It's the only number I know!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How did the caretaker feel?",
+    "o": [
+     "He thought it was funny.",
+     "He was angry.",
+     "He was frightened.",
+     "He was too tired to talk."
+    ],
+    "w": "“He was laughing” e hizo una broma: le pareció divertido."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "all of a sudden",
+   "p": "ˌɔːl əv ə ˈsʌdn",
+   "m": "de repente",
+   "x": "[All of a sudden], the lights went out.",
+   "i": "suddenly",
+   "c": [
+    0.2,
+    3.77
+   ]
+  },
+  {
+   "e": "in the end",
+   "p": "ɪn ði ˈend",
+   "m": "al final, después de todo",
+   "x": "It rained all morning, but [in the end] we had our picnic.",
+   "i": "finally",
+   "c": [
+    4.22,
+    8.41
+   ]
+  },
+  {
+   "e": "by accident",
+   "p": "baɪ ˈæksɪdənt",
+   "m": "sin querer",
+   "x": "I deleted the photo [by accident].",
+   "i": "without wanting to",
+   "c": [
+    8.86,
+    12.51
+   ]
+  },
+  {
+   "e": "on my way to",
+   "p": "ɒn maɪ ˈweɪ tə",
+   "m": "de camino a",
+   "x": "I met Clara [on my way to] school.",
+   "i": "while I was going to",
+   "c": [
+    12.96,
+    15.88
+   ]
+  },
+  {
+   "e": "get lost",
+   "p": "ˌɡet ˈlɒst",
+   "m": "perderse",
+   "x": "Take a map, or you'll [get lost].",
+   "i": "not find the way",
+   "c": [
+    16.33,
+    19.46
+   ]
+  },
+  {
+   "e": "fall asleep",
+   "p": "ˌfɔːl əˈsliːp",
+   "m": "quedarse dormido",
+   "x": "Don't [fall asleep] during the film!",
+   "i": "start to sleep",
+   "c": [
+    19.91,
+    23.4
+   ]
+  },
+  {
+   "e": "wake up",
+   "p": "ˌweɪk ˈʌp",
+   "m": "despertarse",
+   "x": "I always [wake up] before the alarm.",
+   "i": "stop sleeping",
+   "c": [
+    23.85,
+    26.88
+   ]
+  },
+  {
+   "e": "at first",
+   "p": "ət ˈfɜːst",
+   "m": "al principio",
+   "x": "[At first] I was nervous, but then I relaxed.",
+   "i": "in the beginning",
+   "c": [
+    27.33,
+    31.49
+   ]
+  },
+  {
+   "e": "make a mistake",
+   "p": "ˌmeɪk ə mɪˈsteɪk",
+   "m": "equivocarse",
+   "x": "Don't worry if you [make a mistake].",
+   "i": "do something wrong",
+   "c": [
+    31.94,
+    35.22
+   ]
+  },
+  {
+   "e": "run away",
+   "p": "ˌrʌn əˈweɪ",
+   "m": "salir corriendo, escapar",
+   "x": "The cat always tries to [run away] from the dog.",
+   "i": "escape quickly",
+   "c": [
+    35.67,
+    39.05
+   ]
+  },
+  {
+   "e": "laugh out loud",
+   "p": "ˌlɑːf aʊt ˈlaʊd",
+   "m": "reírse a carcajadas",
+   "x": "That video made me [laugh out loud].",
+   "i": "laugh with a lot of noise",
+   "c": [
+    39.5,
+    42.95
+   ]
+  },
+  {
+   "e": "believe it or not",
+   "p": "bɪˌliːv ɪt ɔː ˈnɒt",
+   "m": "aunque no lo creas",
+   "x": "[Believe it or not], I met the president in a lift.",
+   "i": "it is surprising, but true",
+   "c": [
+    43.4,
+    48.49
+   ]
+  }
+ ],
+ "video": {
+  "title": "What was your most embarrassing moment?",
+  "who": "Preah, de Belice, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-024-PREAH-WHAT-MOST-EMBARRASSING-MOMENT.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which country does the story happen in?",
+    "o": [
+     "Mexico",
+     "Spain",
+     "Belize",
+     "The United States"
+    ],
+    "w": "Se había mudado a México con 18 años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What caused the problem?",
+    "o": [
+     "Using the wrong word in Spanish",
+     "Forgetting the words of a play",
+     "Falling off the stage",
+     "Arriving late"
+    ],
+    "w": "Quería decir que sentía vergüenza, pero usó una palabra que significa otra cosa."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did the people there think?",
+    "o": [
+     "That Preah was going to have a baby",
+     "That Preah was a famous actor",
+     "That Preah was angry with them",
+     "That Preah didn't like Mexico"
+    ],
+    "w": "Embarrassed y embarazada se parecen, pero no significan lo mismo: es un falso amigo."
+   }
+  ]
+ }
+}

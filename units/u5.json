@@ -53,7 +53,8 @@
     "goes to",
     "is going"
    ],
-   "w": "Hay una señal clara de lo que va a pasar: be going to + infinitivo."
+   "w": "Hay una señal clara de lo que va a pasar: be going to + infinitivo.",
+   "n": 0
   },
   {
    "s": 1,
@@ -65,7 +66,8 @@
     "I getting",
     "I'm got"
    ],
-   "w": "Lo decide en ese momento: will."
+   "w": "Lo decide en ese momento: will.",
+   "n": 0
   },
   {
    "s": 1,
@@ -77,7 +79,8 @@
     "shouldn't have",
     "haven't to"
    ],
-   "w": "No es obligatorio, pero está permitido: don't have to."
+   "w": "No es obligatorio, pero está permitido: don't have to.",
+   "n": 3
   },
   {
    "s": 1,
@@ -89,7 +92,8 @@
     "will be meeting"
    ],
    "w": "Plan ya acordado: present continuous.",
-   "h": "Está todo acordado: usa el presente que termina en -ing."
+   "h": "Está todo acordado: usa el presente que termina en -ing.",
+   "n": 0
   },
   {
    "s": 2,
@@ -101,7 +105,8 @@
     "fly",
     "will have flown"
    ],
-   "w": "Acción en marcha en un momento futuro: will be + -ing."
+   "w": "Acción en marcha en un momento futuro: will be + -ing.",
+   "n": 1
   },
   {
    "s": 2,
@@ -112,7 +117,8 @@
     "'ll have finished"
    ],
    "w": "By + fecha futura: ya estará terminado, will have + participio.",
-   "h": "Antes de esa fecha ya estará hecho. Son tres palabras."
+   "h": "Antes de esa fecha ya estará hecho. Son tres palabras.",
+   "n": 1
   },
   {
    "s": 2,
@@ -124,7 +130,8 @@
     "am going to get",
     "got"
    ],
-   "w": "Después de as soon as, presente aunque hables del futuro."
+   "w": "Después de as soon as, presente aunque hables del futuro.",
+   "n": 2
   },
   {
    "s": 2,
@@ -136,7 +143,8 @@
     "needn't",
     "wouldn't"
    ],
-   "w": "Está prohibido contarlo: mustn't. Don't have to significaría que puedes hacerlo."
+   "w": "Está prohibido contarlo: mustn't. Don't have to significaría que puedes hacerlo.",
+   "n": 3
   },
   {
    "s": 3,
@@ -148,7 +156,8 @@
     "need to bring a laptop"
    ],
    "w": "It isn't necessary = don't have to o don't need to.",
-   "h": "No es obligatorio: te faltan el verbo have y to."
+   "h": "No es obligatorio: te faltan el verbo have y to.",
+   "n": 3
   },
   {
    "s": 3,
@@ -161,7 +170,8 @@
     "will have finished building the bridge"
    ],
    "w": "By + fecha → will have + participio.",
-   "h": "Con by, el puente ya estará acabado."
+   "h": "Con by, el puente ya estará acabado.",
+   "n": 1
   },
   {
    "s": 3,
@@ -175,7 +185,8 @@
     "'d better start revising now"
    ],
    "w": "Consejo: should + infinitivo sin to. Had better suena más urgente.",
-   "h": "Da el consejo con un verbo modal."
+   "h": "Da el consejo con un verbo modal.",
+   "n": 3
   },
   {
    "s": 3,
@@ -193,7 +204,8 @@
     "are not allowed to use your phone in the exam"
    ],
    "w": "Forbidden → mustn't, can't o be not allowed to.",
-   "h": "Está prohibido, no es solo innecesario."
+   "h": "Está prohibido, no es solo innecesario.",
+   "n": 3
   }
  ],
  "reading": {

@@ -1,0 +1,578 @@
+{
+ "id": "u12",
+ "title": "Looking back on it",
+ "topic": "Tiempos narrativos y perfectos avanzados",
+ "theory": [
+  {
+   "t": "Past perfect simple y continuous",
+   "p": "El simple mira el resultado o la cantidad; el continuous, la duración o la actividad que explica algo del pasado. Con verbos de estado, solo el simple.",
+   "x": [
+    "She had written three chapters by May.",
+    "She had been writing for hours, so her eyes hurt."
+   ],
+   "w": "He had been knowing her for years ✗. Know es de estado: He had known her for years."
+  },
+  {
+   "t": "Used to y would: matices",
+   "p": "Used to sirve para hábitos y estados que ya no existen. Would solo para acciones repetidas, y necesita un marco temporal. El past simple sirve cuando dices cuántas veces o cuánto duró.",
+   "x": [
+    "Every summer we would sleep on the roof.",
+    "There used to be a cinema here.",
+    "I lived in Lyon for two years."
+   ],
+   "w": "I would have a dog as a child ✗. Tener es un estado: I used to have a dog."
+  },
+  {
+   "t": "El futuro visto desde el pasado",
+   "p": "Was going to: una intención, a menudo no cumplida. Was to: lo que el destino traería después. Was about to: a punto de ocurrir. Would también cuenta lo que vino luego.",
+   "x": [
+    "I was going to call, but I forgot.",
+    "He was to become a famous surgeon.",
+    "We were about to leave when she arrived."
+   ],
+   "w": "Con was to have + participio, el plan no se cumplió: They were to have married in June."
+  },
+  {
+   "t": "It's the first time, by the time",
+   "p": "Tras it is the first time va present perfect; tras it was the first time, past perfect. By the time + pasado suele pedir past perfect en la otra parte.",
+   "x": [
+    "It's the first time I've eaten here.",
+    "It was the first time I had seen snow.",
+    "By the time we arrived, they had left."
+   ],
+   "w": "It was the first time I saw snow ✗. En inglés cuidado: I had seen."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Her hands were covered in paint because she ___ the fence all morning.",
+   "o": [
+    "had been painting",
+    "has been painting",
+    "had painted up",
+    "was painted"
+   ],
+   "w": "La actividad y su duración explican las manchas: past perfect continuous.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ a bakery on this corner before the flats were built.",
+   "o": [
+    "used to be",
+    "would be",
+    "was used to be",
+    "use to be"
+   ],
+   "w": "Es un estado del pasado, no una acción repetida: used to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We were ___ order when the waiter told us the kitchen had closed.",
+   "o": [
+    "about to",
+    "on the point",
+    "going",
+    "near to"
+   ],
+   "w": "Was about to: estaba a punto de ocurrir.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By the time the ambulance arrived, the pain ___.",
+   "o": [
+    "had gone",
+    "has gone",
+    "goes",
+    "would go"
+   ],
+   "w": "By the time + past simple; lo que ya había ocurrido va en past perfect.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "When I finally met him, I ___ (know) his sister for years.",
+   "a": [
+    "had known",
+    "'d known"
+   ],
+   "w": "Know es un verbo de estado: no admite la forma continua.",
+   "h": "Es anterior a when I met him, y know no se usa en -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I ___ to that school for six years before we moved to Leeds.",
+   "o": [
+    "went",
+    "would go",
+    "used to going",
+    "was used to go"
+   ],
+   "w": "Dices cuánto duró, así que ni would ni used to: past simple.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "At twenty he was washing dishes in Paris. Ten years later he ___ his own restaurant there.",
+   "o": [
+    "was to open",
+    "had opened to",
+    "is to open",
+    "was opening to"
+   ],
+   "w": "Was to cuenta lo que vendría después, visto desde el pasado.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It was the first time she ___ (speak) in public, and it showed.",
+   "a": [
+    "had spoken",
+    "'d spoken",
+    "had ever spoken"
+   ],
+   "w": "It was the first time + past perfect.",
+   "h": "La frase está en pasado: retrocede un paso más.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I had never felt so out of place before.",
+   "st": "It was the first time I",
+   "a": [
+    "had felt so out of place",
+    "'d felt so out of place",
+    "had ever felt so out of place",
+    "'d ever felt so out of place"
+   ],
+   "w": "Never… before se convierte en the first time + past perfect, sin negación.",
+   "h": "Mantén el past perfect, pero quita never y before.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Our intention was to stay a week, but the storm changed everything.",
+   "st": "We",
+   "a": [
+    "were going to stay a week, but the storm changed everything",
+    "were going to stay for a week, but the storm changed everything",
+    "were to have stayed a week, but the storm changed everything",
+    "were to have stayed for a week, but the storm changed everything"
+   ],
+   "w": "Una intención que no se cumplió: were going to.",
+   "h": "Usa were going to y copia el resto.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He started the novel in 2010 and was still writing it when he died in 2019.",
+   "st": "When he died, he",
+   "a": [
+    "had been writing the novel for nine years",
+    "'d been writing the novel for nine years",
+    "had been writing the novel since 2010",
+    "'d been writing the novel since 2010"
+   ],
+   "w": "Seguía en marcha y duró nueve años: had been writing… for nine years.",
+   "h": "Importa la duración: had been + -ing.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "As a child, it was my habit to hide books under the bed.",
+   "st": "As a child, I",
+   "a": [
+    "would hide books under the bed",
+    "used to hide books under the bed",
+    "'d hide books under the bed"
+   ],
+   "w": "Acción repetida con marco temporal: valen would y used to.",
+   "h": "Una sola palabra delante de hide, o dos.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The archive in the attic",
+  "text": [
+   "When Hannah Weir inherited her grandfather's house, she had planned to spend a weekend clearing the attic. Three years later she is still at it. Behind a broken wardrobe she found eleven shoeboxes of letters, sorted by year and tied with string, and by the end of the first evening she had realised that the man in them was not quite the man she had known.",
+   "The Arthur she remembered was a retired postman who would fall asleep over the crossword and who claimed never to have left Yorkshire. The Arthur of the letters had worked on a whaling ship, had been engaged to a dancer in Bergen and had very nearly settled there. More puzzling still, the letters did not agree with one another. To his mother he wrote that he was homesick; to his brother, in the very same week, that he had never been happier.",
+   "Hannah's first instinct was to decide which version was true. She checked shipping records, wrote to an archive in Norway and drew up a timeline that soon covered an entire wall. The dates held up; the feelings did not. “I had been treating him like a suspect,” she admits. “It took me far too long to see that he wasn't lying to anybody. He was simply giving each person the Arthur they could cope with.”",
+   "She has since abandoned the idea of a conventional biography. The book she is working on will print the contradictory letters side by side, without comment, and leave the reader to do the arguing. Some relatives would have preferred a tidier story. Hannah is unmoved. We all curate ourselves, she points out, and most of us do it several times before lunch; her grandfather merely had the bad luck to do it on paper."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Hannah originally intend to do in the attic?",
+    "o": [
+     "Clear it out quickly",
+     "Write a book",
+     "Look for old letters",
+     "Repair a wardrobe"
+    ],
+    "w": "Solo pensaba “spend a weekend clearing the attic”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What puzzled Hannah most about the letters?",
+    "o": [
+     "They gave conflicting accounts of how Arthur felt.",
+     "The dates in them were wrong.",
+     "They had been written by different people.",
+     "They were not in any order."
+    ],
+    "w": "“The letters did not agree with one another”: a cada persona le contaba algo distinto."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “gave up”.",
+    "a": [
+     "abandoned"
+    ],
+    "w": "Abandon = dejar, renunciar a: “abandoned the idea”.",
+    "h": "Es lo que hizo con la idea de una biografía normal."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Hannah mean by saying she had treated him “like a suspect”?",
+    "o": [
+     "She had assumed that one of his versions must be a lie.",
+     "She thought he had committed a crime.",
+     "She had hidden the letters from her family.",
+     "She did not believe he had been to Norway."
+    ],
+    "w": "Buscaba la versión verdadera, hasta entender que “he wasn't lying to anybody”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the writer suggesting at the end of the text?",
+    "o": [
+     "Arthur's behaviour was perfectly ordinary.",
+     "Arthur should have destroyed the letters.",
+     "People were more honest in the past.",
+     "Biographies are usually unreliable."
+    ],
+    "w": "“We all curate ourselves”: todos lo hacemos, solo que él lo dejó por escrito."
+   }
+  ]
+ },
+ "listening": {
+  "title": "What we misremember",
+  "lines": [
+   [
+    "m",
+    "My guest today is Doctor Ruth Ames, who studies false memories. Ruth, you begin your talks with a story about a kite."
+   ],
+   [
+    "f",
+    "I do. For years I would tell people how, at the age of four, I had lost a red kite on a beach in Wales. I could feel the string slipping through my fingers."
+   ],
+   [
+    "m",
+    "And it wasn't true?"
+   ],
+   [
+    "f",
+    "Oh, it happened. Just not to me. It was my sister's kite, and I hadn't even been born. I'd heard the story so often that I had moved into it."
+   ],
+   [
+    "m",
+    "That's rather unsettling. Are you saying that we can't trust our own memories?"
+   ],
+   [
+    "f",
+    "I'd put it differently. We tend to think of memory as a recording, whereas it's closer to a performance. Every time you recall an event, you rebuild it, and you use whatever is lying around: photographs, other people's versions, your current mood."
+   ],
+   [
+    "m",
+    "So the memories we return to most often are the most reliable?"
+   ],
+   [
+    "f",
+    "If anything, it's the other way round. They're the ones we've handled the most. A detail you haven't thought about in thirty years may well be in better condition."
+   ],
+   [
+    "m",
+    "Does confidence tell us anything? In court, for instance?"
+   ],
+   [
+    "f",
+    "Far less than juries would like. A witness can be utterly certain and utterly wrong. What matters is what they said the very first time they were asked, before anyone had nodded at them."
+   ],
+   [
+    "m",
+    "Has all this changed the way you deal with your own past?"
+   ],
+   [
+    "f",
+    "I've stopped correcting my mother at Christmas. She's no more wrong than I am. And I've kept the kite, by the way. I know it isn't mine, but I'd miss it."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who did the kite really belong to?",
+    "o": [
+     "Ruth's sister",
+     "Ruth",
+     "Ruth's mother",
+     "A friend from Wales"
+    ],
+    "w": "“It was my sister's kite, and I hadn't even been born.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Ruth says that memory is less like a recording and more like a ___.",
+    "a": [
+     "performance"
+    ],
+    "w": "“It's closer to a performance”: cada vez que recuerdas, lo vuelves a montar.",
+    "h": "Lo que hacen los actores en un escenario."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "According to Ruth, which memories are likely to have changed the most?",
+    "o": [
+     "The ones we recall most often",
+     "The ones we have almost forgotten",
+     "The ones from early childhood",
+     "The ones other people deny"
+    ],
+    "w": "“They're the ones we've handled the most”: cuanto más las tocas, más cambian."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What should a court pay most attention to?",
+    "o": [
+     "A witness's first statement",
+     "How confident a witness sounds",
+     "How many times a witness has been asked",
+     "The opinion of the jury"
+    ],
+    "w": "“What matters is what they said the very first time they were asked.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Ruth mean when she says she has “kept the kite”?",
+    "o": [
+     "She still enjoys the memory although it isn't hers.",
+     "She has the real kite at home.",
+     "She refuses to accept her mistake.",
+     "She bought a similar kite."
+    ],
+    "w": "Habla del recuerdo, no del objeto: “I know it isn't mine, but I'd miss it”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "look back on",
+   "p": "ˌlʊk ˈbæk ɒn",
+   "m": "recordar, volver la vista atrás",
+   "x": "When I [look back on] that year, I have to smile.",
+   "i": "think about, remembering",
+   "c": [
+    0.2,
+    4.09
+   ]
+  },
+  {
+   "e": "a trip down memory lane",
+   "p": "ə ˌtrɪp daʊn ˈmeməri leɪn",
+   "m": "un viaje al pasado, lleno de recuerdos",
+   "x": "Visiting my old school was [a trip down memory lane].",
+   "i": "a chance to remember the past",
+   "c": [
+    4.54,
+    9.2
+   ]
+  },
+  {
+   "e": "stick in my mind",
+   "p": "ˌstɪk ɪn maɪ ˈmaɪnd",
+   "m": "quedárseme grabado",
+   "x": "There is one sentence that will always [stick in my mind].",
+   "i": "be something I never forget",
+   "c": [
+    9.65,
+    13.91
+   ]
+  },
+  {
+   "e": "it dawned on me",
+   "p": "ɪt ˈdɔːnd ɒn miː",
+   "m": "caí en la cuenta",
+   "x": "Halfway home, [it dawned on me] that I had the wrong coat.",
+   "i": "I suddenly realised",
+   "c": [
+    14.36,
+    18.48
+   ]
+  },
+  {
+   "e": "come to terms with",
+   "p": "ˌkʌm tə ˈtɜːmz wɪð",
+   "m": "aceptar algo difícil",
+   "x": "It took him years to [come to terms with] the news.",
+   "i": "learn to accept",
+   "c": [
+    18.93,
+    23.1
+   ]
+  },
+  {
+   "e": "a turning point",
+   "p": "ə ˈtɜːnɪŋ pɔɪnt",
+   "m": "un punto de inflexión",
+   "x": "Meeting that teacher was [a turning point] in her life.",
+   "i": "the moment when everything changed",
+   "c": [
+    23.55,
+    27.58
+   ]
+  },
+  {
+   "e": "in hindsight",
+   "p": "ɪn ˈhaɪndsaɪt",
+   "m": "visto ahora, a posteriori",
+   "x": "[In hindsight], we should have asked for help earlier.",
+   "i": "now that I know what happened",
+   "a": [
+    "with hindsight"
+   ],
+   "c": [
+    28.03,
+    32.06
+   ]
+  },
+  {
+   "e": "be brought up",
+   "p": "bi ˌbrɔːt ˈʌp",
+   "m": "criarse",
+   "x": "She [was brought up] by her aunt in Glasgow.",
+   "i": "be raised",
+   "c": [
+    32.51,
+    35.89
+   ]
+  },
+  {
+   "e": "against all odds",
+   "p": "əˌɡenst ɔːl ˈɒdz",
+   "m": "contra todo pronóstico",
+   "x": "[Against all odds], the little theatre survived.",
+   "i": "although nobody expected it",
+   "a": [
+    "against all the odds"
+   ],
+   "c": [
+    36.34,
+    40.75
+   ]
+  },
+  {
+   "e": "follow in someone's footsteps",
+   "p": "ˌfɒləʊ ɪn ˌsʌmwʌnz ˈfʊtsteps",
+   "m": "seguir los pasos de alguien",
+   "x": "He never wanted to [follow in his father's footsteps].",
+   "i": "do what his father did",
+   "a": [
+    "follow in his father's footsteps"
+   ],
+   "c": [
+    41.2,
+    46.54
+   ]
+  },
+  {
+   "e": "live to regret",
+   "p": "ˌlɪv tə rɪˈɡret",
+   "m": "acabar arrepintiéndose de",
+   "x": "Sign that contract and you'll [live to regret] it.",
+   "i": "be sorry later about",
+   "c": [
+    46.99,
+    51.18
+   ]
+  },
+  {
+   "e": "a blast from the past",
+   "p": "ə ˌblɑːst frəm ðə ˈpɑːst",
+   "m": "una sorpresa que te devuelve a otra época",
+   "x": "That song is [a blast from the past]!",
+   "i": "a sudden reminder of old times",
+   "c": [
+    51.63,
+    55.5
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever had a big break that changed your life?",
+  "who": "Lillian, de Guatemala, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-012-LILIAN-ARGUETA-BIG-BREAK.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What earned Lillian her first scholarship?",
+    "o": [
+     "Her good marks",
+     "A competition",
+     "A friend at the embassy",
+     "Her work as a translator"
+    ],
+    "w": "Sus buenas notas le abrieron la puerta de uno de los mejores centros de su país."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did the second scholarship allow her to do?",
+    "o": [
+     "Qualify as a professional translator",
+     "Become an ambassador",
+     "Open a school",
+     "Study in Europe"
+    ],
+    "w": "Gracias a la segunda beca se certificó como traductora profesional."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does she see the effort she has made?",
+    "o": [
+     "She doesn't regret any of it.",
+     "She thinks luck mattered more.",
+     "She would do less if she could.",
+     "She feels it hasn't paid off yet."
+    ],
+    "w": "No se arrepiente de haber dado siempre lo mejor de sí."
+   }
+  ]
+ }
+}

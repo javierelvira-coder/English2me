@@ -1,0 +1,576 @@
+{
+ "id": "u11",
+ "title": "If all goes well",
+ "topic": "Futuros y primer condicional",
+ "theory": [
+  {
+   "t": "Will y be going to",
+   "p": "Will: decisiones en el momento, promesas y opiniones sobre el futuro. Be going to: planes que ya tenías o cosas que se ven venir.",
+   "x": [
+    "Wait, I'll help you.",
+    "I'm going to learn to drive this year.",
+    "Look at that cup! It's going to fall."
+   ],
+   "w": "I going to study ✗. No olvides be: I'm going to study."
+  },
+  {
+   "t": "Present continuous para planes",
+   "p": "Cuando ya está organizado, con día, hora o persona, usa am, is o are + -ing.",
+   "x": [
+    "We're meeting at five.",
+    "She's flying to Rome on Friday."
+   ],
+   "w": "What do you do tonight? ✗. Si preguntas por planes: What are you doing tonight?"
+  },
+  {
+   "t": "Primer condicional",
+   "p": "If + presente, y will en la otra parte. Habla de algo posible y de su resultado. Con unless, a menos que, no hace falta otra negación.",
+   "x": [
+    "If it rains, we'll stay at home.",
+    "You'll be tired if you don't sleep.",
+    "I won't go unless you come."
+   ],
+   "w": "If it will rain, we will stay at home ✗. Detrás de if, presente: If it rains."
+  },
+  {
+   "t": "When, as soon as, until",
+   "p": "Hablan del futuro, pero el verbo que va detrás está en presente. As soon as significa «en cuanto» y until, «hasta que».",
+   "x": [
+    "I'll call you when I get home.",
+    "As soon as the bell rings, we'll leave.",
+    "Wait here until I come back."
+   ],
+   "w": "I'll call you when I will arrive ✗. Se dice: when I arrive."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“The bags are heavy.” “Don't worry, ___ you.”",
+   "o": [
+    "I'll help",
+    "I help",
+    "I'm helping",
+    "I going to help"
+   ],
+   "w": "Lo decide en ese momento: will.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you ___ late, we'll start without you.",
+   "o": [
+    "are",
+    "will be",
+    "were",
+    "be"
+   ],
+   "w": "Detrás de if, presente: are.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ dinner with my grandparents on Sunday. They've bought a cake.",
+   "o": [
+    "are having",
+    "have had",
+    "had",
+    "having"
+   ],
+   "w": "Un plan ya organizado: present continuous.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'll send you a message when I ___ there.",
+   "o": [
+    "get",
+    "will get",
+    "got",
+    "am going to get"
+   ],
+   "w": "Después de when, presente aunque hables del futuro.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Look at the sky! It ___ (snow).",
+   "a": [
+    "is going to snow",
+    "'s going to snow"
+   ],
+   "w": "Se ve venir: be going to.",
+   "h": "Hay una señal clara: usa going to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If we don't use so much plastic, the sea ___ (be) cleaner.",
+   "a": [
+    "will be",
+    "'ll be"
+   ],
+   "w": "El resultado de un primer condicional lleva will.",
+   "h": "Es el resultado: necesita will.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Stay on the bus until you ___ the station.",
+   "o": [
+    "see",
+    "will see",
+    "saw",
+    "are going to see"
+   ],
+   "w": "Después de until, presente.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I won't go to the party ___ you come with me.",
+   "o": [
+    "unless",
+    "if",
+    "when",
+    "because"
+   ],
+   "w": "Unless = if… not: no iré si no vienes.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The film will end and then we'll have a pizza.",
+   "st": "We'll have a pizza when",
+   "a": [
+    "the film ends",
+    "the film finishes",
+    "the film is over",
+    "the film has ended",
+    "the film has finished"
+   ],
+   "w": "Después de when, presente: ends.",
+   "h": "Quita will: detrás de when va el presente.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You won't pass if you don't study.",
+   "st": "You won't pass unless",
+   "a": [
+    "you study"
+   ],
+   "w": "Unless ya lleva la negación: you study.",
+   "h": "Unless ya significa «si no»: quita don't.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My appointment with the dentist is at four tomorrow.",
+   "st": "Tomorrow I",
+   "a": [
+    "am seeing the dentist at four",
+    "'m seeing the dentist at four",
+    "am going to the dentist at four",
+    "'m going to the dentist at four",
+    "am visiting the dentist at four",
+    "'m visiting the dentist at four"
+   ],
+   "w": "Una cita ya fijada: present continuous.",
+   "h": "Usa am y un verbo en -ing, como seeing o going to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My plan is to save energy this winter.",
+   "st": "This winter I'm",
+   "a": [
+    "going to save energy"
+   ],
+   "w": "Una intención que ya tienes: be going to.",
+   "h": "Una intención: going to + verbo.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The school that turned off the lights",
+  "text": [
+   "At Hill Park School, the heating is on when the windows are open, and the lights in the gym never sleep. Or that was true until September. This year the students have a plan: before next summer, they are going to use half the energy they used last year. If they succeed, the school will spend the money on a new music room.",
+   "The idea came from a maths class. The students looked at the electricity bills and could not believe the numbers. “We were paying to light empty rooms,” says Jamal, who is fifteen. Now every class has two “energy guards”. They turn off the lights and the screens at the end of each lesson, and they write down everything they find.",
+   "Some changes are not so popular. The heating now stops at two o'clock, so on cold afternoons students wear their coats in class. “If it gets really cold, we'll change the timetable,” promises the head teacher, Ms Reed. She has also said goodbye to the coffee machine in her office. “I'll miss it,” she says.",
+   "By December, the school was using thirty per cent less energy. The most difficult part is still to come, because January is always the coldest month. On the first day of term, engineers are putting solar panels on the roof, and the students are helping them to measure the results. “Unless we have a terrible winter, we'll do it,” says Jamal. The drums for the music room are already on his list."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do the students want to do before summer?",
+    "o": [
+     "Use half the energy",
+     "Build a gym",
+     "Buy new screens",
+     "Change the timetable"
+    ],
+    "w": "“They are going to use half the energy they used last year.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The heating is on all afternoon now.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“The heating now stops at two o'clock.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do the “energy guards” do?",
+    "o": [
+     "They turn things off and take notes.",
+     "They repair the heating.",
+     "They pay the bills.",
+     "They put panels on the roof."
+    ],
+    "w": "“They turn off the lights and the screens” y lo apuntan todo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “do what you wanted to do”.",
+    "a": [
+     "succeed"
+    ],
+    "w": "Succeed = conseguirlo, tener éxito: “If they succeed”.",
+    "h": "Va detrás de if they."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Jamal feel about the plan?",
+    "o": [
+     "Confident",
+     "Bored",
+     "Angry",
+     "Sure that it will fail"
+    ],
+    "w": "Cree que lo lograrán: “we'll do it”, y ya piensa en la batería."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Beach clean-up",
+  "lines": [
+   [
+    "m",
+    "Hi, Anna. Are we still going to clean the beach on Saturday?"
+   ],
+   [
+    "f",
+    "I hope so! Twenty-two people are coming. But have you seen the weather?"
+   ],
+   [
+    "m",
+    "Not yet. Is it going to rain?"
+   ],
+   [
+    "f",
+    "Maybe in the afternoon. If we start at nine, we'll finish before the rain."
+   ],
+   [
+    "m",
+    "Nine? On a Saturday? OK, I'll set three alarms. What do I need to bring?"
+   ],
+   [
+    "f",
+    "Gloves and water. The council is giving us the bags, and my uncle is lending us his van."
+   ],
+   [
+    "m",
+    "Great. And what will we do if it's too windy?"
+   ],
+   [
+    "f",
+    "We'll do it on Sunday. I'll send everybody a message on Friday night, as soon as I know."
+   ],
+   [
+    "m",
+    "Perfect. Last year we collected sixty kilos of rubbish. Do you think there'll be more this time?"
+   ],
+   [
+    "f",
+    "I hope there'll be less! That's the idea, isn't it?"
+   ],
+   [
+    "m",
+    "You're right. I'll make sandwiches for everyone."
+   ],
+   [
+    "f",
+    "Lovely. No plastic, please!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time do they want to start?",
+    "o": [
+     "At nine",
+     "At ten",
+     "At seven",
+     "At eleven"
+    ],
+    "w": "“If we start at nine, we'll finish before the rain.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the boy need to bring?",
+    "o": [
+     "Gloves and water",
+     "Bags and gloves",
+     "A van",
+     "Three alarms"
+    ],
+    "w": "“Gloves and water.” Las bolsas las pone el ayuntamiento."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "If it's too ___, they will clean the beach on Sunday.",
+    "a": [
+     "windy"
+    ],
+    "w": "“What will we do if it's too windy?” Lo harán el domingo.",
+    "h": "Habla del tiempo, pero no de lluvia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When will Anna send the message?",
+    "o": [
+     "On Friday night",
+     "On Saturday morning",
+     "On Sunday",
+     "This afternoon"
+    ],
+    "w": "“I'll send everybody a message on Friday night.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Anna want to find less rubbish?",
+    "o": [
+     "It means the beach is cleaner.",
+     "She wants to finish early.",
+     "The van is small.",
+     "There are fewer people this year."
+    ],
+    "w": "“That's the idea, isn't it?” Menos basura significa que la playa está mejor."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "as soon as possible",
+   "p": "əz ˌsuːn əz ˈpɒsəbl",
+   "m": "cuanto antes",
+   "x": "Please answer [as soon as possible].",
+   "i": "very quickly",
+   "c": [
+    0.2,
+    3.93
+   ]
+  },
+  {
+   "e": "throw away",
+   "p": "ˌθrəʊ əˈweɪ",
+   "m": "tirar a la basura",
+   "x": "Don't [throw away] those bottles; we can use them.",
+   "i": "put in the rubbish",
+   "c": [
+    4.38,
+    8.24
+   ]
+  },
+  {
+   "e": "turn off",
+   "p": "ˌtɜːn ˈɒf",
+   "m": "apagar",
+   "x": "Please [turn off] the lights when you leave.",
+   "i": "stop a machine or light",
+   "a": [
+    "switch off"
+   ],
+   "c": [
+    8.69,
+    11.79
+   ]
+  },
+  {
+   "e": "cut down on",
+   "p": "ˌkʌt ˈdaʊn ɒn",
+   "m": "reducir el consumo de algo",
+   "x": "We need to [cut down on] plastic.",
+   "i": "use less",
+   "c": [
+    12.24,
+    15.23
+   ]
+  },
+  {
+   "e": "be about to",
+   "p": "bi əˈbaʊt tə",
+   "m": "estar a punto de",
+   "x": "Hurry! The train [is about to] leave.",
+   "i": "be going to, very soon",
+   "a": [
+    "'s about to"
+   ],
+   "c": [
+    15.68,
+    19.47
+   ]
+  },
+  {
+   "e": "make a difference",
+   "p": "ˌmeɪk ə ˈdɪfrəns",
+   "m": "influir, cambiar las cosas",
+   "x": "Small changes can [make a difference].",
+   "i": "have an important effect",
+   "c": [
+    19.92,
+    23.5
+   ]
+  },
+  {
+   "e": "sooner or later",
+   "p": "ˌsuːnər ɔː ˈleɪtə",
+   "m": "tarde o temprano",
+   "x": "[Sooner or later] you'll need a bigger bag.",
+   "i": "at some time in the future",
+   "c": [
+    23.95,
+    27.75
+   ]
+  },
+  {
+   "e": "sort out",
+   "p": "ˌsɔːt ˈaʊt",
+   "m": "organizar o resolver algo",
+   "x": "I'll [sort out] the tickets tomorrow.",
+   "i": "organise",
+   "c": [
+    28.2,
+    31.12
+   ]
+  },
+  {
+   "e": "keep in touch",
+   "p": "ˌkiːp ɪn ˈtʌtʃ",
+   "m": "mantener el contacto",
+   "x": "Let's [keep in touch] after the course.",
+   "i": "continue to write to each other",
+   "a": [
+    "stay in touch"
+   ],
+   "c": [
+    31.57,
+    35.14
+   ]
+  },
+  {
+   "e": "fingers crossed",
+   "p": "ˌfɪŋɡəz ˈkrɒst",
+   "m": "crucemos los dedos",
+   "x": "The results come out tomorrow. [Fingers crossed]!",
+   "i": "I hope it goes well",
+   "c": [
+    35.59,
+    40.04
+   ]
+  },
+  {
+   "e": "save energy",
+   "p": "ˌseɪv ˈenədʒi",
+   "m": "ahorrar energía",
+   "x": "Closing the windows helps to [save energy].",
+   "i": "use less electricity",
+   "c": [
+    40.49,
+    44.46
+   ]
+  },
+  {
+   "e": "look after",
+   "p": "ˌlʊk ˈɑːftə",
+   "m": "cuidar de",
+   "x": "Can you [look after] my plants in August?",
+   "i": "take care of",
+   "a": [
+    "take care of"
+   ],
+   "c": [
+    44.91,
+    48.11
+   ]
+  }
+ ],
+ "video": {
+  "title": "Will there still be language schools in 10 years?",
+  "who": "Ozlem, de Turquía, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-021-OZLEM-FUTURE-LANGUAGE-SCHOOLS.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Does Ozlem think there will be language schools in ten years?",
+    "o": [
+     "No, she doesn't.",
+     "Yes, more than now.",
+     "Yes, but only for children.",
+     "She doesn't give an opinion."
+    ],
+    "w": "Cree que no los habrá, porque la enseñanza ha cambiado mucho."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What made people get used to learning online?",
+    "o": [
+     "The COVID pandemic",
+     "Cheaper computers",
+     "A new law",
+     "Better language schools"
+    ],
+    "w": "Con la pandemia, la gente se acostumbró a dar clase por internet."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which advantage of private tutors does she mention?",
+    "o": [
+     "You choose when and how you learn.",
+     "They always live near you.",
+     "They are free.",
+     "They write their own books."
+    ],
+    "w": "Con un profesor particular decides cuándo y cómo aprendes."
+   }
+  ]
+ }
+}
