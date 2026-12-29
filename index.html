@@ -23,6 +23,7 @@ try{e2look(localStorage.getItem(E2.key('e2-design')),localStorage.getItem(E2.key
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="modulepreload" href="js/app.js">
 <link rel="stylesheet" href="css/designs.css">
 </head>
 <body>
@@ -34,6 +35,6 @@ try{e2look(localStorage.getItem(E2.key('e2-design')),localStorage.getItem(E2.key
   <nav class="nav" id="nav" aria-label="Principal"></nav>
 </div></header>
 <main class="wrap" id="view"><p class="muted">Cargando…</p></main>
-<script type="module" src="js/app.js"></script>
+<script type="module">if(E2.dev)await(await import('./js/clave.js')).abrir();await import('./js/app.js')</script>
 </body>
 </html>

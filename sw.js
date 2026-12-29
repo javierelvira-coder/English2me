@@ -26,6 +26,7 @@ const FILES=[
  "audio/u7-listening.mp3",
  "audio/u7-vocab.mp3",
  "js/app.js",
+ "js/clave.js",
  "js/cloud.js",
  "js/config.js",
  "js/i18n.js",
