@@ -1,0 +1,596 @@
+{
+ "id": "u33",
+ "title": "A trip to remember",
+ "topic": "Tiempos narrativos",
+ "theory": [
+  {
+   "t": "Past simple y past continuous en una historia",
+   "p": "El past simple hace avanzar la historia; el past continuous describe el ambiente o la acción en marcha que otra interrumpe. Los verbos de estado (know, want, be) no van en -ing.",
+   "x": [
+    "The sun was setting when we reached the coast.",
+    "I didn't know what was happening."
+   ],
+   "w": "I was knowing the answer ✗. Verbo de estado: I knew the answer."
+  },
+  {
+   "t": "Past perfect: antes de otro pasado",
+   "p": "Had + participio, para lo que ya había ocurrido. Si el orden queda claro con before o after, basta el past simple.",
+   "x": [
+    "When we got there, the ferry had left.",
+    "She realised she had forgotten her ticket."
+   ],
+   "w": "When I arrived, the bus already left ✗. Ocurrió antes: had already left."
+  },
+  {
+   "t": "Past perfect continuous: cuánto tiempo llevaba",
+   "p": "Had been + -ing destaca la duración de algo que seguía o acababa de terminar en un momento del pasado. Suele ir con for y since.",
+   "x": [
+    "We had been driving for hours when the engine stopped.",
+    "His eyes were red: he'd been crying."
+   ],
+   "w": "I was waiting for an hour when he came ✗. Duración hasta entonces: I had been waiting."
+  },
+  {
+   "t": "By the time, as, until: ordenar los hechos",
+   "p": "By the time + pasado suele llevar past perfect en la otra parte. As = mientras o justo cuando. Until marca el límite. During va con nombre y while, con verbo.",
+   "x": [
+    "By the time we found a hotel, everyone had gone to bed.",
+    "As I was leaving, the phone rang."
+   ],
+   "w": "During we were flying ✗. Con verbo: While we were flying."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ through the old town when we heard the music.",
+   "o": [
+    "were walking",
+    "walked",
+    "had walked",
+    "have walked"
+   ],
+   "w": "Acción en marcha interrumpida por otra: were walking.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I couldn't pay because I ___ my wallet in the hotel.",
+   "o": [
+    "had left",
+    "was leaving",
+    "have left",
+    "leave"
+   ],
+   "w": "La dejó antes: past perfect.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ the flight, I watched two films.",
+   "o": [
+    "During",
+    "While",
+    "As",
+    "By"
+   ],
+   "w": "Flight es un nombre: during.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By six o'clock they had ___ travelling for ten hours.",
+   "o": [
+    "been",
+    "being",
+    "be",
+    "was"
+   ],
+   "w": "Had been + -ing.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The guide told us that nobody ___ (ever, see) a storm like that.",
+   "a": [
+    "had ever seen"
+   ],
+   "w": "Hasta aquel momento: had ever seen.",
+   "h": "Usa had y pon ever en medio.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My feet hurt because I ___ (walk) all day.",
+   "a": [
+    "had been walking",
+    "'d been walking",
+    "had walked",
+    "'d walked"
+   ],
+   "w": "Duración hasta un momento del pasado: had been walking.",
+   "h": "Destaca la duración: had been…",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "By the time the rescue team arrived, the hikers ___ their own way down.",
+   "o": [
+    "had found",
+    "found",
+    "were finding",
+    "have found"
+   ],
+   "w": "By the time + pasado pide past perfect en la otra parte.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "At first I ___ why everybody was laughing.",
+   "o": [
+    "didn't understand",
+    "wasn't understanding",
+    "hadn't been understanding",
+    "haven't understood"
+   ],
+   "w": "Understand es verbo de estado: no va en -ing.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "First the shop closed. Then we got there.",
+   "st": "When we got there, the shop",
+   "a": [
+    "had closed",
+    "had already closed"
+   ],
+   "w": "Cerró antes de llegar ellos: had closed.",
+   "h": "Usa el past perfect.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We started queuing at nine. The doors opened at eleven. (for)",
+   "st": "When the doors opened, we",
+   "a": [
+    "had been queuing for two hours",
+    "'d been queuing for two hours",
+    "had queued for two hours"
+   ],
+   "w": "De nueve a once: had been queuing for two hours.",
+   "h": "Calcula las horas y usa had been.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I fell asleep while I was on the train journey. (during)",
+   "st": "I fell asleep",
+   "a": [
+    "during the train journey",
+    "during the journey"
+   ],
+   "w": "During + nombre.",
+   "h": "Después de during va un nombre.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It was my first visit to Japan. (never)",
+   "st": "I had",
+   "a": [
+    "never been to Japan before",
+    "never been to Japan",
+    "never visited Japan before",
+    "never visited Japan"
+   ],
+   "w": "En aquel momento: had never been before.",
+   "h": "Usa never been… before.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The wrong Sydney",
+  "text": [
+   "In August 2002, a young couple from London landed in Sydney and found a very small airport. There was no harbour and no opera house. They had been looking forward to an Australian adventure, but they had flown to Sydney in Nova Scotia, on the east coast of Canada. The story made the news all over the world, and it has happened to other people since then.",
+   "How can anyone get it so wrong? Nadia Ferris, who works for a travel company, says it's easier than it sounds. “People had usually searched late at night, they'd been comparing prices for hours, and suddenly they saw a bargain,” she explains. “By the time they noticed the letters on the ticket, they had already paid.” Every airport has a code of three letters. Sydney in Australia is SYD; the Canadian one is YQY.",
+   "Her favourite customer is a retired teacher who had booked a week in San José, Costa Rica, and found himself in San Jose, California. He had been learning Spanish for months and had packed only shorts and insect spray. Instead of complaining, he bought a jumper, hired a bicycle and used his Spanish with the staff of a taco restaurant, who invited him to a wedding.",
+   "“When he got home, he wrote us a letter,” says Nadia. “I was expecting the worst. But he said that a trip where everything goes to plan is just a list of places.” He has been back to California twice. As far as Nadia knows, he still hasn't seen Costa Rica."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the couple from London notice when they landed?",
+    "o": [
+     "The place didn't look as they had imagined.",
+     "Their luggage was still in London.",
+     "There was nobody at all at the airport.",
+     "The weather was too hot."
+    ],
+    "w": "El aeropuerto era muy pequeño: “no harbour and no opera house”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? It was the only time that this mistake has happened.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“It has happened to other people since then.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "According to Nadia, when do people usually make the mistake?",
+    "o": [
+     "When they are tired and find a cheap ticket",
+     "When they book through a travel company",
+     "When the airport changes its code",
+     "When they travel alone for the first time"
+    ],
+    "w": "Tras horas comparando precios de noche, “they saw a bargain”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “something that costs less than usual”.",
+    "a": [
+     "bargain"
+    ],
+    "w": "Bargain = ganga: “they saw a bargain”.",
+    "h": "Va después de they saw a…"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the teacher mean by “just a list of places”?",
+    "o": [
+     "Surprises are what make a trip special.",
+     "You should plan every day carefully.",
+     "Writing lists helps you to remember a trip.",
+     "He wanted to visit more places."
+    ],
+    "w": "Cree que un viaje sin imprevistos es poco interesante."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Stuck on the mountain",
+  "lines": [
+   [
+    "m",
+    "On today's Travel Tales we've got Helen, who once spent a night on a cable car. Helen, how did that happen?"
+   ],
+   [
+    "f",
+    "We'd been skiing all day, my brother and I, and we took the last cable car down. We were halfway when it just stopped."
+   ],
+   [
+    "m",
+    "Were you frightened?"
+   ],
+   [
+    "f",
+    "Not at first. We thought it was the wind. But after an hour the lights went out, and that's when I started to worry."
+   ],
+   [
+    "m",
+    "How many of you were there?"
+   ],
+   [
+    "f",
+    "Seven. A family of four, us, and an old man who hadn't said a word."
+   ],
+   [
+    "m",
+    "And could you phone anyone?"
+   ],
+   [
+    "f",
+    "My battery had died, but the father got through to the station. They said the motor had broken and it would take all night."
+   ],
+   [
+    "m",
+    "What did you do?"
+   ],
+   [
+    "f",
+    "Well, it was minus twelve, so we sat close together. And then the old man opened his rucksack. He'd been carrying a whole cheese and two flasks of tea!"
+   ],
+   [
+    "m",
+    "No way!"
+   ],
+   [
+    "f",
+    "He told us he'd worked on that same cable car for thirty years. It had stopped so many times that he never travelled without dinner."
+   ],
+   [
+    "m",
+    "So he knew?"
+   ],
+   [
+    "f",
+    "He'd just been waiting to see how long we'd take to get hungry!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the cable car stop?",
+    "o": [
+     "The motor broke.",
+     "The wind was too strong.",
+     "There was no light.",
+     "There were too many people."
+    ],
+    "w": "“They said the motor had broken.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many people were in the cable car?",
+    "o": [
+     "Seven",
+     "Four",
+     "Six",
+     "Two"
+    ],
+    "w": "Una familia de cuatro, los dos hermanos y el señor mayor."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Helen couldn't phone anyone because her ___ had died.",
+    "a": [
+     "battery"
+    ],
+    "w": "“My battery had died.”",
+    "h": "Hay que cargarla."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When did Helen begin to worry?",
+    "o": [
+     "When the lights went out",
+     "When the car stopped",
+     "When the old man spoke",
+     "When she got hungry"
+    ],
+    "w": "“After an hour the lights went out, and that's when I started to worry.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why was the old man so well prepared?",
+    "o": [
+     "He knew the cable car from his job.",
+     "He had spoken to the station.",
+     "He was planning a picnic with his family.",
+     "He had been skiing with friends."
+    ],
+    "w": "Había trabajado allí treinta años y “it had stopped so many times”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "off the beaten track",
+   "p": "ˌɒf ðə ˌbiːtn ˈtræk",
+   "m": "en un lugar apartado, poco turístico",
+   "x": "We stayed in a village [off the beaten track].",
+   "i": "far from where tourists go",
+   "c": [
+    0.2,
+    4.06
+   ]
+  },
+  {
+   "e": "hit the road",
+   "p": "ˌhɪt ðə ˈrəʊd",
+   "m": "ponerse en marcha",
+   "x": "It's late. Let's [hit the road].",
+   "i": "leave and start the journey",
+   "c": [
+    4.51,
+    8.78
+   ]
+  },
+  {
+   "e": "be stranded",
+   "p": "bi ˈstrændɪd",
+   "m": "quedarse tirado",
+   "x": "They [were stranded] at the airport for two days.",
+   "i": "be stuck with no way to leave",
+   "c": [
+    9.23,
+    13.16
+   ]
+  },
+  {
+   "e": "get away from it all",
+   "p": "ɡet əˌweɪ frəm ɪt ˈɔːl",
+   "m": "desconectar de todo",
+   "x": "I need a week by the sea to [get away from it all].",
+   "i": "go somewhere quiet to forget my daily life",
+   "c": [
+    13.61,
+    18.19
+   ]
+  },
+  {
+   "e": "travel on a shoestring",
+   "p": "ˌtrævl ɒn ə ˈʃuːstrɪŋ",
+   "m": "viajar con muy poco dinero",
+   "x": "As students we used to [travel on a shoestring].",
+   "i": "see the world with almost no money",
+   "c": [
+    18.64,
+    22.86
+   ]
+  },
+  {
+   "e": "be jet-lagged",
+   "p": "bi ˈdʒet læɡd",
+   "m": "tener desfase horario",
+   "x": "I [was jet-lagged] for three days after the trip.",
+   "i": "feel tired because of the time difference",
+   "c": [
+    23.31,
+    27.82
+   ]
+  },
+  {
+   "e": "go according to plan",
+   "p": "ɡəʊ əˌkɔːdɪŋ tə ˈplæn",
+   "m": "salir como estaba previsto",
+   "x": "Luckily, everything will [go according to plan].",
+   "i": "happen as we expected",
+   "c": [
+    28.27,
+    32.77
+   ]
+  },
+  {
+   "e": "bump into",
+   "p": "ˌbʌmp ˈɪntuː",
+   "m": "encontrarse por casualidad con",
+   "x": "I didn't expect to [bump into] my boss on the beach.",
+   "i": "meet by chance",
+   "a": [
+    "run into"
+   ],
+   "c": [
+    33.22,
+    37.59
+   ]
+  },
+  {
+   "e": "have the time of your life",
+   "p": "hæv ðə ˌtaɪm əv jɔː ˈlaɪf",
+   "m": "pasarlo en grande",
+   "x": "Go to the festival. You'll [have the time of your life]!",
+   "i": "enjoy yourself more than ever",
+   "c": [
+    38.04,
+    43.3
+   ]
+  },
+  {
+   "e": "get itchy feet",
+   "p": "ˌɡet ˌɪtʃi ˈfiːt",
+   "m": "tener ganas de viajar",
+   "x": "After a year in one place, I [get itchy feet].",
+   "i": "start wanting to travel again",
+   "c": [
+    43.75,
+    48.77
+   ]
+  },
+  {
+   "e": "see the sights",
+   "p": "ˌsiː ðə ˈsaɪts",
+   "m": "ver los monumentos",
+   "x": "We had only one day to [see the sights].",
+   "i": "visit the famous places",
+   "c": [
+    49.22,
+    53.1
+   ]
+  },
+  {
+   "e": "in the middle of nowhere",
+   "p": "ɪn ðə ˌmɪdl əv ˈnəʊweə",
+   "m": "en medio de la nada",
+   "x": "The car broke down [in the middle of nowhere].",
+   "i": "in a very remote place",
+   "c": [
+    53.55,
+    57.93
+   ]
+  }
+ ],
+ "video": {
+  "title": "Where did you go for your last vacation?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-025-OLIVIA-LAST-VACATION.htm",
+  "embed": "https://player.vimeo.com/video/1058140927?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which country did Olivia visit?",
+    "o": [
+     "Spain",
+     "Italy",
+     "France",
+     "Greece"
+    ],
+    "w": "Viajó a España."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Olivia want to go back to the first town?",
+    "o": [
+     "She had lived there for three years.",
+     "She had never seen the sea before that trip.",
+     "She had a job there.",
+     "Her parents live there."
+    ],
+    "w": "Había vivido allí tres años y quería enseñárselo a su novio."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What was different about the part of the trip in Seville?",
+    "o": [
+     "Her boyfriend had planned it.",
+     "It rained every day.",
+     "She had been there before.",
+     "It was the longest part of the trip."
+    ],
+    "w": "Dejó esa parte en manos de él, así que todo fue una sorpresa."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Olivia do in Madrid?",
+    "o": [
+     "She saw two friends.",
+     "She went to a match.",
+     "She visited museums.",
+     "She took a course."
+    ],
+    "w": "Visitó a dos amigas de cuando vivía en España."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Olivia is “desperate” to go back. What does this mean?",
+    "o": [
+     "She wants it very much.",
+     "She is afraid of it.",
+     "She has no hope of doing it.",
+     "She can't afford it."
+    ],
+    "w": "Be desperate to = morirse de ganas de."
+   }
+  ]
+ }
+}

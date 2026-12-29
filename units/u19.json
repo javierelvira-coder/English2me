@@ -1,0 +1,597 @@
+{
+ "id": "u19",
+ "title": "Around the corner",
+ "topic": "There is, there are y preposiciones de lugar",
+ "theory": [
+  {
+   "t": "There is y there are: hay",
+   "p": "There is va con una sola cosa y there are, con varias. Al hablar, there is se acorta: there's.",
+   "x": [
+    "There's a park near my house.",
+    "There are three bedrooms."
+   ],
+   "w": "There are a bank ✗. Es uno solo: There is a bank."
+  },
+  {
+   "t": "Isn't, aren't y preguntas",
+   "p": "Para negar: there isn't a… y there aren't any… Para preguntar, is o are va delante: Is there a…? Are there any…?",
+   "x": [
+    "There isn't a lift.",
+    "Are there any shops here?",
+    "Yes, there are."
+   ],
+   "w": "There is a chemist's? ✗. Pregunta: Is there a chemist's?"
+  },
+  {
+   "t": "In, on, under, next to, between, behind, opposite",
+   "p": "In: dentro. On: encima. Under: debajo. Next to: al lado. Between: entre dos cosas. Behind: detrás. Opposite: enfrente.",
+   "x": [
+    "The keys are in my bag.",
+    "The café is opposite the station.",
+    "The cat is behind the door."
+   ],
+   "w": "The book is in the table ✗. Encima de la mesa: on the table."
+  },
+  {
+   "t": "This, that, these, those",
+   "p": "Para lo que está cerca: this (uno) y these (varios). Para lo que está lejos: that (uno) y those (varios).",
+   "x": [
+    "This is my room.",
+    "Those houses are very old."
+   ],
+   "w": "This shoes are nice ✗. Son varios: These shoes are nice."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ two chairs in the kitchen.",
+   "o": [
+    "are",
+    "is",
+    "be",
+    "have"
+   ],
+   "w": "Two chairs es plural: there are.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The milk is ___ the fridge.",
+   "o": [
+    "in",
+    "on",
+    "at",
+    "between"
+   ],
+   "w": "Está dentro: in.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ there a supermarket near here?",
+   "o": [
+    "Is",
+    "Are",
+    "Has",
+    "Does"
+   ],
+   "w": "Pregunta por uno solo: Is there.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Look at ___ stars! They're beautiful.",
+   "o": [
+    "those",
+    "that",
+    "this",
+    "these"
+   ],
+   "w": "Las estrellas están lejos y son muchas: those.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "There ___ (not be) any buses at night.",
+   "a": [
+    "aren't",
+    "are not"
+   ],
+   "w": "Buses es plural: there aren't.",
+   "h": "¿Es uno o son varios?",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My house is ___ the bank and the school: one on the left, the other on the right.",
+   "o": [
+    "between",
+    "behind",
+    "under",
+    "opposite"
+   ],
+   "w": "Está entre dos edificios: between.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "There ___ (be) a big tree in the garden.",
+   "a": [
+    "is",
+    "'s"
+   ],
+   "w": "Es un solo árbol: there is.",
+   "h": "Solo hay uno.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ is my brother, over there, near the door.",
+   "o": [
+    "That",
+    "This",
+    "These",
+    "Those"
+   ],
+   "w": "Está lejos (over there) y es uno: that.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My street has got five shops. (there)",
+   "st": "There",
+   "a": [
+    "are five shops in my street",
+    "are five shops on my street"
+   ],
+   "w": "There are + plural.",
+   "h": "Usa are.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There are some restaurants here. (pregunta)",
+   "st": "Are there",
+   "a": [
+    "any restaurants here",
+    "any restaurants"
+   ],
+   "w": "En las preguntas, some cambia a any.",
+   "h": "Cambia some por any.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The bag is on the chair. The cat is on the floor, below the chair.",
+   "st": "The cat is",
+   "a": [
+    "under the chair"
+   ],
+   "w": "Below the chair = under the chair.",
+   "h": "Usa una preposición que significa debajo.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The cinema is on one side of the street. The café is on the other side.",
+   "st": "The café is",
+   "a": [
+    "opposite the cinema"
+   ],
+   "w": "Uno enfrente del otro: opposite.",
+   "h": "Empieza por o.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "A very small house",
+  "text": [
+   "Hanna and Peter live in a house on a boat. It's on a river in the centre of the city, next to an old bridge. There isn't a garden, but there are flowers on the roof.",
+   "Inside, there are only three rooms. The bedroom is very small: there's a bed, and there are boxes with clothes under it. In the living room, there's a table, but there isn't a sofa. There are big cushions on the floor.",
+   "“There isn't a television,” says Hanna, “but there's a window next to our bed. In the morning we can see ducks, boats and sometimes a man who swims in the river. In January!”",
+   "Is there a problem? Yes, there is. When a big boat goes past, everything moves. That's why the glasses in the kitchen are plastic, and why there aren't any pictures on the walls. “Our friends love our house,” says Peter, “but they never have soup here.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the house?",
+    "o": [
+     "On a river",
+     "In a garden",
+     "Under a bridge",
+     "On a beach"
+    ],
+    "w": "“It's on a river in the centre of the city.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where are the clothes?",
+    "o": [
+     "Under the bed",
+     "On the roof",
+     "In the kitchen",
+     "On the floor"
+    ],
+    "w": "Hay cajas con ropa debajo de la cama: “boxes with clothes under it”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What isn't there in the living room?",
+    "o": [
+     "A sofa",
+     "A table",
+     "Cushions",
+     "A floor"
+    ],
+    "w": "“There isn't a sofa.” Se sientan en cojines."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “the top part of a house, outside”.",
+    "a": [
+     "roof"
+    ],
+    "w": "Roof = tejado: “flowers on the roof”.",
+    "h": "Allí hay flores."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why do their friends never have soup there?",
+    "o": [
+     "Because the house moves.",
+     "Because the kitchen is dirty.",
+     "Because there aren't any glasses.",
+     "Because soup is expensive."
+    ],
+    "w": "Si pasa un barco, “everything moves”, y la sopa se caería."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Is the room free?",
+  "lines": [
+   [
+    "f",
+    "Hello, I'm calling about the room. Is it free?"
+   ],
+   [
+    "m",
+    "Yes, it is. It's a big room with two windows."
+   ],
+   [
+    "f",
+    "Great. Is there a desk? I'm a student."
+   ],
+   [
+    "m",
+    "Yes, there's a desk between the bed and the window."
+   ],
+   [
+    "f",
+    "And are there any shops in the street?"
+   ],
+   [
+    "m",
+    "There's a baker's opposite the house, and there's a supermarket behind the station."
+   ],
+   [
+    "f",
+    "Is the station near?"
+   ],
+   [
+    "m",
+    "It's five minutes on foot. But don't worry, there aren't any trains at night."
+   ],
+   [
+    "f",
+    "Perfect! How many people live in the flat?"
+   ],
+   [
+    "m",
+    "Three. There are two bathrooms and a small balcony."
+   ],
+   [
+    "f",
+    "Is there a washing machine?"
+   ],
+   [
+    "m",
+    "Yes, in the kitchen. There's only one problem."
+   ],
+   [
+    "f",
+    "What is it?"
+   ],
+   [
+    "m",
+    "The flat is on the sixth floor, and there isn't a lift!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the desk?",
+    "o": [
+     "Between the bed and the window",
+     "Behind the door",
+     "Under the window",
+     "Opposite the bed"
+    ],
+    "w": "“There's a desk between the bed and the window.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many bathrooms are there?",
+    "o": [
+     "Two",
+     "One",
+     "Three",
+     "Six"
+    ],
+    "w": "“There are two bathrooms.” Tres son las personas."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The supermarket is behind the ___.",
+    "a": [
+     "station"
+    ],
+    "w": "“There's a supermarket behind the station.”",
+    "h": "Allí hay trenes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Where is the washing machine?",
+    "o": [
+     "In the kitchen",
+     "In the bathroom",
+     "On the balcony",
+     "In the bedroom"
+    ],
+    "w": "“Yes, in the kitchen.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the problem?",
+    "o": [
+     "There are a lot of stairs.",
+     "The trains are noisy.",
+     "The room is small.",
+     "The station is far away."
+    ],
+    "w": "Es un sexto y “there isn't a lift”: hay que subir andando."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "next to",
+   "p": "ˈnekst tə",
+   "m": "al lado de",
+   "x": "Sit [next to] me, please.",
+   "i": "beside",
+   "a": [
+    "beside"
+   ],
+   "c": [
+    0.2,
+    3.6
+   ]
+  },
+  {
+   "e": "in front of",
+   "p": "ɪn ˈfrʌnt əv",
+   "m": "delante de",
+   "x": "There's a car [in front of] our house.",
+   "i": "before, not behind",
+   "c": [
+    4.05,
+    8.63
+   ]
+  },
+  {
+   "e": "around the corner",
+   "p": "əˌraʊnd ðə ˈkɔːnə",
+   "m": "a la vuelta de la esquina",
+   "x": "There's a good café [around the corner].",
+   "i": "very near, in the next street",
+   "c": [
+    9.08,
+    13.59
+   ]
+  },
+  {
+   "e": "upstairs",
+   "p": "ˌʌpˈsteəz",
+   "m": "arriba, en el piso de arriba",
+   "x": "The bedrooms are [upstairs].",
+   "i": "on a higher floor",
+   "c": [
+    14.04,
+    18.55
+   ]
+  },
+  {
+   "e": "ground floor",
+   "p": "ˌɡraʊnd ˈflɔː",
+   "m": "planta baja",
+   "x": "The shop is on the [ground floor].",
+   "i": "the floor at street level",
+   "c": [
+    19.0,
+    23.04
+   ]
+  },
+  {
+   "e": "living room",
+   "p": "ˈlɪvɪŋ ˌruːm",
+   "m": "salón",
+   "x": "We watch films in the [living room].",
+   "i": "the room with the sofa",
+   "c": [
+    23.49,
+    28.23
+   ]
+  },
+  {
+   "e": "washing machine",
+   "p": "ˈwɒʃɪŋ məˌʃiːn",
+   "m": "lavadora",
+   "x": "The [washing machine] is full of socks.",
+   "i": "the machine that cleans clothes",
+   "c": [
+    28.68,
+    33.23
+   ]
+  },
+  {
+   "e": "bus stop",
+   "p": "ˈbʌs stɒp",
+   "m": "parada de autobús",
+   "x": "There are ten people at the [bus stop].",
+   "i": "the place where the bus comes",
+   "c": [
+    33.68,
+    38.32
+   ]
+  },
+  {
+   "e": "post office",
+   "p": "ˈpəʊst ˌɒfɪs",
+   "m": "oficina de correos",
+   "x": "Is there a [post office] near here?",
+   "i": "the place where I send letters",
+   "c": [
+    38.77,
+    42.55
+   ]
+  },
+  {
+   "e": "city centre",
+   "p": "ˌsɪti ˈsentə",
+   "m": "centro de la ciudad",
+   "x": "We live in the [city centre].",
+   "i": "the middle of the city",
+   "a": [
+    "town centre"
+   ],
+   "c": [
+    43.0,
+    47.6
+   ]
+  },
+  {
+   "e": "far from",
+   "p": "ˈfɑː frəm",
+   "m": "lejos de",
+   "x": "Is the airport [far from] here?",
+   "i": "not near",
+   "c": [
+    48.05,
+    51.62
+   ]
+  },
+  {
+   "e": "over there",
+   "p": "ˌəʊvə ˈðeə",
+   "m": "allí",
+   "x": "Your coat is [over there], on the chair.",
+   "i": "in that place, not here",
+   "c": [
+    52.07,
+    56.74
+   ]
+  }
+ ],
+ "video": {
+  "title": "Does your town have nice parks?",
+  "who": "Lyra, de Kosovo, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-033-LYRA-DOES-YOUR-TOWN-HAVE-NICE-PARKS.html",
+  "embed": "https://player.vimeo.com/video/1056642631?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many parks are there in Lyra's town?",
+    "o": [
+     "Three",
+     "One",
+     "Two",
+     "Five"
+    ],
+    "w": "Hay tres parques: dos pequeños y uno grande."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What isn't there in Lyra's favourite park?",
+    "o": [
+     "Colourful flowers",
+     "Tall trees",
+     "Children",
+     "People running"
+    ],
+    "w": "Tiene árboles altos, pero no flores de colores."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Lyra hope?",
+    "o": [
+     "That many people visit the park",
+     "That the park closes",
+     "That there are more dogs",
+     "That the park gets bigger"
+    ],
+    "w": "Espera que mucha gente pueda visitarlo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Lyra like doing there?",
+    "o": [
+     "Taking walks",
+     "Playing football",
+     "Reading",
+     "Having lunch"
+    ],
+    "w": "Su actividad favorita es pasear."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Lyra talks about “grown-ups”. Who are they?",
+    "o": [
+     "Adults",
+     "Babies",
+     "Tourists",
+     "Teachers"
+    ],
+    "w": "Grown-ups = adultos."
+   }
+  ]
+ }
+}

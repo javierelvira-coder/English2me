@@ -1,0 +1,100 @@
+{
+ "id": "u44",
+ "topic": "Emails and messages",
+ "who": "Chanel, from the USA, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Formal or informal: choosing the register",
+   "p": "Formal: no contractions, Latin verbs (request, provide, inform) and full sentences. Informal: contractions and phrasal verbs (ask for, give, let you know). The important thing is not to mix them.",
+   "w": "Dear Ms Ito, gimme a call ✗. Mixed register: Please call me when convenient."
+  },
+  {
+   "t": "Requests, from direct to very polite",
+   "p": "From direct to very polite: Can you…?, Could you…?, Would you mind + -ing?, I would appreciate it if you could…, I would be grateful if you could…",
+   "w": "I would appreciate if you could… ✗. It is missing: I would appreciate it if you could…"
+  },
+  {
+   "t": "Opening, attachments and closing",
+   "p": "With regard to or regarding + topic. Further to our call = after our call. Please find attached… or I have attached… Closing: Kind regards, Best wishes; Yours sincerely, with Dear Ms + surname.",
+   "w": "I attach you the file ✗. Say: I have attached the file."
+  },
+  {
+   "t": "Bad news and complaints without damage",
+   "p": "Soften with Unfortunately, I am afraid (that) or It seems that. The passive avoids blaming anyone: The payment has not been received. Then offer a solution.",
+   "w": "You didn't pay us ✗ sounds like an accusation. Better: The payment has not reached us yet."
+  }
+ ],
+ "grammar": [
+  "No contractions, and enquire: formal register.",
+  "Would you mind + -ing.",
+  "Fixed phrase: Please find attached.",
+  "It introduces bad news: unfortunately.",
+  [
+   "Appreciate needs an object: appreciate it if.",
+   "It has two letters."
+  ],
+  "Further to = after and in connection with.",
+  [
+   "Ask for is informal; request is formal.",
+   "It begins with r and ends in -quest."
+  ],
+  "It is impersonal and does not blame anyone.",
+  [
+   "I would be grateful if you could + verb.",
+   "Continue with grateful if you could."
+  ],
+  [
+   "The passive avoids pointing at the person.",
+   "Use has not been."
+  ],
+  [
+   "Would you mind + -ing.",
+   "Use mind and close with -ing."
+  ],
+  [
+   "With regard to + topic.",
+   "Continue with regard to."
+  ]
+ ],
+ "reading": [
+  "“The payment has not yet been received.”",
+  "“It was assigned to another client with a similar name.”",
+  "He moves from a dry message to “Hi Hannah” and “Best, Per”.",
+  [
+   "Prompt: “your prompt reply”.",
+   "It describes the reply."
+  ],
+  "Per is pleased that she explained “what went wrong”, and then he asks for a quote."
+ ],
+ "listening": [
+  "“Your team sent the measurements late.”",
+  "He says “Then begin there”, meaning the new date.",
+  [
+   "“The first twenty units are ready.”",
+   "It is a number."
+  ],
+  "With the passive, “nobody's to blame, but the date's there”.",
+  "“I think you mean the other Okada.”"
+ ],
+ "video": [
+  "She teaches her children at home and publishes her own books.",
+  "At home she sets her own deadlines.",
+  "Those with the printer or for advertising.",
+  "She publishes without a publishing company.",
+  "Lax = not strict."
+ ],
+ "vocab": [
+  "answer somebody later",
+  "as soon as you can (formal)",
+  "give the latest news to someone",
+  "in the way you asked",
+  "feel free to (formal)",
+  "just so that you know",
+  "receiving the same email",
+  "a short message so you don't forget",
+  "move to an earlier date",
+  "explain something that was understood wrongly",
+  "used in a letter when you don't know who will read it",
+  "representing somebody"
+ ]
+}

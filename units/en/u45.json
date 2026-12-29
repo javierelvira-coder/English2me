@@ -1,0 +1,100 @@
+{
+ "id": "u45",
+ "topic": "Meetings: joining in, disagreeing and summing up",
+ "who": "Chanel, from the USA, about 1 minute",
+ "theory": [
+  {
+   "t": "Joining in without being rude",
+   "p": "Use Can I come in here? or Could I just add something? to take the floor, and If I could just finish my point to keep it. Going back to what Ana said… returns to a topic.",
+   "w": "Sorry for interrupt ✗. Say: Sorry to interrupt or Sorry for interrupting."
+  },
+  {
+   "t": "Disagreeing with tact",
+   "p": "Recognise something before you disagree: I see your point, but… I take your point; however… Soften with not entirely, I'm not sure that… or would: I'd say it's risky.",
+   "w": "I am not agree ✗. Agree is a verb: I don't agree."
+  },
+  {
+   "t": "Making proposals: suggest, propose, recommend",
+   "p": "Suggest + -ing or suggest that we + verb. How about + -ing? What if we + past? Why don't we + verb? Shall we + verb?",
+   "w": "I suggest to wait ✗. Say: I suggest waiting."
+  },
+  {
+   "t": "Summing up and assigning tasks",
+   "p": "So, to sum up… We've agreed to + verb or agreed on + noun. With dates, by for the deadline: by Friday. Who's going to…? Let's leave it there.",
+   "w": "Send it until Friday ✗ for a deadline: by Friday."
+  }
+ ],
+ "grammar": [
+  "It recognises and disagrees: but.",
+  "Sorry to + verb, or sorry for + -ing.",
+  "How about + -ing.",
+  "A deadline: by.",
+  [
+   "Suggest + -ing.",
+   "It takes -ing."
+  ],
+  "Not entirely sure and would soften the disagreement.",
+  "What if + past to propose; split does not change.",
+  [
+   "Agree on + noun; agree to + verb.",
+   "A noun follows, not a verb."
+  ],
+  [
+   "Suggest + -ing or that we + verb.",
+   "Use take with -ing."
+  ],
+  [
+   "Don't entirely agree softens the disagreement.",
+   "Use entirely agree."
+  ],
+  [
+   "If I could just finish is firm and polite.",
+   "Use could just finish."
+  ],
+  [
+   "By marks the deadline.",
+   "It is a deadline: by…"
+  ]
+ ],
+ "reading": [
+  "They were equal to “seven full-time jobs”.",
+  "“Two teams had been designing the same staircase.”",
+  "That way “nobody has to contradict a boss”.",
+  [
+   "Merely: “merely to inform”.",
+   "It is an adverb ending in -ly."
+  ],
+  "Everybody used the rule, and the boss found that “she was alone”."
+ ],
+ "listening": [
+  "“Three colours or in one?”",
+  "People loved them, but “we've still got two hundred in the warehouse”.",
+  [
+   "“If we reach three hundred orders.”",
+   "It is part of a number."
+  ],
+  "“You'll talk to the factory.”",
+  "It is a way to accept a compromise."
+ ],
+ "video": [
+  "She was in her early twenties.",
+  "A lot of the people who worked under her were older.",
+  "She learned to be fair but stern.",
+  "In a retail store.",
+  "Stern = serious and strict."
+ ],
+ "vocab": [
+  "argue against an idea to test it",
+  "start discussing the important things",
+  "start talking about something less important",
+  "write what is said in a meeting",
+  "be on the list of topics for a meeting",
+  "I accept that",
+  "talk without making progress",
+  "agree after both sides give up something",
+  "have the same understanding",
+  "finish a meeting or activity",
+  "mention a problem for discussion",
+  "formally present an idea for discussion"
+ ]
+}

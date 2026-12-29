@@ -1,0 +1,593 @@
+{
+ "id": "u22",
+ "title": "A new school year",
+ "topic": "Be, have got y posesivos",
+ "theory": [
+  {
+   "t": "Be: soy, estoy, tengo años",
+   "p": "I am; you, we, they are; he, she, it is. En inglés se usa be donde en español decimos tener: años, hambre, frío, razón o miedo.",
+   "x": [
+    "I'm thirteen.",
+    "We're hungry.",
+    "You're right."
+   ],
+   "w": "I have thirteen years ✗. La edad va con be: I'm thirteen."
+  },
+  {
+   "t": "Preguntas con be y respuestas cortas",
+   "p": "El verbo va delante del sujeto: Is she new? En la respuesta corta afirmativa no se usa la forma contraída: Yes, she is.",
+   "x": [
+    "Are you in my class?",
+    "Yes, I am.",
+    "No, I'm not."
+   ],
+   "w": "Yes, I'm ✗. En la respuesta corta: Yes, I am."
+  },
+  {
+   "t": "Have got y has got",
+   "p": "Habla de lo que tienes, de tu familia y de tu aspecto. He, she e it llevan has got. En la negativa y en la pregunta no se usa do.",
+   "x": [
+    "I've got a new timetable.",
+    "Has she got curly hair?",
+    "We haven't got PE today."
+   ],
+   "w": "Do you have got a pen? ✗. Sin do: Have you got a pen?"
+  },
+  {
+   "t": "De quién es: posesivos, 's y whose",
+   "p": "My, your, his, her, its, our y their van delante del nombre. El 's se añade a la persona. Para preguntar de quién es algo: Whose…?",
+   "x": [
+    "Whose bag is this?",
+    "It's Ana's.",
+    "Our teacher's name is Mr Lee."
+   ],
+   "w": "It's tail is long ✗. It's = it is. Posesivo sin apóstrofo: Its tail is long."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My best friend ___ in my class this year.",
+   "o": [
+    "isn't",
+    "aren't",
+    "hasn't",
+    "don't"
+   ],
+   "w": "My best friend = he o she: isn't.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ got a new school bag.",
+   "o": [
+    "has",
+    "have",
+    "is",
+    "does"
+   ],
+   "w": "Con she: has got.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“Are you hungry?” “Yes, ___.”",
+   "o": [
+    "I am",
+    "I'm",
+    "I have",
+    "I are"
+   ],
+   "w": "En la respuesta corta afirmativa no se contrae: Yes, I am.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ pencil case is this?",
+   "o": [
+    "Whose",
+    "Who",
+    "Who's",
+    "How"
+   ],
+   "w": "Whose pregunta de quién es algo. Who's = who is.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I need a coat. I ___ (be) cold.",
+   "a": [
+    "am",
+    "'m"
+   ],
+   "w": "Tener frío = be cold: I am cold.",
+   "h": "En inglés no se usa have.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The school has got a new gym. ___ walls are blue.",
+   "o": [
+    "Its",
+    "It's",
+    "His",
+    "Their"
+   ],
+   "w": "Las paredes del gimnasio: its, sin apóstrofo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ Mr Brown got a beard?",
+   "o": [
+    "Has",
+    "Have",
+    "Is",
+    "Does"
+   ],
+   "w": "Pregunta con has got: Has va delante.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We ___ (not have got) any homework today.",
+   "a": [
+    "haven't got",
+    "have not got",
+    "'ve not got"
+   ],
+   "w": "We + haven't got.",
+   "h": "Son dos palabras y no hace falta don't.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My cousin's age is fourteen.",
+   "st": "My cousin",
+   "a": [
+    "is fourteen",
+    "is fourteen years old"
+   ],
+   "w": "La edad se dice con be.",
+   "h": "No uses has.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "These books belong to my teacher.",
+   "st": "These are",
+   "a": [
+    "my teacher's books"
+   ],
+   "w": "Primero la persona con 's: my teacher's books.",
+   "h": "Usa 's.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They are from Ireland. (pregunta)",
+   "st": "Where",
+   "a": [
+    "are they from"
+   ],
+   "w": "Where + are + they + from.",
+   "h": "From va al final.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There are thirty students in our class. (have got)",
+   "st": "Our class",
+   "a": [
+    "has got thirty students"
+   ],
+   "w": "Our class = it: has got.",
+   "h": "¿Have o has?",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The girl with two timetables",
+  "text": [
+   "Zoe is twelve and she's got a problem: she's got two timetables. On Monday morning she's in class 1A, but her name is on the list for class 1B too. “Two English classes and two PE classes!” says Zoe. “I'm good at sport, but I'm not a robot.”",
+   "Her form teacher is Mr Costa. He's young, he's got red glasses and it's his first year at the school. He looks at the two lists. “That's strange,” he says. “Your surname is Marsh, but the girl in 1B is Zoe March.”",
+   "Zoe goes to classroom 1B and there she is: the other Zoe. She's got short black hair, a green rucksack and a very worried face. “Hi, are you Zoe too?” she asks. “I've got your maths book and I haven't got mine!”",
+   "Now everybody calls them Zoe S and Zoe C. They aren't in the same class, but they've got the same break, the same favourite sandwich and the same birthday: the third of May. “It isn't a problem,” says Zoe S. “It's a present.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Zoe's problem at the beginning?",
+    "o": [
+     "She's in two classes.",
+     "She hasn't got a class.",
+     "She's in the wrong school.",
+     "She hasn't got a surname."
+    ],
+    "w": "Su nombre está en las listas de 1A y de 1B: “she's got two timetables”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Mr Costa is new at the school.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“It's his first year at the school.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is there a mistake?",
+    "o": [
+     "The two girls' names are very similar.",
+     "Mr Costa hasn't got his glasses.",
+     "The girls are sisters.",
+     "Zoe's timetable is from last year."
+    ],
+    "w": "Se llaman Zoe Marsh y Zoe March."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “not calm, thinking about a problem”.",
+    "a": [
+     "worried"
+    ],
+    "w": "Worried = preocupado: “a very worried face”.",
+    "h": "Describe la cara de la otra Zoe."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Zoe say “It's a present”?",
+    "o": [
+     "She's got a new friend.",
+     "It's her birthday today.",
+     "She's got a new book.",
+     "She's got two sandwiches."
+    ],
+    "w": "Es una forma de decir que está contenta con lo ocurrido: ha ganado una amiga."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Lost property",
+  "lines": [
+   [
+    "m",
+    "Good morning. Is this the lost property office?"
+   ],
+   [
+    "f",
+    "Yes, it is. What's the problem?"
+   ],
+   [
+    "m",
+    "I haven't got my rucksack. I think it's here."
+   ],
+   [
+    "f",
+    "We've got eleven rucksacks today! What colour is yours?"
+   ],
+   [
+    "m",
+    "It's dark blue and it's got a yellow star on it."
+   ],
+   [
+    "f",
+    "Hmm. This one is dark blue, but it hasn't got a star. It's got a name: Daniel Ross."
+   ],
+   [
+    "m",
+    "That's my brother! He's in the third year."
+   ],
+   [
+    "f",
+    "So it's your brother's bag. And is this one yours, behind the door?"
+   ],
+   [
+    "m",
+    "Yes! That's the star. Are my football boots in it?"
+   ],
+   [
+    "f",
+    "Let's see. There are two boots, a banana and… a very old sandwich."
+   ],
+   [
+    "m",
+    "Oh no. That's my lunch from last term!"
+   ],
+   [
+    "f",
+    "Please take it with you. And tell your brother to come here!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the boy looking for?",
+    "o": [
+     "His rucksack",
+     "His brother",
+     "His lunch",
+     "His jacket"
+    ],
+    "w": "“I haven't got my rucksack.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has his rucksack got on it?",
+    "o": [
+     "A yellow star",
+     "His name",
+     "A blue star",
+     "A football"
+    ],
+    "w": "“It's got a yellow star on it.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The other blue bag is his ___'s bag.",
+    "a": [
+     "brother"
+    ],
+    "w": "“It's your brother's bag.”",
+    "h": "Se llama Daniel."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How many rucksacks are there in the office?",
+    "o": [
+     "Eleven",
+     "Seven",
+     "Three",
+     "Two"
+    ],
+    "w": "“We've got eleven rucksacks today!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is the sandwich a problem?",
+    "o": [
+     "It's months old.",
+     "It's his brother's.",
+     "It's a banana sandwich.",
+     "It's for the teacher."
+    ],
+    "w": "Es “from last term”: del trimestre pasado."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "form teacher",
+   "p": "ˈfɔːm ˌtiːtʃə",
+   "m": "tutor, tutora",
+   "x": "Our [form teacher] is very kind.",
+   "i": "the teacher responsible for our class",
+   "c": [
+    0.2,
+    4.08
+   ]
+  },
+  {
+   "e": "pencil case",
+   "p": "ˈpensl keɪs",
+   "m": "estuche",
+   "x": "There's a ruler in my [pencil case].",
+   "i": "the small bag for my pens",
+   "c": [
+    4.53,
+    9.16
+   ]
+  },
+  {
+   "e": "school uniform",
+   "p": "ˌskuːl ˈjuːnɪfɔːm",
+   "m": "uniforme escolar",
+   "x": "Our [school uniform] is grey and red.",
+   "i": "the clothes we all wear at school",
+   "c": [
+    9.61,
+    13.74
+   ]
+  },
+  {
+   "e": "be right",
+   "p": "bi ˈraɪt",
+   "m": "tener razón",
+   "x": "You [are right]. Today is Tuesday.",
+   "i": "say the correct thing",
+   "a": [
+    "'re right"
+   ],
+   "c": [
+    14.19,
+    18.83
+   ]
+  },
+  {
+   "e": "be afraid of",
+   "p": "bi əˈfreɪd əv",
+   "m": "tener miedo de",
+   "x": "My brother [is afraid of] spiders.",
+   "i": "think something is dangerous",
+   "a": [
+    "'s afraid of",
+    "is scared of"
+   ],
+   "c": [
+    19.28,
+    23.22
+   ]
+  },
+  {
+   "e": "be late for",
+   "p": "bi ˈleɪt fə",
+   "m": "llegar tarde a",
+   "x": "Don't [be late for] class!",
+   "i": "not arrive on time",
+   "c": [
+    23.67,
+    26.9
+   ]
+  },
+  {
+   "e": "favourite subject",
+   "p": "ˌfeɪvərɪt ˈsʌbdʒɪkt",
+   "m": "asignatura favorita",
+   "x": "My [favourite subject] is science.",
+   "i": "the class I like most",
+   "c": [
+    27.35,
+    31.45
+   ]
+  },
+  {
+   "e": "curly hair",
+   "p": "ˌkɜːli ˈheə",
+   "m": "pelo rizado",
+   "x": "She's got short [curly hair].",
+   "i": "hair that isn't straight",
+   "c": [
+    31.9,
+    35.38
+   ]
+  },
+  {
+   "e": "wear glasses",
+   "p": "ˌweə ˈɡlɑːsɪz",
+   "m": "llevar gafas",
+   "x": "Do you [wear glasses] in class?",
+   "i": "have something on my eyes to see better",
+   "c": [
+    35.83,
+    39.38
+   ]
+  },
+  {
+   "e": "break time",
+   "p": "ˈbreɪk taɪm",
+   "m": "hora del recreo",
+   "x": "We play basketball at [break time].",
+   "i": "the free time between classes",
+   "c": [
+    39.83,
+    43.76
+   ]
+  },
+  {
+   "e": "a pair of",
+   "p": "ə ˈpeər əv",
+   "m": "un par de",
+   "x": "I've got [a pair of] new trainers.",
+   "i": "two of the same thing",
+   "c": [
+    44.21,
+    47.95
+   ]
+  },
+  {
+   "e": "what's the matter?",
+   "p": "ˌwɒts ðə ˈmætə",
+   "m": "¿qué te pasa?",
+   "x": "You look sad. [What's the matter]?",
+   "i": "Is there a problem?",
+   "a": [
+    "what is the matter"
+   ],
+   "c": [
+    48.4,
+    53.24
+   ]
+  }
+ ],
+ "video": {
+  "title": "Who are your friends?",
+  "who": "Desiree, de Sudáfrica, menos de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-005-DESIREE-FRIENDS.htm",
+  "embed": "https://player.vimeo.com/video/1043019185?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many friends does Desiree describe?",
+    "o": [
+     "Three",
+     "Two",
+     "Four",
+     "Five"
+    ],
+    "w": "Candace, Lisa y Mandy."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which friend has got long brown hair?",
+    "o": [
+     "Candace",
+     "Mandy",
+     "Lisa",
+     "Desiree"
+    ],
+    "w": "Candace tiene el pelo largo y castaño."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Desiree miss Lisa?",
+    "o": [
+     "Lisa lives in another country.",
+     "Lisa isn't her friend now.",
+     "Lisa is always busy.",
+     "Lisa hasn't got a phone at the moment."
+    ],
+    "w": "Lisa vive en Gales y solo hablan por mensajes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Mandy like?",
+    "o": [
+     "She's funny.",
+     "She's shy.",
+     "She's serious.",
+     "She's quiet."
+    ],
+    "w": "Mandy la hace reír mucho."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Desiree says “I really miss her”. What does it mean?",
+    "o": [
+     "She's sad because they aren't together.",
+     "She doesn't like her.",
+     "She can't find her house.",
+     "She's angry with her because she's late."
+    ],
+    "w": "Miss somebody = echar de menos a alguien."
+   }
+  ]
+ }
+}

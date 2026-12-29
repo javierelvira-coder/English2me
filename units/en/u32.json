@@ -1,0 +1,100 @@
+{
+ "id": "u32",
+ "topic": "Present and past passive",
+ "who": "Antti, from Finland, about 1 minute",
+ "theory": [
+  {
+   "t": "The passive: be + past participle",
+   "p": "Use it when the action is more interesting than the person who does it. Present: is or are + past participle. The object of the active sentence becomes the subject.",
+   "w": "Cars are make here ✗. Use the participle: Cars are made here."
+  },
+  {
+   "t": "Past passive: was and were",
+   "p": "Was or were + past participle. With in 1902 or last year, use the past. The verb be agrees with the new subject.",
+   "w": "The letters was sent ✗. Plural: The letters were sent."
+  },
+  {
+   "t": "By: who did it",
+   "p": "By introduces the person or thing that does the action. Leave it out when you don't know or it doesn't matter. Do not say by people or by somebody.",
+   "w": "It was painted for Goya ✗. Use by for the person who did it: by Goya."
+  },
+  {
+   "t": "Questions and negatives in the passive",
+   "p": "In questions, be goes first: Was it invented here? For negatives, put not after be. Do not use do or did. When was it built?",
+   "w": "When did it built? ✗. Use was: When was it built?"
+  }
+ ],
+ "grammar": [
+  "Present passive: is + past participle.",
+  "Plural and past: were taken.",
+  "Use by for the person who did it.",
+  "Passive question: be goes first.",
+  [
+   "Present and plural: are sent.",
+   "Present and plural. Two words."
+  ],
+  [
+   "Past and singular: was invented.",
+   "Past and singular. Two words."
+  ],
+  "Plural and present: aren't made.",
+  "You don't know who it was: that is why the passive is useful.",
+  [
+   "Do not say by somebody.",
+   "Use was and the participle of build."
+  ],
+  [
+   "Was + participle + by.",
+   "Finish with by a teenager."
+  ],
+  [
+   "Plural and present: are spoken.",
+   "Use are and the participle of speak."
+  ],
+  [
+   "When + was + subject + participle.",
+   "Do not use did."
+  ]
+ ],
+ "reading": [
+  "“Drivers couldn't see them well.”",
+  "“He was only fifteen.”",
+  "“The can was opened on the front of his car.”",
+  [
+   "Blind: “used by blind people”.",
+   "It begins with b."
+  ],
+  "Something annoying can be the start of an invention: “Get a pencil”."
+ ],
+ "listening": [
+  "“They're made of plastic.”",
+  "“It was designed to wash dogs.”",
+  [
+   "“It was too weak.”",
+   "It is the opposite of strong."
+  ],
+  "“Only one was made.”",
+  "It worked once, and it destroyed the bathroom."
+ ],
+ "video": [
+  "Antti talks about Abraham Lincoln.",
+  "He was president in the 1860s.",
+  "Because he freed the slaves.",
+  "Antti mentions equality, civil rights and freedom.",
+  "Free, as a verb, means to give freedom."
+ ],
+ "vocab": [
+  "have a certain material",
+  "because you did something wrong",
+  "become real",
+  "get information about something",
+  "connect to the electricity",
+  "stop working (a machine or car)",
+  "not work (a public machine)",
+  "be the person who controls something",
+  "study something to discover new facts",
+  "together, in one moment",
+  "start a business or organisation",
+  "spend time making or improving something"
+ ]
+}

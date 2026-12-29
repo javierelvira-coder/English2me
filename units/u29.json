@@ -1,0 +1,609 @@
+{
+ "id": "u29",
+ "title": "House rules",
+ "topic": "Modales de obligación, consejo y permiso",
+ "theory": [
+  {
+   "t": "Can, be allowed to y may: permiso",
+   "p": "Can y be allowed to dicen lo que está permitido. May es más formal. Be allowed to sirve para cualquier tiempo: We were allowed to stay up late.",
+   "x": [
+    "You can use my laptop.",
+    "I'm not allowed to go out on Mondays.",
+    "May I come in?"
+   ],
+   "w": "I'm not allowed go ✗. Hace falta to: I'm not allowed to go."
+  },
+  {
+   "t": "Must, have to y mustn't",
+   "p": "Must y have to: obligación. Mustn't: prohibición. En pasado, had to. En preguntas, lo normal es Do you have to…?",
+   "x": [
+    "I have to be home by ten.",
+    "You mustn't tell anyone.",
+    "Did you have to wait?"
+   ],
+   "w": "Have you to work? ✗. Con do: Do you have to work?"
+  },
+  {
+   "t": "Don't have to y needn't: no hace falta",
+   "p": "Don't have to, don't need to y needn't dicen que no es necesario. Needn't va sin to. En pasado: didn't have to.",
+   "x": [
+    "You don't have to knock.",
+    "You needn't hurry.",
+    "We didn't have to pay."
+   ],
+   "w": "You needn't to wait ✗. Sin to: You needn't wait."
+  },
+  {
+   "t": "Should, ought to y had better: consejo",
+   "p": "Should y ought to dan un consejo. Had better es más fuerte: algo malo puede pasar si no lo haces. Va sin to, y la negativa es had better not.",
+   "x": [
+    "You should talk to her.",
+    "You'd better apologise.",
+    "We'd better not be late."
+   ],
+   "w": "You'd better to go ✗. Sin to: You'd better go."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We aren't ___ to eat in the living room.",
+   "o": [
+    "allowed",
+    "let",
+    "can",
+    "permission"
+   ],
+   "w": "Be allowed to = tener permiso.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ touch that wire! It's dangerous.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "needn't",
+    "shouldn't to"
+   ],
+   "w": "Es una prohibición: mustn't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's Saturday, so I ___ get up early.",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "haven't to",
+    "not have to"
+   ],
+   "w": "No hace falta: don't have to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ better tell your parents the truth.",
+   "o": [
+    "'d",
+    "'ll",
+    "'re",
+    "'ve"
+   ],
+   "w": "You'd better = you had better.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "When I was ten, I ___ (have to) go to bed at nine.",
+   "a": [
+    "had to"
+   ],
+   "w": "Obligación en pasado: had to.",
+   "h": "Ponlo en pasado.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My brother ___ to stay out late last weekend.",
+   "o": [
+    "was allowed",
+    "allowed",
+    "could",
+    "was let"
+   ],
+   "w": "En pasado: was allowed to. Could va sin to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You ___ (need, negative) wash the dishes. I've already done it.",
+   "a": [
+    "needn't",
+    "don't need to",
+    "need not",
+    "do not need to"
+   ],
+   "w": "No hace falta: needn't o don't need to.",
+   "h": "Dos opciones: needn't, o con don't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We'd better ___ noise. The baby's asleep.",
+   "o": [
+    "not make",
+    "don't make",
+    "not to make",
+    "not making"
+   ],
+   "w": "Negativa: had better not + verbo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My parents let me use the car on Sundays.",
+   "st": "I'm",
+   "a": [
+    "allowed to use the car on Sundays"
+   ],
+   "w": "Let me = I'm allowed to.",
+   "h": "Usa allowed to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It wasn't necessary for us to buy a ticket.",
+   "st": "We didn't",
+   "a": [
+    "have to buy a ticket",
+    "need to buy a ticket"
+   ],
+   "w": "No fue necesario: didn't have to.",
+   "h": "Sigue con have to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Put on a coat or you'll get ill.",
+   "st": "You'd",
+   "a": [
+    "better put on a coat",
+    "better put a coat on"
+   ],
+   "w": "Consejo fuerte: had better.",
+   "h": "Usa better, sin to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Are shoes forbidden inside your house? (have to)",
+   "st": "Do I",
+   "a": [
+    "have to take off my shoes inside your house",
+    "have to take my shoes off inside your house",
+    "have to take off my shoes",
+    "have to take my shoes off",
+    "have to take off my shoes in your house",
+    "have to take my shoes off in your house"
+   ],
+   "w": "Pregunta por una obligación: Do I have to…?",
+   "h": "Usa have to take off.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The fridge parliament",
+  "text": [
+   "On the door of the Bennetts' fridge there is a sheet of paper with nine rules. Three of them have a red line through them, and one has a question mark. “It's our parliament,” explains Grace, 15. “Any person in the house can suggest a rule, but at least four of us must vote for it.” There are five people in the family, and nobody is allowed to vote twice.",
+   "It all started two years ago with a big argument about noise. Grace's brother Theo had to share a bedroom with a drum kit, and with Grace, who played it. Their mother was tired of shouting. “I said: write it down, and we'll all sign it,” she remembers. Rule number one still exists: no drums after seven.",
+   "Some rules have disappeared. You don't have to finish everything on your plate any more, and phones are now allowed at breakfast, but only at weekends. Parents aren't always the winners, either. Last month the children voted that adults mustn't answer work emails at dinner. “That one was hard,” admits their father.",
+   "And the question mark? It's next to rule nine: “Grandma should always choose the film on Fridays.” Grandma wrote it herself. “It says should, not must,” says Theo, “so she thinks we have a choice. We'd better not tell her that she already has four votes.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many people must agree to a new rule?",
+    "o": [
+     "At least four",
+     "All five",
+     "Two",
+     "Nine"
+    ],
+    "w": "“At least four of us must vote for it.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? You can play the drums at eight in the evening.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“No drums after seven.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What can't the parents do at dinner?",
+    "o": [
+     "Answer work emails",
+     "Use the fridge",
+     "Choose a film",
+     "Talk about school"
+    ],
+    "w": "“Adults mustn't answer work emails at dinner.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “an angry discussion”.",
+    "a": [
+     "argument"
+    ],
+    "w": "Argument = discusión, pelea: “a big argument about noise”. No es argumento.",
+    "h": "Es un falso amigo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we understand about rule nine?",
+    "o": [
+     "The family is happy to accept it.",
+     "Nobody likes Grandma's films.",
+     "It isn't possible to vote for it.",
+     "Grandma doesn't know the rules."
+    ],
+    "w": "Grandma “already has four votes”: ya está aprobada y le quieren dar una sorpresa."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Can I go to the concert?",
+  "lines": [
+   [
+    "f",
+    "Dad, can I ask you something? Don't say no immediately."
+   ],
+   [
+    "m",
+    "That's a bad start. What is it?"
+   ],
+   [
+    "f",
+    "There's a concert on Friday, in the city. Everybody's going."
+   ],
+   [
+    "m",
+    "Everybody? Who's everybody?"
+   ],
+   [
+    "f",
+    "Well, Nora and Sam. Nora's sister is going too, and she's twenty."
+   ],
+   [
+    "m",
+    "What time does it finish?"
+   ],
+   [
+    "f",
+    "Half past eleven. I know I have to be home by eleven, but it's only this once."
+   ],
+   [
+    "m",
+    "And how are you getting back? You mustn't take the night bus alone."
+   ],
+   [
+    "f",
+    "Nora's sister has got a car. You don't have to do anything!"
+   ],
+   [
+    "m",
+    "Hmm. You had to finish a history project for Monday, I remember."
+   ],
+   [
+    "f",
+    "I'll do it on Thursday. I promise."
+   ],
+   [
+    "m",
+    "All right. Finish it first and show it to me. Then you can go. But you should call me when you leave."
+   ],
+   [
+    "f",
+    "Thank you! You're the best. Oh, one more thing… Could I borrow twenty pounds?"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What day is the concert?",
+    "o": [
+     "Friday",
+     "Thursday",
+     "Monday",
+     "Saturday"
+    ],
+    "w": "“There's a concert on Friday.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time must she normally be home?",
+    "o": [
+     "By eleven",
+     "By half past eleven",
+     "By ten",
+     "By twelve"
+    ],
+    "w": "“I have to be home by eleven.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "She must finish her history ___ before the concert.",
+    "a": [
+     "project"
+    ],
+    "w": "“A history project for Monday.”",
+    "h": "Es un trabajo de clase."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How is she going to get home?",
+    "o": [
+     "By car with a friend's sister",
+     "On the night bus",
+     "With her father",
+     "On foot"
+    ],
+    "w": "“Nora's sister has got a car.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she say “You're the best” before the last question?",
+    "o": [
+     "She's happy, and she wants something more.",
+     "She's angry with him.",
+     "Her father wants to go to the concert too.",
+     "She doesn't need money."
+    ],
+    "w": "Está agradecida y, de paso, prepara el terreno para pedir dinero."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "do the housework",
+   "p": "ˌduː ðə ˈhaʊswɜːk",
+   "m": "hacer las tareas de casa",
+   "x": "We all [do the housework] on Saturdays.",
+   "i": "clean, cook and wash at home",
+   "c": [
+    0.2,
+    4.12
+   ]
+  },
+  {
+   "e": "do the washing-up",
+   "p": "ˌduː ðə ˌwɒʃɪŋ ˈʌp",
+   "m": "fregar los platos",
+   "x": "Whose turn is it to [do the washing-up]?",
+   "i": "clean the plates after dinner",
+   "a": [
+    "wash up",
+    "wash the dishes"
+   ],
+   "c": [
+    4.57,
+    8.87
+   ]
+  },
+  {
+   "e": "take out the rubbish",
+   "p": "teɪk ˌaʊt ðə ˈrʌbɪʃ",
+   "m": "sacar la basura",
+   "x": "Can you [take out the rubbish], please?",
+   "i": "put the bin bag in the street",
+   "c": [
+    9.32,
+    13.13
+   ]
+  },
+  {
+   "e": "tell the truth",
+   "p": "ˌtel ðə ˈtruːθ",
+   "m": "decir la verdad",
+   "x": "Please [tell the truth]: did you break it?",
+   "i": "say what really happened",
+   "c": [
+    13.58,
+    18.24
+   ]
+  },
+  {
+   "e": "tell a lie",
+   "p": "ˌtel ə ˈlaɪ",
+   "m": "decir una mentira",
+   "x": "I never [tell a lie] to my parents.",
+   "i": "say something that isn't true",
+   "a": [
+    "lie"
+   ],
+   "c": [
+    18.69,
+    22.17
+   ]
+  },
+  {
+   "e": "have an argument",
+   "p": "ˌhæv ən ˈɑːɡjumənt",
+   "m": "discutir, pelearse",
+   "x": "They [have an argument] every morning about the bathroom.",
+   "i": "shout because we don't agree",
+   "c": [
+    22.62,
+    27.59
+   ]
+  },
+  {
+   "e": "it's my turn",
+   "p": "ɪts ˈmaɪ tɜːn",
+   "m": "me toca a mí",
+   "x": "[It's my turn] to choose the music!",
+   "i": "I'm the next person to do it",
+   "a": [
+    "it is my turn"
+   ],
+   "c": [
+    28.04,
+    31.64
+   ]
+  },
+  {
+   "e": "make your bed",
+   "p": "ˌmeɪk jɔː ˈbed",
+   "m": "hacer la cama",
+   "x": "You have to [make your bed] before breakfast.",
+   "i": "put the sheets in order in the morning",
+   "c": [
+    32.09,
+    36.65
+   ]
+  },
+  {
+   "e": "be in trouble",
+   "p": "bi ɪn ˈtrʌbl",
+   "m": "estar en un lío",
+   "x": "You [are in trouble]! Mum has seen the window.",
+   "i": "have a problem because of something bad you did",
+   "a": [
+    "'re in trouble"
+   ],
+   "c": [
+    37.1,
+    41.85
+   ]
+  },
+  {
+   "e": "be grounded",
+   "p": "bi ˈɡraʊndɪd",
+   "m": "estar castigado sin salir",
+   "x": "I can't come. I [am grounded] until Sunday.",
+   "i": "not be allowed to go out as a punishment",
+   "a": [
+    "'m grounded"
+   ],
+   "c": [
+    42.3,
+    47.72
+   ]
+  },
+  {
+   "e": "make an effort",
+   "p": "ˌmeɪk ən ˈefət",
+   "m": "hacer un esfuerzo",
+   "x": "[Make an effort] to be on time.",
+   "i": "try hard",
+   "c": [
+    48.17,
+    52.38
+   ]
+  },
+  {
+   "e": "say sorry",
+   "p": "ˌseɪ ˈsɒri",
+   "m": "pedir perdón",
+   "x": "You should [say sorry] to your sister.",
+   "i": "apologise",
+   "c": [
+    52.83,
+    56.91
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is something you loved to do as a child?",
+  "who": "Rachel, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-008-RACHEL-AUSTRALIA-CHILD-HABIT.htm",
+  "embed": "https://player.vimeo.com/video/1057774635?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Rachel grow up?",
+    "o": [
+     "Near a gorge",
+     "In a big city",
+     "On an island",
+     "Near a train station"
+    ],
+    "w": "Creció cerca de un gorge, un desfiladero con bosque."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was Rachel like as a child?",
+    "o": [
+     "Very active",
+     "Very shy",
+     "Very serious",
+     "Very lazy"
+    ],
+    "w": "Paseaba, montaba en bici y jugaba fuera."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Rachel feel about growing up without modern phones?",
+    "o": [
+     "Grateful",
+     "Sorry",
+     "Angry",
+     "Bored"
+    ],
+    "w": "Se alegra de que no los hubiera entonces."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which animals does Rachel mention?",
+    "o": [
+     "Kangaroos",
+     "Snakes",
+     "Crocodiles",
+     "Koalas"
+    ],
+    "w": "Donde vivía había muchos animales, como los canguros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“I sound old saying that.” What does Rachel mean?",
+    "o": [
+     "It's something that older people say.",
+     "Her voice is changing.",
+     "She doesn't remember well.",
+     "She would like to be a child again now."
+    ],
+    "w": "Bromea: es un comentario típico de alguien mayor."
+   }
+  ]
+ }
+}

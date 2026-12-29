@@ -1,0 +1,599 @@
+{
+ "id": "u39",
+ "title": "As long as you're well",
+ "topic": "Condicionales, wish y alternativas a if",
+ "theory": [
+  {
+   "t": "Del hecho al condicional",
+   "p": "Clave de las transformaciones: el condicional dice lo contrario del hecho. Hecho presente: segundo condicional. Hecho pasado: tercero. I'm tired, so I won't go = If I weren't tired, I'd go.",
+   "x": [
+    "I didn't sleep, so I failed. = If I had slept, I wouldn't have failed."
+   ],
+   "w": "If I didn't sleep, I wouldn't fail ✗ para un hecho pasado: If I had slept, I wouldn't have failed."
+  },
+  {
+   "t": "Wish: del hecho al deseo",
+   "p": "También cambia el signo. I don't have time = I wish I had time. I ate too much = I wish I hadn't eaten so much. It's a pity y I regret son pistas habituales.",
+   "x": [
+    "I wish I could sleep.",
+    "I wish I hadn't said that."
+   ],
+   "w": "I regret I didn't go = I wish I went ✗. Hecho pasado: I wish I had gone."
+  },
+  {
+   "t": "Unless, provided that, as long as",
+   "p": "Unless = if not. Provided that y as long as = only if. Detrás, presente aunque hablen del futuro.",
+   "x": [
+    "I won't go unless you come.",
+    "You'll recover as long as you rest."
+   ],
+   "w": "Unless you don't rest ✗. Ya es negativo: Unless you rest."
+  },
+  {
+   "t": "In case, otherwise y or else",
+   "p": "In case = por si; no significa if. Otherwise y or else = si no. If you don't stop, you'll get ill = Stop, otherwise you'll get ill.",
+   "x": [
+    "Take your card in case you need it.",
+    "Drink water, or else you'll feel dizzy."
+   ],
+   "w": "Call me in case you need help ✗ si es «si la necesitas»: Call me if you need help."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I hadn't eaten that seafood, I ___ ill last night.",
+   "o": [
+    "wouldn't have been",
+    "wouldn't be",
+    "won't be",
+    "hadn't been"
+   ],
+   "w": "Hecho pasado: tercer condicional.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I wish I ___ so worried about my health all the time.",
+   "o": [
+    "weren't",
+    "am not",
+    "won't be",
+    "hadn't been"
+   ],
+   "w": "Hecho presente: wish + pasado.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You can go running ___ the doctor agrees.",
+   "o": [
+    "provided that",
+    "unless",
+    "otherwise",
+    "in case of"
+   ],
+   "w": "Solo si el médico está de acuerdo: provided that.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Keep this number ___ there's an emergency.",
+   "o": [
+    "in case",
+    "unless",
+    "as long as",
+    "otherwise"
+   ],
+   "w": "Como precaución: in case.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I don't have a garden, so I can't grow vegetables.",
+   "st": "If I had a garden,",
+   "a": [
+    "I could grow vegetables",
+    "I would be able to grow vegetables",
+    "I'd be able to grow vegetables"
+   ],
+   "w": "Hecho presente: If I had…, I could…",
+   "h": "Can't pasa a afirmativo: could.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "It's a pity I can't sleep better.",
+   "st": "I wish",
+   "a": [
+    "I could sleep better"
+   ],
+   "w": "Can't pasa a could.",
+   "h": "Usa could.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "If you don't stop smoking, you won't get better.",
+   "st": "You won't get better",
+   "a": [
+    "unless you stop smoking"
+   ],
+   "w": "Unless = if not, con verbo afirmativo.",
+   "h": "Empieza con unless.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Eat something now, ___ you'll feel weak later.",
+   "a": [
+    "otherwise",
+    "or",
+    "or else"
+   ],
+   "w": "Otherwise = si no. También vale or.",
+   "h": "Significa if not.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Rob didn't wear a helmet, so he was badly hurt.",
+   "st": "If Rob had worn a helmet,",
+   "a": [
+    "he wouldn't have been badly hurt",
+    "he would not have been badly hurt",
+    "he wouldn't have been hurt so badly",
+    "he wouldn't have been so badly hurt"
+   ],
+   "w": "Hecho pasado: would not have been + participio.",
+   "h": "Usa wouldn't have been.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I regret not going to the doctor earlier.",
+   "st": "I wish",
+   "a": [
+    "I had gone to the doctor earlier",
+    "I'd gone to the doctor earlier"
+   ],
+   "w": "Lamenta algo pasado: wish + past perfect.",
+   "h": "Pasa not going a afirmativo.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You can only use the pool if you wear a cap. (long)",
+   "st": "You can use the pool as",
+   "a": [
+    "long as you wear a cap"
+   ],
+   "w": "Only if = as long as.",
+   "h": "Sigue con long as.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Without her sister's help, she would have given up.",
+   "st": "If her sister",
+   "a": [
+    "hadn't helped her, she would have given up",
+    "had not helped her, she would have given up",
+    "hadn't helped her, she'd have given up"
+   ],
+   "w": "Without = if… hadn't.",
+   "h": "Usa hadn't helped her.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The prescription you can't buy",
+  "text": [
+   "Dr Amara Nwosu keeps two pads of paper on her desk. One is for medicines. The other is green, and what she writes on it sounds more like advice from a grandmother: join a choir, plant something, have lunch with somebody on Thursdays. If a patient needs antibiotics, she prescribes antibiotics. But around one in five of the people who come to see her, she says, wouldn't be there if they weren't lonely.",
+   "The practice is called social prescribing, and several countries have been trying it for years. A doctor refers the patient to a “link worker”, who finds a local activity and, provided that the patient agrees, goes along the first time. “That last part is crucial,” Dr Nwosu insists. “Nobody walks into a room full of strangers just because it's written on a green paper.”",
+   "Does it work? The evidence is promising, although it is far from complete. People who take part often report feeling better and visit their doctor less, but it is hard to know what would have happened if they had been left alone. Critics also point out that a walking group is no use unless there is a safe place to walk, and that governments may see it as a cheap way to avoid hiring psychologists.",
+   "Dr Nwosu shares some of those doubts. “I wish we had both,” she says. “A choir doesn't replace therapy.” Still, she remembers a retired bus driver whose blood pressure would not come down. If he had been given another pill, he would probably have taken it. Instead, she sent him to a group that repairs radios. His blood pressure is still slightly high. “But he hasn't missed a single Thursday,” she says, “and he's stopped asking me how long he's got left.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Dr Nwosu believes that many of her patients are ill because they need company.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "Uno de cada cinco no iría “if they weren't lonely”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the “link worker” do?",
+    "o": [
+     "Accompanies the patient to the first session",
+     "Decides which medicine the patient needs",
+     "Teaches the activity to groups of patients",
+     "Checks the patient's blood pressure weekly"
+    ],
+    "w": "“Goes along the first time.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that is a SYNONYM of “extremely important”.",
+    "a": [
+     "crucial"
+    ],
+    "w": "Crucial: “That last part is crucial”.",
+    "h": "Es un adjetivo parecido en español."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means the OPPOSITE of “dangerous”.",
+    "a": [
+     "safe"
+    ],
+    "w": "Safe = seguro: “a safe place to walk”.",
+    "h": "Describe un lugar para pasear."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Dr Nwosu's opinion of social prescribing?",
+    "o": [
+     "It is useful, but it can't replace other treatments.",
+     "It should replace most of the medicines we use now.",
+     "It only works with patients who are already retired.",
+     "It is a cheap solution that helps governments more."
+    ],
+    "w": "Comparte algunas dudas: “A choir doesn't replace therapy”, pero ve resultados."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Night shift",
+  "lines": [
+   [
+    "m",
+    "Thanks for coming in, Sofia. You said on the form that you're always tired."
+   ],
+   [
+    "f",
+    "Yes. I fall asleep in class, and then at night I'm wide awake."
+   ],
+   [
+    "m",
+    "What time do you go to bed?"
+   ],
+   [
+    "f",
+    "About eleven. But I look at my phone until one or two."
+   ],
+   [
+    "m",
+    "I see. And if you left the phone in another room?"
+   ],
+   [
+    "f",
+    "I'd miss something! My friends write at all hours."
+   ],
+   [
+    "m",
+    "What was the last important thing that arrived after midnight?"
+   ],
+   [
+    "f",
+    "Um… a video of a cat on a skateboard."
+   ],
+   [
+    "m",
+    "Well, you'd have survived without it. Look, I'm not going to tell you to give up your phone. Let's try something for one week."
+   ],
+   [
+    "f",
+    "What is it?"
+   ],
+   [
+    "m",
+    "Charge it in the kitchen. You can keep an alarm clock by your bed, so there's no excuse. And no coffee after four."
+   ],
+   [
+    "f",
+    "Not even before an exam?"
+   ],
+   [
+    "m",
+    "Especially before an exam. If you'd slept properly last month, you'd probably have remembered more."
+   ],
+   [
+    "f",
+    "How do you know about last month?"
+   ],
+   [
+    "m",
+    "You wrote that on the form too. In capital letters."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Sofia's problem?",
+    "o": [
+     "She can't sleep at night and is tired by day.",
+     "She sleeps too much at the weekend.",
+     "She drinks no coffee and has headaches.",
+     "She has lost her phone and feels nervous."
+    ],
+    "w": "Se duerme en clase y “at night I'm wide awake”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where should she charge her phone?",
+    "o": [
+     "In the kitchen",
+     "By her bed",
+     "At school",
+     "In the living room"
+    ],
+    "w": "“Charge it in the kitchen.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "She mustn't drink ___ after four.",
+    "a": [
+     "coffee"
+    ],
+    "w": "“No coffee after four.”",
+    "h": "Es una bebida."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the last message she got after midnight?",
+    "o": [
+     "Something completely unimportant",
+     "An invitation to a friend's party",
+     "A reminder about her exam",
+     "A message from her worried mother"
+    ],
+    "w": "“A video of a cat on a skateboard.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What can we work out about last month's exam?",
+    "o": [
+     "It went badly for her.",
+     "She forgot to go to it.",
+     "She got excellent marks.",
+     "It was cancelled that day."
+    ],
+    "w": "Lo escribió “in capital letters”, y él cree que durmiendo habría recordado más."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "a balanced diet",
+   "p": "ə ˌbælənst ˈdaɪət",
+   "m": "una dieta equilibrada",
+   "x": "You need [a balanced diet] to stay well.",
+   "i": "the right mix of different foods",
+   "c": [
+    0.2,
+    3.96
+   ]
+  },
+  {
+   "e": "be under a lot of stress",
+   "p": "bi ˌʌndər ə ˌlɒt əv ˈstres",
+   "m": "tener mucho estrés",
+   "x": "She [is under a lot of stress] at the moment.",
+   "i": "feel very worried and tense",
+   "a": [
+    "'s under a lot of stress"
+   ],
+   "c": [
+    4.41,
+    8.89
+   ]
+  },
+  {
+   "e": "recover from",
+   "p": "rɪˈkʌvə frəm",
+   "m": "recuperarse de",
+   "x": "It took him a month to [recover from] the flu.",
+   "i": "get well after",
+   "c": [
+    9.34,
+    13.07
+   ]
+  },
+  {
+   "e": "prevention is better than cure",
+   "p": "prɪˌvenʃn ɪz ˌbetə ðən ˈkjʊə",
+   "m": "más vale prevenir que curar",
+   "x": "Get the vaccine. [Prevention is better than cure].",
+   "i": "It's better to avoid the problem than to solve it later",
+   "c": [
+    13.52,
+    19.36
+   ]
+  },
+  {
+   "e": "be prone to",
+   "p": "bi ˈprəʊn tə",
+   "m": "ser propenso a",
+   "x": "He [is prone to] headaches.",
+   "i": "often suffer from",
+   "a": [
+    "'s prone to"
+   ],
+   "c": [
+    19.81,
+    22.77
+   ]
+  },
+  {
+   "e": "sedentary lifestyle",
+   "p": "ˈsedntri ˌlaɪfstaɪl",
+   "m": "estilo de vida sedentario",
+   "x": "A [sedentary lifestyle] is bad for your heart.",
+   "i": "a way of living with almost no exercise",
+   "c": [
+    23.22,
+    28.27
+   ]
+  },
+  {
+   "e": "well-being",
+   "p": "ˌwel ˈbiːɪŋ",
+   "m": "bienestar",
+   "x": "Sleep is essential for your [well-being].",
+   "i": "the state of being healthy and happy",
+   "c": [
+    28.72,
+    32.35
+   ]
+  },
+  {
+   "e": "wide awake",
+   "p": "ˌwaɪd əˈweɪk",
+   "m": "completamente despierto",
+   "x": "It's three in the morning and I'm [wide awake].",
+   "i": "not sleepy at all",
+   "c": [
+    32.8,
+    36.99
+   ]
+  },
+  {
+   "e": "side effect",
+   "p": "ˈsaɪd ɪˌfekt",
+   "m": "efecto secundario",
+   "x": "Feeling sleepy is a common [side effect].",
+   "i": "an extra and usually unwanted result of a medicine",
+   "c": [
+    37.44,
+    41.68
+   ]
+  },
+  {
+   "e": "take its toll",
+   "p": "ˌteɪk ɪts ˈtəʊl",
+   "m": "pasar factura",
+   "x": "Working at night can [take its toll].",
+   "i": "have a bad effect after some time",
+   "c": [
+    42.13,
+    46.11
+   ]
+  },
+  {
+   "e": "in moderation",
+   "p": "ɪn ˌmɒdəˈreɪʃn",
+   "m": "con moderación",
+   "x": "Chocolate is fine [in moderation].",
+   "i": "in reasonable amounts, not too much",
+   "c": [
+    46.56,
+    50.2
+   ]
+  },
+  {
+   "e": "peace of mind",
+   "p": "ˌpiːs əv ˈmaɪnd",
+   "m": "tranquilidad",
+   "x": "A check-up will give you [peace of mind].",
+   "i": "the feeling that you have nothing to worry about",
+   "c": [
+    50.65,
+    54.69
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you prefer natural or modern medicine?",
+  "who": "Arthur, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-009-ARTHUR-NATURAL-VS-MODERN-MEDICINE.htm",
+  "embed": "https://player.vimeo.com/video/1058144717?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which type of medicine does Arthur prefer?",
+    "o": [
+     "Modern medicine",
+     "Natural medicine",
+     "Neither of them",
+     "He can't decide"
+    ],
+    "w": "Prefiere la medicina moderna, aunque ha usado las dos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does his family use, apart from hospitals?",
+    "o": [
+     "Traditional Chinese medicine",
+     "Homeopathy",
+     "Special diets from India",
+     "Nothing else at all"
+    ],
+    "w": "Usan medicina tradicional china: raíces y hierbas hervidas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does he trust modern medicine?",
+    "o": [
+     "It is supported by research.",
+     "It is cheaper for patients.",
+     "It has no side effects at all.",
+     "It was invented in his country."
+    ],
+    "w": "Porque hay investigación y pruebas detrás de cada tratamiento."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Arthur's professional background?",
+    "o": [
+     "He trained in health.",
+     "He studied law.",
+     "He owns a herb shop.",
+     "He teaches chemistry."
+    ],
+    "w": "Se formó como profesional sanitario."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Herbs are used to treat “ailments”. What are “ailments”?",
+    "o": [
+     "illnesses that are usually not serious",
+     "plants that grow in water",
+     "traditional recipes",
+     "people who are in hospital"
+    ],
+    "w": "Ailment = dolencia."
+   }
+  ]
+ }
+}

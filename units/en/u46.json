@@ -1,0 +1,100 @@
+{
+ "id": "u46",
+ "topic": "Phone and video calls",
+ "who": "Terran, from the USA, about 1 minute",
+ "theory": [
+  {
+   "t": "Opening, transferring and leaving a message",
+   "p": "On the phone: This is Ana (not I am Ana). Could I speak to…? I'll put you through = I'll connect you. Hold on = wait. Could I leave a message? Can I take a message?",
+   "w": "Hello, I am Ana ✗. On the phone: Hello, this is Ana."
+  },
+  {
+   "t": "Asking for clarification",
+   "p": "Could you repeat that? Could you speak up? = louder. What do you mean by…? Did you say fifteen or fifty? You mean…, right? Ask about the exact detail, not only Sorry?",
+   "w": "Can you repeat me the date? ✗. Say: Can you repeat the date?"
+  },
+  {
+   "t": "Confirming what was said",
+   "p": "So, just to confirm… Let me read that back to you. In reported speech the tense moves back: He said the server was down. You said you would call.",
+   "w": "She told that she will call ✗. Say: She said that she would call."
+  },
+  {
+   "t": "Live technical problems",
+   "p": "You're breaking up = I can't hear you well. The screen has frozen = it isn't moving. I got cut off = the call ended suddenly. Present perfect for what has just happened: We've lost Tom.",
+   "w": "Your screen is freezed ✗. Freeze, froze, frozen: Your screen has frozen."
+  }
+ ],
+ "grammar": [
+  "On the phone: this is.",
+  "Speak up = speak louder.",
+  "You're breaking up = I can only hear parts of what you say.",
+  "Will becomes would in reported speech.",
+  [
+   "Hold on = wait.",
+   "It has two letters."
+  ],
+  [
+   "Get cut off = lose the connection.",
+   "Cut, cut, …"
+  ],
+  "It asks about the exact detail.",
+  "The caller leaves a message; the person who answers takes it.",
+  [
+   "Is becomes was.",
+   "Change the tense of is."
+  ],
+  [
+   "Could I speak to…? is the usual phrase.",
+   "Use I speak to."
+  ],
+  [
+   "What do you mean by…?",
+   "Use mean by."
+  ],
+  [
+   "If or whether, had received and our → their.",
+   "Careful: our changes."
+  ]
+ ],
+ "reading": [
+  "It introduces his point: “a call is not a room”.",
+  "“A delay of half a second.”",
+  "“Repeat numbers, always”: fifteen and fifty were confused.",
+  [
+   "Nod: “nodding and hoping”.",
+   "It ends in -ing."
+  ],
+  "His colleague was joining at night, with her children asleep in the room."
+ ],
+ "listening": [
+  "“We're closing one floor for repairs.”",
+  "“One, five”: she repeats the digits one by one.",
+  [
+   "“The one in Porto.”",
+   "It is a city in Portugal."
+  ],
+  "“That was a tunnel.”",
+  "“I'll wait for your email before I send anything.”"
+ ],
+ "video": [
+  "She works on camera and as a voice actress.",
+  "She was a personal trainer, a nutritionist and a yoga teacher.",
+  "She did not have the best experience there as a woman and a professional.",
+  "She is a self-employed business owner.",
+  "Hands down = without any doubt."
+ ],
+ "vocab": [
+  "connect a caller to another person",
+  "end a phone call",
+  "manage to contact by phone",
+  "not be on time",
+  "when you can't hear well on a call",
+  "the person is already on another call",
+  "join a call by phone",
+  "an area with the same time",
+  "make short contact to exchange news",
+  "very easy to understand or hear",
+  "speak while another person is speaking",
+  "with little time to prepare"
+ ]
+}

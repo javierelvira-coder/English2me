@@ -1,0 +1,598 @@
+{
+ "id": "u37",
+ "title": "Get it fixed",
+ "topic": "Pasiva y have something done",
+ "theory": [
+  {
+   "t": "La pasiva en todos los tiempos",
+   "p": "Solo cambia be; el participio no se mueve. Is being repaired, has been repaired, had been repaired, will be repaired, must be repaired.",
+   "x": [
+    "My car is being repaired.",
+    "The date has been changed.",
+    "It can't be done today."
+   ],
+   "w": "The road is repairing ✗. Está siendo reparada: is being repaired."
+  },
+  {
+   "t": "Have something done: encargar algo",
+   "p": "Have + cosa + participio: otra persona lo hace para ti, normalmente porque se lo pides o pagas. Get es más informal. El orden es importante.",
+   "x": [
+    "I had my hair cut yesterday.",
+    "We're having the kitchen painted.",
+    "Get it checked!"
+   ],
+   "w": "I cut my hair at the hairdresser's ✗. No lo hiciste tú: I had my hair cut."
+  },
+  {
+   "t": "Have something stolen: algo que te ocurre",
+   "p": "La misma estructura cuenta algo desagradable que te pasa sin haberlo pedido.",
+   "x": [
+    "She had her bag stolen.",
+    "They had their flight cancelled."
+   ],
+   "w": "She was stolen her bag ✗. Se dice: She had her bag stolen."
+  },
+  {
+   "t": "Need + -ing y get somebody to do",
+   "p": "Need + -ing tiene sentido pasivo: hace falta hacerlo. Get + persona + to + verbo: convencer o encargar a alguien. Have + persona + verbo sin to significa lo mismo.",
+   "x": [
+    "The windows need cleaning.",
+    "I got my brother to help me.",
+    "I'll have someone call you."
+   ],
+   "w": "I got him help me ✗. Con get, to: I got him to help me."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm going to have my eyes ___ next week.",
+   "o": [
+    "tested",
+    "testing",
+    "test",
+    "to test"
+   ],
+   "w": "Have + cosa + participio.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Sorry, the lift is ___ repaired at the moment.",
+   "o": [
+    "being",
+    "been",
+    "be",
+    "having"
+   ],
+   "w": "En marcha: is being repaired.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Your shoes are dirty. They need ___.",
+   "o": [
+    "cleaning",
+    "to clean",
+    "cleaned",
+    "be cleaned"
+   ],
+   "w": "Need + -ing: necesitan que alguien los limpie.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Paula ___ her phone stolen on the underground.",
+   "o": [
+    "had",
+    "was",
+    "has been",
+    "did"
+   ],
+   "w": "Algo desagradable que le ocurrió: had her phone stolen.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The results haven't ___ (publish) yet.",
+   "a": [
+    "been published"
+   ],
+   "w": "Have + been + participio.",
+   "h": "Son dos palabras y la primera es been.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We had the roof ___ (repair) after the storm.",
+   "a": [
+    "repaired"
+   ],
+   "w": "Have + cosa + participio.",
+   "h": "Es un participio.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I finally got my dad ___ the doctor.",
+   "o": [
+    "to see",
+    "see",
+    "seeing",
+    "seen"
+   ],
+   "w": "Get + persona + to + verbo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "All mobile phones must ___ during the performance.",
+   "o": [
+    "be switched off",
+    "switch off",
+    "been switched off",
+    "being switched off"
+   ],
+   "w": "Modal + be + participio.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The hairdresser cut Leo's hair on Friday.",
+   "st": "Leo",
+   "a": [
+    "had his hair cut on Friday",
+    "got his hair cut on Friday"
+   ],
+   "w": "Leo no lo hizo él mismo: had his hair cut.",
+   "h": "Usa had his hair…",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They have cancelled all the trains.",
+   "st": "All the trains",
+   "a": [
+    "have been cancelled",
+    "have been canceled"
+   ],
+   "w": "Present perfect pasivo: have been + participio.",
+   "h": "Usa have been.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody broke our car window last night. (have)",
+   "st": "Last night we",
+   "a": [
+    "had our car window broken",
+    "had a car window broken"
+   ],
+   "w": "Experiencia desagradable: had + cosa + participio.",
+   "h": "Usa had our car window…",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's necessary to water these plants every day. (need)",
+   "st": "These plants",
+   "a": [
+    "need watering every day",
+    "need to be watered every day"
+   ],
+   "w": "Need + -ing = need to be + participio.",
+   "h": "Usa need y water en -ing.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The town that refuses to throw things away",
+  "text": [
+   "When Birgit Aas had her coffee machine repaired for the third time, the shop assistant laughed. A new one, he told her, would be cheaper. She took the machine home, wrote to the local newspaper and asked a question: how many things are thrown away in our town because nobody knows how to fix them? She was sent more than four hundred answers.",
+   "Five years later, Lillevik has a street that is known as the Mending Mile. You can have a zip replaced, get a chair glued or have your grandmother's radio brought back to life. Prices are kept low because most of the work is done by apprentices, who are supervised by retired experts. Nothing is accepted unless the owner stays and watches. “We want people to understand what's inside their things,” says Birgit.",
+   "The idea has not been welcomed by everyone. A local electrical shop has had to close, and its owner says that nobody can compete with volunteers. Birgit admits that mistakes were made. The two sides now have an agreement: anything that can't be repaired is replaced through local shops, and the shops, in turn, pay for the apprentices' tools.",
+   "Visitors often ask what the strangest repair has been. Last winter a man came in with a garden gnome whose head had been knocked off by a football. It was worth about three euros. He was told that it would take two hours, and he waited. “It had been given to him by his daughter,” says Birgit. “You can't have that delivered the next day in a cardboard box.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Birgit write to the newspaper?",
+    "o": [
+     "She was told to buy a new machine.",
+     "She wanted to sell her coffee machine.",
+     "Her machine was broken by the shop.",
+     "She was looking for a job as a repairer."
+    ],
+    "w": "Le dijeron que “a new one” saldría más barata."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who does most of the repairs?",
+    "o": [
+     "Apprentices",
+     "Retired experts",
+     "The owners",
+     "Shop assistants"
+    ],
+    "w": "“Most of the work is done by apprentices.” Los expertos supervisan."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What rule is there for customers?",
+    "o": [
+     "They have to be there during the repair.",
+     "They have to bring their own tools.",
+     "They must be residents of Lillevik.",
+     "They must pay before the work begins."
+    ],
+    "w": "“Nothing is accepted unless the owner stays and watches.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “people who are learning a job by doing it”.",
+    "a": [
+     "apprentices"
+    ],
+    "w": "Apprentices = aprendices: “done by apprentices”.",
+    "h": "Los supervisan expertos jubilados."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Birgit tell the story of the gnome?",
+    "o": [
+     "To show that an object's value isn't only its price",
+     "To explain why some repairs are too expensive",
+     "To complain about people who waste her time",
+     "To prove that anything at all can be repaired"
+    ],
+    "w": "Valía tres euros, pero era un regalo de su hija."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The landlord",
+  "lines": [
+   [
+    "m",
+    "Hello, Mr Grant speaking."
+   ],
+   [
+    "f",
+    "Hi, it's Anya, from flat 5. I'm calling about the heating again. It still isn't working."
+   ],
+   [
+    "m",
+    "Really? I had it checked on Monday."
+   ],
+   [
+    "f",
+    "Yes, a man came, but he said a part needed replacing. I haven't been told anything since then."
+   ],
+   [
+    "m",
+    "Oh dear. I'm sorry, that message was never passed on to me."
+   ],
+   [
+    "f",
+    "It's four degrees outside, and we've been sleeping in our coats."
+   ],
+   [
+    "m",
+    "That's not acceptable. I'll get the company to send someone today."
+   ],
+   [
+    "f",
+    "Thank you. And there's something else. The front door was forced last night, and my neighbour had her bicycle stolen."
+   ],
+   [
+    "m",
+    "What? Has it been reported to the police?"
+   ],
+   [
+    "f",
+    "Yes, this morning. But the lock still needs changing."
+   ],
+   [
+    "m",
+    "I'll have that done first. And I'll have two electric heaters delivered to you this afternoon."
+   ],
+   [
+    "f",
+    "That would be great. Could we have the repair confirmed in writing, please?"
+   ],
+   [
+    "m",
+    "Of course. You'll be sent an email within the hour."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the problem with the heating?",
+    "o": [
+     "It needs a new part.",
+     "It is too expensive to use.",
+     "It makes a lot of noise.",
+     "It was stolen last night."
+    ],
+    "w": "“A part needed replacing.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happened to Anya's neighbour?",
+    "o": [
+     "Her bicycle was stolen.",
+     "Her heating broke down.",
+     "She lost her keys.",
+     "She was hurt last night."
+    ],
+    "w": "“My neighbour had her bicycle stolen.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Mr Grant will have two electric ___ delivered this afternoon.",
+    "a": [
+     "heaters"
+    ],
+    "w": "“I'll have two electric heaters delivered to you.”",
+    "h": "Dan calor."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why hadn't Mr Grant done anything?",
+    "o": [
+     "Nobody had told him about the part.",
+     "He was away on a business trip.",
+     "He thought that Anya had moved out.",
+     "He didn't want to pay for the repair."
+    ],
+    "w": "“That message was never passed on to me.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Anya ask for an email?",
+    "o": [
+     "She wants proof of what he has promised.",
+     "She can't understand him on the phone.",
+     "She needs it to report the bicycle to the police.",
+     "She prefers not to speak to him again."
+    ],
+    "w": "Ya hubo un mensaje perdido, así que lo quiere “in writing”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be fed up with",
+   "p": "bi ˌfed ˈʌp wɪð",
+   "m": "estar harto de",
+   "x": "I [am fed up with] this slow internet.",
+   "i": "be tired of and annoyed by",
+   "a": [
+    "'m fed up with"
+   ],
+   "c": [
+    0.2,
+    3.49
+   ]
+  },
+  {
+   "e": "ask for a refund",
+   "p": "ˌɑːsk fər ə ˈriːfʌnd",
+   "m": "pedir la devolución del dinero",
+   "x": "If it breaks, [ask for a refund].",
+   "i": "say that you want your money back",
+   "c": [
+    3.94,
+    8.25
+   ]
+  },
+  {
+   "e": "be under guarantee",
+   "p": "bi ˌʌndə ˌɡærənˈtiː",
+   "m": "estar en garantía",
+   "x": "The laptop [is under guarantee] until May.",
+   "i": "be repaired for free if it breaks",
+   "a": [
+    "'s under guarantee",
+    "is under warranty"
+   ],
+   "c": [
+    8.7,
+    13.37
+   ]
+  },
+  {
+   "e": "wear out",
+   "p": "ˌweər ˈaʊt",
+   "m": "desgastarse",
+   "x": "Cheap shoes [wear out] quickly.",
+   "i": "become useless after a lot of use",
+   "c": [
+    13.82,
+    17.45
+   ]
+  },
+  {
+   "e": "as good as new",
+   "p": "əz ˌɡʊd əz ˈnjuː",
+   "m": "como nuevo",
+   "x": "After the repair, my bike is [as good as new].",
+   "i": "in perfect condition again",
+   "c": [
+    17.9,
+    22.64
+   ]
+  },
+  {
+   "e": "do it yourself",
+   "p": "ˌduː ɪt jɔːˈself",
+   "m": "hazlo tú mismo (bricolaje)",
+   "x": "Painting is easy: you can [do it yourself].",
+   "i": "manage without paying a professional",
+   "c": [
+    23.09,
+    27.64
+   ]
+  },
+  {
+   "e": "keep the receipt",
+   "p": "ˌkiːp ðə rɪˈsiːt",
+   "m": "guardar el recibo",
+   "x": "[Keep the receipt] in case you want to change it.",
+   "i": "not throw away the proof that you paid",
+   "c": [
+    28.09,
+    31.7
+   ]
+  },
+  {
+   "e": "daylight robbery",
+   "p": "ˌdeɪlaɪt ˈrɒbəri",
+   "m": "un robo, un atraco (precio)",
+   "x": "Six pounds for water? That's [daylight robbery]!",
+   "i": "a ridiculously high price",
+   "c": [
+    32.15,
+    37.42
+   ]
+  },
+  {
+   "e": "put up with",
+   "p": "ˌpʊt ˈʌp wɪð",
+   "m": "aguantar, soportar",
+   "x": "I won't [put up with] this noise any longer.",
+   "i": "accept without complaining",
+   "c": [
+    37.87,
+    41.37
+   ]
+  },
+  {
+   "e": "deal with",
+   "p": "ˈdiːl wɪð",
+   "m": "ocuparse de",
+   "x": "Who can [deal with] this problem?",
+   "i": "take care of",
+   "c": [
+    41.82,
+    45.21
+   ]
+  },
+  {
+   "e": "fall apart",
+   "p": "ˌfɔːl əˈpɑːt",
+   "m": "caerse a pedazos",
+   "x": "This old sofa is going to [fall apart].",
+   "i": "break into pieces",
+   "c": [
+    45.66,
+    49.63
+   ]
+  },
+  {
+   "e": "get in touch with",
+   "p": "ˌɡet ɪn ˈtʌtʃ wɪð",
+   "m": "ponerse en contacto con",
+   "x": "Please [get in touch with] our service centre.",
+   "i": "write to or call",
+   "a": [
+    "contact"
+   ],
+   "c": [
+    50.08,
+    54.39
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever had a makeover?",
+  "who": "Veronica, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-050-Veronica-Makeover.htm",
+  "embed": "https://player.vimeo.com/video/782005969?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Has Veronica ever had a makeover?",
+    "o": [
+     "No, but the idea appeals to her.",
+     "Yes, she had one on a television show.",
+     "Yes, she has one every year.",
+     "No, and she would hate it."
+    ],
+    "w": "Nunca, pero cree que sería divertido."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does she know about makeovers?",
+    "o": [
+     "She has watched TV shows about them.",
+     "Her best friend is a hairdresser.",
+     "She has read about them in magazines.",
+     "Her sister has had several."
+    ],
+    "w": "Ha visto muchos programas de televisión."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does she like most about them?",
+    "o": [
+     "Seeing how happy people look afterwards",
+     "Learning how to put make-up on",
+     "Finding out how much clothes cost",
+     "Guessing how old the people are"
+    ],
+    "w": "Le encanta la expresión de la persona al final."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Veronica say about her hair?",
+    "o": [
+     "She has had the same style for years.",
+     "She has just had it cut very short.",
+     "She changes the colour nearly every month.",
+     "She always cuts it herself at home."
+    ],
+    "w": "Lleva varios años con el mismo peinado."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which of these is a makeover?",
+    "o": [
+     "Having your hair and clothes completely changed",
+     "Having your whole flat cleaned by a professional",
+     "Getting your money back in a shop",
+     "Making your bed in the morning"
+    ],
+    "w": "Makeover = cambio de imagen."
+   }
+  ]
+ }
+}

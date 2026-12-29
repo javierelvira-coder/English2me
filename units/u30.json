@@ -1,0 +1,591 @@
+{
+ "id": "u30",
+ "title": "One planet",
+ "topic": "Primer y segundo condicional",
+ "theory": [
+  {
+   "t": "Primer condicional: situaciones reales",
+   "p": "If + presente, will + verbo. Para algo que puede pasar de verdad. En lugar de will también valen can, may o un imperativo.",
+   "x": [
+    "If it's sunny, we'll go by bike.",
+    "If you see plastic on the beach, pick it up."
+   ],
+   "w": "If it will be sunny ✗. Detrás de if, presente: If it's sunny."
+  },
+  {
+   "t": "Segundo condicional: situaciones imaginarias",
+   "p": "If + pasado, would + verbo. Para algo irreal o poco probable ahora. El pasado no habla de ayer: marca que es imaginario.",
+   "x": [
+    "If I had a garden, I'd grow tomatoes.",
+    "What would you do if there were no water?"
+   ],
+   "w": "If I would have a garden ✗. Detrás de if, pasado: If I had a garden."
+  },
+  {
+   "t": "If I were you y las formas con were",
+   "p": "En el segundo condicional se suele usar were con todas las personas: If I were, if he were. If I were you, I'd… sirve para dar consejos.",
+   "x": [
+    "If I were you, I'd walk.",
+    "If she were here, she'd help us."
+   ],
+   "w": "If I was you, I will… ✗. Mejor: If I were you, I would…"
+  },
+  {
+   "t": "Unless = if not",
+   "p": "Unless significa «si no» o «a menos que» y va con el verbo en afirmativo. Si if va al principio, se pone coma entre las dos partes.",
+   "x": [
+    "We'll be late unless we leave now.",
+    "Unless we act, nothing will change."
+   ],
+   "w": "Unless you don't hurry ✗. Ya es negativo: Unless you hurry."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If we ___ less meat, we'll save a lot of water.",
+   "o": [
+    "eat",
+    "will eat",
+    "ate",
+    "would eat"
+   ],
+   "w": "Primer condicional: if + presente.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I had more time, I ___ join the environment club.",
+   "o": [
+    "would",
+    "will",
+    "had",
+    "am"
+   ],
+   "w": "Segundo condicional: would + verbo.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ you, I'd take the train.",
+   "o": [
+    "were",
+    "am",
+    "would be",
+    "be"
+   ],
+   "w": "La fórmula para aconsejar es If I were you.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There's a lot to do. We won't finish today ___ everybody helps.",
+   "o": [
+    "unless",
+    "if",
+    "when",
+    "because"
+   ],
+   "w": "Unless = if not: si no ayuda todo el mundo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If you turn off the tap, you ___ (save) six litres a minute.",
+   "a": [
+    "will save",
+    "'ll save"
+   ],
+   "w": "Primer condicional: will + verbo.",
+   "h": "Es una situación real: usa will.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What would happen if all the bees ___ (die)?",
+   "a": [
+    "died"
+   ],
+   "w": "Situación imaginaria: if + pasado.",
+   "h": "Detrás de if, pasado simple.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "She ___ here if she weren't ill.",
+   "o": [
+    "would be",
+    "will be",
+    "were",
+    "is"
+   ],
+   "w": "Imaginario: ahora está enferma. Would be.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Unless it ___, the plants will die.",
+   "o": [
+    "rains",
+    "doesn't rain",
+    "will rain",
+    "would rain"
+   ],
+   "w": "Unless ya es negativo y va con presente.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't have a bike, so I don't cycle to school.",
+   "st": "If I had a bike,",
+   "a": [
+    "I'd cycle to school",
+    "I would cycle to school"
+   ],
+   "w": "Imaginario: If I had…, I would…",
+   "h": "Usa would.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If you don't hurry, we'll miss the bus. (unless)",
+   "st": "We'll miss the bus",
+   "a": [
+    "unless you hurry",
+    "unless you hurry up"
+   ],
+   "w": "Unless + afirmativo.",
+   "h": "No uses don't.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My advice is to buy second-hand clothes.",
+   "st": "If I were you,",
+   "a": [
+    "I'd buy second-hand clothes",
+    "I would buy second-hand clothes"
+   ],
+   "w": "Consejo con If I were you, I'd…",
+   "h": "Sigue con I'd.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Recycle this paper and we'll save a tree.",
+   "st": "If we recycle this paper,",
+   "a": [
+    "we'll save a tree",
+    "we will save a tree",
+    "we can save a tree"
+   ],
+   "w": "If + presente, will + verbo.",
+   "h": "Repite la segunda parte de la frase.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "What if every town had a library of things?",
+  "text": [
+   "How often do you use a drill? If you're like most people, you'll use it for less than fifteen minutes in your whole life. Tents, sewing machines and cake tins often have the same problem: we buy them, use them once and forget them in a cupboard.",
+   "In the town of Harlow Bridge, they have found an answer. The old post office is now a library, but there are no books in it. If you need a ladder, you can borrow one for a week. If you break it, you won't have to pay, but you'll have to help to repair it. “People are much more careful than we expected,” says Joan, who opened the library with three neighbours.",
+   "The idea is simple, but it could change a lot. If one hundred families shared one drill, factories would make ninety-nine fewer. That means less metal, less plastic and less rubbish. “If I were the mayor,” says Joan, “I'd put one of these in every street.”",
+   "Not everything works perfectly. In June everybody wants the same tent. And there is one object that nobody has ever returned on time: the karaoke machine. “We'll have to buy a second one unless people stop singing,” laughs Joan. “Honestly, I hope they don't.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the building before?",
+    "o": [
+     "A post office",
+     "A bookshop",
+     "A school",
+     "A factory"
+    ],
+    "w": "“The old post office is now a library.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What must you do if you break something?",
+    "o": [
+     "Help to repair it",
+     "Pay for it",
+     "Buy a new one",
+     "Leave the library"
+    ],
+    "w": "“You'll have to help to repair it.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does the text talk about a hundred families and one drill?",
+    "o": [
+     "To show how sharing reduces waste",
+     "To show that drills are expensive",
+     "Because a hundred families live there",
+     "Because the library has only one drill"
+    ],
+    "w": "Compartir evita fabricar: “factories would make ninety-nine fewer”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “take something and give it back later”.",
+    "a": [
+     "borrow"
+    ],
+    "w": "Borrow = tomar prestado: “you can borrow one for a week”.",
+    "h": "Es lo que haces en una biblioteca."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Joan feel about the karaoke machine?",
+    "o": [
+     "She's pleased that people enjoy it.",
+     "She's angry with the people who use it.",
+     "She wants to sell it.",
+     "She thinks it was a mistake."
+    ],
+    "w": "Bromea: “I hope they don't”. Le alegra que la gente cante."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The school with no bins",
+  "lines": [
+   [
+    "m",
+    "Welcome to Green Minutes. Today I'm at Park Hill School with Tara, who had a crazy idea."
+   ],
+   [
+    "f",
+    "It isn't crazy! We've taken away all the bins from the playground."
+   ],
+   [
+    "m",
+    "So where do people put their rubbish?"
+   ],
+   [
+    "f",
+    "They take it home. If you have to carry your rubbish all day, you'll think before you buy it."
+   ],
+   [
+    "m",
+    "And does it work?"
+   ],
+   [
+    "f",
+    "In the first week, no. People hid cans behind the plants! But now we produce half the rubbish we did in September."
+   ],
+   [
+    "m",
+    "What do the teachers think?"
+   ],
+   [
+    "f",
+    "Most of them like it. The caretaker loves it. He used to empty fourteen bins every day."
+   ],
+   [
+    "m",
+    "What would you do if you had more money?"
+   ],
+   [
+    "f",
+    "I'd put in two water fountains. If there were fountains, nobody would need plastic bottles."
+   ],
+   [
+    "m",
+    "And your next plan?"
+   ],
+   [
+    "f",
+    "If the head teacher agrees, we'll have a week without cars in May."
+   ],
+   [
+    "m",
+    "And if he doesn't?"
+   ],
+   [
+    "f",
+    "Then I'll ask again in June."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did they take away from the playground?",
+    "o": [
+     "The bins",
+     "The plants",
+     "The fountains",
+     "The cars"
+    ],
+    "w": "“We've taken away all the bins from the playground.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did some students do in the first week?",
+    "o": [
+     "They hid their rubbish.",
+     "They took it home.",
+     "They bought fewer cans.",
+     "They cleaned the playground."
+    ],
+    "w": "“People hid cans behind the plants!”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "With more money, Tara would put in two water ___.",
+    "a": [
+     "fountains"
+    ],
+    "w": "“I'd put in two water fountains.”",
+    "h": "Sirven para beber agua."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does the caretaker love the idea?",
+    "o": [
+     "He has less work.",
+     "He hates plastic.",
+     "He gets more money.",
+     "He likes plants."
+    ],
+    "w": "Antes vaciaba “fourteen bins every day”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Tara like?",
+    "o": [
+     "She doesn't give up easily.",
+     "She worries about everything.",
+     "She prefers working alone.",
+     "She changes her mind a lot."
+    ],
+    "w": "Si el director dice que no, “I'll ask again in June”: es insistente."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "climate change",
+   "p": "ˈklaɪmət ˌtʃeɪndʒ",
+   "m": "cambio climático",
+   "x": "[Climate change] affects every country.",
+   "i": "the way the Earth's weather is changing",
+   "c": [
+    0.2,
+    4.5
+   ]
+  },
+  {
+   "e": "global warming",
+   "p": "ˌɡləʊbl ˈwɔːmɪŋ",
+   "m": "calentamiento global",
+   "x": "Ice is melting because of [global warming].",
+   "i": "the rise in the Earth's temperature",
+   "c": [
+    4.95,
+    9.41
+   ]
+  },
+  {
+   "e": "second-hand",
+   "p": "ˌsekənd ˈhænd",
+   "m": "de segunda mano",
+   "x": "I bought this [second-hand] jacket for five pounds.",
+   "i": "owned by another person before",
+   "c": [
+    9.86,
+    14.6
+   ]
+  },
+  {
+   "e": "renewable energy",
+   "p": "rɪˌnjuːəbl ˈenədʒi",
+   "m": "energía renovable",
+   "x": "This school uses [renewable energy].",
+   "i": "power from the sun and the wind",
+   "c": [
+    15.05,
+    19.84
+   ]
+  },
+  {
+   "e": "pick up litter",
+   "p": "ˌpɪk ʌp ˈlɪtə",
+   "m": "recoger basura del suelo",
+   "x": "We [pick up litter] in the park every month.",
+   "i": "collect rubbish from the ground",
+   "c": [
+    20.29,
+    24.02
+   ]
+  },
+  {
+   "e": "be in danger",
+   "p": "bi ɪn ˈdeɪndʒə",
+   "m": "estar en peligro",
+   "x": "Many animals [are in danger].",
+   "i": "be at risk",
+   "c": [
+    24.47,
+    28.52
+   ]
+  },
+  {
+   "e": "die out",
+   "p": "ˌdaɪ ˈaʊt",
+   "m": "extinguirse",
+   "x": "If we don't help, tigers will [die out].",
+   "i": "disappear from the planet",
+   "c": [
+    28.97,
+    32.85
+   ]
+  },
+  {
+   "e": "go green",
+   "p": "ˌɡəʊ ˈɡriːn",
+   "m": "hacerse más ecológico",
+   "x": "Our town wants to [go green].",
+   "i": "start to protect the environment",
+   "c": [
+    33.3,
+    36.74
+   ]
+  },
+  {
+   "e": "a waste of",
+   "p": "ə ˈweɪst əv",
+   "m": "un desperdicio de",
+   "x": "Leaving the lights on is [a waste of] energy.",
+   "i": "a bad use of",
+   "c": [
+    37.19,
+    40.75
+   ]
+  },
+  {
+   "e": "have an effect on",
+   "p": "ˌhæv ən ɪˈfekt ɒn",
+   "m": "influir en",
+   "x": "Our choices [have an effect on] the planet.",
+   "i": "change or influence",
+   "c": [
+    41.2,
+    45.52
+   ]
+  },
+  {
+   "e": "do your bit",
+   "p": "ˌduː jɔː ˈbɪt",
+   "m": "aportar tu granito de arena",
+   "x": "Recycling is easy, so [do your bit]!",
+   "i": "do your small part to help",
+   "c": [
+    45.97,
+    49.81
+   ]
+  },
+  {
+   "e": "get rid of",
+   "p": "ˌɡet ˈrɪd əv",
+   "m": "deshacerse de",
+   "x": "We should [get rid of] this old fridge.",
+   "i": "throw or give away",
+   "c": [
+    50.26,
+    54.38
+   ]
+  }
+ ],
+ "video": {
+  "title": "Is trash recycled in your country?",
+  "who": "Sarah, de Inglaterra, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-049-Sarah-England-Trash.htm",
+  "embed": "https://player.vimeo.com/video/788136137?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which three things does Sarah say people recycle?",
+    "o": [
+     "Plastic, glass and cardboard",
+     "Paper, food and clothes",
+     "Glass, metal and wood",
+     "Plastic, food and batteries"
+    ],
+    "w": "Plástico, vidrio y cartón."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What can happen in the UK if you don't recycle properly?",
+    "o": [
+     "You may have to pay a fine.",
+     "Nobody collects your rubbish.",
+     "You lose your bins.",
+     "You must do a course."
+    ],
+    "w": "Pueden ponerte una multa: be fined."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why are the bins different colours?",
+    "o": [
+     "To help people put things in the right place",
+     "To make the streets look nicer",
+     "Because each family chooses one",
+     "Because they are from different years"
+    ],
+    "w": "Así recuerdas qué va en cada cubo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Is recycling becoming more serious in England?",
+    "o": [
+     "Yes, people recycle more now.",
+     "No, people have stopped.",
+     "No, it's the same as before.",
+     "Sarah doesn't know."
+    ],
+    "w": "Cada vez se toma más en serio."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Sarah says “trash”. Which word is more common in British English?",
+    "o": [
+     "rubbish",
+     "garden",
+     "street",
+     "box"
+    ],
+    "w": "Trash es americano; en británico, rubbish."
+   }
+  ]
+ }
+}

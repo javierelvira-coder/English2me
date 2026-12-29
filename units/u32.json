@@ -1,0 +1,585 @@
+{
+ "id": "u32",
+ "title": "Who invented it?",
+ "topic": "Pasiva en presente y pasado",
+ "theory": [
+  {
+   "t": "Pasiva: be + participio",
+   "p": "Se usa cuando interesa más lo que ocurre que quién lo hace. En presente: is o are + participio. El objeto de la activa pasa a ser el sujeto.",
+   "x": [
+    "Chocolate is made from cocoa.",
+    "These phones are sold everywhere."
+   ],
+   "w": "Cars are make here ✗. Con participio: Cars are made here."
+  },
+  {
+   "t": "Pasiva en pasado: was y were",
+   "p": "Was o were + participio. Con in 1902 o last year se usa el pasado. El verbo be concuerda con el nuevo sujeto.",
+   "x": [
+    "The bridge was built in 1890.",
+    "The tickets were sold in an hour."
+   ],
+   "w": "The letters was sent ✗. Plural: The letters were sent."
+  },
+  {
+   "t": "By: quién lo hizo",
+   "p": "By introduce a la persona o la cosa que hace la acción. No se dice si no se sabe o no importa. No se pone by people ni by somebody.",
+   "x": [
+    "The song was written by two brothers.",
+    "My bike was stolen."
+   ],
+   "w": "It was painted for Goya ✗. El autor va con by: by Goya."
+  },
+  {
+   "t": "Preguntas y negativas en pasiva",
+   "p": "Para preguntar, be va delante: Was it invented here? Para negar, not detrás de be. No se usa do ni did. When was it built?",
+   "x": [
+    "Where are they made?",
+    "It wasn't designed for children."
+   ],
+   "w": "When did it built? ✗. Con was: When was it built?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Paper ___ from wood.",
+   "o": [
+    "is made",
+    "makes",
+    "is make",
+    "made is"
+   ],
+   "w": "Presente pasivo: is + participio.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The first photos ___ in black and white.",
+   "o": [
+    "were taken",
+    "took",
+    "was taken",
+    "were took"
+   ],
+   "w": "Plural y pasado: were taken.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This portrait was painted ___ my grandmother.",
+   "o": [
+    "by",
+    "for",
+    "from",
+    "of"
+   ],
+   "w": "El autor va con by.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ this game invented in Japan?",
+   "o": [
+    "Was",
+    "Did",
+    "Has",
+    "Does"
+   ],
+   "w": "Pregunta en pasiva: be va delante.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Millions of messages ___ (send) every minute.",
+   "a": [
+    "are sent"
+   ],
+   "w": "Presente y plural: are sent.",
+   "h": "Presente y plural. Son dos palabras.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The telephone ___ (invent) in the nineteenth century.",
+   "a": [
+    "was invented"
+   ],
+   "w": "Pasado y singular: was invented.",
+   "h": "Pasado y singular. Son dos palabras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "These trainers ___ made of leather. They're made of old bottles!",
+   "o": [
+    "aren't",
+    "don't",
+    "weren't be",
+    "isn't"
+   ],
+   "w": "Hablan de algo plural en presente: aren't made.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My phone was stolen. I don't know ___.",
+   "o": [
+    "who did it",
+    "by who it",
+    "who by was",
+    "who was"
+   ],
+   "w": "No se sabe quién fue: por eso se usa la pasiva.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody built this house in 1920.",
+   "st": "This house",
+   "a": [
+    "was built in 1920"
+   ],
+   "w": "No se dice by somebody.",
+   "h": "Usa was y el participio de build.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "A teenager designed the logo.",
+   "st": "The logo",
+   "a": [
+    "was designed by a teenager"
+   ],
+   "w": "Was + participio + by.",
+   "h": "Termina con by a teenager.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They speak English and French in Canada.",
+   "st": "English and French",
+   "a": [
+    "are spoken in Canada"
+   ],
+   "w": "Plural y presente: are spoken.",
+   "h": "Usa are y el participio de speak.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "When did they open the museum?",
+   "st": "When",
+   "a": [
+    "was the museum opened"
+   ],
+   "w": "When + was + sujeto + participio.",
+   "h": "No uses did.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Small things, big ideas",
+  "text": [
+   "Many great inventions weren't planned, and many of their inventors weren't famous. Take the zebra crossing. In the 1940s, the crossings in Britain were marked with metal studs, and drivers couldn't see them well. Different colours were tested, and in the end black and white stripes were chosen. They became official in 1951.",
+   "Or think about the thing you use to open a drink. Early cans were sold without any opener, so people had to carry one. According to a well-known story, an American engineer called Ermal Fraze forgot his at a picnic in 1959, and the can was opened on the front of his car. A few years later he designed the pull tab.",
+   "Braille, the system of dots which is used by blind people all over the world, was invented by a teenager. Louis Braille lost his sight when he was a small child. At his school in Paris he was shown a code which, people say, was made for soldiers. It was too difficult, so he made it simpler. He was only fifteen.",
+   "What do these three stories have in common? Nobody was trying to change the world. A problem was noticed, somebody got annoyed and something small was drawn on a piece of paper. So the next time you're annoyed, don't complain. Get a pencil."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the problem with the old crossings?",
+    "o": [
+     "They were difficult to see.",
+     "They were too expensive.",
+     "They were painted red.",
+     "They were only for cars."
+    ],
+    "w": "“Drivers couldn't see them well.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Louis Braille was an adult when he created his system.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“He was only fifteen.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Ermal Fraze use to open his can?",
+    "o": [
+     "His car",
+     "A stone",
+     "A pull tab",
+     "A friend's opener"
+    ],
+    "w": "“The can was opened on the front of his car.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “not able to see”.",
+    "a": [
+     "blind"
+    ],
+    "w": "Blind = ciego: “used by blind people”.",
+    "h": "Empieza por b."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the message of the last paragraph?",
+    "o": [
+     "Everyday problems can lead to good ideas.",
+     "Only engineers can invent things.",
+     "Complaining is always useful.",
+     "Inventors want to be famous."
+    ],
+    "w": "Una molestia puede ser el principio de un invento: “Get a pencil”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The museum guide",
+  "lines": [
+   [
+    "f",
+    "And in this room, everything was invented by mistake."
+   ],
+   [
+    "m",
+    "Even the biscuits?"
+   ],
+   [
+    "f",
+    "Especially the biscuits! No, please don't touch them, sir. They're made of plastic."
+   ],
+   [
+    "m",
+    "Oh. Sorry. What about this strange machine?"
+   ],
+   [
+    "f",
+    "That was built in 1931 by a man from Leeds. It was designed to wash dogs."
+   ],
+   [
+    "m",
+    "Did it work?"
+   ],
+   [
+    "f",
+    "Once. The dog was fine, but the bathroom was completely destroyed."
+   ],
+   [
+    "m",
+    "Ha! And was it ever sold in shops?"
+   ],
+   [
+    "f",
+    "No, never. Only one was made, and you're looking at it."
+   ],
+   [
+    "m",
+    "And these yellow papers?"
+   ],
+   [
+    "f",
+    "Those are sticky notes. The glue was a failure: it was too weak. Then somebody used it to mark pages in a book."
+   ],
+   [
+    "m",
+    "So a bad glue became a good idea."
+   ],
+   [
+    "f",
+    "Exactly. Now, follow me. The next room is called “Things that exploded”."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What are the biscuits in the museum made of?",
+    "o": [
+     "Plastic",
+     "Chocolate",
+     "Paper",
+     "Glass"
+    ],
+    "w": "“They're made of plastic.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the machine for?",
+    "o": [
+     "Washing dogs",
+     "Making biscuits",
+     "Cleaning bathrooms",
+     "Printing books"
+    ],
+    "w": "“It was designed to wash dogs.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The glue was a failure because it was too ___.",
+    "a": [
+     "weak"
+    ],
+    "w": "“It was too weak.” Weak = débil.",
+    "h": "Es lo contrario de strong."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How many of these machines were made?",
+    "o": [
+     "One",
+     "None",
+     "Two",
+     "Hundreds"
+    ],
+    "w": "“Only one was made.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we understand about the dog machine?",
+    "o": [
+     "It wasn't a success.",
+     "It was very popular.",
+     "It hurt the dog.",
+     "It's still sold in Leeds."
+    ],
+    "w": "Funcionó una vez y el baño quedó destrozado."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be made of",
+   "p": "bi ˈmeɪd əv",
+   "m": "estar hecho de",
+   "x": "This table [is made of] glass.",
+   "i": "have wood, glass or metal as its material",
+   "c": [
+    0.2,
+    3.64
+   ]
+  },
+  {
+   "e": "by mistake",
+   "p": "baɪ mɪˈsteɪk",
+   "m": "por error",
+   "x": "I took your coat [by mistake].",
+   "i": "because I got it wrong",
+   "c": [
+    4.09,
+    7.9
+   ]
+  },
+  {
+   "e": "come true",
+   "p": "ˌkʌm ˈtruː",
+   "m": "hacerse realidad",
+   "x": "I hope your dreams [come true].",
+   "i": "become real",
+   "c": [
+    8.35,
+    11.73
+   ]
+  },
+  {
+   "e": "find out",
+   "p": "ˌfaɪnd ˈaʊt",
+   "m": "averiguar, enterarse",
+   "x": "We need to [find out] who did it.",
+   "i": "get the information about",
+   "c": [
+    12.18,
+    15.72
+   ]
+  },
+  {
+   "e": "plug in",
+   "p": "ˌplʌɡ ˈɪn",
+   "m": "enchufar",
+   "x": "It doesn't work because you forgot to [plug in] the cable.",
+   "i": "connect to the electricity",
+   "c": [
+    16.17,
+    20.71
+   ]
+  },
+  {
+   "e": "break down",
+   "p": "ˌbreɪk ˈdaʊn",
+   "m": "averiarse",
+   "x": "Old cars [break down] a lot.",
+   "i": "stop working",
+   "c": [
+    21.16,
+    24.95
+   ]
+  },
+  {
+   "e": "be out of order",
+   "p": "bi ˌaʊt əv ˈɔːdə",
+   "m": "estar fuera de servicio",
+   "x": "The lift [is out of order] again.",
+   "i": "not work",
+   "a": [
+    "'s out of order"
+   ],
+   "c": [
+    25.4,
+    29.01
+   ]
+  },
+  {
+   "e": "be in charge of",
+   "p": "bi ɪn ˈtʃɑːdʒ əv",
+   "m": "estar a cargo de",
+   "x": "She [is in charge of] the laboratory.",
+   "i": "be the boss of",
+   "a": [
+    "'s in charge of"
+   ],
+   "c": [
+    29.46,
+    33.63
+   ]
+  },
+  {
+   "e": "do research",
+   "p": "ˌduː rɪˈsɜːtʃ",
+   "m": "investigar",
+   "x": "They [do research] on new materials.",
+   "i": "study something to discover new facts",
+   "c": [
+    34.08,
+    37.75
+   ]
+  },
+  {
+   "e": "at the same time",
+   "p": "ət ðə ˌseɪm ˈtaɪm",
+   "m": "al mismo tiempo",
+   "x": "Two people invented it [at the same time].",
+   "i": "in the same moment",
+   "c": [
+    38.2,
+    43.02
+   ]
+  },
+  {
+   "e": "set up",
+   "p": "ˌset ˈʌp",
+   "m": "montar, crear (una empresa)",
+   "x": "They want to [set up] a small company.",
+   "i": "start a new business",
+   "c": [
+    43.47,
+    46.5
+   ]
+  },
+  {
+   "e": "work on",
+   "p": "ˈwɜːk ɒn",
+   "m": "trabajar en (un proyecto)",
+   "x": "Scientists [work on] new ideas every day.",
+   "i": "spend time trying to improve",
+   "c": [
+    46.95,
+    51.12
+   ]
+  }
+ ],
+ "video": {
+  "title": "Who is my favorite historical figure?",
+  "who": "Antti, de Finlandia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-016-ANTTI-WHO-IS-MY-FAVORITE-HISTORICAL-FIGURE.htm",
+  "embed": "https://player.vimeo.com/video/1057776802?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who does Antti admire?",
+    "o": [
+     "Abraham Lincoln",
+     "George Washington",
+     "Albert Einstein",
+     "Nelson Mandela"
+    ],
+    "w": "Habla de Abraham Lincoln."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When was he president?",
+    "o": [
+     "In the 1860s",
+     "In the 1960s",
+     "In the 1680s",
+     "In the 1910s"
+    ],
+    "w": "Fue presidente en la década de 1860."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Antti admire him?",
+    "o": [
+     "He helped to end slavery.",
+     "He was a great writer.",
+     "He travelled to Finland.",
+     "He was very young."
+    ],
+    "w": "Porque liberó a los esclavos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What values does Antti connect with him?",
+    "o": [
+     "Equality and freedom",
+     "Money and power",
+     "Speed and strength",
+     "Fashion and art"
+    ],
+    "w": "Habla de igualdad, derechos civiles y libertad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Antti says that he “freed” people. What does it mean?",
+    "o": [
+     "He gave them freedom.",
+     "He gave them food.",
+     "He made them work.",
+     "He sent them letters."
+    ],
+    "w": "Free, como verbo, es liberar."
+   }
+  ]
+ }
+}

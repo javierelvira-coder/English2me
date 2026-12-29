@@ -1,0 +1,109 @@
+{
+ "id": "u42",
+ "topic": "Reduced relative clauses and participles",
+ "who": "Saif, from Pakistan, about 1 minute",
+ "theory": [
+  {
+   "t": "Relative clauses with and without commas",
+   "p": "Without commas, the clause identifies: The man who lives next door. With commas, it adds information: My uncle, who lives in Lima, is a vet. With commas, you can't use that or leave out the pronoun.",
+   "w": "My mother, that is a nurse, … ✗. With commas: who is a nurse."
+  },
+  {
+   "t": "Prepositions, whose and whom",
+   "p": "The preposition usually goes at the end: the people I live with. In formal style it goes first: the people with whom I live. Whose + noun shows possession.",
+   "w": "The people which I live ✗. With is missing: the people I live with."
+  },
+  {
+   "t": "Reducing with -ing: active meaning",
+   "p": "The people who live here = the people living here. It works for habits or actions in progress. Take away who and be, and use the -ing form.",
+   "w": "The people live here are kind ✗. Either who live here or living here."
+  },
+  {
+   "t": "Reducing with a past participle: passive meaning",
+   "p": "The letters that were written in 1914 = the letters written in 1914. Use it when the noun receives the action.",
+   "w": "The bridge building in 1900 ✗. Passive meaning: The bridge built in 1900."
+  }
+ ],
+ "grammar": [
+  "With commas you can't use that: who.",
+  "Active reduced clause: who is sitting = sitting.",
+  "Passive meaning: that was made = made.",
+  "The family's house: whose house.",
+  [
+   "Extra information between commas: which.",
+   "Put the relative clause between commas."
+  ],
+  [
+   "Take away who and are.",
+   "Continue with outside."
+  ],
+  [
+   "Take away which and were.",
+   "Continue with from."
+  ],
+  [
+   "Come from: the preposition stays at the end of the clause.",
+   "The preposition of come is missing."
+  ],
+  [
+   "His becomes whose.",
+   "Begin with whose."
+  ],
+  [
+   "Passive meaning: designed by.",
+   "Use designed by."
+  ],
+  [
+   "The preposition for stays with works.",
+   "Do not lose for."
+  ],
+  [
+   "Who wishes = wishing.",
+   "Use wish with -ing."
+  ]
+ ],
+ "reading": [
+  "“All of them were born somewhere else.”",
+  "“The worst thing was that nobody needed her.”",
+  [
+   "Elsewhere: “should go elsewhere”.",
+   "It comes after go."
+  ],
+  [
+   "Ordinary: “an ordinary Monday”.",
+   "It describes a Monday."
+  ],
+  "When she cooks simple food, it shows that she feels at home."
+ ],
+ "listening": [
+  "“One of the girls hired to clean fish.”",
+  "“The letters were read aloud by the priest.”",
+  [
+   "“I've met a boy.”",
+   "It is a young person."
+  ],
+  "The priest read the letters aloud, so “Nora had to be careful”.",
+  "“It's going to stay that way”: the relationship is for life."
+ ],
+ "video": [
+  "He would like the entire world to be his nation.",
+  "He wants the freedom to go anywhere in the world.",
+  "He wants to be known for who he is, not for where he is from.",
+  "He thinks we should unite as the human race.",
+  "Hence = for this reason."
+ ],
+ "vocab": [
+  "be sad because you are far from home",
+  "begin a new life",
+  "settle in a place for good",
+  "the first language you learn",
+  "confusion when you live in a very different country",
+  "the people who live in a place",
+  "go away without somebody or something",
+  "escape from danger",
+  "have new experiences and ideas",
+  "think that a group doesn't include you",
+  "reduce the difference between two groups",
+  "relax as if you were in your own house"
+ ]
+}

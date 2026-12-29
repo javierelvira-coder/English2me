@@ -1,0 +1,594 @@
+{
+ "id": "u43",
+ "title": "Small talk, big contacts",
+ "topic": "Presentarse y hacer contactos",
+ "theory": [
+  {
+   "t": "Preguntas indirectas: sonar menos brusco",
+   "p": "Could you tell me…?, Do you know…? o I was wondering… + frase en orden afirmativo, sin do. Si la respuesta es sí o no, se usa if o whether.",
+   "x": [
+    "Could you tell me where the main hall is?",
+    "Do you know if lunch is included?"
+   ],
+   "w": "Do you know where is the exit? ✗. Orden afirmativo: where the exit is."
+  },
+  {
+   "t": "Presentarte y explicar a qué te dedicas",
+   "p": "Present simple para tu puesto y present continuous para el proyecto actual. Work for + empresa; work in + sector o departamento; work as + puesto; be responsible for + -ing.",
+   "x": [
+    "I work for a logistics firm.",
+    "I'm responsible for hiring.",
+    "At the moment we're opening an office in Porto."
+   ],
+   "w": "I'm responsible of sales ✗. Se dice: responsible for sales."
+  },
+  {
+   "t": "Mantener viva la conversación",
+   "p": "Responde, añade un dato y devuelve la pregunta: And you? What about your team? Muestra interés con preguntas cortas: Have you? Did it? Usan el mismo auxiliar que la frase anterior.",
+   "x": [
+    "“I've just moved here.” “Have you? How are you finding it?”"
+   ],
+   "w": "“We launched it in May.” “Have you?” ✗. En pasado simple: Did you?"
+  },
+  {
+   "t": "Cerrar con elegancia y dejar la puerta abierta",
+   "p": "Avisa de que te vas, valora la charla y propón un paso concreto. It was good + -ing o to + verbo. Look forward to + -ing.",
+   "x": [
+    "I should let you go.",
+    "It was great talking to you.",
+    "I look forward to hearing from you."
+   ],
+   "w": "I look forward to meet you ✗. To es preposición: to meeting you."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you tell me what time ___?",
+   "o": [
+    "the session starts",
+    "does the session start",
+    "starts the session",
+    "is the session start"
+   ],
+   "w": "Pregunta indirecta: orden afirmativo y sin do.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm responsible ___ the northern region.",
+   "o": [
+    "for",
+    "of",
+    "about",
+    "with"
+   ],
+   "w": "Responsible for + área.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I've worked with your colleague Ines.” “Oh, ___? What a small world!”",
+   "o": [
+    "have you",
+    "did you",
+    "do you",
+    "are you"
+   ],
+   "w": "Repite el auxiliar de la frase: have.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It was really good ___ to you.",
+   "o": [
+    "talking",
+    "talk",
+    "to talking",
+    "talked"
+   ],
+   "w": "It was good + -ing o to talk.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She works ___ an analyst in the finance department.",
+   "a": [
+    "as"
+   ],
+   "w": "Work as + puesto.",
+   "h": "Es una palabra de dos letras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I was wondering ___ you'd like to join us for dinner.",
+   "o": [
+    "if",
+    "that",
+    "do",
+    "would"
+   ],
+   "w": "Pregunta de sí o no: if o whether.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I look forward to ___ (work) with you.",
+   "a": [
+    "working"
+   ],
+   "w": "To es preposición: working.",
+   "h": "Lleva -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which reply keeps the conversation going? “This is my first time at this event.” ___",
+   "o": [
+    "Is it? What brought you here?",
+    "Yes, I know that.",
+    "That's nice. Goodbye.",
+    "Mine isn't."
+   ],
+   "w": "Muestra interés y abre otra pregunta.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Where can I leave my coat?",
+   "st": "Do you know",
+   "a": [
+    "where I can leave my coat"
+   ],
+   "w": "Where + sujeto + can.",
+   "h": "Cambia el orden de can I.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Has the keynote speaker arrived?",
+   "st": "Could you tell me",
+   "a": [
+    "if the keynote speaker has arrived",
+    "whether the keynote speaker has arrived"
+   ],
+   "w": "If o whether + orden afirmativo.",
+   "h": "Empieza con if.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My job is to train new staff. (responsible)",
+   "st": "I'm",
+   "a": [
+    "responsible for training new staff"
+   ],
+   "w": "Responsible for + -ing.",
+   "h": "Usa for y train en -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I hope to see you in Berlin. (forward)",
+   "st": "I'm looking",
+   "a": [
+    "forward to seeing you in Berlin"
+   ],
+   "w": "Look forward to + -ing.",
+   "h": "To + seeing.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "What to say after “So, what do you do?”",
+  "text": [
+   "To: all staff attending Nordic Food Week. From: Priya Raman, Partnerships. Dear all, several of you have told me that you would rather give a speech to five hundred people than talk to one stranger beside a coffee machine. As someone who once hid in a cloakroom for twenty minutes, I sympathise. Here are some thoughts before Tuesday.",
+   "First, forget your job title. “I'm a Senior Category Manager” ends a conversation; “I decide which cheeses you see at eye level” starts one. Ask questions that can't be answered with a yes or a no, and then actually listen. People rarely remember what you said, but they do remember whether you were looking over their shoulder for somebody more important.",
+   "Second, quality beats quantity. Last year one of our buyers came home with sixty-two business cards and couldn't match a single one to a face. Our intern spoke to four people. One of them now supplies us with rye bread. She had written two lines on the back of his card: “Three daughters. Hates trade fairs too.” In her follow-up email, she asked about the daughters.",
+   "Finally, you are allowed to leave. “I'll let you get back to your colleagues” is polite, true and works in any country I know. If you promise to send something, do it within two days, while the conversation is still warm. And if it all becomes too much, the cloakroom is on the ground floor, on the left. I've checked. Best wishes, Priya."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does Priya mention the cloakroom at the beginning?",
+    "o": [
+     "To show that she understands their nerves",
+     "To complain about the organisation last year",
+     "To explain where the meeting point is",
+     "To recommend a good place for talking"
+    ],
+    "w": "Ella también se escondió: “I sympathise”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does she recommend when you introduce yourself?",
+    "o": [
+     "Describing what you do in a concrete way",
+     "Saying your job title clearly and slowly",
+     "Talking first about your company's history",
+     "Giving your business card immediately"
+    ],
+    "w": "Compara un cargo con “I decide which cheeses you see at eye level”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was the intern more successful than the buyer?",
+    "o": [
+     "She remembered personal details about people.",
+     "She collected a larger number of cards.",
+     "She already knew one of the suppliers very well.",
+     "She had more experience of trade fairs."
+    ],
+    "w": "Apuntó detalles y los usó: “she asked about the daughters”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “provides a company with something it needs”.",
+    "a": [
+     "supplies"
+    ],
+    "w": "Supply = suministrar: “supplies us with rye bread”.",
+    "h": "Tiene que ver con el pan."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the tone of the email?",
+    "o": [
+     "Friendly and humorous",
+     "Cold and formal",
+     "Angry but polite",
+     "Worried and urgent"
+    ],
+    "w": "Da consejos con bromas, hasta la última: “I've checked”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Table nine",
+  "lines": [
+   [
+    "m",
+    "Is anyone sitting here?"
+   ],
+   [
+    "f",
+    "No, please. I'm Greta, by the way. I work for a packaging company in Hamburg."
+   ],
+   [
+    "m",
+    "Nice to meet you, Greta. Luis, from Valencia. We make ceramic tiles."
+   ],
+   [
+    "f",
+    "Do you? My kitchen floor's from Valencia, actually. What brings you to a sustainability conference?"
+   ],
+   [
+    "m",
+    "To be honest, our ovens. They use an enormous amount of energy. And you?"
+   ],
+   [
+    "f",
+    "We've just replaced all our plastic with something made from seaweed."
+   ],
+   [
+    "m",
+    "Have you? Does it work?"
+   ],
+   [
+    "f",
+    "It does, but it smells a bit when it rains. We're working on that!"
+   ],
+   [
+    "m",
+    "I was wondering whether it's strong enough for tiles. They're heavy, and corners break."
+   ],
+   [
+    "f",
+    "Good question. I couldn't tell you exactly, but our engineer could. Would you mind if I put you in touch?"
+   ],
+   [
+    "m",
+    "Not at all, that'd be great. Here's my card."
+   ],
+   [
+    "f",
+    "Thanks. I'll drop you both a line on Monday. Now, I should say hello to my boss before he finishes the cheese."
+   ],
+   [
+    "m",
+    "Of course. It was great talking to you. Good luck with the seaweed!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Greta's company produce?",
+    "o": [
+     "Packaging",
+     "Ceramic tiles",
+     "Ovens",
+     "Plastic toys"
+    ],
+    "w": "“I work for a packaging company.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is Luis at the conference?",
+    "o": [
+     "His factory uses too much energy.",
+     "He wants to sell tiles in Hamburg.",
+     "He is looking for a new job.",
+     "His boss is giving a talk there."
+    ],
+    "w": "“Our ovens. They use an enormous amount of energy.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The new material is made from ___.",
+    "a": [
+     "seaweed"
+    ],
+    "w": "“Something made from seaweed.” Seaweed = algas.",
+    "h": "Crece en el mar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Greta offer to do?",
+    "o": [
+     "Introduce Luis to an engineer",
+     "Send Luis a sample of the material",
+     "Visit the factory in Valencia",
+     "Order new tiles for her kitchen"
+    ],
+    "w": "“Would you mind if I put you in touch?”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Greta end the conversation?",
+    "o": [
+     "She gives a reason and leaves in a friendly way.",
+     "She says that she has another meeting in a minute.",
+     "She tells Luis that the food is finished.",
+     "She waits until her boss comes to the table."
+    ],
+    "w": "Pone una excusa simpática: “I should say hello to my boss”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "what brings you here?",
+   "p": "ˌwɒt ˈbrɪŋz ju hɪə",
+   "m": "¿qué te trae por aquí?",
+   "x": "Nice to meet you, Ana. [What brings you here]?",
+   "i": "Why did you come to this event?",
+   "c": [
+    0.2,
+    4.48
+   ]
+  },
+  {
+   "e": "drop somebody a line",
+   "p": "ˌdrɒp ˌsʌmbədi ə ˈlaɪn",
+   "m": "escribir unas líneas a alguien",
+   "x": "I'll [drop you a line] next week.",
+   "i": "send you a short message",
+   "a": [
+    "drop somebody a line",
+    "drop someone a line"
+   ],
+   "c": [
+    4.93,
+    8.66
+   ]
+  },
+  {
+   "e": "put somebody in touch with",
+   "p": "ˌpʊt ˌsʌmbədi ɪn ˈtʌtʃ wɪð",
+   "m": "poner a alguien en contacto con",
+   "x": "I can [put you in touch with] our lawyer.",
+   "i": "help you to contact",
+   "a": [
+    "put somebody in touch with",
+    "put someone in touch with"
+   ],
+   "c": [
+    9.11,
+    12.94
+   ]
+  },
+  {
+   "e": "catch up with",
+   "p": "ˌkætʃ ˈʌp wɪð",
+   "m": "ponerse al día con (alguien)",
+   "x": "It's a good chance to [catch up with] old colleagues.",
+   "i": "exchange news with",
+   "c": [
+    13.39,
+    17.9
+   ]
+  },
+  {
+   "e": "follow up",
+   "p": "ˌfɒləʊ ˈʌp",
+   "m": "hacer seguimiento, retomar el contacto",
+   "x": "Always [follow up] within two days.",
+   "i": "contact somebody again after meeting them",
+   "c": [
+    18.35,
+    21.81
+   ]
+  },
+  {
+   "e": "be in the same line of work",
+   "p": "bi ɪn ðə ˌseɪm laɪn əv ˈwɜːk",
+   "m": "dedicarse a lo mismo",
+   "x": "We [are in the same line of work].",
+   "i": "have similar jobs",
+   "a": [
+    "'re in the same line of work"
+   ],
+   "c": [
+    22.26,
+    26.5
+   ]
+  },
+  {
+   "e": "hit it off",
+   "p": "ˌhɪt ɪt ˈɒf",
+   "m": "congeniar desde el principio",
+   "x": "I'm sure you two will [hit it off].",
+   "i": "like each other immediately",
+   "c": [
+    26.95,
+    29.85
+   ]
+  },
+  {
+   "e": "make a good impression",
+   "p": "ˌmeɪk ə ˌɡʊd ɪmˈpreʃn",
+   "m": "causar buena impresión",
+   "x": "Arrive early to [make a good impression].",
+   "i": "make people think well of me",
+   "c": [
+    30.3,
+    34.56
+   ]
+  },
+  {
+   "e": "small world",
+   "p": "ˌsmɔːl ˈwɜːld",
+   "m": "qué pequeño es el mundo",
+   "x": "You know Marta too? [Small world]!",
+   "i": "What a surprise that we know the same person!",
+   "c": [
+    35.01,
+    39.06
+   ]
+  },
+  {
+   "e": "it slipped my mind",
+   "p": "ɪt ˌslɪpt maɪ ˈmaɪnd",
+   "m": "se me fue de la cabeza",
+   "x": "Sorry I didn't call: [it slipped my mind].",
+   "i": "I completely forgot",
+   "c": [
+    39.51,
+    44.19
+   ]
+  },
+  {
+   "e": "get the ball rolling",
+   "p": "ˌɡet ðə ˈbɔːl ˌrəʊlɪŋ",
+   "m": "poner las cosas en marcha",
+   "x": "Let me [get the ball rolling] with a question.",
+   "i": "start things off",
+   "c": [
+    44.64,
+    48.07
+   ]
+  },
+  {
+   "e": "a win-win situation",
+   "p": "ə ˌwɪn wɪn ˌsɪtʃuˈeɪʃn",
+   "m": "una situación en la que todos ganan",
+   "x": "They get data and we get customers: it's [a win-win situation].",
+   "i": "a result that is good for both sides",
+   "c": [
+    48.52,
+    54.43
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do I like my role at my current job?",
+  "who": "Tamara, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-029-Tamara-Job-Duties.htm",
+  "embed": "https://player.vimeo.com/video/1149852058?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Tamara's job?",
+    "o": [
+     "She teaches English online.",
+     "She works as a tour guide.",
+     "She is a scientist.",
+     "She runs a travel agency."
+    ],
+    "w": "Da clases de inglés en línea a niños de China."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does Tamara start each class?",
+    "o": [
+     "With a simple conversation",
+     "With a short test",
+     "With a song",
+     "With a short video about nature"
+    ],
+    "w": "Pide que cuenten algo bueno de su semana, por ejemplo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she begin like that?",
+    "o": [
+     "It helps the children to start thinking in English.",
+     "It gives her enough time to check who is missing.",
+     "It is a rule of the company she works for.",
+     "It shows her which children have studied."
+    ],
+    "w": "Les ayuda a pasar de pensar en chino a hablar en inglés."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Tamara living now?",
+    "o": [
+     "In Ecuador",
+     "In China",
+     "In New York",
+     "In Spain"
+    ],
+    "w": "Es de Nueva York, pero vive en Ecuador."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Tamara is good at “tailoring” activities. What does she do?",
+    "o": [
+     "She adapts them to each student.",
+     "She makes clothes for the students.",
+     "She copies them from a book.",
+     "She makes them shorter each time."
+    ],
+    "w": "Tailor = adaptar a medida."
+   }
+  ]
+ }
+}

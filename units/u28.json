@@ -1,0 +1,605 @@
+{
+ "id": "u28",
+ "title": "Have you ever…?",
+ "topic": "Present perfect y past simple",
+ "theory": [
+  {
+   "t": "Present perfect: forma",
+   "p": "Have o has + participio. Los participios regulares acaban en -ed; los irregulares se aprenden: see, seen; be, been; do, done; eat, eaten.",
+   "x": [
+    "I've seen that film.",
+    "She's eaten my sandwich.",
+    "We haven't finished."
+   ],
+   "w": "I have saw it ✗. Es el participio: I have seen it."
+  },
+  {
+   "t": "Ever y never: experiencias",
+   "p": "Ever = alguna vez, en preguntas. Never = nunca, con el verbo en afirmativo. No importa cuándo pasó. Been to: ha ido y ha vuelto. Gone to: ha ido y sigue allí.",
+   "x": [
+    "Have you ever ridden a camel?",
+    "I've never been to Asia.",
+    "Dad isn't here: he's gone to work."
+   ],
+   "w": "I haven't never flown ✗. Una sola negación: I've never flown."
+  },
+  {
+   "t": "Just, already y yet",
+   "p": "Just: hace un momento. Already: ya, antes de lo esperado. Los dos van entre have y el participio. Yet va al final: ya, en preguntas; todavía no, en negativas.",
+   "x": [
+    "I've just arrived.",
+    "They've already left.",
+    "Have you packed yet?"
+   ],
+   "w": "I haven't yet packed my bag yet ✗. Una sola vez y al final: I haven't packed my bag yet."
+  },
+  {
+   "t": "¿Present perfect o past simple?",
+   "p": "Si dices cuándo (yesterday, last year, in 2020), usa past simple. Si no dices cuándo o el periodo sigue abierto (this week, in my life), usa present perfect.",
+   "x": [
+    "I went to Lisbon in May.",
+    "I've been to Lisbon twice."
+   ],
+   "w": "I've seen her yesterday ✗. Yesterday pide past simple: I saw her yesterday."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We have ___ our tickets.",
+   "o": [
+    "lost",
+    "lose",
+    "losed",
+    "losing"
+   ],
+   "w": "El participio de lose es lost.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Have you ___ been on a boat?",
+   "o": [
+    "ever",
+    "never",
+    "yet",
+    "ago"
+   ],
+   "w": "En preguntas sobre experiencias: ever.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She's ___ sent me a message. Look, it's from one minute ago.",
+   "o": [
+    "just",
+    "yet",
+    "ever",
+    "never"
+   ],
+   "w": "Hace un momento: just.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ to Italy last summer.",
+   "o": [
+    "went",
+    "have been",
+    "have gone",
+    "go"
+   ],
+   "w": "Last summer dice cuándo: past simple.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He has ___ (write) three postcards.",
+   "a": [
+    "written"
+   ],
+   "w": "El participio de write es written.",
+   "h": "Lleva doble t y acaba en -en.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Where's Elena?” “She's ___ to the airport. She'll be back at six.”",
+   "o": [
+    "gone",
+    "been",
+    "went",
+    "go"
+   ],
+   "w": "Sigue allí: gone.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I haven't finished my packing ___.",
+   "a": [
+    "yet"
+   ],
+   "w": "En negativas, todavía no = yet, al final.",
+   "h": "Va al final de las negativas. Son tres letras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ your passport this morning? It's still nine o'clock.",
+   "o": [
+    "Have you found",
+    "Have you find",
+    "You have found",
+    "Did you found"
+   ],
+   "w": "La mañana no ha terminado: present perfect. Did iría con find.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This is my first time on a plane. (never)",
+   "st": "I have",
+   "a": [
+    "never been on a plane before",
+    "never been on a plane",
+    "never flown before",
+    "never travelled by plane before"
+   ],
+   "w": "Never va entre have y el participio.",
+   "h": "Sigue con never been.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They left a moment ago. (just)",
+   "st": "They",
+   "a": [
+    "have just left",
+    "'ve just left"
+   ],
+   "w": "Hace un momento: have just + participio.",
+   "h": "Usa have just.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I've visited Prague. It was in 2024.",
+   "st": "I",
+   "a": [
+    "visited Prague in 2024"
+   ],
+   "w": "Si dices el año, past simple: visited.",
+   "h": "Une las dos frases y di cuándo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Is it your first visit to Granada?",
+   "st": "Have you",
+   "a": [
+    "ever been to Granada",
+    "ever been to Granada before",
+    "been to Granada before",
+    "ever visited Granada",
+    "visited Granada before",
+    "ever visited Granada before"
+   ],
+   "w": "Pregunta por la experiencia: Have you ever been to…?",
+   "h": "Usa ever been to.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The postcard that took sixty years",
+  "text": [
+   "Ingrid Holm has lived in the same yellow house in Bergen all her life, so she has received thousands of letters. But last Tuesday the postman brought something strange: a postcard with a picture of the Eiffel Tower, a very old stamp and the date 12 August 1966.",
+   "“Dear Ingrid,” it said. “Paris is wonderful. I have already climbed the tower twice. I haven't met anybody as funny as you yet. Will you write to me? Your friend, Anders.” Ingrid, who is now seventy-six, had to sit down. “I met Anders that summer at a music camp,” she says. “He promised to write, but nothing came. I thought he forgot me.”",
+   "Where has the postcard been? Nobody knows exactly. The post office believes that it fell behind a machine in Paris and that workers found it when they moved the machine last month. “We have never seen a case like this,” said a spokesman, “but we always deliver.”",
+   "Ingrid's granddaughter has already done some detective work. Anders is alive, he has worked as a sailor and he lives only forty kilometres away. Ingrid has just bought a postcard of Bergen. She hasn't decided what to write yet, but she knows one thing. “I'm not going to post it,” she says. “I'll take the bus.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where was Anders when he wrote the postcard?",
+    "o": [
+     "In Paris",
+     "In Bergen",
+     "At a music camp",
+     "On a ship"
+    ],
+    "w": "“Paris is wonderful.” La postal tiene una foto de la torre Eiffel."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Ingrid has moved house many times.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Has lived in the same yellow house in Bergen all her life.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did the postcard arrive so late?",
+    "o": [
+     "It was lost behind a machine.",
+     "Anders forgot to put it in the post.",
+     "It had no stamp.",
+     "Ingrid was away."
+    ],
+    "w": "Se cree que “fell behind a machine in Paris”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “take letters or packages to a person's house”.",
+    "a": [
+     "deliver"
+    ],
+    "w": "Deliver = entregar: “we always deliver”.",
+    "h": "Es un verbo y está al final del párrafo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Ingrid say “I'll take the bus”?",
+    "o": [
+     "She wants to give Anders the postcard herself.",
+     "She's going to the post office.",
+     "She thinks that buses are cheaper than stamps.",
+     "She wants to go to Paris."
+    ],
+    "w": "No se fía del correo: irá a verlo, porque vive a “forty kilometres”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The travel quiz",
+  "lines": [
+   [
+    "m",
+    "OK, Priya, it's true or false. Your first sentence, please."
+   ],
+   [
+    "f",
+    "Right. I've slept in a cave."
+   ],
+   [
+    "m",
+    "Hmm. When did you do that?"
+   ],
+   [
+    "f",
+    "Two years ago, in the south of Spain. It was a hotel, and it had wifi."
+   ],
+   [
+    "m",
+    "That sounds true. Next?"
+   ],
+   [
+    "f",
+    "I've eaten insects."
+   ],
+   [
+    "m",
+    "False! You've never eaten insects. You don't even eat mushrooms!"
+   ],
+   [
+    "f",
+    "True, actually. My cousin gave me some crickets in Mexico. They tasted like salty nuts."
+   ],
+   [
+    "m",
+    "I don't believe it. And the third one?"
+   ],
+   [
+    "f",
+    "I've met a queen."
+   ],
+   [
+    "m",
+    "OK, that must be the lie."
+   ],
+   [
+    "f",
+    "No! It was Queen Elsa, at a theme park. I was six."
+   ],
+   [
+    "m",
+    "That's cheating! So what's the lie? One of them has to be false."
+   ],
+   [
+    "f",
+    "The cave. I've never been to the south of Spain. But my sister has, and she told me all about it."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Priya eat insects?",
+    "o": [
+     "In Mexico",
+     "In Spain",
+     "At a theme park",
+     "At home"
+    ],
+    "w": "“My cousin gave me some crickets in Mexico.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the insects taste like?",
+    "o": [
+     "Nuts",
+     "Mushrooms",
+     "Chicken",
+     "Fish"
+    ],
+    "w": "“They tasted like salty nuts.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Priya met her queen at a theme ___.",
+    "a": [
+     "park"
+    ],
+    "w": "“Queen Elsa, at a theme park.”",
+    "h": "Theme… = parque temático."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which sentence is the lie?",
+    "o": [
+     "She's slept in a cave.",
+     "She's eaten insects.",
+     "She's met a queen.",
+     "They are all true."
+    ],
+    "w": "“The cave. I've never been to the south of Spain.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How did she know so much about the cave?",
+    "o": [
+     "Her sister stayed there.",
+     "She read about it.",
+     "She saw it on TV.",
+     "Her cousin works there."
+    ],
+    "w": "“My sister has, and she told me all about it.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "go abroad",
+   "p": "ˌɡəʊ əˈbrɔːd",
+   "m": "ir al extranjero",
+   "x": "Have you ever [gone abroad] alone?",
+   "i": "travel to another country",
+   "a": [
+    "been abroad",
+    "go abroad"
+   ],
+   "c": [
+    0.2,
+    3.29
+   ]
+  },
+  {
+   "e": "go camping",
+   "p": "ˌɡəʊ ˈkæmpɪŋ",
+   "m": "ir de acampada",
+   "x": "We [go camping] every July.",
+   "i": "sleep in a tent",
+   "c": [
+    3.74,
+    7.61
+   ]
+  },
+  {
+   "e": "book a flight",
+   "p": "ˌbʊk ə ˈflaɪt",
+   "m": "reservar un vuelo",
+   "x": "I need to [book a flight] to Dublin.",
+   "i": "buy a plane ticket",
+   "c": [
+    8.06,
+    11.78
+   ]
+  },
+  {
+   "e": "miss the train",
+   "p": "ˌmɪs ðə ˈtreɪn",
+   "m": "perder el tren",
+   "x": "Run, or we'll [miss the train]!",
+   "i": "arrive when it has already left",
+   "c": [
+    12.23,
+    16.18
+   ]
+  },
+  {
+   "e": "check in",
+   "p": "ˌtʃek ˈɪn",
+   "m": "facturar, registrarse",
+   "x": "You have to [check in] two hours before the flight.",
+   "i": "show my ticket when I arrive at the airport",
+   "c": [
+    16.63,
+    20.38
+   ]
+  },
+  {
+   "e": "take off",
+   "p": "ˌteɪk ˈɒf",
+   "m": "despegar",
+   "x": "What time does the plane [take off]?",
+   "i": "leave the ground and start flying",
+   "c": [
+    20.83,
+    24.83
+   ]
+  },
+  {
+   "e": "have a great view",
+   "p": "ˌhæv ə ˌɡreɪt ˈvjuː",
+   "m": "tener muy buenas vistas",
+   "x": "The rooms [have a great view] of the sea.",
+   "i": "let you see something beautiful from the window",
+   "a": [
+    "have great views"
+   ],
+   "c": [
+    25.28,
+    28.98
+   ]
+  },
+  {
+   "e": "be used to",
+   "p": "bi ˈjuːst tə",
+   "m": "estar acostumbrado a",
+   "x": "I [am used to] cold weather.",
+   "i": "not find it strange any more",
+   "a": [
+    "'m used to"
+   ],
+   "c": [
+    29.43,
+    33.25
+   ]
+  },
+  {
+   "e": "get on a plane",
+   "p": "ˌɡet ɒn ə ˈpleɪn",
+   "m": "subirse a un avión",
+   "x": "She's nervous when she has to [get on a plane].",
+   "i": "board an aircraft",
+   "c": [
+    33.7,
+    37.62
+   ]
+  },
+  {
+   "e": "travel light",
+   "p": "ˌtrævl ˈlaɪt",
+   "m": "viajar ligero de equipaje",
+   "x": "I always [travel light]: just one small bag.",
+   "i": "go on a trip with only one small bag",
+   "c": [
+    38.07,
+    42.8
+   ]
+  },
+  {
+   "e": "have an adventure",
+   "p": "ˌhæv ən ədˈventʃə",
+   "m": "vivir una aventura",
+   "x": "They want to [have an adventure] this summer.",
+   "i": "do something exciting and a bit dangerous",
+   "c": [
+    43.25,
+    46.85
+   ]
+  },
+  {
+   "e": "lose your way",
+   "p": "ˌluːz jɔː ˈweɪ",
+   "m": "desorientarse, extraviarse",
+   "x": "It's easy to [lose your way] in these streets.",
+   "i": "take the wrong road",
+   "c": [
+    47.3,
+    51.97
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a city you visited recently?",
+  "who": "Nev, de Canadá, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-028-Nevena-city-visited.htm",
+  "embed": "https://player.vimeo.com/video/700615215?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which city does Nev talk about?",
+    "o": [
+     "Shanghai",
+     "Beijing",
+     "Toronto",
+     "Tokyo"
+    ],
+    "w": "Habla de Shanghái, en China."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is this city different from others in the country?",
+    "o": [
+     "It's very international.",
+     "It's very small.",
+     "It's in the mountains.",
+     "It has almost no traffic."
+    ],
+    "w": "Es un gran puerto con gente de todo el mundo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Nev think of the city?",
+    "o": [
+     "It's fun and worth a visit.",
+     "It's interesting, but too expensive.",
+     "It's too crowded.",
+     "It's boring at night."
+    ],
+    "w": "Le pareció divertida y recomienda visitarla."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can you hear there?",
+    "o": [
+     "Many different languages",
+     "Only one language",
+     "Loud music in the streets",
+     "The sea"
+    ],
+    "w": "Se oyen muchos idiomas distintos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Nev says “you name it, they got it”. What does Nev mean?",
+    "o": [
+     "They have everything.",
+     "They have strange names.",
+     "You must ask for the name.",
+     "They need new things."
+    ],
+    "w": "You name it = lo que se te ocurra."
+   }
+  ]
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "id": "u21",
+ "title": "How much is it?",
+ "topic": "Some, any, much y many",
+ "theory": [
+  {
+   "t": "Lo que se cuenta y lo que no",
+   "p": "Algunas palabras se cuentan y tienen plural: an egg, two eggs. Otras no: water, bread, rice, money, cheese. Estas no llevan a ni -s.",
+   "x": [
+    "I need three tomatoes.",
+    "There is rice in the cupboard."
+   ],
+   "w": "I want a bread ✗. Bread no se cuenta: I want some bread."
+  },
+  {
+   "t": "Some y any",
+   "p": "Some va en frases afirmativas y any, en negativas y preguntas. Al ofrecer o pedir algo, se usa some: Would you like some tea?",
+   "x": [
+    "There are some apples.",
+    "There isn't any milk.",
+    "Have you got any eggs?"
+   ],
+   "w": "I haven't got some money ✗. Negativa: I haven't got any money."
+  },
+  {
+   "t": "How much y how many",
+   "p": "How many va con lo que se cuenta, en plural. How much va con lo que no se cuenta y con los precios.",
+   "x": [
+    "How many oranges do you want?",
+    "How much sugar?",
+    "How much is this hat?"
+   ],
+   "w": "How much apples? ✗. Las manzanas se cuentan: How many apples?"
+  },
+  {
+   "t": "A lot of, not much, not many",
+   "p": "A lot of = mucho o muchos, con cualquier palabra. Not much, con lo que no se cuenta. Not many, con lo que se cuenta.",
+   "x": [
+    "We've got a lot of food.",
+    "There isn't much time.",
+    "There aren't many chairs."
+   ],
+   "w": "There aren't much people ✗. People es plural: There aren't many people."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There are ___ bananas on the table.",
+   "o": [
+    "some",
+    "any",
+    "much",
+    "a"
+   ],
+   "w": "Frase afirmativa y plural: some.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "How ___ is this T-shirt?",
+   "o": [
+    "much",
+    "many",
+    "any",
+    "price"
+   ],
+   "w": "Para los precios: How much is…?",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'd like ___ water, please.",
+   "o": [
+    "some",
+    "a",
+    "many",
+    "two"
+   ],
+   "w": "Water no se cuenta: some water.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "How ___ eggs do we need?",
+   "o": [
+    "many",
+    "much",
+    "any",
+    "some"
+   ],
+   "w": "Los huevos se cuentan: how many.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I can't make a sandwich. We haven't got ___ bread.",
+   "a": [
+    "any"
+   ],
+   "w": "En negativa: any.",
+   "h": "Es una palabra de tres letras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "There isn't ___ milk in the bottle.",
+   "o": [
+    "much",
+    "many",
+    "some",
+    "a lot"
+   ],
+   "w": "Milk no se cuenta: not much.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "How ___ people are there in your class?",
+   "a": [
+    "many"
+   ],
+   "w": "People es plural: how many.",
+   "h": "People es una palabra plural.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Can you buy ___?",
+   "o": [
+    "some cheese",
+    "a cheese",
+    "many cheese",
+    "cheeses two"
+   ],
+   "w": "Cheese no se cuenta: some cheese.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There is some juice. (negativa)",
+   "st": "There",
+   "a": [
+    "isn't any juice",
+    "is not any juice"
+   ],
+   "w": "Some cambia a any en la negativa.",
+   "h": "Usa isn't any.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "What's the price of this bag?",
+   "st": "How",
+   "a": [
+    "much is this bag",
+    "much is the bag",
+    "much does this bag cost"
+   ],
+   "w": "Para preguntar el precio: How much is…?",
+   "h": "Sigue con much.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There are many cars in this street.",
+   "st": "There are a",
+   "a": [
+    "lot of cars in this street",
+    "lot of cars"
+   ],
+   "w": "Many = a lot of.",
+   "h": "Sigue con lot of.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Only a few tourists come in winter.",
+   "st": "There aren't",
+   "a": [
+    "many tourists in winter"
+   ],
+   "w": "Only a few = not many.",
+   "h": "¿Much o many?",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The shop with no money",
+  "text": [
+   "In a small town in the north, there is a strange shop. There are some shelves with vegetables, some jars of honey and a lot of old books. But there isn't any money, and there aren't any prices.",
+   "How does it work? It's easy. Lena has got twelve chickens, so she has too many eggs. She brings some eggs to the shop and takes some carrots. George can't cook, but he makes chairs. For one chair, he gets lunch for a week.",
+   "“Some people don't have many things,” says Lena, “but everybody can do something.” Old Mrs Winter hasn't got a garden, so she teaches children to read. She takes home bread and cheese.",
+   "There is only one rule: say thank you. And how much is a coffee? “A good story,” says George. “Tell us a story and sit down!”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What isn't there in the shop?",
+    "o": [
+     "Money",
+     "Books",
+     "Honey",
+     "Vegetables"
+    ],
+    "w": "“There isn't any money.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Lena bring?",
+    "o": [
+     "Eggs",
+     "Carrots",
+     "Chairs",
+     "Bread"
+    ],
+    "w": "“She brings some eggs to the shop.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Mrs Winter do?",
+    "o": [
+     "She teaches children.",
+     "She makes chairs.",
+     "She cooks lunch.",
+     "She works in the garden."
+    ],
+    "w": "“She teaches children to read.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “something you must do or must not do”.",
+    "a": [
+     "rule"
+    ],
+    "w": "Rule = norma: “only one rule”.",
+    "h": "Solo hay una."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How do you pay for a coffee?",
+    "o": [
+     "You tell a story.",
+     "You bring an egg.",
+     "You read a book.",
+     "You make a chair."
+    ],
+    "w": "Un café cuesta “a good story”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "At the market",
+  "lines": [
+   [
+    "m",
+    "Good morning! Can I help you?"
+   ],
+   [
+    "f",
+    "Yes, please. I'd like some tomatoes. How much are they?"
+   ],
+   [
+    "m",
+    "They're two euros a kilo."
+   ],
+   [
+    "f",
+    "OK, two kilos, please. And have you got any strawberries?"
+   ],
+   [
+    "m",
+    "No, sorry, there aren't any today. But the peaches are very sweet."
+   ],
+   [
+    "f",
+    "Mmm, they look good. How many are there in a kilo?"
+   ],
+   [
+    "m",
+    "About six."
+   ],
+   [
+    "f",
+    "Then one kilo, please. And some cheese. Not much, it's only for me."
+   ],
+   [
+    "m",
+    "Is this piece OK?"
+   ],
+   [
+    "f",
+    "That's perfect. How much is it all together?"
+   ],
+   [
+    "m",
+    "Four euros for the tomatoes, three for the peaches and five for the cheese. That's twelve euros."
+   ],
+   [
+    "f",
+    "Here you are, twenty. Have you got a bag?"
+   ],
+   [
+    "m",
+    "Yes. Bags are free today!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much is one kilo of tomatoes?",
+    "o": [
+     "Two euros",
+     "Three euros",
+     "Four euros",
+     "Five euros"
+    ],
+    "w": "“They're two euros a kilo.” Paga cuatro porque compra dos kilos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What isn't there today?",
+    "o": [
+     "Strawberries",
+     "Peaches",
+     "Cheese",
+     "Tomatoes"
+    ],
+    "w": "No hay fresas: “there aren't any today”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "There are about ___ peaches in a kilo.",
+    "a": [
+     "six",
+     "6"
+    ],
+    "w": "“About six.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does she want only a little cheese?",
+    "o": [
+     "It's only for her.",
+     "It's expensive.",
+     "She doesn't like it.",
+     "She hasn't got a bag."
+    ],
+    "w": "“It's only for me.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How much money does she get back?",
+    "o": [
+     "Eight euros",
+     "Twelve euros",
+     "Twenty euros",
+     "Two euros"
+    ],
+    "w": "Son doce euros y paga con veinte: le devuelven ocho."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "can I help you?",
+   "p": "kən aɪ ˈhelp juː",
+   "m": "¿puedo ayudarle?",
+   "x": "Good morning. [Can I help you]?",
+   "i": "Do you need anything?",
+   "c": [
+    0.2,
+    4.93
+   ]
+  },
+  {
+   "e": "I'd like",
+   "p": "aɪd ˈlaɪk",
+   "m": "quisiera",
+   "x": "[I'd like] a coffee, please.",
+   "i": "I want, but in a polite way",
+   "a": [
+    "I would like"
+   ],
+   "c": [
+    5.38,
+    9.55
+   ]
+  },
+  {
+   "e": "here you are",
+   "p": "ˌhɪə ju ˈɑː",
+   "m": "aquí tiene, toma",
+   "x": "“My ticket, please.” “[Here you are].”",
+   "i": "Take this",
+   "c": [
+    10.0,
+    15.55
+   ]
+  },
+  {
+   "e": "a piece of",
+   "p": "ə ˈpiːs əv",
+   "m": "un trozo de",
+   "x": "Do you want [a piece of] cake?",
+   "i": "one part of",
+   "c": [
+    16.0,
+    20.08
+   ]
+  },
+  {
+   "e": "a bottle of",
+   "p": "ə ˈbɒtl əv",
+   "m": "una botella de",
+   "x": "We need [a bottle of] water.",
+   "i": "a glass or plastic container with",
+   "c": [
+    20.53,
+    24.27
+   ]
+  },
+  {
+   "e": "a cup of",
+   "p": "ə ˈkʌp əv",
+   "m": "una taza de",
+   "x": "I drink [a cup of] tea every morning.",
+   "i": "a small container for a hot drink of",
+   "c": [
+    24.72,
+    29.34
+   ]
+  },
+  {
+   "e": "credit card",
+   "p": "ˈkredɪt kɑːd",
+   "m": "tarjeta de crédito",
+   "x": "Can I pay by [credit card]?",
+   "i": "the plastic I use to pay",
+   "c": [
+    29.79,
+    33.37
+   ]
+  },
+  {
+   "e": "go shopping",
+   "p": "ˌɡəʊ ˈʃɒpɪŋ",
+   "m": "ir de compras",
+   "x": "They [go shopping] on Saturdays.",
+   "i": "visit shops and buy things",
+   "c": [
+    33.82,
+    38.35
+   ]
+  },
+  {
+   "e": "try on",
+   "p": "ˌtraɪ ˈɒn",
+   "m": "probarse (ropa)",
+   "x": "Can I [try on] this jacket?",
+   "i": "see if these clothes are my size",
+   "c": [
+    38.8,
+    42.25
+   ]
+  },
+  {
+   "e": "too expensive",
+   "p": "ˌtuː ɪkˈspensɪv",
+   "m": "demasiado caro",
+   "x": "I like it, but it's [too expensive].",
+   "i": "more money than I want to pay",
+   "c": [
+    42.7,
+    48.03
+   ]
+  },
+  {
+   "e": "be hungry",
+   "p": "bi ˈhʌŋɡri",
+   "m": "tener hambre",
+   "x": "The baby [is hungry].",
+   "i": "want food",
+   "a": [
+    "'s hungry"
+   ],
+   "c": [
+    48.48,
+    52.1
+   ]
+  },
+  {
+   "e": "anything else?",
+   "p": "ˌeniθɪŋ ˈels",
+   "m": "¿algo más?",
+   "x": "Two coffees. [Anything else]?",
+   "i": "Do you want one more thing?",
+   "c": [
+    52.55,
+    58.08
+   ]
+  }
+ ],
+ "video": {
+  "title": "How is your town different?",
+  "who": "Todd, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/A2BEG/A2-002-TODD-MUCH-A-LOT.htm",
+  "embed": "https://player.vimeo.com/video/1057737483?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which two countries does Todd live in?",
+    "o": [
+     "Japan and Thailand",
+     "Japan and Korea",
+     "Thailand and the USA",
+     "China and Japan"
+    ],
+    "w": "Vive medio año en cada uno."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why doesn't Todd cook in Thailand?",
+    "o": [
+     "His flat hasn't got a kitchen.",
+     "He doesn't like the food.",
+     "He hasn't got any time.",
+     "He can't cook."
+    ],
+    "w": "Su apartamento no tiene cocina, así que come fuera."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "In which country does Todd have a car?",
+    "o": [
+     "In Japan",
+     "In Thailand",
+     "In both countries",
+     "In neither country"
+    ],
+    "w": "En Japón conduce mucho; en Tailandia, nada."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Todd do a lot in Thailand?",
+    "o": [
+     "He walks.",
+     "He drives.",
+     "He cooks.",
+     "He swims."
+    ],
+    "w": "Allí camina a todas partes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "In Thailand Todd “eats out”. Where does he eat?",
+    "o": [
+     "In restaurants",
+     "In his kitchen",
+     "In his car",
+     "In the garden"
+    ],
+    "w": "Eat out = comer fuera de casa."
+   }
+  ]
+ }
+}

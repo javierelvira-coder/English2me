@@ -1,0 +1,594 @@
+{
+ "id": "u18",
+ "title": "Every day",
+ "topic": "Present simple y adverbios de frecuencia",
+ "theory": [
+  {
+   "t": "Present simple: la forma",
+   "p": "Se usa para lo que haces normalmente. Con I, you, we y they, el verbo no cambia. Con he, she e it se añade -s o -es.",
+   "x": [
+    "I work in a shop.",
+    "She works in a bank.",
+    "He watches TV."
+   ],
+   "w": "My dad work here ✗. Mi padre = he: My dad works here."
+  },
+  {
+   "t": "Don't y doesn't",
+   "p": "Para negar, don't con I, you, we y they, y doesn't con he, she e it. Después de doesn't, el verbo va sin -s.",
+   "x": [
+    "I don't eat meat.",
+    "He doesn't drive."
+   ],
+   "w": "She doesn't likes tea ✗. Sin -s: She doesn't like tea."
+  },
+  {
+   "t": "Do y does en las preguntas",
+   "p": "La pregunta empieza por do o does, y después van la persona y el verbo. What, where o when van delante de todo.",
+   "x": [
+    "Do you like coffee?",
+    "Where does she live?",
+    "What time do you get up?"
+   ],
+   "w": "Where you live? ✗. Falta do: Where do you live?"
+  },
+  {
+   "t": "Always, usually, often, sometimes, never",
+   "p": "Dicen cada cuánto haces algo. Van delante del verbo, pero detrás de am, is y are.",
+   "x": [
+    "I always have breakfast.",
+    "She's never late.",
+    "We sometimes play cards."
+   ],
+   "w": "I play never football ✗. Delante del verbo: I never play football."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Marta ___ up at seven o'clock.",
+   "o": [
+    "gets",
+    "get",
+    "getting",
+    "is get"
+   ],
+   "w": "Marta = she: gets, con -s.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ like fish.",
+   "o": [
+    "don't",
+    "doesn't",
+    "am not",
+    "not"
+   ],
+   "w": "Con I se usa don't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ they live in this street?",
+   "o": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "w": "Con they, la pregunta empieza por Do.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ lunch at two.",
+   "o": [
+    "have",
+    "has",
+    "haves",
+    "having"
+   ],
+   "w": "Con we, el verbo no cambia: have.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My brother ___ (study) in the evening.",
+   "a": [
+    "studies"
+   ],
+   "w": "Con he, la y cambia a -ies: studies.",
+   "h": "Cuidado con la y del final.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "He ___ late for work.",
+   "o": [
+    "is never",
+    "never is",
+    "never",
+    "isn't never"
+   ],
+   "w": "El adverbio va detrás de is: is never.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Emma ___ (not work) on Sundays.",
+   "a": [
+    "doesn't work"
+   ],
+   "w": "Emma = she: doesn't, y el verbo sin -s.",
+   "h": "Usa doesn't.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "What time ___ the shop open?",
+   "o": [
+    "does",
+    "do",
+    "is",
+    "has"
+   ],
+   "w": "The shop = it: does.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I go to the cinema. (sometimes)",
+   "st": "I",
+   "a": [
+    "sometimes go to the cinema"
+   ],
+   "w": "Sometimes va delante del verbo.",
+   "h": "¿Delante o detrás de go?",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She lives in Rome. (pregunta)",
+   "st": "Where",
+   "a": [
+    "does she live"
+   ],
+   "w": "Where + does + she + verbo sin -s.",
+   "h": "Usa does y quita la -s.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Tom likes vegetables. (negativa)",
+   "st": "Tom",
+   "a": [
+    "doesn't like vegetables"
+   ],
+   "w": "Con doesn't, like va sin -s.",
+   "h": "Usa doesn't.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I go to bed at ten. And my sister? The same!",
+   "st": "My sister",
+   "a": [
+    "goes to bed at ten",
+    "goes to bed at ten too",
+    "also goes to bed at ten"
+   ],
+   "w": "Go cambia a goes con she.",
+   "h": "Go + es.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The man who works at night",
+  "text": [
+   "Victor gets up at four o'clock in the afternoon. He has breakfast when other people finish work. He usually eats bread with cheese and drinks a big glass of milk. Then he reads the newspaper.",
+   "Victor is a baker. He starts work at eleven at night. The streets are dark and quiet, and he never sees any traffic. He listens to the radio and makes three hundred loaves of bread.",
+   "At six in the morning, the first customer opens the door. It's always the same person: Mrs Kaya, a taxi driver. She works at night too. She buys a warm roll and they talk for five minutes about the weather and football.",
+   "Victor goes to bed at eight. He doesn't use an alarm clock and he doesn't like phones. “People say I have a sad life,” he says. “It isn't true. When people wake up, my bread is on their table. I love that.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Victor get up?",
+    "o": [
+     "At four in the afternoon",
+     "At four in the morning",
+     "At six in the morning",
+     "At eleven at night"
+    ],
+    "w": "“Victor gets up at four o'clock in the afternoon.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Victor's job?",
+    "o": [
+     "He's a baker.",
+     "He's a taxi driver.",
+     "He's a journalist.",
+     "He's a cook."
+    ],
+    "w": "“Victor is a baker.” Hace pan."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who is the first customer every day?",
+    "o": [
+     "A taxi driver",
+     "A policeman",
+     "A doctor",
+     "Victor's wife"
+    ],
+    "w": "Mrs Kaya es “a taxi driver”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “with no noise”.",
+    "a": [
+     "quiet"
+    ],
+    "w": "Quiet = silencioso: “dark and quiet”.",
+    "h": "Está junto a dark."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Victor feel about his job?",
+    "o": [
+     "He's happy with it.",
+     "He's sad about it.",
+     "He thinks it's boring.",
+     "He wants a different job."
+    ],
+    "w": "Aunque trabaje de noche, dice “I love that”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "A day at the zoo",
+  "lines": [
+   [
+    "m",
+    "Hello! Today we talk to Carmen. She works at the city zoo. Carmen, what time do you start?"
+   ],
+   [
+    "f",
+    "I start at half past six. The animals are hungry in the morning!"
+   ],
+   [
+    "m",
+    "What do you do first?"
+   ],
+   [
+    "f",
+    "First I give breakfast to the penguins. They eat fish. After that, I clean the elephants' house."
+   ],
+   [
+    "m",
+    "Do you like cleaning?"
+   ],
+   [
+    "f",
+    "Not really. But I love the elephants. They always say hello."
+   ],
+   [
+    "m",
+    "And do you have lunch at the zoo?"
+   ],
+   [
+    "f",
+    "Yes, I usually have a sandwich near the lake. The ducks often want my bread."
+   ],
+   [
+    "m",
+    "When do you finish?"
+   ],
+   [
+    "f",
+    "At three. Then I go home and have a shower. A long shower!"
+   ],
+   [
+    "m",
+    "Do you work at weekends?"
+   ],
+   [
+    "f",
+    "I work on Saturdays, but I never work on Sundays."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does Carmen start work?",
+    "o": [
+     "At 6.30",
+     "At 6.00",
+     "At 7.30",
+     "At 3.00"
+    ],
+    "w": "“I start at half past six.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do the penguins eat?",
+    "o": [
+     "Fish",
+     "Bread",
+     "Fruit",
+     "Meat"
+    ],
+    "w": "“They eat fish.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The ___ often want Carmen's bread.",
+    "a": [
+     "ducks"
+    ],
+    "w": "“The ducks often want my bread.” Ducks = patos.",
+    "h": "Viven en el lago."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What doesn't Carmen like?",
+    "o": [
+     "Cleaning",
+     "The elephants",
+     "Her lunch",
+     "Mornings"
+    ],
+    "w": "A la pregunta sobre limpiar contesta “Not really”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she have a long shower at home?",
+    "o": [
+     "She's dirty after work.",
+     "She's got a lot of time.",
+     "Her house is cold.",
+     "She wants to sleep."
+    ],
+    "w": "Trabaja limpiando y con animales: se deduce que llega sucia."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "get up",
+   "p": "ˌɡet ˈʌp",
+   "m": "levantarse",
+   "x": "On Sundays I [get up] at ten.",
+   "i": "leave my bed",
+   "c": [
+    0.2,
+    3.76
+   ]
+  },
+  {
+   "e": "have breakfast",
+   "p": "ˌhæv ˈbrekfəst",
+   "m": "desayunar",
+   "x": "We [have breakfast] in the kitchen.",
+   "i": "eat in the morning",
+   "c": [
+    4.21,
+    8.63
+   ]
+  },
+  {
+   "e": "have a shower",
+   "p": "ˌhæv ə ˈʃaʊə",
+   "m": "ducharse",
+   "x": "I [have a shower] before school.",
+   "i": "wash my body",
+   "a": [
+    "take a shower"
+   ],
+   "c": [
+    9.08,
+    12.46
+   ]
+  },
+  {
+   "e": "get dressed",
+   "p": "ˌɡet ˈdrest",
+   "m": "vestirse",
+   "x": "The children [get dressed] very slowly.",
+   "i": "put my clothes on",
+   "c": [
+    12.91,
+    17.88
+   ]
+  },
+  {
+   "e": "go to bed",
+   "p": "ˌɡəʊ tə ˈbed",
+   "m": "acostarse",
+   "x": "My parents [go to bed] at eleven.",
+   "i": "go to my room to sleep",
+   "c": [
+    18.33,
+    22.9
+   ]
+  },
+  {
+   "e": "do my homework",
+   "p": "ˌduː maɪ ˈhəʊmwɜːk",
+   "m": "hacer mis deberes",
+   "x": "I [do my homework] after lunch.",
+   "i": "do my school exercises at home",
+   "c": [
+    23.35,
+    27.67
+   ]
+  },
+  {
+   "e": "brush my teeth",
+   "p": "ˌbrʌʃ maɪ ˈtiːθ",
+   "m": "cepillarme los dientes",
+   "x": "I [brush my teeth] three times a day.",
+   "i": "clean my teeth",
+   "a": [
+    "clean my teeth"
+   ],
+   "c": [
+    28.12,
+    32.95
+   ]
+  },
+  {
+   "e": "half past",
+   "p": "ˌhɑːf ˈpɑːst",
+   "m": "y media (hora)",
+   "x": "The film starts at [half past] eight.",
+   "i": "thirty minutes after",
+   "c": [
+    33.4,
+    38.0
+   ]
+  },
+  {
+   "e": "quarter to",
+   "p": "ˈkwɔːtə tə",
+   "m": "menos cuarto (hora)",
+   "x": "It's [quarter to] nine. Hurry up!",
+   "i": "fifteen minutes before",
+   "a": [
+    "a quarter to"
+   ],
+   "c": [
+    38.45,
+    42.46
+   ]
+  },
+  {
+   "e": "at the weekend",
+   "p": "ət ðə ˌwiːkˈend",
+   "m": "el fin de semana",
+   "x": "I don't work [at the weekend].",
+   "i": "on Saturday and Sunday",
+   "a": [
+    "at weekends"
+   ],
+   "c": [
+    42.91,
+    47.14
+   ]
+  },
+  {
+   "e": "once a week",
+   "p": "ˌwʌns ə ˈwiːk",
+   "m": "una vez a la semana",
+   "x": "We go to the supermarket [once a week].",
+   "i": "one time every seven days",
+   "c": [
+    47.59,
+    51.35
+   ]
+  },
+  {
+   "e": "go for a walk",
+   "p": "ˌɡəʊ fər ə ˈwɔːk",
+   "m": "dar un paseo",
+   "x": "Let's [go for a walk] in the park.",
+   "i": "walk outside to relax",
+   "c": [
+    51.8,
+    56.48
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you do in the morning?",
+  "who": "Neri, de Belice, menos de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-009-NERRY-WHAT-DO-MORNING.htm",
+  "embed": "https://player.vimeo.com/video/1046107363?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Neri go in the morning?",
+    "o": [
+     "To the gym",
+     "To the park",
+     "To school",
+     "To the shops"
+    ],
+    "w": "Va al gimnasio."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does she get there?",
+    "o": [
+     "On foot",
+     "By bus",
+     "By car",
+     "By bike"
+    ],
+    "w": "Va andando porque está muy cerca."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is walking there a good idea for Neri?",
+    "o": [
+     "It's exercise too.",
+     "It's cheaper than the bus.",
+     "She meets her friends.",
+     "She sees the beach."
+    ],
+    "w": "Le sirve de ejercicio o calentamiento."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does she do there?",
+    "o": [
+     "She lifts weights.",
+     "She swims.",
+     "She plays tennis.",
+     "She dances."
+    ],
+    "w": "Camina en la cinta y levanta pesas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Neri gets “sweaty” at the gym. When do people get sweaty?",
+    "o": [
+     "When they are hot",
+     "When they are bored",
+     "When they are cold",
+     "When they are asleep"
+    ],
+    "w": "Sweaty = sudado."
+   }
+  ]
+ }
+}

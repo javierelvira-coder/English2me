@@ -1,0 +1,100 @@
+{
+ "id": "u24",
+ "topic": "There is, there are, can and prepositions",
+ "who": "Elisabeth, from the USA, less than 1 minute",
+ "theory": [
+  {
+   "t": "There is a, there are some, there aren't any",
+   "p": "Singular: there is a. Plural: there are some. In plural negatives and questions, any. In a list, the verb agrees with the first thing.",
+   "w": "There is some shops ✗. Plural: There are some shops."
+  },
+  {
+   "t": "Can: what you can do in a place",
+   "p": "You can talks about people in general: what is possible or allowed. The negative is can't.",
+   "w": "You can to walk ✗. No to: You can walk."
+  },
+  {
+   "t": "At, in, on with places",
+   "p": "At for a point: at the bus stop, at school. In for a space or a city: in the park, in Seville. On for a surface or a floor: on the wall, on the second floor.",
+   "w": "I'm in the bus stop ✗. It is a point: at the bus stop."
+  },
+  {
+   "t": "Movement: along, across, past, through",
+   "p": "Along: from one end to the other. Across: to the other side. Past: go by something. Through: in one side and out the other. Into: to the inside.",
+   "w": "Go through the bridge ✗ if you walk over it. To the other side: across the bridge."
+  }
+ ],
+ "grammar": [
+  "Any and plural in a negative: aren't.",
+  "It is not allowed: can't.",
+  "With floors of a building: on.",
+  "To the other side: across.",
+  [
+   "The verb agrees with the first thing: a hospital.",
+   "Look at the first word in the list."
+  ],
+  "The bus stop is a point: at.",
+  [
+   "In questions, can goes first: Can you buy…?",
+   "Change the order."
+  ],
+  "You go in one side and out the other: through.",
+  [
+   "One museum: there is.",
+   "Finish with in my town."
+  ],
+  [
+   "It is possible = can.",
+   "Use can."
+  ],
+  [
+   "Are there any + plural.",
+   "Use any."
+  ],
+  [
+   "From one end to the other: along.",
+   "It begins with a."
+  ]
+ ],
+ "reading": [
+  "“The students of class 1C made it.”",
+  "“There's a bench in Castle Park with free wifi.”",
+  "“Yesterday's cakes for fifty pence.”",
+  [
+   "Empty: “one empty square”.",
+   "It describes the square."
+  ],
+  "There are over a hundred drawings and none is of the castle: small things are more interesting."
+ ],
+ "listening": [
+  "“I'm outside the station.”",
+  "“There's a chemist's on the corner.”",
+  [
+   "“The sports centre is behind the town hall.”",
+   "It is a word for places."
+  ],
+  "“There isn't any water in it.”",
+  "The final is at six, but “my match is at five”."
+ ],
+ "video": [
+  "It is a small town and it is not busy.",
+  "There are five coffee shops that Elisabeth likes.",
+  "She doesn't want to move because she is happy there.",
+  "She has lived there for three years.",
+  "Busy = with a lot of people and traffic."
+ ],
+ "vocab": [
+  "the building of the local government",
+  "a building where you can do many sports",
+  "a building with many shops",
+  "where two streets meet",
+  "not on the right side",
+  "black and white lines where you can cross",
+  "leave the bus",
+  "many cars on the road",
+  "have many things or people inside",
+  "the times when a place is open",
+  "ask how to go to a place",
+  "the parts of a city far from the centre"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "u41",
+ "topic": "Reporting verbs and advanced reported speech",
+ "who": "Olivia, from the USA, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Reported speech: what changes",
+   "p": "The verb moves one step back: is → was, did → had done, will → would, can → could. Other words change too: today → that day, tomorrow → the following day, here → there, this → that.",
+   "w": "She said me that… ✗. Say: She told me that… or She said that…"
+  },
+  {
+   "t": "Reported questions and orders",
+   "p": "In questions, use normal word order and no do: He asked where I lived. For yes or no questions, if or whether. Orders and requests: tell or ask + person + (not) to.",
+   "w": "He asked me where did I live ✗. Normal word order: where I lived."
+  },
+  {
+   "t": "Verbs + to: offer, refuse, promise, warn",
+   "p": "Offer, refuse, promise, agree and threaten + to. Advise, warn, remind, encourage and invite + person + (not) to. They sum up the words in one verb.",
+   "w": "She refused signing ✗. Use to: She refused to sign."
+  },
+  {
+   "t": "Verbs + -ing: suggest, deny, admit, accuse of",
+   "p": "Suggest, deny, admit and recommend + -ing. Apologise for, accuse somebody of, insist on and congratulate somebody on + -ing. Suggest can also take that + person + (should).",
+   "w": "She suggested me to wait ✗. Say: She suggested waiting or suggested that I wait."
+  }
+ ],
+ "grammar": [
+  "Checked becomes had checked.",
+  "Yes or no question: if or whether.",
+  "Refuse + to + infinitive.",
+  "Deny + -ing.",
+  [
+   "Normal word order and past perfect.",
+   "No did: I had found…"
+  ],
+  [
+   "Negative order: told me not to.",
+   "Begin with not to."
+  ],
+  [
+   "Will → would; tomorrow → the following day.",
+   "Change tomorrow too."
+  ],
+  [
+   "Apologise for + -ing.",
+   "After for comes -ing."
+  ],
+  [
+   "Let's… = suggest + -ing.",
+   "Use check with -ing."
+  ],
+  [
+   "Remember to… = remind + person + to.",
+   "Use reminded me."
+  ],
+  [
+   "Accuse + person + of + -ing.",
+   "Use him of."
+  ],
+  [
+   "If or whether, and believe becomes believed.",
+   "Begin with if."
+  ]
+ ],
+ "reading": [
+  "It was a class project: Joanna “suggested changing sides” so that they would learn.",
+  "“It looked too amateur to be a lie.”",
+  [
+   "Charming: “a sad but charming history”.",
+   "It describes the history of the town."
+  ],
+  [
+   "Colleague: “A colleague warned me”.",
+   "This person warned Joanna."
+  ],
+  "The key question is “Why do I want it to be true?”"
+ ],
+ "listening": [
+  "“I ask where the number comes from.”",
+  "“About half of them do.”",
+  [
+   "“Wait ten minutes.”",
+   "It is a unit of time."
+  ],
+  "“I refused to believe it”, but the second video was real.",
+  "“The feeling goes, and then you can think.”"
+ ],
+ "video": [
+  "She works in a retail store in London.",
+  "She was told that one of the managers was quitting.",
+  "They complained and the bosses did nothing, because they knew the manager was leaving.",
+  "She knew for about three months.",
+  "Calm somebody down = help them to feel less angry or worried."
+ ],
+ "vocab": [
+  "false stories that look like real journalism",
+  "see where the information comes from",
+  "if people say something, part of it is probably true",
+  "be tricked by",
+  "pretend not to see something wrong",
+  "say something that isn't true",
+  "support with facts",
+  "not be fair or neutral",
+  "accepting how something looks at first",
+  "decide what the facts mean",
+  "discover what really happened",
+  "become known very quickly"
+ ]
+}

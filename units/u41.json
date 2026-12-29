@@ -1,0 +1,602 @@
+{
+ "id": "u41",
+ "title": "Fact or fake?",
+ "topic": "Verbos para citar y estilo indirecto avanzado",
+ "theory": [
+  {
+   "t": "Estilo indirecto: qué cambia",
+   "p": "El verbo retrocede un tiempo: is → was, did → had done, will → would, can → could. También cambian today → that day, tomorrow → the following day, here → there, this → that.",
+   "x": [
+    "“I'll call you tomorrow.” → He said he would call me the following day."
+   ],
+   "w": "She said me that… ✗. Se dice: She told me that… o She said that…"
+  },
+  {
+   "t": "Preguntas y órdenes indirectas",
+   "p": "En las preguntas, orden de frase afirmativa y sin do: He asked where I lived. Con respuesta sí o no, if o whether. Las órdenes y peticiones: tell o ask + persona + (not) to.",
+   "x": [
+    "She asked if I was ready.",
+    "They told us not to move."
+   ],
+   "w": "He asked me where did I live ✗. Orden afirmativo: where I lived."
+  },
+  {
+   "t": "Verbos + to: offer, refuse, promise, warn",
+   "p": "Offer, refuse, promise, agree y threaten + to. Advise, warn, remind, encourage e invite + persona + (not) to. Resumen lo dicho en un solo verbo.",
+   "x": [
+    "“I won't sign.” → She refused to sign.",
+    "He reminded me to lock the door."
+   ],
+   "w": "She refused signing ✗. Con to: She refused to sign."
+  },
+  {
+   "t": "Verbos + -ing: suggest, deny, admit, accuse of",
+   "p": "Suggest, deny, admit y recommend + -ing. Apologise for, accuse somebody of, insist on y congratulate somebody on + -ing. Suggest también admite that + persona + (should).",
+   "x": [
+    "He denied taking the money.",
+    "They apologised for arriving late."
+   ],
+   "w": "She suggested me to wait ✗. Se dice: She suggested waiting o suggested that I wait."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The reporter said that she ___ the video the day before.",
+   "o": [
+    "had checked",
+    "has checked",
+    "checks",
+    "would check"
+   ],
+   "w": "Checked pasa a had checked.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "They asked me ___ the photo was real.",
+   "o": [
+    "if",
+    "that",
+    "did",
+    "what"
+   ],
+   "w": "Pregunta de sí o no: if o whether.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The website refused ___ the false story.",
+   "o": [
+    "to delete",
+    "deleting",
+    "delete",
+    "deleted"
+   ],
+   "w": "Refuse + to + infinitivo.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He denied ___ the rumour.",
+   "o": [
+    "spreading",
+    "to spread",
+    "spread",
+    "of spreading"
+   ],
+   "w": "Deny + -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "“Where did you find this information?” she asked me.",
+   "st": "She asked me where",
+   "a": [
+    "I had found that information",
+    "I'd found that information",
+    "I had found the information",
+    "I had found this information"
+   ],
+   "w": "Orden de frase afirmativa y past perfect.",
+   "h": "Sin did: I had found…",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "“Don't share this link,” Leo told me.",
+   "st": "Leo told me",
+   "a": [
+    "not to share that link",
+    "not to share the link",
+    "not to share this link"
+   ],
+   "w": "Orden negativa: told me not to.",
+   "h": "Empieza con not to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "“We will publish the results tomorrow,” they said.",
+   "st": "They said that they",
+   "a": [
+    "would publish the results the following day",
+    "would publish the results the next day",
+    "would publish the results the day after"
+   ],
+   "w": "Will → would; tomorrow → the following day.",
+   "h": "Cambia también tomorrow.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The newspaper apologised for ___ (print) the wrong name.",
+   "a": [
+    "printing",
+    "having printed"
+   ],
+   "w": "Apologise for + -ing.",
+   "h": "Después de for va -ing.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Let's check the source first,” said Nora.",
+   "st": "Nora suggested",
+   "a": [
+    "checking the source first",
+    "that we should check the source first",
+    "that we check the source first",
+    "that they should check the source first",
+    "that they check the source first"
+   ],
+   "w": "Let's… = suggest + -ing.",
+   "h": "Usa check en -ing.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Remember to change your password,” he said to me.",
+   "st": "He",
+   "a": [
+    "reminded me to change my password"
+   ],
+   "w": "Remember to… = remind + persona + to.",
+   "h": "Usa reminded me.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“You copied my article!” Rita said to him.",
+   "st": "Rita accused",
+   "a": [
+    "him of copying her article",
+    "him of having copied her article"
+   ],
+   "w": "Accuse + persona + of + -ing.",
+   "h": "Usa him of.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Do you believe everything you read?” the teacher asked us.",
+   "st": "The teacher asked us",
+   "a": [
+    "if we believed everything we read",
+    "whether we believed everything we read"
+   ],
+   "w": "If o whether, y believe pasa a believed.",
+   "h": "Empieza con if.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The class that invented a town",
+  "text": [
+   "For three weeks last spring, the town of Little Wexcombe had its own web page, a cheese festival and a mayor with a parrot. It also had two hundred online admirers, some of whom asked how to get there by train. There was only one problem: Little Wexcombe did not exist. It had been invented by a class of seventeen-year-olds and their media teacher, Joanna Pell.",
+   "“I'd always told my students not to believe everything they saw online,” she explains. “They always assured me that they didn't.” So she suggested changing sides. The class wrote articles, created photographs and gave the town a sad but charming history. The most successful post claimed that the clock on the town hall had been running backwards since 1911. It was shared more than nine thousand times.",
+   "What surprised the students was not that people believed them, but why. Hardly anyone had checked the facts, yet many said they had trusted the page because it was badly designed. “It looked too amateur to be a lie,” one reader wrote. Others admitted having doubts, but had shared the story anyway because it was “nice”. A retired geographer was the only person who accused the page of being false. Nobody replied to his comment.",
+   "At the end of the project, the class published the truth and apologised for any confusion. Some followers were angry; one insisted that she had been to the festival. Joanna has been criticised too, and she accepts part of it. “A colleague warned me that we were adding more rubbish to the internet,” she says. “He had a point. But my students now ask a question before they press the button. It isn't ‘Is it true?’ It's ‘Why do I want it to be true?’”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "The students' aim was to earn money with the festival.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Era un proyecto de clase: Joanna “suggested changing sides” para que aprendieran."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did many readers trust the page?",
+    "o": [
+     "Its poor design made it look honest.",
+     "It had been recommended by a geographer.",
+     "They had seen the town on a real map.",
+     "It was written by a professional journalist."
+    ],
+    "w": "“It looked too amateur to be a lie.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that is a SYNONYM of “very pleasant and attractive”.",
+    "a": [
+     "charming"
+    ],
+    "w": "Charming = encantador: “a sad but charming history”.",
+    "h": "Describe la historia del pueblo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “a person you work with”.",
+    "a": [
+     "colleague"
+    ],
+    "w": "Colleague = compañero de trabajo: “A colleague warned me”. No es colega en el sentido de amigo.",
+    "h": "Advirtió a Joanna."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What have the students learned, according to Joanna?",
+    "o": [
+     "To notice how their wishes affect what they believe",
+     "To design web pages that look more professional",
+     "To answer the negative comments they receive",
+     "To write stories that people will want to share"
+    ],
+    "w": "La pregunta clave es “Why do I want it to be true?”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The fact-checker",
+  "lines": [
+   [
+    "m",
+    "Dana, you work as a fact-checker. What do you actually do all day?"
+   ],
+   [
+    "f",
+    "I ring people and annoy them. If a politician claims that unemployment has halved, I ask where the number comes from."
+   ],
+   [
+    "m",
+    "And do they tell you?"
+   ],
+   [
+    "f",
+    "Usually they promise to call back. About half of them do."
+   ],
+   [
+    "m",
+    "What was your hardest case?"
+   ],
+   [
+    "f",
+    "A photo of a shark swimming along a flooded street. Everyone was sharing it."
+   ],
+   [
+    "m",
+    "And it was fake?"
+   ],
+   [
+    "f",
+    "That one was. I warned my editor not to use it. But a week later somebody sent us another shark video, and I refused to believe it."
+   ],
+   [
+    "m",
+    "Don't tell me it was real!"
+   ],
+   [
+    "f",
+    "It was. An expert confirmed it, and I had to apologise to the person who had filmed it."
+   ],
+   [
+    "m",
+    "So even you get it wrong."
+   ],
+   [
+    "f",
+    "Of course. We publish our mistakes every Friday. My boss insists on doing it, and he's right."
+   ],
+   [
+    "m",
+    "Have you got any advice for our listeners?"
+   ],
+   [
+    "f",
+    "Wait ten minutes. Most false stories make you angry or delighted. If you wait, the feeling goes, and then you can think."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Dana do when she hears a claim?",
+    "o": [
+     "She asks where the information comes from.",
+     "She publishes it on Friday with a warning.",
+     "She asks an expert to write an article about it.",
+     "She waits until a politician calls her back."
+    ],
+    "w": "“I ask where the number comes from.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many people call Dana back?",
+    "o": [
+     "About half",
+     "Nobody",
+     "Nearly all",
+     "One in ten"
+    ],
+    "w": "“About half of them do.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Dana advises listeners to wait ten ___.",
+    "a": [
+     "minutes"
+    ],
+    "w": "“Wait ten minutes.”",
+    "h": "Es una unidad de tiempo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What mistake did Dana make?",
+    "o": [
+     "She didn't believe a video that was real.",
+     "She let her editor use a false photo.",
+     "She forgot to publish her corrections.",
+     "She accused a politician of lying to her."
+    ],
+    "w": "“I refused to believe it”, y el segundo vídeo era real."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does waiting help?",
+    "o": [
+     "Strong feelings stop us from thinking clearly.",
+     "Other journalists will check the story first.",
+     "False stories are usually deleted quickly.",
+     "Experts need time to answer their phone."
+    ],
+    "w": "“The feeling goes, and then you can think.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "fake news",
+   "p": "ˌfeɪk ˈnjuːz",
+   "m": "noticias falsas",
+   "x": "[Fake news] spreads very quickly.",
+   "i": "false stories that look real",
+   "c": [
+    0.2,
+    3.78
+   ]
+  },
+  {
+   "e": "check your sources",
+   "p": "ˌtʃek jɔː ˈsɔːsɪz",
+   "m": "comprobar las fuentes",
+   "x": "Always [check your sources] before you write.",
+   "i": "see where the information comes from",
+   "c": [
+    4.23,
+    8.73
+   ]
+  },
+  {
+   "e": "there's no smoke without fire",
+   "p": "ðəz nəʊ ˌsməʊk wɪðaʊt ˈfaɪə",
+   "m": "cuando el río suena, agua lleva",
+   "x": "He denies it, but [there's no smoke without fire].",
+   "i": "If people are talking about it, part of it must be true",
+   "a": [
+    "there is no smoke without fire"
+   ],
+   "c": [
+    9.18,
+    14.31
+   ]
+  },
+  {
+   "e": "fall for",
+   "p": "ˈfɔːl fə",
+   "m": "tragarse, picar con (un engaño)",
+   "x": "I can't believe you [fell for] that story!",
+   "i": "be tricked by",
+   "a": [
+    "fall for"
+   ],
+   "c": [
+    14.76,
+    18.66
+   ]
+  },
+  {
+   "e": "turn a blind eye to",
+   "p": "ˌtɜːn ə ˌblaɪnd ˈaɪ tə",
+   "m": "hacer la vista gorda con",
+   "x": "We can't [turn a blind eye to] these lies.",
+   "i": "pretend not to notice",
+   "c": [
+    19.11,
+    23.24
+   ]
+  },
+  {
+   "e": "make up a story",
+   "p": "ˌmeɪk ʌp ə ˈstɔːri",
+   "m": "inventarse una historia",
+   "x": "Did it happen, or did you [make up a story]?",
+   "i": "invent something that didn't happen",
+   "c": [
+    23.69,
+    27.9
+   ]
+  },
+  {
+   "e": "back up",
+   "p": "ˌbæk ˈʌp",
+   "m": "respaldar (con pruebas)",
+   "x": "Can you [back up] that claim with data?",
+   "i": "support with facts",
+   "c": [
+    28.35,
+    31.28
+   ]
+  },
+  {
+   "e": "be biased",
+   "p": "bi ˈbaɪəst",
+   "m": "ser parcial, tener prejuicios",
+   "x": "Every newspaper [is biased] in some way.",
+   "i": "not be neutral",
+   "a": [
+    "'s biased"
+   ],
+   "c": [
+    31.73,
+    36.07
+   ]
+  },
+  {
+   "e": "at face value",
+   "p": "ət ˌfeɪs ˈvæljuː",
+   "m": "tal cual, sin cuestionarlo",
+   "x": "Don't take the advert [at face value].",
+   "i": "without questioning it at all",
+   "c": [
+    36.52,
+    40.45
+   ]
+  },
+  {
+   "e": "draw a conclusion",
+   "p": "ˌdrɔː ə kənˈkluːʒn",
+   "m": "sacar una conclusión",
+   "x": "It's too early to [draw a conclusion].",
+   "i": "decide what the facts mean",
+   "c": [
+    40.9,
+    44.9
+   ]
+  },
+  {
+   "e": "get to the truth",
+   "p": "ˌɡet tə ðə ˈtruːθ",
+   "m": "llegar a la verdad",
+   "x": "A good journalist wants to [get to the truth].",
+   "i": "discover what really happened",
+   "c": [
+    45.35,
+    48.79
+   ]
+  },
+  {
+   "e": "spread like wildfire",
+   "p": "ˌspred laɪk ˈwaɪldfaɪə",
+   "m": "correr como la pólvora",
+   "x": "Rumours [spread like wildfire] in a small town.",
+   "i": "become known by everybody very quickly",
+   "c": [
+    49.24,
+    54.02
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a rumor that you heard?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-030-Olivia-Rumor.htm",
+  "embed": "https://player.vimeo.com/video/1149852069?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Olivia work?",
+    "o": [
+     "In a shop",
+     "In a school",
+     "In a hospital",
+     "In a hotel"
+    ],
+    "w": "Trabaja en una tienda de Londres."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What secret was she told?",
+    "o": [
+     "A manager was going to leave.",
+     "The shop was going to close.",
+     "A colleague had made a complaint.",
+     "The staff were going to earn more."
+    ],
+    "w": "Le contaron que una jefa se marchaba."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why were her colleagues upset?",
+    "o": [
+     "Nothing seemed to be done about their complaint.",
+     "They had found out that Olivia knew the secret.",
+     "They were asked to work on Sundays as well.",
+     "Their favourite manager had decided to leave."
+    ],
+    "w": "Se quejaron y los jefes no hicieron nada, porque sabían que la jefa se iba."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long did Olivia keep the secret?",
+    "o": [
+     "About three months",
+     "About three weeks",
+     "Only one day",
+     "A whole year"
+    ],
+    "w": "Lo supo durante unos tres meses."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Olivia had to “calm people down”. What did she do?",
+    "o": [
+     "She helped them to feel less angry.",
+     "She told them to work harder.",
+     "She sent them home early.",
+     "She asked them to speak louder."
+    ],
+    "w": "Calm down = tranquilizar."
+   }
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "id": "u24",
+ "title": "My town",
+ "topic": "There is, there are, can y preposiciones",
+ "theory": [
+  {
+   "t": "There is a, there are some, there aren't any",
+   "p": "En singular, there is a. En plural, there are some. En negativas y preguntas en plural, any. En una lista, el verbo va con lo primero.",
+   "x": [
+    "There's a sports centre.",
+    "There are some old houses.",
+    "There's a bank and two cafés."
+   ],
+   "w": "There is some shops ✗. Plural: There are some shops."
+  },
+  {
+   "t": "Can: lo que se puede hacer en un sitio",
+   "p": "You can habla de la gente en general: lo que es posible o está permitido. La negación es can't.",
+   "x": [
+    "You can rent a bike here.",
+    "You can't swim in this river.",
+    "Can you park here?"
+   ],
+   "w": "You can to walk ✗. Sin to: You can walk."
+  },
+  {
+   "t": "At, in, on: lugares",
+   "p": "At, para un punto: at the bus stop, at school. In, para un espacio o una ciudad: in the park, in Seville. On, para una superficie, una calle o una planta: on the wall, on the second floor.",
+   "x": [
+    "I'm at the station.",
+    "We live in Leeds.",
+    "The flat is on the first floor."
+   ],
+   "w": "I'm in the bus stop ✗. Es un punto: at the bus stop."
+  },
+  {
+   "t": "Moverse: along, across, past, through",
+   "p": "Along: a lo largo de. Across: al otro lado de. Past: pasar por delante de. Through: atravesar por dentro. Into: hacia dentro.",
+   "x": [
+    "Walk along the river.",
+    "Go across the bridge.",
+    "Go past the cinema."
+   ],
+   "w": "Go through the bridge ✗ si vas por encima. Al otro lado: across the bridge."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ any cinemas in my village.",
+   "o": [
+    "aren't",
+    "isn't",
+    "are",
+    "is"
+   ],
+   "w": "Any y plural en negativa: aren't.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ skate here. Look at the sign: no skating!",
+   "o": [
+    "can't",
+    "can",
+    "don't",
+    "aren't"
+   ],
+   "w": "Está prohibido: can't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My flat is ___ the third floor.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "w": "Con las plantas de un edificio: on.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Walk ___ the bridge to the other side of the river.",
+   "o": [
+    "across",
+    "between",
+    "under",
+    "behind"
+   ],
+   "w": "Al otro lado: across.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "There ___ (be) a hospital and two schools in this street.",
+   "a": [
+    "is",
+    "'s"
+   ],
+   "w": "El verbo va con lo primero de la lista: a hospital.",
+   "h": "Mira la primera palabra de la lista.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Meet me ___ the bus stop at five.",
+   "o": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "w": "La parada es un punto: at.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ (you can) buy tickets online? “Yes, you can.”",
+   "a": [
+    "can you"
+   ],
+   "w": "En la pregunta, can va delante: Can you buy…?",
+   "h": "Cambia el orden.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Go ___ the tunnel and you'll see the beach.",
+   "o": [
+    "through",
+    "on",
+    "past",
+    "at"
+   ],
+   "w": "Se entra por un lado y se sale por otro: through.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My town has got a museum. (there)",
+   "st": "There",
+   "a": [
+    "is a museum in my town",
+    "'s a museum in my town"
+   ],
+   "w": "Un museo: there is.",
+   "h": "Termina con in my town.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It is possible to see dolphins here.",
+   "st": "You",
+   "a": [
+    "can see dolphins here",
+    "can see dolphins"
+   ],
+   "w": "It is possible = can.",
+   "h": "Usa can.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Has your street got any trees?",
+   "st": "Are there",
+   "a": [
+    "any trees in your street",
+    "any trees on your street"
+   ],
+   "w": "Are there any + plural.",
+   "h": "Usa any.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The road goes from one end of the beach to the other.",
+   "st": "The road goes",
+   "a": [
+    "along the beach"
+   ],
+   "w": "De una punta a otra: along.",
+   "h": "Empieza por a.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "A map made by students",
+  "text": [
+   "There is a new map in the town of Redwick, and you can't buy it in any shop. The students of class 1C made it for people who visit the town for one day. “There are some tourist maps already,” says their teacher, “but there aren't any places for young people on them.”",
+   "So what is there on the map? There's a wall where you can paint, and there are three places where you can skate. There's a bench in Castle Park with free wifi. And there's a baker's across the street from the station where you can get yesterday's cakes for fifty pence.",
+   "There are also some places that are not very useful, but the students love them. For example, there is a parrot at the window of number 40, Bridge Road. If you walk past the house slowly, it says “Good morning, handsome!” You can hear it from the bus stop.",
+   "There is one empty square on the map, in the corner. Under it, it says: “This is your square. Walk through the old streets, find something interesting and draw it here.” There are now more than a hundred drawings at the school, and there isn't one about the castle."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who made the map?",
+    "o": [
+     "Students",
+     "Tourists",
+     "Shop owners",
+     "Artists"
+    ],
+    "w": "“The students of class 1C made it.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the bench with free wifi?",
+    "o": [
+     "In a park",
+     "At the station",
+     "Next to the school",
+     "In the castle"
+    ],
+    "w": "“There's a bench in Castle Park with free wifi.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is cheap at the baker's?",
+    "o": [
+     "Cakes from the day before",
+     "Hot bread",
+     "Maps of the town centre",
+     "Fresh coffee"
+    ],
+    "w": "“Yesterday's cakes for fifty pence.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “with nothing inside”.",
+    "a": [
+     "empty"
+    ],
+    "w": "Empty = vacío: “one empty square”.",
+    "h": "Describe el cuadrado."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the last sentence tell us?",
+    "o": [
+     "People find other things more interesting than the castle.",
+     "The castle is closed.",
+     "Nobody likes drawing.",
+     "The students want to make a second map of the castle."
+    ],
+    "w": "Hay más de cien dibujos y ninguno es del castillo: lo pequeño interesa más."
+   }
+  ]
+ },
+ "listening": {
+  "title": "How do I get there?",
+  "lines": [
+   [
+    "f",
+    "Hi, Dad. I'm outside the station, but I can't see the sports centre."
+   ],
+   [
+    "m",
+    "OK, don't worry. Is there a big clock in front of you?"
+   ],
+   [
+    "f",
+    "Yes, there is."
+   ],
+   [
+    "m",
+    "Good. Go past the clock and walk along Queen Street."
+   ],
+   [
+    "f",
+    "Wait… Queen Street. There's a chemist's on the corner. Is that right?"
+   ],
+   [
+    "m",
+    "That's it. Now go across the square. Can you see a fountain?"
+   ],
+   [
+    "f",
+    "Yes, but there isn't any water in it."
+   ],
+   [
+    "m",
+    "There never is! The sports centre is behind the town hall, on the left."
+   ],
+   [
+    "f",
+    "I can see it! Dad, there are a lot of people at the door."
+   ],
+   [
+    "m",
+    "Of course. The basketball final starts at six."
+   ],
+   [
+    "f",
+    "Six? My match is at five!"
+   ],
+   [
+    "m",
+    "Then run! And there's a bottle of water in your bag."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the girl at the beginning?",
+    "o": [
+     "Outside the station",
+     "In the square",
+     "At the sports centre",
+     "At home"
+    ],
+    "w": "“I'm outside the station.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is there on the corner of Queen Street?",
+    "o": [
+     "A chemist's",
+     "A clock",
+     "A fountain",
+     "A bank"
+    ],
+    "w": "“There's a chemist's on the corner.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The sports centre is ___ the town hall.",
+    "a": [
+     "behind"
+    ],
+    "w": "“The sports centre is behind the town hall.”",
+    "h": "Es una preposición de lugar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is strange about the fountain?",
+    "o": [
+     "There isn't any water.",
+     "It's very small.",
+     "It's in the station.",
+     "There are people in it."
+    ],
+    "w": "“There isn't any water in it.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does her father say “Then run!”?",
+    "o": [
+     "Her match is before the final.",
+     "The door is closed.",
+     "She needs to buy some water.",
+     "It's six o'clock."
+    ],
+    "w": "La final es a las seis, pero “my match is at five”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "town hall",
+   "p": "ˌtaʊn ˈhɔːl",
+   "m": "ayuntamiento",
+   "x": "The [town hall] is in the main square.",
+   "i": "the building of the local government",
+   "c": [
+    0.2,
+    3.57
+   ]
+  },
+  {
+   "e": "sports centre",
+   "p": "ˈspɔːts ˌsentə",
+   "m": "polideportivo",
+   "x": "We swim at the [sports centre].",
+   "i": "the building for doing sports",
+   "c": [
+    4.02,
+    8.2
+   ]
+  },
+  {
+   "e": "shopping centre",
+   "p": "ˈʃɒpɪŋ ˌsentə",
+   "m": "centro comercial",
+   "x": "There's a cinema in the [shopping centre].",
+   "i": "the big building full of shops",
+   "a": [
+    "shopping mall"
+   ],
+   "c": [
+    8.65,
+    12.39
+   ]
+  },
+  {
+   "e": "on the corner",
+   "p": "ɒn ðə ˈkɔːnə",
+   "m": "en la esquina",
+   "x": "There's a baker's [on the corner].",
+   "i": "where the two streets meet",
+   "c": [
+    12.84,
+    16.82
+   ]
+  },
+  {
+   "e": "on the left",
+   "p": "ɒn ðə ˈleft",
+   "m": "a la izquierda",
+   "x": "The toilets are [on the left].",
+   "i": "not on the right",
+   "c": [
+    17.27,
+    20.18
+   ]
+  },
+  {
+   "e": "zebra crossing",
+   "p": "ˌzebrə ˈkrɒsɪŋ",
+   "m": "paso de peatones",
+   "x": "Use the [zebra crossing]!",
+   "i": "the black and white lines on the road",
+   "a": [
+    "pedestrian crossing"
+   ],
+   "c": [
+    20.63,
+    24.17
+   ]
+  },
+  {
+   "e": "get off the bus",
+   "p": "ˌɡet ɒf ðə ˈbʌs",
+   "m": "bajar del autobús",
+   "x": "[Get off the bus] at the hospital.",
+   "i": "leave the bus",
+   "c": [
+    24.62,
+    28.33
+   ]
+  },
+  {
+   "e": "lots of traffic",
+   "p": "ˌlɒts əv ˈtræfɪk",
+   "m": "mucho tráfico",
+   "x": "There's [lots of traffic] in the morning.",
+   "i": "many cars on the road",
+   "c": [
+    28.78,
+    33.01
+   ]
+  },
+  {
+   "e": "be full of",
+   "p": "bi ˈfʊl əv",
+   "m": "estar lleno de",
+   "x": "The square [is full of] tourists.",
+   "i": "have a lot of people inside",
+   "a": [
+    "'s full of"
+   ],
+   "c": [
+    33.46,
+    36.65
+   ]
+  },
+  {
+   "e": "opening hours",
+   "p": "ˈəʊpnɪŋ ˌaʊəz",
+   "m": "horario de apertura",
+   "x": "What are the [opening hours] of the museum?",
+   "i": "the times when it is open",
+   "c": [
+    37.1,
+    41.7
+   ]
+  },
+  {
+   "e": "ask for directions",
+   "p": "ˌɑːsk fə dəˈrekʃnz",
+   "m": "preguntar cómo llegar",
+   "x": "If you're lost, [ask for directions].",
+   "i": "ask somebody the way",
+   "c": [
+    42.15,
+    46.86
+   ]
+  },
+  {
+   "e": "the outskirts",
+   "p": "ði ˈaʊtskɜːts",
+   "m": "las afueras",
+   "x": "They live on [the outskirts] of Madrid.",
+   "i": "the parts far from the centre",
+   "c": [
+    47.31,
+    51.76
+   ]
+  }
+ ],
+ "video": {
+  "title": "Is your town nice?",
+  "who": "Elisabeth, de Estados Unidos, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-012-ELISABETH-IS-YOUR-TOWN-NICE.htm",
+  "embed": "https://player.vimeo.com/video/1057737814?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Elisabeth's town like?",
+    "o": [
+     "Small and quiet",
+     "Big and busy",
+     "New and modern",
+     "Old and dirty"
+    ],
+    "w": "Es pequeño y no hay mucho movimiento."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How many nice coffee shops are there?",
+    "o": [
+     "Five",
+     "Three",
+     "Two",
+     "Ten"
+    ],
+    "w": "Hay cinco cafeterías que le gustan mucho."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Elisabeth want to do?",
+    "o": [
+     "Stay in the town",
+     "Move to a bigger town",
+     "Open a shop",
+     "Study at the university"
+    ],
+    "w": "No quiere mudarse porque es feliz allí."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long has Elisabeth been in the town?",
+    "o": [
+     "Three years",
+     "Five years",
+     "One year",
+     "All her life"
+    ],
+    "w": "Vive allí desde hace tres años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Elisabeth says the town is not “busy”. What is a busy town like?",
+    "o": [
+     "It's full of people and cars.",
+     "It's very clean.",
+     "It's near the sea.",
+     "It's a good place to go shopping."
+    ],
+    "w": "Busy = con mucho movimiento."
+   }
+  ]
+ }
+}

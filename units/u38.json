@@ -1,0 +1,598 @@
+{
+ "id": "u38",
+ "title": "Growing up today",
+ "topic": "Repaso mixto de tiempos verbales",
+ "theory": [
+  {
+   "t": "De present perfect a past simple, y al revés",
+   "p": "Transformación clásica: It's two years since I saw her = I haven't seen her for two years = The last time I saw her was two years ago. Since + momento; for + duración.",
+   "x": [
+    "I haven't eaten meat since 2022.",
+    "It's ages since we last met."
+   ],
+   "w": "I don't see her since May ✗. Desde entonces hasta hoy: I haven't seen her since May."
+  },
+  {
+   "t": "Start y begin: lo que empezó y sigue",
+   "p": "She started playing in 2020 (y sigue) = She has been playing since 2020. Con verbos de estado, forma simple: They have been friends since 2020.",
+   "x": [
+    "He has been studying law for a year.",
+    "We've known each other since school."
+   ],
+   "w": "She plays the piano since 2020 ✗. Sigue ahora: has been playing."
+  },
+  {
+   "t": "It's the first time y It was the first time",
+   "p": "It's the first time + present perfect. It was the first time + past perfect. Equivale a I've never… before y a I had never… before.",
+   "x": [
+    "It's the first time I've voted.",
+    "It was the first time he had lived alone."
+   ],
+   "w": "It's the first time I see it ✗. Con present perfect: I've seen it."
+  },
+  {
+   "t": "Used to, no longer, not any more",
+   "p": "He used to smoke = He no longer smokes = He doesn't smoke any more. No longer va delante del verbo y detrás de be; any more, al final.",
+   "x": [
+    "They no longer live at home.",
+    "I'm not a child any more."
+   ],
+   "w": "He doesn't no longer study ✗. Una sola negación: He no longer studies."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We haven't had a family holiday ___ 2023.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "w": "Un momento concreto: since.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Nico ___ the drums since he was six.",
+   "o": [
+    "has been playing",
+    "plays",
+    "is playing",
+    "played"
+   ],
+   "w": "Empezó entonces y sigue: has been playing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It was the first time she ___ away from home.",
+   "o": [
+    "had slept",
+    "has slept",
+    "sleeps",
+    "was sleeping"
+   ],
+   "w": "It was the first time + past perfect.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ lives with us; she's got her own flat.",
+   "o": [
+    "no longer",
+    "any more",
+    "not longer",
+    "no more"
+   ],
+   "w": "Delante del verbo: no longer.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I last spoke to my cousin three months ago.",
+   "st": "I haven't",
+   "a": [
+    "spoken to my cousin for three months",
+    "talked to my cousin for three months"
+   ],
+   "w": "Last + past simple = present perfect negativo + for.",
+   "h": "Usa spoken y for.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Teenagers don't write letters any more.",
+   "st": "Teenagers no",
+   "a": [
+    "longer write letters"
+   ],
+   "w": "No longer + verbo en afirmativo.",
+   "h": "Sigue con longer.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Eva started learning Arabic two years ago and still does.",
+   "st": "Eva has",
+   "a": [
+    "been learning Arabic for two years",
+    "been learning Arabic for 2 years"
+   ],
+   "w": "Empezó y sigue: has been + -ing + for.",
+   "h": "Usa been learning.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It's the first time I ___ (ever, cook) for ten people.",
+   "a": [
+    "have ever cooked",
+    "'ve ever cooked"
+   ],
+   "w": "It's the first time + present perfect.",
+   "h": "Usa have ever y el participio.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I had never been to a demonstration before.",
+   "st": "It was the first",
+   "a": [
+    "time I had been to a demonstration",
+    "time I had ever been to a demonstration",
+    "time that I had been to a demonstration",
+    "time I'd been to a demonstration",
+    "time I'd ever been to a demonstration"
+   ],
+   "w": "Had never… before = It was the first time + past perfect.",
+   "h": "Sigue con time I had…",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's five years since they moved to the city.",
+   "st": "They",
+   "a": [
+    "moved to the city five years ago"
+   ],
+   "w": "It's + tiempo + since = past simple + ago.",
+   "h": "Termina con ago.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "How long ago did you become vegetarian?",
+   "st": "How long have",
+   "a": [
+    "you been vegetarian",
+    "you been a vegetarian"
+   ],
+   "w": "Become (cambio) pasa a be (estado): have you been.",
+   "h": "Usa been, no become.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Children play outside less than in the past.",
+   "st": "Children used to",
+   "a": [
+    "play outside more",
+    "play outside more than now",
+    "play outside more than they do now"
+   ],
+   "w": "Ahora menos = antes más: used to play more.",
+   "h": "Cambia less por lo contrario.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The empty nest that never empties",
+  "text": [
+   "When Noelia's mother was twenty-six, she had already been working for eight years, was married and was paying for a flat. Noelia, who has just turned twenty-six, still sleeps in the room where she used to do her primary school homework. She has a degree, two languages and a contract that ends in March. “My parents think I'm comfortable,” she says. “I'm not. I'm waiting.”",
+   "She is far from alone. In many countries of southern Europe, young people now leave home at around thirty, several years later than in the north. It would be easy to blame them for not wanting to grow up, and plenty of people do. But sociologist Bram Okker, who has been studying the question for two decades, disagrees. “Every generation has believed that the next one is lazy,” he says. “What has really changed is the price of a front door.”",
+   "Okker's interviews also show something unexpected. Parents and children who live together for longer tend to argue less than they did in the past, and many describe each other as friends. Fathers in particular have grown closer to their sons and daughters. On the other hand, a third of the young adults he has spoken to have never cooked a complete meal, and half of them feel embarrassed when a colleague asks where they live.",
+   "Noelia has recently found her own solution. Since January she has been sharing a house with an eighty-two-year-old widow, Pilar, who no longer wanted to live by herself. The rent is low; in exchange, Noelia does the heavy shopping and is home three evenings a week. “It was the first time I had ever paid a bill,” she admits. Her mother visits on Sundays. Last week she brought her daughter's old desk."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Noelia still lives with her parents at the end of the text.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Since January she has been sharing a house” con Pilar."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to Bram Okker, why do young people leave home later?",
+    "o": [
+     "Housing has become much more expensive.",
+     "They have less energy than their parents.",
+     "Their parents ask them to stay longer.",
+     "They prefer to spend money on travelling."
+    ],
+    "w": "“The price of a front door”: el precio de la vivienda."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that is a SYNONYM of “say that somebody is responsible for something bad”.",
+    "a": [
+     "blame"
+    ],
+    "w": "Blame = echar la culpa: “easy to blame them”.",
+    "h": "Es un verbo y va detrás de easy to."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means the OPPOSITE of “proud”.",
+    "a": [
+     "embarrassed"
+    ],
+    "w": "Embarrassed = avergonzado: “half of them feel embarrassed”. No es embarazada.",
+    "h": "Es un falso amigo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the old desk in the last sentence suggest?",
+    "o": [
+     "Her mother accepts that Noelia has really left home.",
+     "Her mother wants Noelia to start studying again.",
+     "Pilar's house hasn't got enough furniture for two.",
+     "Noelia is planning to move back with her family."
+    ],
+    "w": "Llevarle el escritorio de su cuarto indica que asume el cambio."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Two generations, one microphone",
+  "lines": [
+   [
+    "f",
+    "Welcome to Then and Now. Today my guest is my own grandson, Eddie, who's seventeen. Eddie, when did you get your first phone?"
+   ],
+   [
+    "m",
+    "When I was eleven. I was the last in my class."
+   ],
+   [
+    "f",
+    "Eleven! I'd been working in my father's shop for a year at that age."
+   ],
+   [
+    "m",
+    "See? You always do that, Gran. You turn everything into a competition."
+   ],
+   [
+    "f",
+    "Do I? Sorry. Then tell me something that's harder now than it was for me."
+   ],
+   [
+    "m",
+    "Being bad at things. If you sang badly at a party, people forgot. Someone's been sharing a video of me since last summer."
+   ],
+   [
+    "f",
+    "What were you doing?"
+   ],
+   [
+    "m",
+    "Falling off a stage. It's had forty thousand views."
+   ],
+   [
+    "f",
+    "Oh, Eddie. You never told me."
+   ],
+   [
+    "m",
+    "You've never asked. You usually ask about marks."
+   ],
+   [
+    "f",
+    "That's true. I haven't been a very good interviewer, have I?"
+   ],
+   [
+    "m",
+    "You're getting better. What about you? What was harder then?"
+   ],
+   [
+    "f",
+    "Leaving. I'd wanted to study medicine since I was a girl, and my parents had already decided that I wouldn't."
+   ],
+   [
+    "m",
+    "You never told me that either."
+   ],
+   [
+    "f",
+    "Well, now we've both said something new. And we've got forty thousand views to beat!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Eddie when he got his phone?",
+    "o": [
+     "Eleven",
+     "Seventeen",
+     "Twelve",
+     "Ten"
+    ],
+    "w": "“When I was eleven.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Eddie doing in the video?",
+    "o": [
+     "Falling off a stage",
+     "Singing badly at a party",
+     "Working in a shop",
+     "Interviewing his gran"
+    ],
+    "w": "“Falling off a stage.” Lo de cantar es solo un ejemplo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The grandmother had wanted to study ___.",
+    "a": [
+     "medicine"
+    ],
+    "w": "“I'd wanted to study medicine since I was a girl.”",
+    "h": "Es la carrera de los médicos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Eddie complain about at the beginning?",
+    "o": [
+     "His gran always compares their lives.",
+     "His gran never listens to the radio.",
+     "He had to wait too long for a phone.",
+     "He had to work in the family's shop."
+    ],
+    "w": "“You turn everything into a competition.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What changes during the conversation?",
+    "o": [
+     "They begin to tell each other personal things.",
+     "They realise that life was easier in the past.",
+     "Eddie decides to delete the video of his fall.",
+     "The grandmother decides to go to university."
+    ],
+    "w": "Los dos cuentan algo que el otro no sabía: “we've both said something new”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "come of age",
+   "p": "ˌkʌm əv ˈeɪdʒ",
+   "m": "alcanzar la mayoría de edad",
+   "x": "In Spain, you [come of age] at eighteen.",
+   "i": "become legally an adult",
+   "c": [
+    0.2,
+    3.84
+   ]
+  },
+  {
+   "e": "the generation gap",
+   "p": "ðə ˌdʒenəˈreɪʃn ɡæp",
+   "m": "la brecha generacional",
+   "x": "Music is a good way to close [the generation gap].",
+   "i": "the lack of understanding between young and old people",
+   "c": [
+    4.29,
+    9.4
+   ]
+  },
+  {
+   "e": "stand on your own two feet",
+   "p": "ˌstænd ɒn jɔːr ˌəʊn tuː ˈfiːt",
+   "m": "valerse por uno mismo",
+   "x": "It's time to [stand on your own two feet].",
+   "i": "be independent",
+   "c": [
+    9.85,
+    14.19
+   ]
+  },
+  {
+   "e": "leave the nest",
+   "p": "ˌliːv ðə ˈnest",
+   "m": "irse de casa de los padres",
+   "x": "Young people [leave the nest] later now.",
+   "i": "move out of your parents' home",
+   "c": [
+    14.64,
+    18.74
+   ]
+  },
+  {
+   "e": "peer pressure",
+   "p": "ˈpɪə ˌpreʃə",
+   "m": "presión del grupo",
+   "x": "He started smoking because of [peer pressure].",
+   "i": "the influence of people of your age",
+   "c": [
+    19.19,
+    22.86
+   ]
+  },
+  {
+   "e": "a sense of belonging",
+   "p": "ə ˌsens əv bɪˈlɒŋɪŋ",
+   "m": "sentimiento de pertenencia",
+   "x": "A team gives young people [a sense of belonging].",
+   "i": "the feeling that you are part of a group",
+   "c": [
+    23.31,
+    27.92
+   ]
+  },
+  {
+   "e": "be under pressure",
+   "p": "bi ˌʌndə ˈpreʃə",
+   "m": "estar bajo presión",
+   "x": "Students [are under pressure] before the exam.",
+   "i": "feel stress because people expect a lot from you",
+   "c": [
+    28.37,
+    32.15
+   ]
+  },
+  {
+   "e": "nowadays",
+   "p": "ˈnaʊədeɪz",
+   "m": "hoy en día, actualmente",
+   "x": "[Nowadays], few people send postcards.",
+   "i": "at the present time",
+   "c": [
+    32.6,
+    36.53
+   ]
+  },
+  {
+   "e": "look up to",
+   "p": "ˌlʊk ˈʌp tə",
+   "m": "admirar a",
+   "x": "Many teenagers [look up to] athletes.",
+   "i": "respect and admire",
+   "c": [
+    36.98,
+    40.38
+   ]
+  },
+  {
+   "e": "let somebody down",
+   "p": "ˌlet ˌsʌmbədi ˈdaʊn",
+   "m": "fallarle a alguien, decepcionar",
+   "x": "I promised to help, so I can't [let him down].",
+   "i": "disappoint a person who trusts you",
+   "a": [
+    "let somebody down",
+    "let someone down"
+   ],
+   "c": [
+    40.83,
+    45.36
+   ]
+  },
+  {
+   "e": "make the most of",
+   "p": "ˌmeɪk ðə ˈməʊst əv",
+   "m": "aprovechar al máximo",
+   "x": "[Make the most of] your free time.",
+   "i": "use as well as you can",
+   "c": [
+    45.81,
+    48.69
+   ]
+  },
+  {
+   "e": "a rite of passage",
+   "p": "ə ˌraɪt əv ˈpæsɪdʒ",
+   "m": "un rito de paso",
+   "x": "Getting a driving licence is [a rite of passage].",
+   "i": "an event that marks a new stage in life",
+   "c": [
+    49.14,
+    54.09
+   ]
+  }
+ ],
+ "video": {
+  "title": "What social media apps have you stopped using and why?",
+  "who": "Ahmed, de Egipto, menos de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-019-AHMED-EGYPT-WHAT-SOCIAL-MEDIA-STOPPED-USING.htm",
+  "embed": "https://player.vimeo.com/video/1058140715?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which app has Ahmed stopped using?",
+    "o": [
+     "Instagram",
+     "YouTube",
+     "Facebook",
+     "TikTok"
+    ],
+    "w": "Ha dejado Instagram; YouTube lo sigue usando."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did he stop?",
+    "o": [
+     "It was wasting his time.",
+     "Somebody stole his password.",
+     "His girlfriend asked him to stop.",
+     "He had started a new job."
+    ],
+    "w": "Le hacía perder mucho tiempo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why was his girlfriend a bit annoyed?",
+    "o": [
+     "She liked sending him memes there.",
+     "She wanted him to stop using YouTube.",
+     "He was spending all day on his phone.",
+     "He hadn't told her about his decision."
+    ],
+    "w": "A ella le gustaba mandarle memes por esa aplicación."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does he encourage people to do?",
+    "o": [
+     "Think about how much time they spend online",
+     "Buy a phone without any apps on it",
+     "Watch more educational videos",
+     "Send fewer messages to friends"
+    ],
+    "w": "Anima a replantearse el tiempo que pasamos en las redes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "He talks about “mindless scrolling”. What does “mindless” suggest?",
+    "o": [
+     "You do it without thinking.",
+     "You do it very quickly.",
+     "You do it to relax your eyes.",
+     "You do it for your studies."
+    ],
+    "w": "Mindless = sin pensar, de forma automática."
+   }
+  ]
+ }
+}

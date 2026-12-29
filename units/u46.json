@@ -1,0 +1,610 @@
+{
+ "id": "u46",
+ "title": "You're on mute",
+ "topic": "Llamadas y videollamadas",
+ "theory": [
+  {
+   "t": "Empezar, pasar y dejar un recado",
+   "p": "Al teléfono: This is Ana (no I am Ana). Could I speak to…? I'll put you through = te paso. Hold on = espera. Could I leave a message? Can I take a message?",
+   "x": [
+    "Hello, this is Omar from Finance.",
+    "I'm afraid she's in a meeting. Can I take a message?"
+   ],
+   "w": "Hello, I am Ana ✗. Al teléfono: Hello, this is Ana."
+  },
+  {
+   "t": "Aclarar sin perder la cara",
+   "p": "Could you repeat that? Could you speak up? = más alto. What do you mean by…? Did you say fifteen or fifty? You mean…, right? Pregunta por el dato concreto, no solo Sorry?",
+   "x": [
+    "Sorry, did you say Tuesday or Thursday?",
+    "Could you spell that for me?"
+   ],
+   "w": "Can you repeat me the date? ✗. Se dice: Can you repeat the date?"
+  },
+  {
+   "t": "Confirmar lo que se ha dicho",
+   "p": "So, just to confirm… Let me read that back to you. En estilo indirecto, el tiempo retrocede: He said the server was down. You said you would call.",
+   "x": [
+    "Just to confirm, that's 40 units by the 9th.",
+    "You said that you had sent it."
+   ],
+   "w": "She told that she will call ✗. Se dice: She said that she would call."
+  },
+  {
+   "t": "Problemas técnicos en directo",
+   "p": "You're breaking up = se corta. The screen has frozen = se ha congelado. I got cut off = se cortó. Present perfect para lo que acaba de pasar: We've lost Tom.",
+   "x": [
+    "You're on mute.",
+    "Let me share my screen.",
+    "I'll hang up and call you back."
+   ],
+   "w": "Your screen is freezed ✗. Freeze, froze, frozen: Your screen has frozen."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Good morning, ___ Karl Weber from Accounts.",
+   "o": [
+    "this is",
+    "I am",
+    "here is",
+    "it speaks"
+   ],
+   "w": "Al teléfono: this is.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you speak ___ a little? It's noisy here.",
+   "o": [
+    "up",
+    "out loud",
+    "high",
+    "over"
+   ],
+   "w": "Speak up = hablar más alto.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Sorry, you're ___ up. Could you say that again?",
+   "o": [
+    "breaking",
+    "cutting",
+    "freezing",
+    "hanging"
+   ],
+   "w": "You're breaking up = se te oye entrecortado.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She said she ___ the file the following day.",
+   "o": [
+    "would send",
+    "will send",
+    "sends",
+    "is sending"
+   ],
+   "w": "Will pasa a would en estilo indirecto.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Hold ___ a moment, please. I'll see if he's available.",
+   "a": [
+    "on"
+   ],
+   "w": "Hold on = espere.",
+   "h": "Es una preposición de dos letras.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We got ___ off in the middle of the call, so I rang again.",
+   "a": [
+    "cut"
+   ],
+   "w": "Get cut off = cortarse la llamada.",
+   "h": "Cut, cut, …",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which question checks a detail best? “___”",
+   "o": [
+    "Did you say thirteen or thirty?",
+    "Sorry, what?",
+    "Can you repeat me?",
+    "What did you say all the time?"
+   ],
+   "w": "Pregunta por el dato concreto.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'm afraid Ms Lund is away. Would you like to ___ a message?",
+   "o": [
+    "leave",
+    "take",
+    "let",
+    "put"
+   ],
+   "w": "Quien llama deja (leave) el recado; quien contesta lo toma (take).",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“The server is down,” Ivan said.",
+   "st": "Ivan said that",
+   "a": [
+    "the server was down"
+   ],
+   "w": "Is pasa a was.",
+   "h": "Cambia el tiempo de is.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Can I talk to someone in Sales? (speak, could)",
+   "st": "Could",
+   "a": [
+    "I speak to someone in Sales",
+    "I speak to somebody in Sales",
+    "I speak with someone in Sales"
+   ],
+   "w": "Could I speak to…? es la fórmula habitual.",
+   "h": "Usa I speak to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't understand the word “backlog”. (mean)",
+   "st": "What do you",
+   "a": [
+    "mean by backlog",
+    "mean by the word backlog"
+   ],
+   "w": "What do you mean by…?",
+   "h": "Usa mean by.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Have you received our quote?” she asked me.",
+   "st": "She asked me",
+   "a": [
+    "if I had received their quote",
+    "whether I had received their quote",
+    "if I'd received their quote",
+    "whether I'd received their quote"
+   ],
+   "w": "If o whether, had received y our → their.",
+   "h": "Ojo: our cambia.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The parrot in the board meeting",
+  "text": [
+   "Everyone remembers the wrong thing about video calls. Ask people about the most important online meeting they have ever attended and they will tell you about the cat, the child in a dinosaur costume or, in the case of insurance manager Femi Adeyemi, the parrot. “I was presenting our annual losses to eleven directors,” he says, “and a voice behind me said, very clearly: ‘Boring!’”",
+   "Femi now trains employees to work across nine time zones, and the parrot appears on his first slide. His point is that a call is not a room. In a room you can see who is about to speak. On a screen, a delay of half a second makes two polite people interrupt each other, apologise at the same time, and then sit in silence. “It isn't rudeness,” he insists. “It's physics.”",
+   "His rules are simple. Say people's names before you ask them something, because nobody can tell who you are looking at. Repeat numbers, always: he knows of a company that printed fifty thousand brochures instead of fifteen. If someone is breaking up, tell them straight away, rather than nodding and hoping. And when the call ends, one person writes down what was agreed, in three lines, before opening another window.",
+   "The hardest rule is about cameras. Femi used to insist that they should all be on. Then a colleague in Manila explained that, for her, the meeting was at eleven at night, in a bedroom she shared with two sleeping sons. He dropped the rule that day. “I'd been asking for faces,” he says, “when what I needed was attention.” The parrot, incidentally, now lives in the kitchen, where it has learned to say “You're on mute”."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does Femi show the parrot on his first slide?",
+    "o": [
+     "To introduce the idea that online meetings are different",
+     "To show his students the type of pet he recommends",
+     "To explain why his company lost so much money",
+     "To prove that directors have no sense of humour"
+    ],
+    "w": "Le sirve para su idea: “a call is not a room”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to Femi, why do people interrupt each other online?",
+    "o": [
+     "There is a small delay in the sound.",
+     "They are less polite than in person.",
+     "They want the meeting to end sooner.",
+     "They forget to turn on the camera."
+    ],
+    "w": "“A delay of half a second.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the example of the brochures for?",
+    "o": [
+     "To show that numbers should be repeated",
+     "To warn about the cost of printing",
+     "To recommend sending documents online",
+     "To criticise the design of a company"
+    ],
+    "w": "“Repeat numbers, always”: confundieron quince con cincuenta."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “moving your head up and down to say yes”.",
+    "a": [
+     "nodding"
+    ],
+    "w": "Nod = asentir con la cabeza: “nodding and hoping”.",
+    "h": "Acaba en -ing."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did he change his mind about cameras?",
+    "o": [
+     "He understood that people's circumstances are different.",
+     "He discovered that cameras made the calls slower.",
+     "His company decided that they were too expensive.",
+     "His colleague in Manila had stopped attending."
+    ],
+    "w": "Su compañera se conectaba de noche, con sus hijos durmiendo al lado."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Fifteen or fifty?",
+  "lines": [
+   [
+    "f",
+    "Harbour Supplies, good afternoon. This is Megan speaking."
+   ],
+   [
+    "m",
+    "Hello, this is Joao Pinto, from Pinto Hotels. I'm calling about an order. Sorry, can you hear me? I'm on a train."
+   ],
+   [
+    "f",
+    "You're breaking up a little, but go ahead."
+   ],
+   [
+    "m",
+    "I ordered some blankets last week, and I need to change the quantity to fifteen."
+   ],
+   [
+    "f",
+    "Sorry, did you say fifteen or fifty?"
+   ],
+   [
+    "m",
+    "Fifteen. One, five. We're closing one floor for repairs."
+   ],
+   [
+    "f",
+    "Got it: one, five. And could you give me the order number?"
+   ],
+   [
+    "m",
+    "Yes, it's P H, seven, seven, zero, two."
+   ],
+   [
+    "f",
+    "Let me read that back to you. P H, seven, seven, zero, two. Is that right?"
+   ],
+   [
+    "m",
+    "Perfect. And could you send them to the other address, the one in Porto?"
+   ],
+   [
+    "f",
+    "Of course. I'll just need that in an email, if you don't mind. For addresses, we have to…"
+   ],
+   [
+    "m",
+    "Hello? Hello? Megan?"
+   ],
+   [
+    "f",
+    "Hello, Mr Pinto. We got cut off there."
+   ],
+   [
+    "m",
+    "Sorry, that was a tunnel. You were saying something about an email."
+   ],
+   [
+    "f",
+    "Yes, for the change of address. So, just to confirm: fifteen blankets, to Porto, and I'll wait for your email before I send anything."
+   ],
+   [
+    "m",
+    "Great. I'll do it as soon as we get out of the mountains."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does the hotel need fewer blankets?",
+    "o": [
+     "One floor is going to be closed.",
+     "They found some in another hotel.",
+     "The first ones were too expensive.",
+     "There are fewer guests in summer."
+    ],
+    "w": "“We're closing one floor for repairs.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Megan check the quantity?",
+    "o": [
+     "She says the two digits separately.",
+     "She asks him to send it by email.",
+     "She looks for last week's order.",
+     "She calls the hotel in Porto."
+    ],
+    "w": "“One, five”: repite las cifras por separado."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The order must be sent to an address in ___.",
+    "a": [
+     "Porto"
+    ],
+    "w": "“The one in Porto.”",
+    "h": "Es una ciudad portuguesa."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did they get cut off?",
+    "o": [
+     "The train went into a tunnel.",
+     "Megan had to serve a customer.",
+     "His phone had run out of battery.",
+     "He hung up because he was angry."
+    ],
+    "w": "“That was a tunnel.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "When will the blankets be sent?",
+    "o": [
+     "After Mr Pinto has written to her",
+     "As soon as the repairs are finished",
+     "Before the train reaches the station",
+     "The same afternoon as the phone call"
+    ],
+    "w": "“I'll wait for your email before I send anything.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "put somebody through",
+   "p": "ˌpʊt ˌsʌmbədi ˈθruː",
+   "m": "pasar (una llamada) a alguien",
+   "x": "One moment, I'll [put you through] to Sales.",
+   "i": "connect you to another line",
+   "a": [
+    "put somebody through",
+    "put someone through"
+   ],
+   "c": [
+    0.2,
+    3.66
+   ]
+  },
+  {
+   "e": "hang up",
+   "p": "ˌhæŋ ˈʌp",
+   "m": "colgar",
+   "x": "Don't [hang up], I'm looking for the file.",
+   "i": "end the call",
+   "c": [
+    4.11,
+    7.78
+   ]
+  },
+  {
+   "e": "get through to",
+   "p": "ˌɡet ˈθruː tə",
+   "m": "conseguir hablar con (por teléfono)",
+   "x": "I can't [get through to] the hotel.",
+   "i": "manage to speak on the phone to",
+   "c": [
+    8.23,
+    11.33
+   ]
+  },
+  {
+   "e": "be running late",
+   "p": "bi ˌrʌnɪŋ ˈleɪt",
+   "m": "ir con retraso",
+   "x": "Sorry, I [am running late]. Start without me.",
+   "i": "arrive after the agreed time",
+   "a": [
+    "'m running late"
+   ],
+   "c": [
+    11.78,
+    16.66
+   ]
+  },
+  {
+   "e": "a bad connection",
+   "p": "ə ˌbæd kəˈnekʃn",
+   "m": "mala conexión",
+   "x": "I can't hear you: we've got [a bad connection].",
+   "i": "a line on which it's hard to hear",
+   "c": [
+    17.11,
+    20.79
+   ]
+  },
+  {
+   "e": "the line is busy",
+   "p": "ðə ˌlaɪn ɪz ˈbɪzi",
+   "m": "está comunicando",
+   "x": "I've called twice, but [the line is busy].",
+   "i": "he is already talking to someone on the phone",
+   "c": [
+    21.24,
+    25.23
+   ]
+  },
+  {
+   "e": "dial in",
+   "p": "ˌdaɪəl ˈɪn",
+   "m": "conectarse a una llamada",
+   "x": "You can [dial in] from any country.",
+   "i": "join the call by phone",
+   "c": [
+    25.68,
+    28.7
+   ]
+  },
+  {
+   "e": "time zone",
+   "p": "ˈtaɪm zəʊn",
+   "m": "huso horario",
+   "x": "We work in a different [time zone].",
+   "i": "an area of the world with the same hour",
+   "c": [
+    29.15,
+    32.53
+   ]
+  },
+  {
+   "e": "touch base",
+   "p": "ˌtʌtʃ ˈbeɪs",
+   "m": "hablar brevemente para ponerse al día",
+   "x": "Let's [touch base] on Friday.",
+   "i": "have a short talk to see how things are going",
+   "c": [
+    32.98,
+    36.15
+   ]
+  },
+  {
+   "e": "crystal clear",
+   "p": "ˌkrɪstl ˈklɪə",
+   "m": "clarísimo",
+   "x": "The instructions were [crystal clear].",
+   "i": "extremely easy to understand",
+   "c": [
+    36.6,
+    40.25
+   ]
+  },
+  {
+   "e": "talk over somebody",
+   "p": "ˌtɔːk ˈəʊvə ˌsʌmbədi",
+   "m": "hablar a la vez que alguien, pisarle",
+   "x": "It's rude to [talk over somebody].",
+   "i": "speak while another person is speaking",
+   "a": [
+    "talk over someone"
+   ],
+   "c": [
+    40.7,
+    44.07
+   ]
+  },
+  {
+   "e": "at short notice",
+   "p": "ət ˌʃɔːt ˈnəʊtɪs",
+   "m": "con poca antelación",
+   "x": "Thanks for joining [at short notice].",
+   "i": "with very little warning",
+   "c": [
+    44.52,
+    48.88
+   ]
+  }
+ ],
+ "video": {
+  "title": "Which work location do you prefer, your current or previous job?",
+  "who": "Terran, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-049-Terran-Work-Location.htm",
+  "embed": "https://player.vimeo.com/video/1149849482?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Terran's current job?",
+    "o": [
+     "Actress",
+     "Yoga teacher",
+     "Nutritionist",
+     "Fitness coach"
+    ],
+    "w": "Trabaja delante de la cámara y poniendo voz."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Terran do before?",
+    "o": [
+     "She worked in fitness.",
+     "She managed a theatre.",
+     "She sold houses.",
+     "She taught acting."
+    ],
+    "w": "Fue entrenadora personal, nutricionista y profesora de yoga."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did she leave her old industry?",
+    "o": [
+     "Her experience there was not a good one.",
+     "She had lost all her certificates.",
+     "She was offered much more money elsewhere.",
+     "Her clients had moved to another city."
+    ],
+    "w": "No tuvo buena experiencia como mujer y profesional."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Does Terran work for a company now?",
+    "o": [
+     "No, she's self-employed.",
+     "Yes, for a gym.",
+     "Yes, for a TV channel.",
+     "No, she's retired."
+    ],
+    "w": "Es autónoma."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "She prefers her current job “hands down”. What does it mean?",
+    "o": [
+     "without any doubt",
+     "with some problems",
+     "for the moment",
+     "in silence"
+    ],
+    "w": "Hands down = sin duda alguna."
+   }
+  ]
+ }
+}

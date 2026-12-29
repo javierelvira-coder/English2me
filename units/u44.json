@@ -1,0 +1,608 @@
+{
+ "id": "u44",
+ "title": "Kind regards",
+ "topic": "Correos y mensajes",
+ "theory": [
+  {
+   "t": "Formal o informal: elegir el registro",
+   "p": "Formal: sin contracciones, verbos latinos (request, provide, inform) y frases completas. Informal: contracciones y phrasal verbs (ask for, give, let you know). Lo importante es no mezclar los dos.",
+   "x": [
+    "I am writing to request a copy.",
+    "Just a quick note to ask for a copy."
+   ],
+   "w": "Dear Ms Ito, gimme a call ✗. Mezcla registros: Please call me when convenient."
+  },
+  {
+   "t": "Pedir algo con distinta cortesía",
+   "p": "De menos a más: Can you…?, Could you…?, Would you mind + -ing?, I would appreciate it if you could…, I would be grateful if you could…",
+   "x": [
+    "Would you mind sending me the file?",
+    "I would be grateful if you could confirm by Friday."
+   ],
+   "w": "I would appreciate if you could… ✗. Falta it: I would appreciate it if you could…"
+  },
+  {
+   "t": "Fórmulas de apertura, adjuntos y cierre",
+   "p": "With regard to o regarding + tema. Further to our call = después de nuestra llamada. Please find attached… o I have attached… Cierre: Kind regards, Best wishes; Yours sincerely, si usas Dear Ms + apellido.",
+   "x": [
+    "Further to our call, please find attached the contract.",
+    "I am writing regarding your invoice."
+   ],
+   "w": "I attach you the file ✗. Se dice: I have attached the file."
+  },
+  {
+   "t": "Dar malas noticias y quejarse sin romper nada",
+   "p": "Suaviza con Unfortunately, I am afraid (that) o It seems that. La pasiva evita señalar a nadie: The payment has not been received. Después, propón una solución.",
+   "x": [
+    "I am afraid the order has been delayed.",
+    "Unfortunately, we are unable to offer a refund."
+   ],
+   "w": "You didn't pay us ✗ suena a acusación. Mejor: The payment has not reached us yet."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Which is the most formal? “___”",
+   "o": [
+    "I am writing to enquire about your services.",
+    "I'm just writing to ask about your services.",
+    "Can you tell me about your services?",
+    "Got any info on your services?"
+   ],
+   "w": "Sin contracciones y con enquire: registro formal.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you mind ___ me the figures again?",
+   "o": [
+    "sending",
+    "to send",
+    "send",
+    "sent"
+   ],
+   "w": "Would you mind + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Please find ___ the minutes of the meeting.",
+   "o": [
+    "attached",
+    "attach",
+    "attaching",
+    "to attach"
+   ],
+   "w": "Fórmula fija: Please find attached.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___, we cannot accept returns after thirty days.",
+   "o": [
+    "Unfortunately",
+    "Luckily",
+    "Kindly",
+    "Regarding"
+   ],
+   "w": "Introduce una mala noticia: unfortunately.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I would appreciate ___ if you could reply by Thursday.",
+   "a": [
+    "it"
+   ],
+   "w": "Appreciate necesita un objeto: appreciate it if.",
+   "h": "Son dos letras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ to our conversation this morning, I am sending you a new quote.",
+   "o": [
+    "Further",
+    "After",
+    "Following on",
+    "Regard"
+   ],
+   "w": "Further to = a raíz de, después de.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Informal: “ask for more details”. Formal: “___ further details”.",
+   "a": [
+    "request"
+   ],
+   "w": "Ask for es informal; request, formal.",
+   "h": "Empieza por r y parece un verbo español.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which sentence is best for a client who hasn't paid? “___”",
+   "o": [
+    "It seems that the invoice has not been paid yet.",
+    "You forgot to pay the invoice we sent you.",
+    "Why haven't you paid our invoice?",
+    "Pay the invoice as soon as you can."
+   ],
+   "w": "Es impersonal y no acusa a nadie.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Can you send me the contract? (grateful)",
+   "st": "I would be",
+   "a": [
+    "grateful if you could send me the contract",
+    "grateful if you sent me the contract"
+   ],
+   "w": "I would be grateful if you could + verbo.",
+   "h": "Sigue con grateful if you could.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You haven't signed the form. (passive)",
+   "st": "The form",
+   "a": [
+    "has not been signed",
+    "hasn't been signed",
+    "has not been signed yet",
+    "hasn't been signed yet"
+   ],
+   "w": "La pasiva evita señalar a la persona.",
+   "h": "Usa has not been.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Please close the door. (mind)",
+   "st": "Would you",
+   "a": [
+    "mind closing the door"
+   ],
+   "w": "Would you mind + -ing.",
+   "h": "Usa mind y close en -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This email is about your application. (regard)",
+   "st": "I am writing with",
+   "a": [
+    "regard to your application"
+   ],
+   "w": "With regard to + tema.",
+   "h": "Sigue con regard to.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "Three emails and an apology",
+  "text": [
+   "Monday, 09.12. Subject: Invoice 4471. Dear Mr Lindqvist, I am writing with regard to the above invoice, which was due on 30 November. According to our records, the payment has not yet been received. I would be grateful if you could look into this matter and let us know when we can expect it. Please find attached a copy for your convenience. Yours sincerely, Hannah Boyle, Accounts.",
+   "Monday, 09.47. Subject: Re: Invoice 4471. Hannah, we paid this THREE weeks ago. I've got the bank statement in front of me. This is the second time it has happened, and frankly I'm starting to wonder whether anybody over there reads their own records. Sort it out, please. P. Lindqvist. Sent from my phone.",
+   "Monday, 11.30. Subject: Re: Re: Invoice 4471. Dear Mr Lindqvist, thank you for your prompt reply, and please accept my apologies. You are quite right: the payment arrived on 24 November, but it was assigned to another client with a similar name. I have corrected the error myself and have asked our IT team to add a warning so that it cannot happen again. I realise that this has taken up your time on a Monday morning. Kind regards, Hannah.",
+   "Monday, 11.41. Subject: Re: Re: Re: Invoice 4471. Hi Hannah, thanks for getting back to me so quickly, and for explaining what went wrong. Most companies just say “technical issue”. Sorry if I was a bit sharp earlier: I had just missed a flight, which isn't your fault. By the way, we're about to change supplier for our Oslo office. Could you send me a quote? Best, Per."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does Hannah write the first email?",
+    "o": [
+     "She believes that an invoice is unpaid.",
+     "She has sent the wrong invoice by mistake.",
+     "She wants to thank Mr Lindqvist for paying.",
+     "She needs a copy of a bank statement."
+    ],
+    "w": "“The payment has not yet been received.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had really happened to the payment?",
+    "o": [
+     "It had been registered under another client.",
+     "It had been sent to the wrong bank.",
+     "It had arrived three weeks too late.",
+     "It had never left Mr Lindqvist's account."
+    ],
+    "w": "“It was assigned to another client with a similar name.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which change shows that the relationship has improved?",
+    "o": [
+     "He writes “Hi Hannah” and signs with his first name.",
+     "He begins to use capital letters for important words.",
+     "He stops answering from his phone and calls her.",
+     "He sends his emails more slowly than before."
+    ],
+    "w": "Pasa de un mensaje seco a “Hi Hannah” y “Best, Per”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “quick, without delay”.",
+    "a": [
+     "prompt"
+    ],
+    "w": "Prompt = rápido: “your prompt reply”.",
+    "h": "Describe la respuesta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does this exchange suggest about apologising?",
+    "o": [
+     "A specific explanation can win a client's trust.",
+     "It is better not to admit any mistake in writing.",
+     "Clients prefer long and very formal messages.",
+     "An apology only works if it comes from the boss."
+    ],
+    "w": "Per valora que explique “what went wrong” y acaba pidiendo un presupuesto."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Before you press send",
+  "lines": [
+   [
+    "f",
+    "Marcus, have you got a minute? I've written to the client about the delay, but I'm not sure about the tone."
+   ],
+   [
+    "m",
+    "Sure, read it to me."
+   ],
+   [
+    "f",
+    "“Dear Ms Okada, we can't deliver on Friday because your team sent the measurements late.”"
+   ],
+   [
+    "m",
+    "Ouch. Is that true?"
+   ],
+   [
+    "f",
+    "Completely true. They were four days late."
+   ],
+   [
+    "m",
+    "Maybe, but if you start with that, she'll stop reading. What does she need to know first?"
+   ],
+   [
+    "f",
+    "The new date, I suppose. Wednesday the twelfth."
+   ],
+   [
+    "m",
+    "Then begin there. “I'm writing to let you know that the delivery will now take place on Wednesday the twelfth.”"
+   ],
+   [
+    "f",
+    "And the measurements?"
+   ],
+   [
+    "m",
+    "Put it in the passive. “As the final measurements were received on the third, we've had to adjust the schedule.”"
+   ],
+   [
+    "f",
+    "That's clever. Nobody's to blame, but the date's there."
+   ],
+   [
+    "m",
+    "Exactly. And offer something. Could you send half of the order on Friday?"
+   ],
+   [
+    "f",
+    "Actually, yes. The first twenty units are ready."
+   ],
+   [
+    "m",
+    "Then that's your second sentence. And one more thing: who's Mr Okada?"
+   ],
+   [
+    "f",
+    "Why?"
+   ],
+   [
+    "m",
+    "Because you've put him in copy. I think you mean the other Okada, in Osaka."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the delivery going to be late?",
+    "o": [
+     "The client's information arrived late.",
+     "The factory has broken a machine.",
+     "Marcus gave them the wrong date.",
+     "The first units have been damaged."
+    ],
+    "w": "“Your team sent the measurements late.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What should the email say first, according to Marcus?",
+    "o": [
+     "The new delivery date",
+     "An apology from the team",
+     "Who made the mistake",
+     "The price of the order"
+    ],
+    "w": "Él aconseja: “Then begin there”, con la nueva fecha."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "On Friday they can send the first ___ units.",
+    "a": [
+     "twenty",
+     "20"
+    ],
+    "w": "“The first twenty units are ready.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Marcus suggest the passive?",
+    "o": [
+     "To give the facts without accusing anyone",
+     "To make the email sound more modern",
+     "To hide the date when the information arrived",
+     "To make the sentence shorter for the client"
+    ],
+    "w": "Con la pasiva, “nobody's to blame, but the date's there”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Marcus notice at the end?",
+    "o": [
+     "The email would go to the wrong person.",
+     "The client's name is spelled incorrectly.",
+     "The new date is on a public holiday.",
+     "The woman has forgotten to say goodbye."
+    ],
+    "w": "“I think you mean the other Okada.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "get back to",
+   "p": "ˌɡet ˈbæk tə",
+   "m": "responder más tarde a (alguien)",
+   "x": "I'll check and [get back to] you tomorrow.",
+   "i": "answer later",
+   "c": [
+    0.2,
+    3.41
+   ]
+  },
+  {
+   "e": "at your earliest convenience",
+   "p": "ət jɔːr ˌɜːliɪst kənˈviːniəns",
+   "m": "en cuanto le sea posible (formal)",
+   "x": "Please reply [at your earliest convenience].",
+   "i": "as soon as you can, in a very formal email",
+   "c": [
+    3.86,
+    8.76
+   ]
+  },
+  {
+   "e": "keep somebody posted",
+   "p": "ˌkiːp ˌsʌmbədi ˈpəʊstɪd",
+   "m": "mantener informado a alguien",
+   "x": "I'll [keep you posted] on any changes.",
+   "i": "give you the latest news",
+   "a": [
+    "keep somebody posted",
+    "keep someone posted"
+   ],
+   "c": [
+    9.21,
+    12.9
+   ]
+  },
+  {
+   "e": "as requested",
+   "p": "əz rɪˈkwestɪd",
+   "m": "tal como se ha pedido",
+   "x": "[As requested], I enclose the report.",
+   "i": "in the way you asked me",
+   "c": [
+    13.35,
+    17.16
+   ]
+  },
+  {
+   "e": "do not hesitate to",
+   "p": "ˌduː nɒt ˈhezɪteɪt tə",
+   "m": "no dude en",
+   "x": "Please [do not hesitate to] contact us.",
+   "i": "feel free to, in a formal email",
+   "c": [
+    17.61,
+    21.66
+   ]
+  },
+  {
+   "e": "for your information",
+   "p": "fə ˌjɔːr ɪnfəˈmeɪʃn",
+   "m": "para tu información",
+   "x": "[For your information], the office closes at three.",
+   "i": "just so that you know",
+   "a": [
+    "FYI"
+   ],
+   "c": [
+    22.11,
+    27.1
+   ]
+  },
+  {
+   "e": "in copy",
+   "p": "ɪn ˈkɒpi",
+   "m": "en copia (de un correo)",
+   "x": "I've put my manager [in copy].",
+   "i": "as a person who also receives the email",
+   "a": [
+    "on copy"
+   ],
+   "c": [
+    27.55,
+    30.3
+   ]
+  },
+  {
+   "e": "a quick reminder",
+   "p": "ə ˌkwɪk rɪˈmaɪndə",
+   "m": "un breve recordatorio",
+   "x": "This is just [a quick reminder] about Friday's meeting.",
+   "i": "a short message so that you don't forget",
+   "c": [
+    30.75,
+    35.64
+   ]
+  },
+  {
+   "e": "bring forward",
+   "p": "ˌbrɪŋ ˈfɔːwəd",
+   "m": "adelantar (una fecha)",
+   "x": "Could we [bring forward] the meeting to Monday?",
+   "i": "move to an earlier date",
+   "c": [
+    36.09,
+    39.38
+   ]
+  },
+  {
+   "e": "clear up a misunderstanding",
+   "p": "ˌklɪər ʌp ə ˌmɪsʌndəˈstændɪŋ",
+   "m": "aclarar un malentendido",
+   "x": "I'm calling to [clear up a misunderstanding].",
+   "i": "explain something that somebody understood wrongly",
+   "c": [
+    39.83,
+    44.56
+   ]
+  },
+  {
+   "e": "to whom it may concern",
+   "p": "tə ˌhuːm ɪt meɪ kənˈsɜːn",
+   "m": "a quien corresponda",
+   "x": "The reference began: “[To whom it may concern]”.",
+   "i": "Dear person whose name I don't know",
+   "c": [
+    45.01,
+    49.41
+   ]
+  },
+  {
+   "e": "on behalf of",
+   "p": "ɒn bɪˈhɑːf əv",
+   "m": "en nombre de, en representación de",
+   "x": "I'm writing [on behalf of] the whole team.",
+   "i": "as the representative of",
+   "c": [
+    49.86,
+    53.58
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you have deadlines at your job?",
+  "who": "Chanel, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-011-CHANEL-DEADLINES.htm",
+  "embed": "https://player.vimeo.com/video/1052708220?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What are Chanel's two jobs?",
+    "o": [
+     "Home-schooling mother and author",
+     "Teacher and printer",
+     "Nurse and publisher",
+     "Designer and shop owner"
+    ],
+    "w": "Educa a sus hijos en casa y publica sus propios libros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who sets the deadlines at home?",
+    "o": [
+     "She does.",
+     "Her children do.",
+     "Her husband does.",
+     "The school does."
+    ],
+    "w": "En casa se los pone ella misma."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which deadlines does she have to respect?",
+    "o": [
+     "The ones that involve other people",
+     "The ones she has with her children",
+     "The ones on public holidays only",
+     "The ones for cleaning the house"
+    ],
+    "w": "Los que afectan a la imprenta o la publicidad."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What kind of author is Chanel?",
+    "o": [
+     "Self-published",
+     "Famous",
+     "Retired",
+     "Technical"
+    ],
+    "w": "Publica por su cuenta, sin editorial."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "At home she can be “a little bit lax”. What does “lax” mean?",
+    "o": [
+     "not very strict",
+     "very nervous",
+     "extremely careful",
+     "a little angry"
+    ],
+    "w": "Lax = poco estricto."
+   }
+  ]
+ }
+}

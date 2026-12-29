@@ -1,0 +1,602 @@
+{
+ "id": "u27",
+ "title": "Take my advice",
+ "topic": "Modales de consejo, obligación y posibilidad",
+ "theory": [
+  {
+   "t": "Should y ought to: consejo",
+   "p": "Should + verbo sin to da un consejo o una opinión. Shouldn't dice que algo no es buena idea. Ought to significa lo mismo y se usa menos.",
+   "x": [
+    "You should see a doctor.",
+    "You shouldn't eat so fast.",
+    "She ought to rest."
+   ],
+   "w": "You should to rest ✗. Should va sin to: You should rest."
+  },
+  {
+   "t": "Must y have to: obligación",
+   "p": "Have to expresa una norma o una necesidad; con he y she, has to. Must es más fuerte o personal y aparece en carteles. En pasado, los dos son had to.",
+   "x": [
+    "I have to take this pill twice a day.",
+    "You must stop now!",
+    "We had to wait."
+   ],
+   "w": "He must to go ✗. Sin to: He must go. Con have, sí: He has to go."
+  },
+  {
+   "t": "Mustn't no es don't have to",
+   "p": "Mustn't: está prohibido. Don't have to: no hace falta, pero puedes hacerlo si quieres.",
+   "x": [
+    "You mustn't swim here: it's dangerous.",
+    "You don't have to come if you're tired."
+   ],
+   "w": "You mustn't pay, it's free ✗. No hace falta: You don't have to pay."
+  },
+  {
+   "t": "May, might y could: posibilidad",
+   "p": "Indican que algo es posible, pero no seguro. Van seguidos del verbo sin to. Para decir que quizá no: may not o might not, no couldn't.",
+   "x": [
+    "It might rain later.",
+    "She may be at the gym.",
+    "This could be a problem."
+   ],
+   "w": "Maybe she cans come ✗. Se dice: She might come o Maybe she can come."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You look awful. You ___ go home and rest.",
+   "o": [
+    "should",
+    "should to",
+    "ought",
+    "shouldn't to"
+   ],
+   "w": "Un consejo: should + verbo sin to.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ wear a uniform at work.",
+   "o": [
+    "has to",
+    "must to",
+    "have to",
+    "is have to"
+   ],
+   "w": "Con she: has to. Must no lleva to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The museum is free on Sundays, so you ___ pay.",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "must",
+    "shouldn't to"
+   ],
+   "w": "No hace falta pagar: don't have to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Take an umbrella. It ___ rain this afternoon.",
+   "o": [
+    "might",
+    "must to",
+    "has",
+    "should to"
+   ],
+   "w": "Es posible, pero no seguro: might.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Yesterday the lift was broken, so we ___ (must) walk up.",
+   "a": [
+    "had to"
+   ],
+   "w": "El pasado de must, para una obligación, es had to.",
+   "h": "En pasado, must cambia por otro verbo. Son dos palabras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You ___ use your phone during the exam. If you do, you'll fail.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "might not",
+    "needn't to"
+   ],
+   "w": "Está prohibido: mustn't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You ___ (should, negative) drink coffee at night if you can't sleep.",
+   "a": [
+    "shouldn't",
+    "should not"
+   ],
+   "w": "No es buena idea: shouldn't.",
+   "h": "Es la forma negativa de should.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'm not sure about the party. I ___ go.",
+   "o": [
+    "might not",
+    "couldn't",
+    "mustn't",
+    "don't have"
+   ],
+   "w": "Quizá no vaya: might not.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My advice is to drink more water.",
+   "st": "You",
+   "a": [
+    "should drink more water",
+    "ought to drink more water"
+   ],
+   "w": "Un consejo: should + verbo.",
+   "h": "Usa should.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't necessary to bring any food.",
+   "st": "You don't",
+   "a": [
+    "have to bring any food",
+    "have to bring food",
+    "need to bring any food",
+    "need to bring food"
+   ],
+   "w": "No es necesario: don't have to.",
+   "h": "Sigue con have to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Perhaps Tom is at the swimming pool.",
+   "st": "Tom",
+   "a": [
+    "might be at the swimming pool",
+    "may be at the swimming pool",
+    "could be at the swimming pool"
+   ],
+   "w": "Perhaps = might, may o could. Después, be.",
+   "h": "Usa might y be.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Helmets are obligatory for all cyclists in this race.",
+   "st": "All cyclists in this race",
+   "a": [
+    "must wear helmets",
+    "have to wear helmets",
+    "must wear a helmet",
+    "have to wear a helmet"
+   ],
+   "w": "Es una norma: must o have to + wear.",
+   "h": "Usa must o have to, y el verbo wear.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The worst advice I ever got",
+  "text": [
+   "We asked four readers a simple question: what advice did you follow, and shouldn't have? “You must run every day, or it doesn't work,” a friend told Marek, 34. He ran every day for three weeks. In the fourth week he couldn't walk down the stairs. “My doctor said I didn't have to run every day,” he says. “I had to rest! Now I run three times a week, and I'm faster.”",
+   "Yuki's grandmother always said that you should eat when you have a cold and stop eating when you have a fever. “I had both,” laughs Yuki, 19, “so I didn't know what to do.” In the end she had soup and went to bed. She still doesn't know who was right.",
+   "Before her first job interview, Amira read that you should never say “I don't know”. So when they asked about a computer program, she said it was excellent. “There was a silence,” she says. “The program didn't exist. It was a test.” She didn't get the job, but she learned something.",
+   "And Colin, 71? “People told me I ought to slow down after sixty-five. I joined a rowing club instead.” His advice to other people is short. “Listen to everybody. You might hear something useful. But you don't have to do it.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Marek's problem after three weeks?",
+    "o": [
+     "He was in pain.",
+     "He was bored.",
+     "He was slower than his friend.",
+     "He was ill with a cold."
+    ],
+    "w": "No podía bajar las escaleras: “he couldn't walk down the stairs”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Amira told the truth about the computer program.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Dijo que era excelente, pero “the program didn't exist”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why didn't Yuki know what to do?",
+    "o": [
+     "Her grandmother's advice went in two directions.",
+     "Her grandmother wasn't at home.",
+     "She didn't like soup.",
+     "The doctor disagreed with her."
+    ],
+    "w": "Tenía resfriado y fiebre a la vez, y el consejo era distinto para cada cosa."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “in place of that”.",
+    "a": [
+     "instead"
+    ],
+    "w": "Instead = en vez de eso: “I joined a rowing club instead”.",
+    "h": "Está al final de una frase."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which sentence is closest to Colin's opinion?",
+    "o": [
+     "Hear advice, but decide for yourself.",
+     "Never listen to other people.",
+     "Older people give the best advice.",
+     "You should do more sport at sixty-five."
+    ],
+    "w": "Escuchar a todos, pero “you don't have to do it”: decide tú."
+   }
+  ]
+ },
+ "listening": {
+  "title": "At the physio's",
+  "lines": [
+   [
+    "f",
+    "Come in, Adam. So, what happened to your ankle?"
+   ],
+   [
+    "m",
+    "I was playing basketball and I fell badly. It was on Saturday."
+   ],
+   [
+    "f",
+    "Let me see. Does it hurt here?"
+   ],
+   [
+    "m",
+    "Ow! Yes, a lot."
+   ],
+   [
+    "f",
+    "Well, the good news is that it isn't broken. But you mustn't play for three weeks."
+   ],
+   [
+    "m",
+    "Three weeks? We've got the semi-final in ten days!"
+   ],
+   [
+    "f",
+    "I'm sorry. You could make it much worse, and then you might need an operation."
+   ],
+   [
+    "m",
+    "OK. Do I have to stay in bed?"
+   ],
+   [
+    "f",
+    "No, you don't. You should walk a little every day, and put ice on it at night. Ten minutes, no more."
+   ],
+   [
+    "m",
+    "Can I swim?"
+   ],
+   [
+    "f",
+    "Next week, yes. Swimming is excellent for this."
+   ],
+   [
+    "m",
+    "And the semi-final… Can I at least go and watch?"
+   ],
+   [
+    "f",
+    "Of course. Teams need people who shout! But you should sit down."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did Adam hurt his ankle?",
+    "o": [
+     "On Saturday",
+     "On Sunday",
+     "Ten days ago",
+     "Three weeks ago"
+    ],
+    "w": "“It was on Saturday.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What mustn't he do for three weeks?",
+    "o": [
+     "Play basketball",
+     "Walk",
+     "Swim",
+     "Leave the house"
+    ],
+    "w": "“You mustn't play for three weeks.” Caminar un poco sí puede."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "He should put ___ on his ankle at night.",
+    "a": [
+     "ice"
+    ],
+    "w": "“Put ice on it at night.”",
+    "h": "Está muy frío."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does she want him to be careful?",
+    "o": [
+     "He might need an operation.",
+     "His ankle is broken.",
+     "He's too old to play.",
+     "He forgot his last appointment."
+    ],
+    "w": "“You might need an operation.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How can Adam help his team?",
+    "o": [
+     "By supporting them",
+     "By training next week",
+     "By swimming with them",
+     "By finding another player"
+    ],
+    "w": "“Teams need people who shout!”: puede ir a animar."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "keep fit",
+   "p": "ˌkiːp ˈfɪt",
+   "m": "mantenerse en forma",
+   "x": "I cycle to work to [keep fit].",
+   "i": "stay healthy and strong",
+   "a": [
+    "stay fit"
+   ],
+   "c": [
+    0.2,
+    3.84
+   ]
+  },
+  {
+   "e": "work out",
+   "p": "ˌwɜːk ˈaʊt",
+   "m": "hacer ejercicio",
+   "x": "They [work out] at the gym after work.",
+   "i": "do exercise",
+   "c": [
+    4.29,
+    8.45
+   ]
+  },
+  {
+   "e": "get better",
+   "p": "ˌɡet ˈbetə",
+   "m": "mejorar, recuperarse",
+   "x": "I hope you [get better] soon.",
+   "i": "stop being ill",
+   "c": [
+    8.9,
+    11.78
+   ]
+  },
+  {
+   "e": "have a cold",
+   "p": "ˌhæv ə ˈkəʊld",
+   "m": "estar resfriado",
+   "x": "I [have a cold], so I'm staying at home.",
+   "i": "feel ill and need a lot of tissues",
+   "c": [
+    12.23,
+    17.02
+   ]
+  },
+  {
+   "e": "warm up",
+   "p": "ˌwɔːm ˈʌp",
+   "m": "calentar (antes del ejercicio)",
+   "x": "You should [warm up] before a match.",
+   "i": "prepare your body before sport",
+   "c": [
+    17.47,
+    20.58
+   ]
+  },
+  {
+   "e": "be in good shape",
+   "p": "bi ɪn ˌɡʊd ˈʃeɪp",
+   "m": "estar en buena forma",
+   "x": "My grandad [is in good shape] for his age.",
+   "i": "be fit",
+   "a": [
+    "'s in good shape",
+    "is in great shape"
+   ],
+   "c": [
+    21.03,
+    25.53
+   ]
+  },
+  {
+   "e": "lie down",
+   "p": "ˌlaɪ ˈdaʊn",
+   "m": "tumbarse",
+   "x": "If you feel dizzy, [lie down].",
+   "i": "put your body flat on a bed",
+   "c": [
+    25.98,
+    29.48
+   ]
+  },
+  {
+   "e": "make an appointment",
+   "p": "ˌmeɪk ən əˈpɔɪntmənt",
+   "m": "pedir cita",
+   "x": "You should [make an appointment] with the dentist.",
+   "i": "arrange a time to see the doctor",
+   "c": [
+    29.93,
+    34.59
+   ]
+  },
+  {
+   "e": "take care of yourself",
+   "p": "teɪk ˌkeər əv jɔːˈself",
+   "m": "cuidarse",
+   "x": "Work less and [take care of yourself].",
+   "i": "do what is good for your health",
+   "c": [
+    35.04,
+    39.41
+   ]
+  },
+  {
+   "e": "it depends on",
+   "p": "ɪt dɪˈpendz ɒn",
+   "m": "depende de",
+   "x": "Will we play? [It depends on] the weather.",
+   "i": "it isn't always the same, it changes with",
+   "c": [
+    39.86,
+    44.97
+   ]
+  },
+  {
+   "e": "a good night's sleep",
+   "p": "ə ˌɡʊd ˌnaɪts ˈsliːp",
+   "m": "dormir bien toda la noche",
+   "x": "You need [a good night's sleep] before the race.",
+   "i": "eight hours in bed without waking up",
+   "c": [
+    45.42,
+    49.53
+   ]
+  },
+  {
+   "e": "give it a try",
+   "p": "ˌɡɪv ɪt ə ˈtraɪ",
+   "m": "probarlo, intentarlo",
+   "x": "I've never done yoga, but I'll [give it a try].",
+   "i": "do it for the first time to see if I like it",
+   "a": [
+    "give it a go"
+   ],
+   "c": [
+    49.98,
+    54.88
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you always eat healthy food?",
+  "who": "Rachel, de Australia, menos de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-022-RACHEL-AUSTRALIA-EAT-HEALTHY.htm",
+  "embed": "https://player.vimeo.com/video/1057779819?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often does Rachel eat chocolate?",
+    "o": [
+     "Once a day",
+     "Once a week",
+     "Never",
+     "Three times a day"
+    ],
+    "w": "Toma un poco una vez al día."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How are Rachel's main meals?",
+    "o": [
+     "Usually healthy",
+     "Usually sweet",
+     "Very small",
+     "Always vegetarian"
+    ],
+    "w": "Intenta que las comidas principales sean sanas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Rachel believe about food?",
+    "o": [
+     "You should have a balance.",
+     "You must never eat sweets.",
+     "Healthy food tastes bad.",
+     "You don't have to eat vegetables."
+    ],
+    "w": "Cree que la vida es equilibrio: algo sano y algo menos sano."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Rachel has a “sweet tooth”. What does Rachel like?",
+    "o": [
+     "Sugary things",
+     "Salty things",
+     "Going to the dentist",
+     "Fruit juice"
+    ],
+    "w": "A sweet tooth = ser goloso."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "You don't have to “stick to” healthy food only. What does “stick to” mean?",
+    "o": [
+     "continue with one thing and not change",
+     "put two things together",
+     "forget about",
+     "pay a lot for"
+    ],
+    "w": "Stick to = ceñirse a algo."
+   }
+  ]
+ }
+}

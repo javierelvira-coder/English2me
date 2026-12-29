@@ -1,0 +1,597 @@
+{
+ "id": "u17",
+ "title": "My people",
+ "topic": "Have got, posesivos y genitivo 's",
+ "theory": [
+  {
+   "t": "Have got: tener",
+   "p": "Have got significa tener. Con he, she e it se usa has got. Al hablar se acorta: I've got, she's got.",
+   "x": [
+    "I've got two sisters.",
+    "He's got a dog.",
+    "They've got a big house."
+   ],
+   "w": "She have got a brother ✗. Con she: She has got a brother."
+  },
+  {
+   "t": "Haven't got y Have you got…?",
+   "p": "Para negar: haven't got o hasn't got. Para preguntar, have o has va delante. La respuesta corta no lleva got.",
+   "x": [
+    "I haven't got a car.",
+    "Have you got a pet?",
+    "Yes, I have."
+   ],
+   "w": "Have you got a pen? Yes, I have got ✗. Se responde: Yes, I have."
+  },
+  {
+   "t": "My, your, his, her, its, our, their",
+   "p": "El posesivo depende de quién tiene la cosa, no de la cosa. De él: his. De ella: her. De ellos o ellas: their. No cambia en plural.",
+   "x": [
+    "his mother",
+    "her brothers",
+    "their garden"
+   ],
+   "w": "Laura and his dad ✗. Es el padre de ella: Laura and her dad."
+  },
+  {
+   "t": "El genitivo 's",
+   "p": "Para decir de quién es algo, primero va la persona con 's y después la cosa. Si el nombre es plural y acaba en -s, solo se añade el apóstrofo.",
+   "x": [
+    "Tom's bike",
+    "my sister's room",
+    "my parents' car"
+   ],
+   "w": "The house of Ana ✗. Primero la persona: Ana's house."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My brother ___ got brown eyes.",
+   "o": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "w": "Con he se usa has got.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This is Emma and this is ___ husband.",
+   "o": [
+    "her",
+    "his",
+    "she",
+    "hers"
+   ],
+   "w": "El marido es de ella: her.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ phone is new.",
+   "o": [
+    "Lucy's",
+    "Lucy",
+    "Lucys",
+    "The Lucy's"
+   ],
+   "w": "La persona con 's y después la cosa.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ got a garden. We live in a flat.",
+   "o": [
+    "haven't",
+    "hasn't",
+    "aren't",
+    "don't"
+   ],
+   "w": "Viven en un piso, así que no tienen jardín: haven't got.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ your cousin got a car?",
+   "o": [
+    "Has",
+    "Have",
+    "Is",
+    "Does"
+   ],
+   "w": "Your cousin = he o she: Has.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My grandparents love ___ (they) dog.",
+   "a": [
+    "their"
+   ],
+   "w": "Es el perro de ellos: their.",
+   "h": "Es el posesivo de they.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "That's my ___ car. They're at work now.",
+   "o": [
+    "parents'",
+    "parent's",
+    "parents",
+    "parents's"
+   ],
+   "w": "Parents es plural y acaba en -s: solo se añade el apóstrofo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I ___ (have got) three uncles and one aunt.",
+   "a": [
+    "have got",
+    "'ve got"
+   ],
+   "w": "Con I se usa have got.",
+   "h": "Son dos palabras.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This bag belongs to Marc.",
+   "st": "This is",
+   "a": [
+    "Marc's bag"
+   ],
+   "w": "Primero Marc con 's y después bag.",
+   "h": "Usa 's.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There isn't a dog in my family. (have got)",
+   "st": "We",
+   "a": [
+    "haven't got a dog",
+    "have not got a dog"
+   ],
+   "w": "We + haven't got.",
+   "h": "Usa haven't got.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Sara is the mother of two children. (have got)",
+   "st": "Sara",
+   "a": [
+    "has got two children",
+    "'s got two children"
+   ],
+   "w": "Sara = she: has got.",
+   "h": "Con she, ¿have o has?",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The name of my sister is Alba.",
+   "st": "My",
+   "a": [
+    "sister's name is Alba",
+    "sister's called Alba"
+   ],
+   "w": "My sister's name: la persona, con 's, va primero.",
+   "h": "Pon 's detrás de sister.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "A family photo",
+  "text": [
+   "This is a photo of my family at my grandmother's house. My grandmother is the woman with short white hair. Her name is Teresa and she's eighty. She's got a red dress and a big smile.",
+   "The tall man is my uncle Leo. He's my mum's brother. He's got a beard and he's very funny. He hasn't got any children, but he's got three dogs. In the photo, one of his dogs is under the table!",
+   "The two girls are my cousins, Vera and Julia. They're twins. They've got the same eyes and the same curly hair, but Vera has got glasses and Julia hasn't. That's good for me, because their voices are the same too.",
+   "My parents are next to the window. My dad's got blue eyes and I've got blue eyes too. Where am I? I'm not in the photo. It's my camera!"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who has got a red dress?",
+    "o": [
+     "The grandmother",
+     "The mother",
+     "Vera",
+     "Julia"
+    ],
+    "w": "Es la abuela: “She's got a red dress”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Uncle Leo has got two children.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“He hasn't got any children”, pero tiene tres perros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How are Vera and Julia different?",
+    "o": [
+     "One of them has got glasses.",
+     "One of them has got curly hair.",
+     "One of them is tall.",
+     "One of them has got blue eyes."
+    ],
+    "w": "“Vera has got glasses and Julia hasn't.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “two brothers or sisters who are born on the same day”.",
+    "a": [
+     "twins"
+    ],
+    "w": "Twins = gemelas: “They're twins”.",
+    "h": "Empieza por t."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why isn't the writer in the photo?",
+    "o": [
+     "The writer is the photographer.",
+     "The writer is at school.",
+     "The writer is under the big table.",
+     "The writer is ill."
+    ],
+    "w": "No está porque hace la foto: “It's my camera!”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Who's that?",
+  "lines": [
+   [
+    "m",
+    "Is this your phone? I like the photo. Who are these people?"
+   ],
+   [
+    "f",
+    "They're my flatmates. We've got a flat near the station."
+   ],
+   [
+    "m",
+    "Who's the girl with long dark hair?"
+   ],
+   [
+    "f",
+    "That's Nadia. She's a nurse. She's very quiet and she's got a beautiful voice."
+   ],
+   [
+    "m",
+    "And the boy with the guitar?"
+   ],
+   [
+    "f",
+    "That's Oliver. He's got four guitars in his bedroom!"
+   ],
+   [
+    "m",
+    "Four? Are they expensive?"
+   ],
+   [
+    "f",
+    "One is. It's his grandfather's guitar and it's sixty years old."
+   ],
+   [
+    "m",
+    "And have you got a pet?"
+   ],
+   [
+    "f",
+    "No, we haven't. Nadia's got a problem with cats, and the flat is small."
+   ],
+   [
+    "m",
+    "Is there a free room? My sister's new in the city."
+   ],
+   [
+    "f",
+    "Yes, there is! Has she got a job?"
+   ],
+   [
+    "m",
+    "Yes, she has. She's a bus driver."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Nadia's job?",
+    "o": [
+     "She's a nurse.",
+     "She's a singer.",
+     "She's a bus driver.",
+     "She's a student."
+    ],
+    "w": "“She's a nurse.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many guitars has Oliver got?",
+    "o": [
+     "Four",
+     "One",
+     "Two",
+     "Sixty"
+    ],
+    "w": "“He's got four guitars in his bedroom!”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The old guitar is Oliver's ___'s guitar.",
+    "a": [
+     "grandfather"
+    ],
+    "w": "“It's his grandfather's guitar.”",
+    "h": "Es alguien de su familia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Have they got a pet?",
+    "o": [
+     "No, they haven't.",
+     "Yes, a cat.",
+     "Yes, a dog.",
+     "Yes, two cats."
+    ],
+    "w": "“No, we haven't.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the man want?",
+    "o": [
+     "A room for his sister",
+     "A guitar for his sister",
+     "A job for his sister",
+     "A cat for his sister"
+    ],
+    "w": "Pregunta por una habitación: “Is there a free room?”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "only child",
+   "p": "ˌəʊnli ˈtʃaɪld",
+   "m": "hijo único, hija única",
+   "x": "I haven't got any brothers. I'm an [only child].",
+   "i": "a person with no brothers or sisters",
+   "c": [
+    0.2,
+    6.73
+   ]
+  },
+  {
+   "e": "best friend",
+   "p": "ˌbest ˈfrend",
+   "m": "mejor amigo, mejor amiga",
+   "x": "Dina is my [best friend].",
+   "i": "the friend I like most",
+   "c": [
+    7.18,
+    11.49
+   ]
+  },
+  {
+   "e": "be married",
+   "p": "bi ˈmærid",
+   "m": "estar casado",
+   "x": "My aunt and uncle [are married].",
+   "i": "have a husband or wife",
+   "c": [
+    11.94,
+    16.21
+   ]
+  },
+  {
+   "e": "long hair",
+   "p": "ˌlɒŋ ˈheə",
+   "m": "pelo largo",
+   "x": "My sister has got [long hair].",
+   "i": "hair that is not short",
+   "c": [
+    16.66,
+    21.08
+   ]
+  },
+  {
+   "e": "look like",
+   "p": "ˈlʊk laɪk",
+   "m": "parecerse a",
+   "x": "You [look like] your father.",
+   "i": "have a face similar to",
+   "c": [
+    21.53,
+    24.71
+   ]
+  },
+  {
+   "e": "get on well",
+   "p": "ˌɡet ɒn ˈwel",
+   "m": "llevarse bien",
+   "x": "My cousins and I [get on well].",
+   "i": "be good friends",
+   "c": [
+    25.16,
+    29.63
+   ]
+  },
+  {
+   "e": "be good fun",
+   "p": "bi ˌɡʊd ˈfʌn",
+   "m": "ser divertido",
+   "x": "My uncle [is good fun].",
+   "i": "make people laugh and enjoy the day",
+   "a": [
+    "'s good fun",
+    "is great fun"
+   ],
+   "c": [
+    30.08,
+    34.13
+   ]
+  },
+  {
+   "e": "a lot of",
+   "p": "ə ˈlɒt əv",
+   "m": "mucho, muchos",
+   "x": "She's got [a lot of] friends.",
+   "i": "many",
+   "c": [
+    34.58,
+    38.86
+   ]
+  },
+  {
+   "e": "be in love",
+   "p": "bi ɪn ˈlʌv",
+   "m": "estar enamorado",
+   "x": "Tom and Lea [are in love].",
+   "i": "love a boyfriend or girlfriend",
+   "c": [
+    39.31,
+    42.95
+   ]
+  },
+  {
+   "e": "be tired",
+   "p": "bi ˈtaɪəd",
+   "m": "estar cansado",
+   "x": "I [am tired] after work.",
+   "i": "need to sleep",
+   "a": [
+    "'m tired"
+   ],
+   "c": [
+    43.4,
+    47.61
+   ]
+  },
+  {
+   "e": "be called",
+   "p": "bi ˈkɔːld",
+   "m": "llamarse",
+   "x": "Their baby [is called] Max.",
+   "i": "have the name",
+   "a": [
+    "'s called"
+   ],
+   "c": [
+    48.06,
+    51.97
+   ]
+  },
+  {
+   "e": "next door",
+   "p": "ˌnekst ˈdɔː",
+   "m": "en la casa de al lado",
+   "x": "My grandparents live [next door].",
+   "i": "in the house beside my house",
+   "c": [
+    52.42,
+    57.13
+   ]
+  }
+ ],
+ "video": {
+  "title": "Talk about a family member",
+  "who": "Neri, de Belice, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-006-NERRY-DESCRIBE-FAMILY.htm",
+  "embed": "https://player.vimeo.com/video/1046107325?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who does Neri talk about?",
+    "o": [
+     "Her little sister",
+     "Her mother",
+     "Her brother",
+     "Her cousin"
+    ],
+    "w": "Habla de su hermana pequeña."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Where does the sister live?",
+    "o": [
+     "Far from Neri",
+     "In the same house",
+     "In the next street",
+     "With their grandmother"
+    ],
+    "w": "Vive lejos: far away."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we know about Neri and her sister?",
+    "o": [
+     "They are very good friends.",
+     "They don't like dancing.",
+     "They look the same.",
+     "They work in the same place."
+    ],
+    "w": "Dice que su hermana es su mejor amiga."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What colour is the sister's hair?",
+    "o": [
+     "Blonde",
+     "Black",
+     "Brown",
+     "Red"
+    ],
+    "w": "Tiene el pelo rubio: blonde."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "The sister has a beautiful “smile”. When do you smile?",
+    "o": [
+     "When you are happy",
+     "When you are asleep",
+     "When you are angry",
+     "When you are hungry"
+    ],
+    "w": "Smile = sonrisa."
+   }
+  ]
+ }
+}

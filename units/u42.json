@@ -1,0 +1,586 @@
+{
+ "id": "u42",
+ "title": "Far from home",
+ "topic": "Relativas reducidas y participios",
+ "theory": [
+  {
+   "t": "Relativas con y sin comas",
+   "p": "Sin comas, la relativa identifica: The man who lives next door. Con comas, añade un dato: My uncle, who lives in Lima, is a vet. Con comas no se usa that ni se puede quitar el relativo.",
+   "x": [
+    "Oslo, which is very expensive, is also very green.",
+    "The city that I love is Cadiz."
+   ],
+   "w": "My mother, that is a nurse, … ✗. Con comas: who is a nurse."
+  },
+  {
+   "t": "Preposiciones, whose y whom",
+   "p": "La preposición suele ir al final: the people I live with. En estilo formal va delante: the people with whom I live. Whose + nombre indica posesión.",
+   "x": [
+    "The house I grew up in is a hotel now.",
+    "A writer whose books I love."
+   ],
+   "w": "The people which I live ✗. Falta with: the people I live with."
+  },
+  {
+   "t": "Reducir con -ing: sentido activo",
+   "p": "The people who live here = the people living here. Sirve para acciones habituales o en curso. Se quita who y be, y el verbo pasa a -ing.",
+   "x": [
+    "The woman sitting by the window is my aunt.",
+    "Anyone wanting tickets should call."
+   ],
+   "w": "The people live here are kind ✗. O who live here, o living here."
+  },
+  {
+   "t": "Reducir con participio: sentido pasivo",
+   "p": "The letters that were written in 1914 = the letters written in 1914. Se usa cuando el nombre recibe la acción.",
+   "x": [
+    "A film based on a novel.",
+    "The food served here is Moroccan."
+   ],
+   "w": "The bridge building in 1900 ✗. Sentido pasivo: The bridge built in 1900."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My grandmother, ___ was born in Cuba, still dances every day.",
+   "o": [
+    "who",
+    "that",
+    "which",
+    "whose"
+   ],
+   "w": "Con comas no se usa that: who.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The man ___ on the bench speaks five languages.",
+   "o": [
+    "sitting",
+    "sits",
+    "sat",
+    "is sitting"
+   ],
+   "w": "Relativa reducida activa: who is sitting = sitting.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ate bread ___ by our neighbours.",
+   "o": [
+    "made",
+    "making",
+    "which made",
+    "was made"
+   ],
+   "w": "Sentido pasivo: that was made = made.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "That's the family ___ house we stayed in.",
+   "o": [
+    "whose",
+    "who",
+    "which",
+    "whom"
+   ],
+   "w": "La casa de la familia: whose house.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Lagos is a huge city. It is on the coast. (which)",
+   "st": "Lagos,",
+   "a": [
+    "which is on the coast, is a huge city",
+    "which is a huge city, is on the coast"
+   ],
+   "w": "Dato añadido entre comas: which.",
+   "h": "Pon la relativa entre comas.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The students who are waiting outside are from Chile.",
+   "st": "The students waiting",
+   "a": [
+    "outside are from Chile"
+   ],
+   "w": "Se quitan who y are.",
+   "h": "Sigue con outside.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The letters which were sent from the camp never arrived.",
+   "st": "The letters sent",
+   "a": [
+    "from the camp never arrived"
+   ],
+   "w": "Se quitan which y were.",
+   "h": "Sigue con from.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The village I come ___ has only ninety inhabitants.",
+   "a": [
+    "from"
+   ],
+   "w": "Come from: la preposición va al final de la relativa.",
+   "h": "Falta la preposición de come…",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I shared a room with a boy. His father was a sailor.",
+   "st": "I shared a room with a boy",
+   "a": [
+    "whose father was a sailor"
+   ],
+   "w": "His se convierte en whose.",
+   "h": "Empieza con whose.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They live in a house. It was designed by a Danish architect.",
+   "st": "They live in a house",
+   "a": [
+    "designed by a Danish architect",
+    "that was designed by a Danish architect",
+    "which was designed by a Danish architect"
+   ],
+   "w": "Sentido pasivo: designed by.",
+   "h": "Usa designed by.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She works for a charity. It helps refugees.",
+   "st": "The charity",
+   "a": [
+    "she works for helps refugees",
+    "that she works for helps refugees",
+    "which she works for helps refugees",
+    "for which she works helps refugees"
+   ],
+   "w": "La preposición for se queda junto a works.",
+   "h": "No pierdas for.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Anybody who wishes to join the walk should bring water.",
+   "st": "Anybody",
+   "a": [
+    "wishing to join the walk should bring water"
+   ],
+   "w": "Who wishes = wishing.",
+   "h": "Usa wish en -ing.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The restaurant with a different grandmother every night",
+  "text": [
+   "On a corner near the port of Gothenburg there is a restaurant without a chef. Instead, there is a list of names written on a blackboard. On Tuesday it says Fatima, on Wednesday it says Dolores, and on Thursday, Mrs Nguyen. All of them are women over sixty, and all of them were born somewhere else. The dishes served on each night are the ones they learned as children.",
+   "The idea came from Samir Haddad, whose mother arrived from Syria in 2015. She had run a bakery employing nine people. In Sweden, she sat at home. “She couldn't speak the language, but that wasn't the worst thing,” says Samir. “The worst thing was that nobody needed her.” One evening he invited eight neighbours to dinner. Three of them came back the next day, asking whether they could pay.",
+   "Customers looking for silence should go elsewhere. The cooks come out of the kitchen, correct the way people hold their bread and ask about their marriages. Most of them speak a mixture of languages understood by almost nobody, which doesn't seem to matter. Dolores, who moved from Galicia to Sweden in 1969, translates for everyone, although it is not clear from what.",
+   "Samir is careful not to turn it into a fairy tale. Some of the women have lost homes to which they can never return, and a warm plate does not change that. But he has noticed something. In the first weeks, a cook usually prepares the most famous dish of her country, the one expected by the customers. Later, she begins to make the simple things eaten at home on an ordinary Monday. “That's when I know,” he says, “that she has finally arrived.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "All the cooks at the restaurant were born in Sweden.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“All of them were born somewhere else.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the hardest thing for Samir's mother in Sweden?",
+    "o": [
+     "She felt useless.",
+     "She couldn't find bread she liked.",
+     "She didn't speak the language.",
+     "She missed her neighbours."
+    ],
+    "w": "“The worst thing was that nobody needed her.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “in or to another place”.",
+    "a": [
+     "elsewhere"
+    ],
+    "w": "Elsewhere = a otro sitio: “should go elsewhere”.",
+    "h": "Va detrás de go."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that is a SYNONYM of “normal, not special”.",
+    "a": [
+     "ordinary"
+    ],
+    "w": "Ordinary = corriente: “an ordinary Monday”. No es ordinario en el sentido de vulgar.",
+    "h": "Describe un lunes."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Samir mean by “she has finally arrived”?",
+    "o": [
+     "She feels at home and no longer tries to impress.",
+     "She has learned to cook Swedish food properly.",
+     "She has got the documents she was waiting for.",
+     "She comes to work on time after some weeks."
+    ],
+    "w": "Cuando cocina platos sencillos, es que ya se siente en casa."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Letters from the lighthouse",
+  "lines": [
+   [
+    "f",
+    "Mr Doyle, your family has given the museum forty letters written in Gaelic. Whose were they?"
+   ],
+   [
+    "m",
+    "My great-aunt Nora's. She was one of the girls hired to clean fish on the east coast in the 1920s."
+   ],
+   [
+    "f",
+    "So she left Ireland as a teenager?"
+   ],
+   [
+    "m",
+    "At sixteen. She travelled with two cousins, carrying one suitcase between them."
+   ],
+   [
+    "f",
+    "And who was she writing to?"
+   ],
+   [
+    "m",
+    "To her mother, who couldn't read. The letters were read aloud by the priest, so Nora had to be careful."
+   ],
+   [
+    "f",
+    "How do you mean, careful?"
+   ],
+   [
+    "m",
+    "Well, there's a code. The sentence “the weather is mild” appears in eleven letters. We worked out that it meant “I've met a boy”."
+   ],
+   [
+    "f",
+    "And did it work?"
+   ],
+   [
+    "m",
+    "The mother understood perfectly. The priest thought the coast had wonderful weather!"
+   ],
+   [
+    "f",
+    "What happened to the boy?"
+   ],
+   [
+    "m",
+    "He's the man standing behind her in this photo. They were married for fifty-one years."
+   ],
+   [
+    "f",
+    "Is there a letter you like best?"
+   ],
+   [
+    "m",
+    "The last one, sent from Glasgow. It just says: “The weather is mild, and it's going to stay that way.”"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Nora's job?",
+    "o": [
+     "Cleaning fish",
+     "Teaching Gaelic",
+     "Carrying suitcases",
+     "Working in a museum"
+    ],
+    "w": "“One of the girls hired to clean fish.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who read the letters to Nora's mother?",
+    "o": [
+     "The priest",
+     "Her sister",
+     "Mr Doyle",
+     "A teacher"
+    ],
+    "w": "“The letters were read aloud by the priest.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "“The weather is mild” meant that Nora had met a ___.",
+    "a": [
+     "boy"
+    ],
+    "w": "“I've met a boy.”",
+    "h": "Es una persona joven."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Nora use a code?",
+    "o": [
+     "So that the priest wouldn't understand",
+     "Because she couldn't write very well",
+     "So that her cousins could read it too",
+     "Because letters had to be very short"
+    ],
+    "w": "El cura leía las cartas en voz alta y “Nora had to be careful”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the last letter tell her mother?",
+    "o": [
+     "She is going to marry the boy.",
+     "She has decided to come home.",
+     "She has found a better job.",
+     "She is enjoying the good weather."
+    ],
+    "w": "“It's going to stay that way”: la relación es definitiva."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "feel homesick",
+   "p": "ˌfiːl ˈhəʊmsɪk",
+   "m": "tener morriña",
+   "x": "I [feel homesick] every Christmas.",
+   "i": "be sad because you are far from your family",
+   "c": [
+    0.2,
+    3.62
+   ]
+  },
+  {
+   "e": "make a fresh start",
+   "p": "ˌmeɪk ə ˌfreʃ ˈstɑːt",
+   "m": "empezar de cero",
+   "x": "They moved abroad to [make a fresh start].",
+   "i": "begin a new life",
+   "c": [
+    4.07,
+    8.38
+   ]
+  },
+  {
+   "e": "put down roots",
+   "p": "ˌpʊt daʊn ˈruːts",
+   "m": "echar raíces",
+   "x": "After ten years, she has begun to [put down roots].",
+   "i": "start to feel that a place is your home",
+   "c": [
+    8.83,
+    13.25
+   ]
+  },
+  {
+   "e": "mother tongue",
+   "p": "ˌmʌðə ˈtʌŋ",
+   "m": "lengua materna",
+   "x": "My [mother tongue] is Spanish.",
+   "i": "the first language I learned",
+   "c": [
+    13.7,
+    17.19
+   ]
+  },
+  {
+   "e": "culture shock",
+   "p": "ˈkʌltʃə ʃɒk",
+   "m": "choque cultural",
+   "x": "The meal times were a [culture shock].",
+   "i": "the confused feeling you have in a very different country",
+   "c": [
+    17.64,
+    20.99
+   ]
+  },
+  {
+   "e": "the locals",
+   "p": "ðə ˈləʊklz",
+   "m": "la gente del lugar",
+   "x": "Ask [the locals] where to eat.",
+   "i": "the people who live there",
+   "c": [
+    21.44,
+    24.88
+   ]
+  },
+  {
+   "e": "leave behind",
+   "p": "ˌliːv bɪˈhaɪnd",
+   "m": "dejar atrás",
+   "x": "They had to [leave behind] everything they owned.",
+   "i": "go away without",
+   "c": [
+    25.33,
+    29.57
+   ]
+  },
+  {
+   "e": "flee from",
+   "p": "ˈfliː frəm",
+   "m": "huir de",
+   "x": "Many families [flee from] war.",
+   "i": "escape from",
+   "c": [
+    30.02,
+    33.31
+   ]
+  },
+  {
+   "e": "broaden your horizons",
+   "p": "ˌbrɔːdn jɔː həˈraɪznz",
+   "m": "ampliar horizontes",
+   "x": "Living abroad will [broaden your horizons].",
+   "i": "learn about new things and ideas",
+   "c": [
+    33.76,
+    38.02
+   ]
+  },
+  {
+   "e": "feel left out",
+   "p": "ˌfiːl left ˈaʊt",
+   "m": "sentirse excluido",
+   "x": "Nobody should [feel left out] at school.",
+   "i": "think that the group doesn't want you",
+   "c": [
+    38.47,
+    42.61
+   ]
+  },
+  {
+   "e": "bridge the gap",
+   "p": "ˌbrɪdʒ ðə ˈɡæp",
+   "m": "acortar distancias, tender puentes",
+   "x": "Food can [bridge the gap] between cultures.",
+   "i": "reduce the differences",
+   "c": [
+    43.06,
+    46.72
+   ]
+  },
+  {
+   "e": "make yourself at home",
+   "p": "ˌmeɪk jɔːˌself ət ˈhəʊm",
+   "m": "ponerse cómodo, como en casa",
+   "x": "Come in and [make yourself at home].",
+   "i": "relax as if this were your house",
+   "c": [
+    47.17,
+    51.12
+   ]
+  }
+ ],
+ "video": {
+  "title": "If I could change my nationality, what would it be?",
+  "who": "Saif, de Pakistán, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-042-Saif-Nationality.htm",
+  "embed": "https://player.vimeo.com/video/1149850487?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which nationality would Saif choose?",
+    "o": [
+     "One for the whole world",
+     "Japanese",
+     "American",
+     "He would keep his own"
+    ],
+    "w": "Querría que su nación fuera el mundo entero."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What would he like to do without a visa?",
+    "o": [
+     "Travel freely",
+     "Study medicine",
+     "Work in a bank",
+     "Buy a house"
+    ],
+    "w": "Quiere libertad para moverse por el mundo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Saif want people to see him?",
+    "o": [
+     "For the person he is",
+     "As a representative of Asia",
+     "As a successful traveller",
+     "For the language he speaks"
+    ],
+    "w": "Quiere que lo conozcan por quien es, no por su origen."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What should people focus on, in his opinion?",
+    "o": [
+     "Being united",
+     "Learning English",
+     "Protecting their borders",
+     "Earning more money"
+    ],
+    "w": "Propone unirse como raza humana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Saif says “hence, in my opinion…”. What does “hence” introduce?",
+    "o": [
+     "A conclusion",
+     "An example",
+     "A contrast",
+     "A question"
+    ],
+    "w": "Hence = por lo tanto."
+   }
+  ]
+ }
+}

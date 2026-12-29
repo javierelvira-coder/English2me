@@ -1,0 +1,100 @@
+{
+ "id": "u21",
+ "topic": "Some, any, much and many",
+ "who": "Todd, from the USA, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Things you can count and things you can't",
+   "p": "You can count some words, and they have a plural: an egg, two eggs. You can't count others: water, bread, rice, money, cheese. These have no a and no -s.",
+   "w": "I want a bread ✗. You can't count bread: I want some bread."
+  },
+  {
+   "t": "Some and any",
+   "p": "Use some in positive sentences and any in negatives and questions. When you offer or ask for something, use some: Would you like some tea?",
+   "w": "I haven't got some money ✗. Negative: I haven't got any money."
+  },
+  {
+   "t": "How much and how many",
+   "p": "Use how many with things you can count, in the plural. Use how much with things you can't count, and with prices.",
+   "w": "How much apples? ✗. You can count apples: How many apples?"
+  },
+  {
+   "t": "A lot of, not much, not many",
+   "p": "A lot of goes with all words. Use not much with things you can't count and not many with things you can count.",
+   "w": "There aren't much people ✗. People is plural: There aren't many people."
+  }
+ ],
+ "grammar": [
+  "Positive and plural: some.",
+  "For prices: How much is…?",
+  "You can't count water: some water.",
+  "You can count eggs: how many.",
+  [
+   "In negatives: any.",
+   "It has three letters."
+  ],
+  "You can't count milk: not much.",
+  [
+   "People is plural: how many.",
+   "People is a plural word."
+  ],
+  "You can't count cheese: some cheese.",
+  [
+   "Some changes to any in the negative.",
+   "Use isn't any."
+  ],
+  [
+   "To ask the price: How much is…?",
+   "Continue with much."
+  ],
+  [
+   "Many = a lot of.",
+   "Continue with lot of."
+  ],
+  [
+   "Only a few = not many.",
+   "Much or many?"
+  ]
+ ],
+ "reading": [
+  "“There isn't any money.”",
+  "“She brings some eggs to the shop.”",
+  "“She teaches children to read.”",
+  [
+   "Rule: “only one rule”.",
+   "There is only one."
+  ],
+  "A coffee costs “a good story”."
+ ],
+ "listening": [
+  "“They're two euros a kilo.” She pays four because she buys two kilos.",
+  "There are no strawberries: “there aren't any today”.",
+  [
+   "“About six.”",
+   "It is a number."
+  ],
+  "“It's only for me.”",
+  "It costs twelve euros and she gives him twenty, so she gets eight."
+ ],
+ "video": [
+  "He lives half the year in each country.",
+  "His flat has no kitchen, so he eats out.",
+  "He drives a lot in Japan, but not at all in Thailand.",
+  "He walks everywhere there.",
+  "Eat out = eat in a restaurant or café."
+ ],
+ "vocab": [
+  "what a shop assistant says first",
+  "polite way to say I want",
+  "what you say when you give something",
+  "a part of something",
+  "a glass or plastic container of a drink",
+  "a small container of a hot drink",
+  "plastic that you use to pay",
+  "visit shops to buy things",
+  "put on clothes to see if they are right",
+  "with a price that is very high",
+  "want to eat",
+  "what a shop assistant asks before you pay"
+ ]
+}

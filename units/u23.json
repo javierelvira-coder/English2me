@@ -1,0 +1,588 @@
+{
+ "id": "u23",
+ "title": "A day in my life",
+ "topic": "Present simple y adverbios de frecuencia",
+ "theory": [
+  {
+   "t": "Present simple: la -s de he, she, it",
+   "p": "Rutinas y cosas que siempre son verdad. Con he, she, it: plays, watches, studies. Have cambia a has y go, a goes.",
+   "x": [
+    "My class starts at half past eight.",
+    "She watches series at night."
+   ],
+   "w": "My mum haves a shower ✗. Es irregular: My mum has a shower."
+  },
+  {
+   "t": "Don't, doesn't, do y does",
+   "p": "Do y does ya marcan la persona, así que el verbo va sin -s. Respuesta corta: Yes, I do. No, he doesn't.",
+   "x": [
+    "Does your dad cook?",
+    "Yes, he does.",
+    "I don't play tennis."
+   ],
+   "w": "Does she plays chess? ✗. Sin -s: Does she play chess?"
+  },
+  {
+   "t": "Cada cuánto: always, often, hardly ever",
+   "p": "De más a menos: always, usually, often, sometimes, hardly ever, never. Van delante del verbo y detrás de be. Twice a week o every day van al final.",
+   "x": [
+    "I hardly ever eat sweets.",
+    "He's often tired.",
+    "We train twice a week."
+   ],
+   "w": "I don't never lie ✗. Never ya es negativo: I never lie."
+  },
+  {
+   "t": "At, on, in: horas, días y partes del día",
+   "p": "At con las horas y con night: at six, at night. On con los días: on Monday. In con las partes del día, los meses y las estaciones: in the morning, in July.",
+   "x": [
+    "My birthday is in May.",
+    "We have PE on Fridays.",
+    "I read at night."
+   ],
+   "w": "In Monday ✗. Con los días: on Monday."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My brother ___ his homework in the kitchen.",
+   "o": [
+    "does",
+    "do",
+    "dos",
+    "is do"
+   ],
+   "w": "Con he, do cambia a does.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We have music ___ Wednesdays.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "the"
+   ],
+   "w": "Con los días de la semana: on.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“Do your parents work here?” “No, they ___.”",
+   "o": [
+    "don't",
+    "doesn't",
+    "aren't",
+    "not"
+   ],
+   "w": "Respuesta corta con do: No, they don't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ eat breakfast. I'm not hungry in the morning.",
+   "o": [
+    "hardly ever",
+    "always",
+    "usually",
+    "often"
+   ],
+   "w": "Si no tiene hambre, casi nunca desayuna: hardly ever.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The film starts ___ nine o'clock.",
+   "a": [
+    "at"
+   ],
+   "w": "Con las horas: at.",
+   "h": "Es una preposición de dos letras.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My aunt ___ (fly) to Rome every month.",
+   "a": [
+    "flies"
+   ],
+   "w": "La y cambia a -ies: flies.",
+   "h": "Cambia la y del final.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ your grandmother live with you?",
+   "o": [
+    "Does",
+    "Do",
+    "Is",
+    "Has"
+   ],
+   "w": "Your grandmother = she: Does.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "How ___ do you go swimming? “Twice a week.”",
+   "o": [
+    "often",
+    "much",
+    "many",
+    "time"
+   ],
+   "w": "Para preguntar cada cuánto: How often…?",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We don't go to school by car. (never)",
+   "st": "We",
+   "a": [
+    "never go to school by car"
+   ],
+   "w": "Never ya es negativo: se quita don't.",
+   "h": "No uses don't.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My dad gets up at six. (pregunta)",
+   "st": "What time",
+   "a": [
+    "does your dad get up"
+   ],
+   "w": "Does + your dad + get up, sin -s.",
+   "h": "My cambia a your y gets pierde la -s.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I play the drums every Tuesday and every Thursday.",
+   "st": "I play the drums",
+   "a": [
+    "twice a week",
+    "two times a week",
+    "on Tuesdays and Thursdays"
+   ],
+   "w": "Dos veces por semana: twice a week.",
+   "h": "¿Cuántas veces por semana?",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I love rap. And Nico? He loves rap too!",
+   "st": "Nico",
+   "a": [
+    "loves rap",
+    "loves rap too",
+    "also loves rap"
+   ],
+   "w": "Con he: loves.",
+   "h": "Añade -s.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "A lighthouse, a boat and a maths test",
+  "text": [
+   "Isla is thirteen and she lives in a lighthouse on a small island in Scotland. There are only six houses there, and there isn't a school. So every Monday she takes a boat at seven in the morning with her rucksack, her laptop and a bag of clean clothes.",
+   "From Monday to Thursday, Isla sleeps at her aunt's house, near the school. She usually does her homework before dinner, because her cousins always want to play cards after it. “I hardly ever win,” she says. “They cheat!”",
+   "On Fridays her last class finishes at half past three, and she runs to the harbour. The boat doesn't wait. In winter the sea is sometimes so bad that there isn't a boat at all, and then she stays on land for the weekend. “I don't mind,” says Isla. “My aunt makes great pizza.”",
+   "What does she do on the island? She helps her father, who repairs radios, and she counts seals for a science project. “My friends often ask me if I get bored,” she says. “Never! But I don't tell my teachers that. When I'm late with my homework, I just say: sorry, there was no boat.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Isla take the boat to school?",
+    "o": [
+     "On Mondays",
+     "Every day",
+     "On Fridays",
+     "On Thursdays"
+    ],
+    "w": "“Every Monday she takes a boat at seven in the morning.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Isla usually beats her cousins at cards.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“I hardly ever win.” Casi nunca gana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What happens when the sea is very bad?",
+    "o": [
+     "She stays at her aunt's house.",
+     "She sleeps on the boat.",
+     "She goes home by car.",
+     "Her father calls the school."
+    ],
+    "w": "No hay barco y “she stays on land for the weekend”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “the place where boats stop”.",
+    "a": [
+     "harbour"
+    ],
+    "w": "Harbour = puerto: “she runs to the harbour”.",
+    "h": "Isla corre hasta allí."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we understand from the last sentence?",
+    "o": [
+     "She sometimes uses the boat as an excuse.",
+     "The boat is always late.",
+     "Her teachers live on the island.",
+     "She never does her homework."
+    ],
+    "w": "Es una broma: el barco le sirve de excusa."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Three questions for a young chef",
+  "lines": [
+   [
+    "f",
+    "Today in our school podcast we've got Hugo, from class 2B. Hugo, you cook every day. Is that true?"
+   ],
+   [
+    "m",
+    "Almost every day. I cook dinner from Monday to Friday, but at weekends my dad cooks."
+   ],
+   [
+    "f",
+    "And do your parents like your food?"
+   ],
+   [
+    "m",
+    "My mum does. My dad always says it needs more salt!"
+   ],
+   [
+    "f",
+    "What time do you start?"
+   ],
+   [
+    "m",
+    "I usually start at seven, because we have dinner at eight. It doesn't take long."
+   ],
+   [
+    "f",
+    "Do you ever make mistakes?"
+   ],
+   [
+    "m",
+    "Of course! Last week's rice was black. My sister still laughs about it."
+   ],
+   [
+    "f",
+    "And what do you never cook?"
+   ],
+   [
+    "m",
+    "Fish. I hate the smell."
+   ],
+   [
+    "f",
+    "Last question. Do you want to be a chef?"
+   ],
+   [
+    "m",
+    "No, I don't. I want to be a vet. I just like eating well!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who cooks at weekends?",
+    "o": [
+     "Hugo's dad",
+     "Hugo's mum",
+     "Hugo",
+     "Hugo's sister"
+    ],
+    "w": "“At weekends my dad cooks.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does the family have dinner?",
+    "o": [
+     "At eight",
+     "At seven",
+     "At six",
+     "At nine"
+    ],
+    "w": "“We have dinner at eight.” A las siete empieza a cocinar."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Hugo never cooks ___ because he hates the smell.",
+    "a": [
+     "fish"
+    ],
+    "w": "“Fish. I hate the smell.”",
+    "h": "Es un animal del mar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does his dad say about the food?",
+    "o": [
+     "It needs salt.",
+     "It's always perfect.",
+     "It's too hot.",
+     "There isn't much."
+    ],
+    "w": "“It needs more salt!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What was wrong with the rice last week?",
+    "o": [
+     "He cooked it too long.",
+     "There was too much salt.",
+     "It was cold.",
+     "It was fish rice."
+    ],
+    "w": "“Rice was black”: se le quemó."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "get home",
+   "p": "ˌɡet ˈhəʊm",
+   "m": "llegar a casa",
+   "x": "I [get home] from school at three.",
+   "i": "arrive at my house",
+   "c": [
+    0.2,
+    3.53
+   ]
+  },
+  {
+   "e": "have lunch",
+   "p": "ˌhæv ˈlʌntʃ",
+   "m": "almorzar, comer a mediodía",
+   "x": "We [have lunch] at half past two.",
+   "i": "eat in the middle of the day",
+   "c": [
+    3.98,
+    8.14
+   ]
+  },
+  {
+   "e": "do sport",
+   "p": "ˌduː ˈspɔːt",
+   "m": "hacer deporte",
+   "x": "Do you [do sport] at the weekend?",
+   "i": "play football, swim or run",
+   "c": [
+    8.59,
+    11.72
+   ]
+  },
+  {
+   "e": "play video games",
+   "p": "ˌpleɪ ˈvɪdiəʊ ˌɡeɪmz",
+   "m": "jugar a videojuegos",
+   "x": "They [play video games] after dinner.",
+   "i": "have fun with a console",
+   "c": [
+    12.17,
+    17.11
+   ]
+  },
+  {
+   "e": "listen to music",
+   "p": "ˌlɪsn tə ˈmjuːzɪk",
+   "m": "escuchar música",
+   "x": "I [listen to music] on the bus.",
+   "i": "hear my favourite songs",
+   "c": [
+    17.56,
+    21.33
+   ]
+  },
+  {
+   "e": "tidy my room",
+   "p": "ˌtaɪdi maɪ ˈruːm",
+   "m": "ordenar mi habitación",
+   "x": "I [tidy my room] on Saturdays.",
+   "i": "put all my things in their place",
+   "c": [
+    21.78,
+    26.49
+   ]
+  },
+  {
+   "e": "walk the dog",
+   "p": "ˌwɔːk ðə ˈdɒɡ",
+   "m": "sacar al perro",
+   "x": "Who [walks the dog] in your family?",
+   "i": "take our pet out",
+   "c": [
+    26.94,
+    30.29
+   ]
+  },
+  {
+   "e": "hardly ever",
+   "p": "ˌhɑːdli ˈevə",
+   "m": "casi nunca",
+   "x": "We [hardly ever] eat pizza.",
+   "i": "almost never",
+   "c": [
+    30.74,
+    34.6
+   ]
+  },
+  {
+   "e": "set the table",
+   "p": "ˌset ðə ˈteɪbl",
+   "m": "poner la mesa",
+   "x": "Can you [set the table], please?",
+   "i": "put the plates and glasses for dinner",
+   "a": [
+    "lay the table"
+   ],
+   "c": [
+    35.05,
+    38.93
+   ]
+  },
+  {
+   "e": "twice a month",
+   "p": "ˌtwaɪs ə ˈmʌnθ",
+   "m": "dos veces al mes",
+   "x": "I visit my cousins [twice a month].",
+   "i": "two times every four weeks",
+   "c": [
+    39.38,
+    43.63
+   ]
+  },
+  {
+   "e": "chat with friends",
+   "p": "ˌtʃæt wɪð ˈfrendz",
+   "m": "charlar con amigos",
+   "x": "I [chat with friends] on my phone.",
+   "i": "talk to people I like",
+   "c": [
+    44.08,
+    48.28
+   ]
+  },
+  {
+   "e": "take a break",
+   "p": "ˌteɪk ə ˈbreɪk",
+   "m": "hacer una pausa",
+   "x": "Let's [take a break] and have a snack.",
+   "i": "stop and rest for ten minutes",
+   "a": [
+    "have a break"
+   ],
+   "c": [
+    48.73,
+    53.37
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you do in the morning?",
+  "who": "Rocio, de El Salvador, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-038-ROCiO-WHAT-DO-MORNING.htm",
+  "embed": "https://player.vimeo.com/video/1057715277?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does Rocio wake up?",
+    "o": [
+     "At 6.00",
+     "At 7.00",
+     "At 6.30",
+     "At 8.00"
+    ],
+    "w": "Se despierta a las seis."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Rocio drink in the morning?",
+    "o": [
+     "Water or orange juice",
+     "Coffee with milk",
+     "Hot chocolate",
+     "Green tea"
+    ],
+    "w": "No toma café: bebe agua o zumo de naranja."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why doesn't Rocio take the bus to work?",
+    "o": [
+     "She works at home.",
+     "She walks to work.",
+     "She doesn't like buses.",
+     "She drives her car."
+    ],
+    "w": "Trabaja desde casa: work from home."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Rocio have for breakfast?",
+    "o": [
+     "Eggs, toast and avocado",
+     "Fruit and yoghurt",
+     "Rice and beans",
+     "Only coffee"
+    ],
+    "w": "Le gusta desayunar huevos con tostada y aguacate."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Rocio do when she “takes a break”?",
+    "o": [
+     "She walks her dog.",
+     "She goes back to bed.",
+     "She starts work.",
+     "She cooks lunch."
+    ],
+    "w": "En la pausa pasea con su perro por el parque."
+   }
+  ]
+ }
+}

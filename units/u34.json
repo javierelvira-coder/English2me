@@ -1,0 +1,595 @@
+{
+ "id": "u34",
+ "title": "Getting used to it",
+ "topic": "Perfectos y used to, be used to, get used to",
+ "theory": [
+  {
+   "t": "Present perfect simple y continuous",
+   "p": "El simple destaca el resultado o cuántas veces; el continuous, la duración o una actividad reciente. Los verbos de estado van en simple.",
+   "x": [
+    "I've read three chapters.",
+    "I've been reading all morning.",
+    "I've known him for years."
+   ],
+   "w": "I've been knowing her for years ✗. Verbo de estado: I've known her."
+  },
+  {
+   "t": "Used to + infinitivo: antes sí, ahora no",
+   "p": "Hábitos y estados del pasado que han cambiado. En preguntas y negativas con did: use to, sin -d. Would también vale para hábitos, pero no para estados.",
+   "x": [
+    "I used to bite my nails.",
+    "Did you use to live here?",
+    "We would play outside for hours."
+   ],
+   "w": "I would have long hair as a child ✗. Es un estado: I used to have."
+  },
+  {
+   "t": "Be used to + -ing: estar acostumbrado",
+   "p": "Aquí to es preposición: va seguida de un nombre o de un verbo en -ing. Be puede ir en cualquier tiempo.",
+   "x": [
+    "I'm used to getting up early.",
+    "She wasn't used to the noise."
+   ],
+   "w": "I'm used to get up early ✗. Con -ing: I'm used to getting up early."
+  },
+  {
+   "t": "Get used to + -ing: acostumbrarse",
+   "p": "Describe el proceso de adaptación. Es frecuente con can't, will o en continuous: I'm getting used to it.",
+   "x": [
+    "You'll get used to living alone.",
+    "I can't get used to this keyboard."
+   ],
+   "w": "I'm getting used to drive here ✗. Con -ing: getting used to driving."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ a cinema here, but it closed.",
+   "o": [
+    "used to be",
+    "is used to be",
+    "would be",
+    "was used to be"
+   ],
+   "w": "Un estado del pasado que ha cambiado: used to be.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Nurses are used to ___ at night.",
+   "o": [
+    "working",
+    "work",
+    "have worked",
+    "worked"
+   ],
+   "w": "Be used to + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ for my keys for an hour and I still can't find them.",
+   "o": [
+    "have been looking",
+    "look",
+    "am looking",
+    "looked"
+   ],
+   "w": "Actividad que dura hasta ahora: present perfect continuous.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Don't worry, you'll soon ___ used to the cold.",
+   "o": [
+    "get",
+    "be get",
+    "become to",
+    "getting"
+   ],
+   "w": "Proceso de adaptación: get used to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "How long ___ (you, have) that motorbike?",
+   "a": [
+    "have you had"
+   ],
+   "w": "Have indica posesión: es un estado, así que present perfect simple.",
+   "h": "Es un verbo de estado: no uses -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Did you ___ (used to) have a nickname at school?",
+   "a": [
+    "use to"
+   ],
+   "w": "Con did se escribe use to, sin -d.",
+   "h": "Did ya marca el pasado.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Ola grew up in Norway, so she ___ driving on snow.",
+   "o": [
+    "is used to",
+    "used to",
+    "gets use to",
+    "is used"
+   ],
+   "w": "Le resulta normal: is used to + -ing.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It took me months to get used to ___ (eat) dinner at six.",
+   "a": [
+    "eating"
+   ],
+   "w": "Aquí to es preposición: eating.",
+   "h": "Después de get used to va -ing.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I smoked when I was younger, but now I don't.",
+   "st": "I",
+   "a": [
+    "used to smoke when I was younger",
+    "used to smoke",
+    "used to smoke but now I don't",
+    "used to smoke when I was young"
+   ],
+   "w": "Hábito que ha cambiado: used to smoke.",
+   "h": "Usa used to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She started learning Korean two years ago and she's still learning it.",
+   "st": "She has",
+   "a": [
+    "been learning Korean for two years",
+    "been learning Korean for 2 years"
+   ],
+   "w": "Duración hasta ahora: has been learning for two years.",
+   "h": "Termina con for two years.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Speaking in public is normal for me.",
+   "st": "I'm",
+   "a": [
+    "used to speaking in public"
+   ],
+   "w": "Be used to + speaking.",
+   "h": "Usa used to y un verbo en -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Living without a car is becoming easier for us.",
+   "st": "We're",
+   "a": [
+    "getting used to living without a car",
+    "becoming used to living without a car"
+   ],
+   "w": "Proceso en marcha: getting used to + -ing.",
+   "h": "Usa getting.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "A year without a clock",
+  "text": [
+   "When the bakery where Rafael had worked for eleven years closed, he took off his watch and put it in a drawer. “I'd been getting up at three in the morning since I was twenty-two,” he says. “I wanted to find out when my body wakes up.” That was fourteen months ago, and the watch is still there.",
+   "The first weeks were a disaster. He used to know the time without thinking, and now he kept asking strangers in the street. He missed two trains and a dentist's appointment. “I wasn't used to feeling lost,” he admits. He was about to give up when he noticed that the school opposite his flat had been telling him the time all along: the shouting at eleven, the silence at quarter past.",
+   "Little by little, he got used to reading the city instead of a screen. The light on the church tells him it's nearly noon. The smell of garlic means that his neighbour, who is as punctual as a train, has started cooking. He has even been teaching a course called “Slow Hours”, which has been full since the day it was announced.",
+   "Not everyone is impressed. His sister, who invites him to lunch on Sundays, has had to adopt a new system: she tells him to come at one if she wants him there at two. And Rafael does cheat. He now works in a small restaurant, where bread has to come out of the oven after exactly thirty-five minutes. “I sing,” he explains. “Seven songs. I've been burning a lot less bread since I learned the last one.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Rafael stop wearing a watch?",
+    "o": [
+     "He wanted to discover his natural rhythm.",
+     "His watch had broken.",
+     "He couldn't afford a new one.",
+     "His new job didn't allow him to wear one."
+    ],
+    "w": "“I wanted to find out when my body wakes up.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? At first, living without a watch was easy for him.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“The first weeks were a disaster.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did the school help him?",
+    "o": [
+     "Its noises showed him the time.",
+     "It gave him a job.",
+     "It had a big clock on the wall.",
+     "He took a course there."
+    ],
+    "w": "Los gritos del recreo y el silencio le decían la hora."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “always arriving or happening at the right time”.",
+    "a": [
+     "punctual"
+    ],
+    "w": "Punctual: “as punctual as a train”.",
+    "h": "Describe a su vecino."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we learn about his sister?",
+    "o": [
+     "She has found a way to deal with his lateness.",
+     "She has stopped inviting him.",
+     "She has given up her own watch.",
+     "She thinks his idea is brilliant and wants to try it."
+    ],
+    "w": "Lo cita una hora antes, porque sabe que llegará tarde."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Moving to the country",
+  "lines": [
+   [
+    "f",
+    "So, Kieran, you've been living in the village for six months now. How's it going?"
+   ],
+   [
+    "m",
+    "Honestly? For the first month I couldn't sleep. It was too quiet."
+   ],
+   [
+    "f",
+    "Too quiet? I thought that was the whole point!"
+   ],
+   [
+    "m",
+    "I'd lived next to a tram stop for ten years. I was used to the noise. Here, one owl can wake me up."
+   ],
+   [
+    "f",
+    "And what about work? You used to go to the office every day, didn't you?"
+   ],
+   [
+    "m",
+    "Yes, and I used to hate it. Now I work from home, and guess what? I miss the coffee machine."
+   ],
+   [
+    "f",
+    "The coffee?"
+   ],
+   [
+    "m",
+    "The people around it. I've been talking to my chickens. That can't be a good sign."
+   ],
+   [
+    "f",
+    "You've got chickens?"
+   ],
+   [
+    "m",
+    "Four. They came with the house. I still can't get used to feeding them at six in the morning."
+   ],
+   [
+    "f",
+    "So, would you move back to the city?"
+   ],
+   [
+    "m",
+    "I've thought about it. But last week I was ill, and three neighbours brought me soup. In ten years in the city, I never even knew my neighbours' names."
+   ],
+   [
+    "f",
+    "And now?"
+   ],
+   [
+    "m",
+    "Now they know my name, my birthday and what I had for breakfast. I'm still getting used to that too!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What kept Kieran awake at first?",
+    "o": [
+     "The silence",
+     "The trams",
+     "The chickens",
+     "His neighbours"
+    ],
+    "w": "“It was too quiet.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Kieran miss about the office?",
+    "o": [
+     "Talking to colleagues",
+     "The coffee",
+     "The journey by tram",
+     "His desk"
+    ],
+    "w": "Echa de menos “the people around it”, no el café."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Kieran has to feed the chickens at ___ in the morning.",
+    "a": [
+     "six",
+     "6"
+    ],
+    "w": "“Feeding them at six in the morning.”",
+    "h": "Es muy temprano."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What happened when he was ill?",
+    "o": [
+     "People from the village helped him.",
+     "He went back to the city for a week.",
+     "Nobody noticed.",
+     "His colleagues called him."
+    ],
+    "w": "“Three neighbours brought me soup.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Kieran feel about his neighbours knowing so much?",
+    "o": [
+     "It's a little uncomfortable, but kind.",
+     "He's furious about it.",
+     "He wants to move away because of it.",
+     "He hasn't noticed it."
+    ],
+    "w": "Lo cuenta con humor: agradece la ayuda, pero le falta costumbre."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "turn over a new leaf",
+   "p": "ˌtɜːn əʊvər ə ˌnjuː ˈliːf",
+   "m": "empezar de nuevo, reformarse",
+   "x": "I'm going to [turn over a new leaf] and stop being late.",
+   "i": "change and behave better from now on",
+   "c": [
+    0.2,
+    5.13
+   ]
+  },
+  {
+   "e": "old habits die hard",
+   "p": "əʊld ˌhæbɪts daɪ ˈhɑːd",
+   "m": "cuesta cambiar las viejas costumbres",
+   "x": "He still gets up at five. [Old habits die hard].",
+   "i": "It's difficult to stop what you have always done",
+   "c": [
+    5.58,
+    11.48
+   ]
+  },
+  {
+   "e": "settle in",
+   "p": "ˌsetl ˈɪn",
+   "m": "adaptarse, instalarse",
+   "x": "It took us a month to [settle in].",
+   "i": "start to feel comfortable in a new home",
+   "c": [
+    11.93,
+    14.85
+   ]
+  },
+  {
+   "e": "a change of scenery",
+   "p": "ə ˌtʃeɪndʒ əv ˈsiːnəri",
+   "m": "un cambio de aires",
+   "x": "You look tired. You need [a change of scenery].",
+   "i": "a different place for a while",
+   "c": [
+    15.3,
+    20.59
+   ]
+  },
+  {
+   "e": "fit in",
+   "p": "ˌfɪt ˈɪn",
+   "m": "encajar",
+   "x": "It wasn't easy to [fit in] at my new school.",
+   "i": "be accepted by the group",
+   "c": [
+    21.04,
+    24.14
+   ]
+  },
+  {
+   "e": "be set in your ways",
+   "p": "bi ˌset ɪn jɔː ˈweɪz",
+   "m": "ser de costumbres fijas",
+   "x": "My grandfather [is set in his ways].",
+   "i": "not want to change your habits",
+   "a": [
+    "'s set in his ways"
+   ],
+   "c": [
+    24.59,
+    28.67
+   ]
+  },
+  {
+   "e": "be a creature of habit",
+   "p": "bi ə ˌkriːtʃər əv ˈhæbɪt",
+   "m": "ser un animal de costumbres",
+   "x": "I [am a creature of habit]: same café, same table.",
+   "i": "do the same things every day",
+   "a": [
+    "'m a creature of habit"
+   ],
+   "c": [
+    29.12,
+    34.34
+   ]
+  },
+  {
+   "e": "get into the habit of",
+   "p": "ɡet ˌɪntə ðə ˈhæbɪt əv",
+   "m": "coger la costumbre de",
+   "x": "Try to [get into the habit of] walking to work.",
+   "i": "start doing regularly",
+   "c": [
+    34.79,
+    39.35
+   ]
+  },
+  {
+   "e": "a breath of fresh air",
+   "p": "ə ˌbreθ əv ˌfreʃ ˈeə",
+   "m": "un soplo de aire fresco",
+   "x": "The new teacher is [a breath of fresh air].",
+   "i": "something pleasantly new and different",
+   "c": [
+    39.8,
+    43.96
+   ]
+  },
+  {
+   "e": "move on",
+   "p": "ˌmuːv ˈɒn",
+   "m": "pasar página, seguir adelante",
+   "x": "It's time to forget it and [move on].",
+   "i": "leave the past behind",
+   "c": [
+    44.41,
+    48.0
+   ]
+  },
+  {
+   "e": "adjust to",
+   "p": "əˈdʒʌst tə",
+   "m": "adaptarse a",
+   "x": "Our eyes [adjust to] the dark.",
+   "i": "change little by little to suit",
+   "c": [
+    48.45,
+    51.45
+   ]
+  },
+  {
+   "e": "second nature",
+   "p": "ˌsekənd ˈneɪtʃə",
+   "m": "algo que sale solo",
+   "x": "After a year, driving on the left was [second nature].",
+   "i": "something I do without thinking",
+   "c": [
+    51.9,
+    57.1
+   ]
+  }
+ ],
+ "video": {
+  "title": "What was it like growing up on a farm?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-008-OLIVIA-GROWING-UP-ON-FARM.htm",
+  "embed": "https://player.vimeo.com/video/1058144688?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Did Olivia grow up on a farm?",
+    "o": [
+     "No, but her dad did.",
+     "Yes, until she was ten.",
+     "Yes, with her cousins.",
+     "No, nobody in her family did."
+    ],
+    "w": "Ella no; su padre y sus primos, sí."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did her dad use to do before school?",
+    "o": [
+     "Get up at 5 and help on the farm",
+     "Walk ten kilometres",
+     "Do his homework with all his cousins",
+     "Take the bus to the city"
+    ],
+    "w": "Se levantaba a las cinco para ayudar en la granja."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Olivia describe life on a farm?",
+    "o": [
+     "Free in some ways and strict in others",
+     "Boring and lonely",
+     "Easy at first, but much too expensive",
+     "Dangerous for children"
+    ],
+    "w": "Mucha libertad para explorar, pero con horarios estrictos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which animals did her cousins have?",
+    "o": [
+     "Horses and pigs",
+     "Cows and sheep",
+     "Goats and ducks",
+     "Only dogs"
+    ],
+    "w": "Menciona caballos y cerdos, entre otros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Olivia was “squeamish” when she visited. What does that mean?",
+    "o": [
+     "Unpleasant things upset her easily.",
+     "She got up very early.",
+     "She was very good with all the animals.",
+     "She talked too much."
+    ],
+    "w": "Squeamish = aprensiva."
+   }
+  ]
+ }
+}

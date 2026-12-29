@@ -1,0 +1,606 @@
+{
+ "id": "u47",
+ "title": "Moving on to…",
+ "topic": "Presentaciones",
+ "theory": [
+  {
+   "t": "Abrir y anunciar la estructura",
+   "p": "I'd like to start by + -ing. I've divided my talk into three parts. First, I'll look at…; then I'll move on to…; finally… Di cuándo se puede preguntar: Feel free to interrupt.",
+   "x": [
+    "I'd like to start by telling you a story.",
+    "By the end of this talk, you'll know why."
+   ],
+   "w": "I will start to explain you ✗. Se dice: I'll start by explaining."
+  },
+  {
+   "t": "Señales de camino",
+   "p": "Moving on to… cambia de tema. As I mentioned earlier recupera algo. This brings me to… conecta. To put it another way reformula. Detrás de move on to, un nombre o -ing.",
+   "x": [
+    "Let's move on to the results.",
+    "This brings me to my second point."
+   ],
+   "w": "As I have mentioned before five minutes ✗. Con ago: As I mentioned five minutes ago."
+  },
+  {
+   "t": "Dar énfasis",
+   "p": "What + sujeto + verbo + is…: What we need is time. Do o did delante del verbo: We do care. The thing is…, the key point here is… Adverbios: absolutely crucial, highly unusual.",
+   "x": [
+    "What surprised us was the speed.",
+    "We did test it, twice."
+   ],
+   "w": "What we need it is time ✗. Sin it: What we need is time."
+  },
+  {
+   "t": "Describir gráficos y cerrar",
+   "p": "Rise, fall, drop y remain stable son verbos sin objeto: Sales rose by 8 %. By = diferencia; to = resultado final. Para cerrar: To sum up… y I'd be happy to take any questions.",
+   "x": [
+    "Costs fell from 90 to 70.",
+    "Costs fell by 20.",
+    "As you can see, demand has remained stable."
+   ],
+   "w": "We rose the prices ✗. Con objeto: We raised the prices."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'd like to start by ___ you why we're here.",
+   "o": [
+    "telling",
+    "tell",
+    "to tell",
+    "told"
+   ],
+   "w": "By + -ing.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Let's move ___ to the next slide.",
+   "o": [
+    "on",
+    "up",
+    "in",
+    "out"
+   ],
+   "w": "Move on to = pasar a.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Sales fell ___ 200 to 150 units.",
+   "o": [
+    "from",
+    "by",
+    "of",
+    "with"
+   ],
+   "w": "From… to… indica el inicio y el final.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "What we really need ___ more testers.",
+   "o": [
+    "is",
+    "it is",
+    "are they",
+    "be"
+   ],
+   "w": "What + frase + is.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Production went from 100 to 130: it rose ___ 30 %.",
+   "a": [
+    "by"
+   ],
+   "w": "By indica la diferencia.",
+   "h": "No es to: es la diferencia.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The company ___ its prices last month.",
+   "o": [
+    "raised",
+    "rose",
+    "arose",
+    "has risen"
+   ],
+   "w": "Raise lleva objeto; rise, no.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "As I mentioned a few minutes ___, the project has two phases.",
+   "a": [
+    "ago"
+   ],
+   "w": "Ago va detrás del tiempo, con past simple.",
+   "h": "Va detrás del tiempo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“You never tested it.” “That's not true. We ___ test it, twice.”",
+   "o": [
+    "did",
+    "do",
+    "have",
+    "were"
+   ],
+   "w": "Did + verbo da énfasis en pasado.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We need a clear message. (what)",
+   "st": "What we",
+   "a": [
+    "need is a clear message"
+   ],
+   "w": "What we need is… destaca lo importante.",
+   "h": "Sigue con need is.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There are three parts in my presentation. (divided)",
+   "st": "I have",
+   "a": [
+    "divided my presentation into three parts"
+   ],
+   "w": "Divide into.",
+   "h": "Usa divided… into.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There was a 10 % increase in our costs. (rose)",
+   "st": "Our costs",
+   "a": [
+    "rose by 10 %",
+    "rose by 10%",
+    "rose 10 %",
+    "rose 10%",
+    "rose by 10 per cent"
+   ],
+   "w": "Increase (nombre) = rise by (verbo).",
+   "h": "Usa rose by.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The speed surprised everybody. (what)",
+   "st": "What",
+   "a": [
+    "surprised everybody was the speed"
+   ],
+   "w": "What surprised everybody was + nombre.",
+   "h": "Usa was antes de the speed.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "Forty seconds of silence",
+  "text": [
+   "The best presentation I ever saw began with a mistake. The speaker, a water engineer called Ilse Brandt, walked on stage, pressed the button and nothing happened. No slides, no video, no logo. She looked at the empty screen, then at us, and said: “Well. That's what comes out of the tap in Keru on a Tuesday.” Three hundred people stopped looking at their phones.",
+   "I have since watched dozens of recordings of her talks, and I no longer believe it was an accident. What she does is remarkably consistent. She never thanks the organisers first. She never says what she is “going to talk about”. She begins with one person, on one particular day, and only later moves on to the numbers. By the time the first graph appears, you already want to know what it says.",
+   "Most of us do the opposite. We open with an agenda, apologise for the small text and read aloud what everybody can see. According to Brandt, whom I eventually interviewed, this happens because we prepare slides instead of preparing a talk. “If your slides make sense without you,” she told me, “send them by email and let people have lunch.” She plans with a pencil. The computer comes last, if it comes at all.",
+   "There is one trick she does admit to. After her most important sentence, she stops talking and counts to four in her head. It feels endless, she says, and beginners always fill it with “um” or “so, yeah”. I tried it last month, in front of a board that was about to cut our budget. I told them how many nurses we would lose. Then I counted. Somebody put down a pen. We kept the nurses, though I'll never know whether it was the number or the silence."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the writer now think about the empty screen?",
+    "o": [
+     "It was probably part of the plan.",
+     "It was caused by the organisers.",
+     "It ruined the beginning of the talk.",
+     "It happens to every speaker once."
+    ],
+    "w": "“I no longer believe it was an accident.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Ilse Brandt usually begin?",
+    "o": [
+     "With a story about one person",
+     "With a graph full of numbers",
+     "With a list of topics to cover",
+     "With some words of thanks"
+    ],
+    "w": "“She begins with one person, on one particular day.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she mean by “send them by email”?",
+    "o": [
+     "If the slides explain everything, the talk isn't needed.",
+     "Slides should be sent to the audience before the talk.",
+     "People prefer to read a presentation during lunch.",
+     "Emails are always more effective than presentations."
+    ],
+    "w": "Si se entienden sin ti, sobra la presentación."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “that seems to continue for ever”.",
+    "a": [
+     "endless"
+    ],
+    "w": "Endless = interminable: “It feels endless”.",
+    "h": "Se forma con end."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the last paragraph suggest?",
+    "o": [
+     "A pause can be as powerful as a fact.",
+     "A budget should never be discussed in public.",
+     "Beginners shouldn't speak in front of a board.",
+     "Counting aloud helps you to feel less nervous."
+    ],
+    "w": "No sabe si convenció “the number or the silence”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The rehearsal",
+  "lines": [
+   [
+    "f",
+    "OK, I'm ready. “Good morning, everybody. I'd like to start by thanking you all for coming, and by apologising, because I'm a bit nervous.”"
+   ],
+   [
+    "m",
+    "Stop there. Why are you apologising?"
+   ],
+   [
+    "f",
+    "Because I am nervous!"
+   ],
+   [
+    "m",
+    "They won't know unless you tell them. Start with the hospital story."
+   ],
+   [
+    "f",
+    "Right. “Last March, a nurse called Bev walked nineteen kilometres in one shift, without leaving the building.”"
+   ],
+   [
+    "m",
+    "Now that's an opening. I want to know why."
+   ],
+   [
+    "f",
+    "“She was looking for equipment. What our system does is tell her where everything is.”"
+   ],
+   [
+    "m",
+    "Excellent. Then what?"
+   ],
+   [
+    "f",
+    "Then I move on to the graph. “As you can see, walking time fell by forty per cent.”"
+   ],
+   [
+    "m",
+    "Slow down there. That's your best number. Say it, and then wait."
+   ],
+   [
+    "f",
+    "Wait? For how long?"
+   ],
+   [
+    "m",
+    "Until it feels uncomfortable. What's your last slide?"
+   ],
+   [
+    "f",
+    "It says “Thank you. Questions?”"
+   ],
+   [
+    "m",
+    "Everyone's last slide says that. Go back to Bev. How far does she walk now?"
+   ],
+   [
+    "f",
+    "About eleven kilometres. And she told us she's started going dancing after work."
+   ],
+   [
+    "m",
+    "There you are. That's how you finish."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the man tell her not to do at the beginning?",
+    "o": [
+     "Apologise for being nervous",
+     "Tell the story about the nurse",
+     "Speak without looking at her notes",
+     "Mention the name of the hospital"
+    ],
+    "w": "“Why are you apologising?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the system do?",
+    "o": [
+     "It helps staff to find equipment.",
+     "It counts how many patients there are.",
+     "It teaches nurses to walk faster.",
+     "It organises the shifts of the staff."
+    ],
+    "w": "“Tell her where everything is.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Walking time fell by ___ per cent.",
+    "a": [
+     "forty",
+     "40"
+    ],
+    "w": "“Walking time fell by forty per cent.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What should she do after saying her best number?",
+    "o": [
+     "Pause for a moment",
+     "Repeat it more loudly",
+     "Go to the next slide",
+     "Ask if there are questions"
+    ],
+    "w": "“Say it, and then wait.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is Bev's dancing a good ending?",
+    "o": [
+     "It shows in a human way that the system works.",
+     "It makes the audience want to go dancing too.",
+     "It explains why nurses are always so tired.",
+     "It proves that the graph was not correct."
+    ],
+    "w": "Camina menos y le queda energía: es la prueba más humana del resultado."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "in a nutshell",
+   "p": "ɪn ə ˈnʌtʃel",
+   "m": "en pocas palabras",
+   "x": "[In a nutshell], we need more time.",
+   "i": "to say it in very few words",
+   "c": [
+    0.2,
+    3.75
+   ]
+  },
+  {
+   "e": "get straight to the point",
+   "p": "ɡet ˌstreɪt tə ðə ˈpɔɪnt",
+   "m": "ir directo al grano",
+   "x": "I'm short of time, so I'll [get straight to the point].",
+   "i": "say the important thing immediately",
+   "c": [
+    4.2,
+    9.21
+   ]
+  },
+  {
+   "e": "the big picture",
+   "p": "ðə ˌbɪɡ ˈpɪktʃə",
+   "m": "la visión de conjunto",
+   "x": "Forget the details and look at [the big picture].",
+   "i": "the situation as a whole",
+   "c": [
+    9.66,
+    13.76
+   ]
+  },
+  {
+   "e": "bear in mind",
+   "p": "ˌbeər ɪn ˈmaɪnd",
+   "m": "tener en cuenta",
+   "x": "[Bear in mind] that these are last year's figures.",
+   "i": "remember and consider",
+   "a": [
+    "keep in mind"
+   ],
+   "c": [
+    14.21,
+    18.49
+   ]
+  },
+  {
+   "e": "as you can see",
+   "p": "əz ju kən ˈsiː",
+   "m": "como podéis ver",
+   "x": "[As you can see], the red line is falling.",
+   "i": "if you look at this chart",
+   "c": [
+    18.94,
+    23.12
+   ]
+  },
+  {
+   "e": "run out of time",
+   "p": "ˌrʌn ˌaʊt əv ˈtaɪm",
+   "m": "quedarse sin tiempo",
+   "x": "Let's skip this slide or we'll [run out of time].",
+   "i": "have no minutes left",
+   "c": [
+    23.57,
+    28.08
+   ]
+  },
+  {
+   "e": "break the ice",
+   "p": "ˌbreɪk ði ˈaɪs",
+   "m": "romper el hielo",
+   "x": "A short joke can [break the ice].",
+   "i": "make everybody feel relaxed at the beginning",
+   "c": [
+    28.53,
+    31.76
+   ]
+  },
+  {
+   "e": "ballpark figure",
+   "p": "ˌbɔːlpɑːk ˈfɪɡə",
+   "m": "cifra aproximada",
+   "x": "I can only give you a [ballpark figure].",
+   "i": "a number that isn't exact",
+   "c": [
+    32.21,
+    36.25
+   ]
+  },
+  {
+   "e": "a key takeaway",
+   "p": "ə ˌkiː ˈteɪkəweɪ",
+   "m": "una idea clave para llevarse",
+   "x": "If there's [a key takeaway], it's this: test early.",
+   "i": "a main idea to remember from the talk",
+   "c": [
+    36.7,
+    40.91
+   ]
+  },
+  {
+   "e": "walk somebody through",
+   "p": "ˌwɔːk ˌsʌmbədi ˈθruː",
+   "m": "explicar paso a paso a alguien",
+   "x": "Let me [walk you through] the process.",
+   "i": "explain to you, step by step,",
+   "a": [
+    "walk somebody through",
+    "walk someone through"
+   ],
+   "c": [
+    41.36,
+    45.41
+   ]
+  },
+  {
+   "e": "think on your feet",
+   "p": "ˌθɪŋk ɒn jɔː ˈfiːt",
+   "m": "reaccionar con rapidez, improvisar",
+   "x": "In the questions, you have to [think on your feet].",
+   "i": "react quickly without preparing",
+   "c": [
+    45.86,
+    50.05
+   ]
+  },
+  {
+   "e": "go down well",
+   "p": "ˌɡəʊ daʊn ˈwel",
+   "m": "tener buena acogida",
+   "x": "I hope my idea will [go down well].",
+   "i": "be received with approval",
+   "c": [
+    50.5,
+    54.34
+   ]
+  }
+ ],
+ "video": {
+  "title": "Should entrepreneurship be taught in schools?",
+  "who": "Tahir, de Inglaterra, menos de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-020-Tahir-Entrepreneurship.htm",
+  "embed": "https://player.vimeo.com/video/1119045495?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Tahir's opinion?",
+    "o": [
+     "It should be part of school life.",
+     "It should be a daily subject.",
+     "It has no place in schools.",
+     "Only universities should teach it."
+    ],
+    "w": "Cree que debe formar parte de la experiencia escolar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Tahir doubt?",
+    "o": [
+     "That an hour a day is necessary",
+     "That children enjoy competitions",
+     "That schools have enough teachers",
+     "That inventions can change the world"
+    ],
+    "w": "No ve claro dedicarle una hora diaria como asignatura."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which American idea does Tahir like?",
+    "o": [
+     "School fairs and competitions",
+     "Shorter school days",
+     "Companies that pay students",
+     "Exams about business"
+    ],
+    "w": "Ferias y concursos de diseño de productos o inventos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the situation in the UK, according to Tahir?",
+    "o": [
+     "There aren't many events like that.",
+     "There are more fairs than in the US.",
+     "Every school teaches it as a subject.",
+     "It has recently been forbidden."
+    ],
+    "w": "Dice que allí apenas hay ese tipo de actividades."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "It should be “incorporated” in school culture. What does “incorporated” mean?",
+    "o": [
+     "included",
+     "forbidden",
+     "discussed",
+     "paid for"
+    ],
+    "w": "Incorporate = incorporar, incluir."
+   }
+  ]
+ }
+}

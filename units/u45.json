@@ -1,0 +1,608 @@
+{
+ "id": "u45",
+ "title": "Can I come in here?",
+ "topic": "Reuniones: intervenir, discrepar y resumir",
+ "theory": [
+  {
+   "t": "Intervenir sin atropellar",
+   "p": "Can I come in here? o Could I just add something? para tomar la palabra. If I could just finish my point para no perderla. Going back to what Ana said… para retomar un tema.",
+   "x": [
+    "Sorry to interrupt, but could I ask about the budget?",
+    "If I could just finish…"
+   ],
+   "w": "Sorry for interrupt ✗. Se dice: Sorry to interrupt o Sorry for interrupting."
+  },
+  {
+   "t": "Discrepar con tacto",
+   "p": "Reconoce algo antes de discrepar: I see your point, but… I take your point; however… Suaviza con not entirely, I'm not sure that… o would: I'd say it's risky.",
+   "x": [
+    "I'm not entirely convinced.",
+    "I'd be a bit worried about the timing."
+   ],
+   "w": "I am not agree ✗. Agree es un verbo: I don't agree."
+  },
+  {
+   "t": "Proponer: suggest, propose, recommend",
+   "p": "Suggest + -ing o suggest that we + verbo. How about + -ing? What if we + pasado? Why don't we + verbo? Shall we + verbo?",
+   "x": [
+    "I suggest postponing it.",
+    "What if we split the project?",
+    "How about asking the client?"
+   ],
+   "w": "I suggest to wait ✗. Se dice: I suggest waiting."
+  },
+  {
+   "t": "Resumir y repartir tareas",
+   "p": "So, to sum up… We've agreed to + verbo o agreed on + nombre. Con las fechas, by para el límite: by Friday. Who's going to…? Let's leave it there.",
+   "x": [
+    "We've agreed on a budget.",
+    "We've agreed to meet again.",
+    "Tom will send it by Friday."
+   ],
+   "w": "Send it until Friday ✗ si es la fecha límite: by Friday."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I see your point, ___ I don't think we have enough time.",
+   "o": [
+    "but",
+    "so",
+    "because",
+    "and"
+   ],
+   "w": "Reconoce y discrepa: but.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Sorry ___ interrupt, but could I add something?",
+   "o": [
+    "to",
+    "for",
+    "of",
+    "that"
+   ],
+   "w": "Sorry to + verbo, o sorry for + -ing.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "How about ___ the launch to September?",
+   "o": [
+    "moving",
+    "to move",
+    "we move",
+    "move"
+   ],
+   "w": "How about + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We need the figures ___ Thursday at the latest.",
+   "o": [
+    "by",
+    "until",
+    "since",
+    "for"
+   ],
+   "w": "Fecha límite: by.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I suggest ___ (ask) an external expert.",
+   "a": [
+    "asking"
+   ],
+   "w": "Suggest + -ing.",
+   "h": "Lleva -ing.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which is the most diplomatic? “___”",
+   "o": [
+    "I'm not entirely sure that would work.",
+    "That will never work, I'm afraid.",
+    "You're wrong about that, I think.",
+    "I am not agree with that idea."
+   ],
+   "w": "Not entirely sure y would suavizan el desacuerdo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "What if we ___ the team into two groups?",
+   "o": [
+    "split",
+    "will split",
+    "to split",
+    "splitting"
+   ],
+   "w": "What if + pasado para proponer; split no cambia.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "So, we've agreed ___ a budget of 40,000 euros.",
+   "a": [
+    "on",
+    "upon"
+   ],
+   "w": "Agree on + nombre; agree to + verbo.",
+   "h": "Detrás va un nombre, no un verbo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Let's take a short break. (suggest)",
+   "st": "I suggest",
+   "a": [
+    "taking a short break",
+    "that we take a short break",
+    "we take a short break"
+   ],
+   "w": "Suggest + -ing o that we + verbo.",
+   "h": "Usa take en -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I disagree with you completely. (más suave)",
+   "st": "I'm afraid I don't",
+   "a": [
+    "entirely agree with you",
+    "quite agree with you",
+    "completely agree with you",
+    "agree with you entirely",
+    "entirely agree"
+   ],
+   "w": "Don't entirely agree suaviza el desacuerdo.",
+   "h": "Usa entirely agree.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Let me finish, please. (could)",
+   "st": "If I",
+   "a": [
+    "could just finish",
+    "could just finish my point",
+    "could finish",
+    "could finish my point",
+    "could just finish what I was saying"
+   ],
+   "w": "If I could just finish es firme y educado.",
+   "h": "Usa could just finish.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Friday is the last day for sending your comments.",
+   "st": "Please send your comments",
+   "a": [
+    "by Friday"
+   ],
+   "w": "By marca la fecha límite.",
+   "h": "Es una fecha límite: by…",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The two-pizza rule and other myths",
+  "text": [
+   "Few things unite office workers like complaining about meetings. We are told to hold them standing up, to ban laptops, or never to invite more people than two pizzas can feed. When the architecture firm Calder & Voss counted its hours last winter, it found that its forty employees were spending the equivalent of seven full-time jobs sitting around tables. So it tried something more radical than pizza: for one month, every meeting was cancelled.",
+   "The first week was bliss. The second was quieter than expected. By the third, problems had begun to surface. Two teams had been designing the same staircase. A client had been promised a date that nobody else knew about. And the younger employees, who had learned a great deal just by listening, admitted that they felt invisible. “We'd thrown out the baby with the bathwater,” says partner Louise Voss.",
+   "Meetings came back in February, but with conditions. Nobody can call one without writing down the decision that has to be made. If the purpose is merely to inform, an email will do. The most junior person speaks first, so that nobody has to contradict a boss. And the last five minutes belong to a different person each time, who sums up what has been agreed, by whom and by when.",
+   "The total time has fallen by a third, though Voss does not consider that the main success. “We used to leave the room with six people and six different meetings in our heads,” she says. She is less enthusiastic about one of the new rules: anyone may stand up and leave if they are not needed. Last week, half an hour into a discussion about parking, she looked up from her notes and found that she was alone."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the firm cancel all its meetings?",
+    "o": [
+     "They were taking up a huge amount of time.",
+     "Employees refused to attend them any longer.",
+     "The food at the meetings was too expensive.",
+     "A client had complained about the noise."
+    ],
+    "w": "Equivalían a “seven full-time jobs”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What went wrong during the experiment?",
+    "o": [
+     "Teams did the same work without knowing it.",
+     "People began to arrive late at the office.",
+     "The older employees felt bored at their desks.",
+     "Most of the clients moved to another firm."
+    ],
+    "w": "“Two teams had been designing the same staircase.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does the most junior person speak first?",
+    "o": [
+     "So that they can give an honest opinion",
+     "So that they learn to speak in public",
+     "Because they have prepared the meeting",
+     "Because they usually have to leave early"
+    ],
+    "w": "Así “nobody has to contradict a boss”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “only, simply”.",
+    "a": [
+     "merely"
+    ],
+    "w": "Merely = simplemente: “merely to inform”.",
+    "h": "Es un adverbio en -ly."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the final anecdote show?",
+    "o": [
+     "The rule also applies to the bosses' meetings.",
+     "The parking problem has finally been solved.",
+     "Employees don't respect Louise Voss at all.",
+     "Meetings are shorter when they are about parking."
+    ],
+    "w": "Todos aplicaron la norma y la jefa se quedó sola: “she was alone”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Colour or price?",
+  "lines": [
+   [
+    "f",
+    "Right, shall we start? We've got one decision today: do we launch the lamp in three colours or in one?"
+   ],
+   [
+    "m",
+    "Can I go first? I'd say one. Every extra colour costs us nine thousand in stock."
+   ],
+   [
+    "f",
+    "I take your point about cost, Dev. But the customer survey was very clear. Sixty per cent asked for green."
+   ],
+   [
+    "m",
+    "They asked for it, yes. I'm not sure they'd pay for it."
+   ],
+   [
+    "f",
+    "What makes you say that?"
+   ],
+   [
+    "m",
+    "Last year's chairs. Everybody loved the yellow ones, and we've still got two hundred in the warehouse."
+   ],
+   [
+    "f",
+    "OK, that's true. So what do you suggest?"
+   ],
+   [
+    "m",
+    "How about launching in white, and taking orders in advance for the green?"
+   ],
+   [
+    "f",
+    "Hmm. If I could play devil's advocate for a second: what if nobody orders it?"
+   ],
+   [
+    "m",
+    "Then we've lost nothing. That's the beauty of it."
+   ],
+   [
+    "f",
+    "Fair enough. I could live with that. How many orders would we need?"
+   ],
+   [
+    "m",
+    "Three hundred, by the end of June."
+   ],
+   [
+    "f",
+    "All right. So, to sum up: white in April, green if we reach three hundred orders by the thirtieth of June. You'll talk to the factory, and I'll tell the sales team."
+   ],
+   [
+    "m",
+    "Agreed. And the yellow chairs?"
+   ],
+   [
+    "f",
+    "Let's take that offline. Preferably with a hammer."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do they have to decide?",
+    "o": [
+     "How many colours to produce",
+     "Which price to give the lamp",
+     "When to close the warehouse",
+     "Who will answer the survey"
+    ],
+    "w": "“Three colours or in one?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does Dev mention the yellow chairs?",
+    "o": [
+     "They were popular but didn't sell.",
+     "They are cheaper than the lamps.",
+     "They were made by the same factory.",
+     "They will be sold with the green lamp."
+    ],
+    "w": "Gustaban mucho, pero “we've still got two hundred in the warehouse”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They need three ___ orders to make the green lamp.",
+    "a": [
+     "hundred"
+    ],
+    "w": "“If we reach three hundred orders.”",
+    "h": "Es parte de un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Dev going to do?",
+    "o": [
+     "Speak to the factory",
+     "Inform the sales team",
+     "Do another survey",
+     "Design a new lamp"
+    ],
+    "w": "“You'll talk to the factory.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the woman mean by “I could live with that”?",
+    "o": [
+     "She accepts it, though it wasn't her first choice.",
+     "She thinks it is the best idea she has ever heard.",
+     "She would like to have the lamp in her own home.",
+     "She needs some more time before she can decide."
+    ],
+    "w": "Es una forma de aceptar un acuerdo intermedio."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "play devil's advocate",
+   "p": "ˌpleɪ ˌdevlz ˈædvəkət",
+   "m": "hacer de abogado del diablo",
+   "x": "Let me [play devil's advocate]: what if it fails?",
+   "i": "argue against the idea just to test it",
+   "c": [
+    0.2,
+    5.2
+   ]
+  },
+  {
+   "e": "get down to business",
+   "p": "ˌɡet daʊn tə ˈbɪznəs",
+   "m": "ir al grano, ponerse a trabajar",
+   "x": "Now that we're all here, let's [get down to business].",
+   "i": "start talking about the important things",
+   "c": [
+    5.65,
+    10.62
+   ]
+  },
+  {
+   "e": "get sidetracked",
+   "p": "ˌɡet ˈsaɪdtrækt",
+   "m": "desviarse del tema",
+   "x": "Let's not [get sidetracked].",
+   "i": "move away from the main topic",
+   "c": [
+    11.07,
+    14.05
+   ]
+  },
+  {
+   "e": "take the minutes",
+   "p": "ˌteɪk ðə ˈmɪnɪts",
+   "m": "tomar acta",
+   "x": "Could you [take the minutes] today?",
+   "i": "write down what we decide",
+   "c": [
+    14.5,
+    18.17
+   ]
+  },
+  {
+   "e": "be on the agenda",
+   "p": "bi ˌɒn ði əˈdʒendə",
+   "m": "estar en el orden del día",
+   "x": "What else [is on the agenda]?",
+   "i": "be on the list of topics to discuss",
+   "a": [
+    "'s on the agenda"
+   ],
+   "c": [
+    18.62,
+    21.91
+   ]
+  },
+  {
+   "e": "fair enough",
+   "p": "ˌfeər ɪˈnʌf",
+   "m": "me parece razonable",
+   "x": "“It's too expensive.” “[Fair enough].”",
+   "i": "That's reasonable, I accept it",
+   "c": [
+    22.36,
+    26.64
+   ]
+  },
+  {
+   "e": "go round in circles",
+   "p": "ɡəʊ ˌraʊnd ɪn ˈsɜːklz",
+   "m": "dar vueltas a lo mismo",
+   "x": "Stop. We'll [go round in circles] all morning.",
+   "i": "keep talking without any progress",
+   "c": [
+    27.09,
+    32.28
+   ]
+  },
+  {
+   "e": "reach a compromise",
+   "p": "ˌriːtʃ ə ˈkɒmprəmaɪz",
+   "m": "llegar a un acuerdo intermedio",
+   "x": "After two hours, they managed to [reach a compromise].",
+   "i": "agree on something between the two positions",
+   "c": [
+    32.73,
+    37.72
+   ]
+  },
+  {
+   "e": "be on the same page",
+   "p": "bi ɒn ðə ˌseɪm ˈpeɪdʒ",
+   "m": "estar de acuerdo, ir en la misma línea",
+   "x": "Let's check that we [are on the same page].",
+   "i": "understand the situation in the same way",
+   "a": [
+    "'re on the same page"
+   ],
+   "c": [
+    38.17,
+    42.5
+   ]
+  },
+  {
+   "e": "wrap up",
+   "p": "ˌræp ˈʌp",
+   "m": "ir terminando",
+   "x": "It's nearly six, so let's [wrap up].",
+   "i": "finish the meeting",
+   "c": [
+    42.95,
+    46.66
+   ]
+  },
+  {
+   "e": "raise an issue",
+   "p": "ˌreɪz ən ˈɪʃuː",
+   "m": "plantear un problema",
+   "x": "I'd like to [raise an issue] about safety.",
+   "i": "mention a problem so that we can discuss it",
+   "c": [
+    47.11,
+    51.01
+   ]
+  },
+  {
+   "e": "table a proposal",
+   "p": "ˌteɪbl ə prəˈpəʊzl",
+   "m": "presentar una propuesta",
+   "x": "They will [table a proposal] on Monday.",
+   "i": "present an idea for the group to discuss",
+   "c": [
+    51.46,
+    55.58
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever been someone's superior at work?",
+  "who": "Chanel, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-021-Chanel-Superior-at-work.htm",
+  "embed": "https://player.vimeo.com/video/1119045308?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Chanel when she was a manager?",
+    "o": [
+     "In her early twenties",
+     "In her late thirties",
+     "Still a teenager",
+     "Nearly fifty"
+    ],
+    "w": "Tenía veintipocos años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What made the job difficult?",
+    "o": [
+     "Many of the staff were older than her.",
+     "She had never worked in a shop before.",
+     "The shop was losing a lot of money.",
+     "She was paid less than her employees."
+    ],
+    "w": "Muchos de los empleados eran mayores que ella."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did Chanel learn from the experience?",
+    "o": [
+     "How to be fair and firm at the same time",
+     "That she never wanted to manage again",
+     "That age is what matters most in a team",
+     "How to avoid talking about problems"
+    ],
+    "w": "Aprendió a dirigir con justicia y firmeza."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Chanel work then?",
+    "o": [
+     "In a shop",
+     "In a school",
+     "In an office",
+     "In a restaurant"
+    ],
+    "w": "En una tienda."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Chanel had to be “stern”. What is a stern person like?",
+    "o": [
+     "Serious and strict",
+     "Kind and patient",
+     "Quick and careless",
+     "Shy and quiet"
+    ],
+    "w": "Stern = severo."
+   }
+  ]
+ }
+}

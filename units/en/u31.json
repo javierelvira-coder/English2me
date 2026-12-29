@@ -1,0 +1,100 @@
+{
+ "id": "u31",
+ "topic": "Relative clauses and indefinite pronouns",
+ "who": "Rocio, from Colombia, about 1 minute",
+ "theory": [
+  {
+   "t": "Who, which and that",
+   "p": "They join two sentences and explain who or what you mean. Who for people; which for things; that for both. Do not repeat the subject.",
+   "w": "The man who he sings ✗. Do not repeat: The man who sings."
+  },
+  {
+   "t": "Where, when and whose",
+   "p": "Where for places; when for times; whose for the owner of something. Whose is followed by a noun.",
+   "w": "The city where I was born in it ✗. Where is enough: The city where I was born."
+  },
+  {
+   "t": "Leaving out the relative pronoun",
+   "p": "You can leave out who, which or that when another subject comes next: the film (that) I saw. You can't leave them out when they are the subject: the film that won.",
+   "w": "The film I saw it ✗. No it: The film I saw."
+  },
+  {
+   "t": "Someone, anything, nowhere, everybody",
+   "p": "Some-, any-, no- and every- combine with -one, -body, -thing and -where. Some- in positives; any- in negatives and questions; no- with a positive verb. They all take a singular verb.",
+   "w": "Everybody like it ✗. Singular verb: Everybody likes it."
+  }
+ ],
+ "grammar": [
+  "A person: who.",
+  "A place: where.",
+  "Positive sentence and a thing: something.",
+  "Everybody takes a singular verb: loves.",
+  [
+   "Her brother: whose.",
+   "It shows whose brother it is."
+  ],
+  "You can leave out that, and you do not add it.",
+  [
+   "Negative and a place: anywhere.",
+   "Any + place."
+  ],
+  "Things: which or that.",
+  [
+   "Who takes the place of she.",
+   "Join them with who and take away she."
+  ],
+  [
+   "A place: where. You don't need in.",
+   "Use where and do not repeat in."
+  ],
+  [
+   "Isn't anybody = is nobody.",
+   "The verb is positive now: no-…"
+  ],
+  [
+   "You can say it with or without that, but not it.",
+   "Continue with my uncle, and do not repeat it."
+  ]
+ ],
+ "reading": [
+  "She walks on “a bag of potato flour”.",
+  "“A bath where she records rivers, storms.”",
+  "“The microphones are for the voices.” The rest is added later.",
+  [
+   "Notice: “nobody notices it when it's good”.",
+   "It comes after nobody."
+  ],
+  "If nobody notices the sounds, they seem real."
+ ],
+ "listening": [
+  "“Someone who's in the background and doesn't say anything.”",
+  "“I stood behind Marco Dell for six hours.”",
+  [
+   "“There was a pigeon that walked in front of the camera.”",
+   "It is a bird that lives in cities."
+  ],
+  "There was “nothing in it”.",
+  "You can only see her arm, but the pigeon is there for four seconds."
+ ],
+ "video": [
+  "Rocio chooses Love Actually.",
+  "It has about ten different stories about love.",
+  "Rocio watches it every December, at Christmas.",
+  "With her mother or her family.",
+  "Pick = choose."
+ ],
+ "vocab": [
+  "be shown on TV or at the cinema",
+  "act as a character in a film or play",
+  "when a story finishes well",
+  "take the idea from something",
+  "with no tickets left",
+  "images made with technology in films",
+  "the most important person in a story",
+  "sing while you listen to a song",
+  "music that people play in front of you",
+  "music that is easy to remember",
+  "make the sound louder",
+  "start to love somebody"
+ ]
+}

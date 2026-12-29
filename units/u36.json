@@ -1,0 +1,598 @@
+{
+ "id": "u36",
+ "title": "Unless you ask",
+ "topic": "Condicionales, wish y alternativas a if",
+ "theory": [
+  {
+   "t": "Los condicionales, en tres frases",
+   "p": "Real: if + presente, will. Imaginario ahora: if + pasado, would. Imposible, ya pasó: if + past perfect, would have + participio.",
+   "x": [
+    "If you call, they'll help.",
+    "If I had the money, I'd buy it.",
+    "If I'd known, I would have waited."
+   ],
+   "w": "If I would have known ✗. Detrás de if, past perfect: If I had known."
+  },
+  {
+   "t": "Unless, as long as, provided, in case",
+   "p": "Unless = if not. As long as y provided (that) = siempre que. In case = por si. Con todos ellos se usa presente para hablar del futuro.",
+   "x": [
+    "You can borrow it as long as you return it.",
+    "Take a coat in case it gets cold."
+   ],
+   "w": "Take a coat if it gets cold ✗ si quieres decir «por si»: in case it gets cold."
+  },
+  {
+   "t": "Wish e if only",
+   "p": "Wish + pasado: deseo sobre el presente. Wish + past perfect: lamentar algo pasado. Wish + would: queja sobre lo que hace otro. If only es más enfático.",
+   "x": [
+    "I wish I had more space.",
+    "I wish I'd listened.",
+    "I wish you would tidy up."
+   ],
+   "w": "I wish I would be taller ✗. Sobre uno mismo, pasado: I wish I were taller."
+  },
+  {
+   "t": "Suppose, otherwise, would rather",
+   "p": "Suppose o what if + pasado plantea una hipótesis. Otherwise = si no, de lo contrario. Would rather + infinitivo sin to: preferir. Would rather + persona + pasado: preferir que otro haga algo.",
+   "x": [
+    "Suppose you lost your job.",
+    "Pay now, otherwise it'll cost more.",
+    "I'd rather you didn't smoke."
+   ],
+   "w": "I'd rather to stay ✗. Sin to: I'd rather stay."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Write down the number ___ you forget it.",
+   "o": [
+    "in case",
+    "unless",
+    "as long as",
+    "otherwise"
+   ],
+   "w": "Como precaución: in case.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If she ___ harder, she would have got the job.",
+   "o": [
+    "had tried",
+    "would try",
+    "has tried",
+    "would have tried"
+   ],
+   "w": "Situación pasada e imposible: if + past perfect.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I wish I ___ how to drive. It would make life easier.",
+   "o": [
+    "knew",
+    "know",
+    "would know",
+    "have known"
+   ],
+   "w": "Deseo sobre el presente: wish + pasado.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'd rather ___ at home tonight.",
+   "o": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "w": "Would rather + verbo sin to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You won't get a refund ___ you have the receipt.",
+   "a": [
+    "unless"
+   ],
+   "w": "Unless = si no: sin el recibo no hay devolución.",
+   "h": "Significa if not.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If only I ___ (not lend) him the money last year!",
+   "a": [
+    "hadn't lent",
+    "had not lent"
+   ],
+   "w": "Lamenta algo pasado: past perfect.",
+   "h": "Last year: usa hadn't y el participio.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'd rather you ___ anyone about this.",
+   "o": [
+    "didn't tell",
+    "don't tell",
+    "not tell",
+    "wouldn't tell"
+   ],
+   "w": "Would rather + persona + pasado.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "If I ___ more, I'd move to a bigger flat.",
+   "o": [
+    "earned",
+    "would earn",
+    "earn",
+    "will earn"
+   ],
+   "w": "Imaginario ahora: if + pasado.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't check the price, so I paid too much.",
+   "st": "If I had checked the price, I",
+   "a": [
+    "wouldn't have paid too much",
+    "would not have paid too much",
+    "wouldn't have paid so much",
+    "would not have paid so much"
+   ],
+   "w": "Tercer condicional: would not have + participio.",
+   "h": "Es una situación pasada: wouldn't have…",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's a pity you live so far away.",
+   "st": "I wish",
+   "a": [
+    "you didn't live so far away",
+    "you lived closer",
+    "you lived nearer"
+   ],
+   "w": "Deseo sobre el presente: wish + pasado.",
+   "h": "Pasa live a la negativa en pasado.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You can use my car, but only if you drive carefully. (long)",
+   "st": "You can use my car as",
+   "a": [
+    "long as you drive carefully"
+   ],
+   "w": "As long as = siempre que.",
+   "h": "Sigue con long as.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Leave now or you'll miss the start. (otherwise)",
+   "st": "Leave now;",
+   "a": [
+    "otherwise you'll miss the start",
+    "otherwise you will miss the start"
+   ],
+   "w": "Otherwise = o si no.",
+   "h": "Empieza con otherwise.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The price of not asking",
+  "text": [
+   "Two people were hired by the same company in the same week. Both were offered 24,000 pounds a year. One said thank you. The other said, “Is there any flexibility on that?” She started on 25,500. If neither of them ever changed jobs, and both got the same yearly rise, the second would earn tens of thousands of pounds more by the time she retired. The question took her four seconds.",
+   "Most of us wish we were better at this. “People would rather lose money than feel uncomfortable,” says Oscar Bello, who teaches negotiation at a night school. “They think that if they ask, the offer will disappear. It hardly ever does, as long as you ask politely.” His students practise on small things first: a discount on a scratched table, a later check-out, a window seat.",
+   "One of them, a nurse called Ivy, had never complained in a restaurant in her life. For homework, she had to ask for something she expected to be refused. She asked a bakery whether she could have the recipe for their lemon cake. “They said no,” she smiles. “But the baker told me I could come and watch, provided I was there at four in the morning. If I hadn't asked, I would never have known that was possible.”",
+   "Of course, asking doesn't work equally for everybody. Oscar warns that some people are considered confident when they negotiate, while others are called difficult for using exactly the same words. “I wish that weren't true,” he says. “So I also teach the people on the other side of the table to notice it. Otherwise we're only solving half of the problem.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the second person do?",
+    "o": [
+     "She asked if the salary could be higher.",
+     "She refused to accept the job.",
+     "She said that she had a better offer.",
+     "She thanked them and signed the contract."
+    ],
+    "w": "Preguntó: “Is there any flexibility on that?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to Oscar, why don't people ask?",
+    "o": [
+     "They are afraid of losing the offer.",
+     "They don't really need the money.",
+     "They think that it is illegal.",
+     "They have never studied negotiation."
+    ],
+    "w": "“They think that if they ask, the offer will disappear.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Ivy get from the bakery?",
+    "o": [
+     "Permission to watch the baker at work",
+     "The secret recipe for the lemon cake",
+     "A discount on her next lemon cake",
+     "A part-time job in the early morning"
+    ],
+    "w": "Le negaron la receta, pero “I could come and watch”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a lower price than usual”.",
+    "a": [
+     "discount"
+    ],
+    "w": "Discount = descuento: “a discount on a scratched table”.",
+    "h": "Es una de las cosas que piden los alumnos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Oscar mean by “half of the problem”?",
+    "o": [
+     "Employers' attitudes have to change too.",
+     "Only half of his students pass the course.",
+     "Negotiating saves you half of the price.",
+     "People should ask for things twice."
+    ],
+    "w": "No basta con enseñar a pedir: quien escucha también juzga de forma injusta."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Sharing the bill",
+  "lines": [
+   [
+    "f",
+    "Excuse me, are you the owner? I'd like to talk about our bill."
+   ],
+   [
+    "m",
+    "Of course. Is there something wrong?"
+   ],
+   [
+    "f",
+    "Well, we waited fifty minutes for the main course, and one of the dishes was cold."
+   ],
+   [
+    "m",
+    "I'm sorry about that. If you'd told the waiter, we would have changed it immediately."
+   ],
+   [
+    "f",
+    "We did tell him. He said that the kitchen was very busy."
+   ],
+   [
+    "m",
+    "I see. I wish he'd told me. One of our cooks is ill, so tonight has been difficult."
+   ],
+   [
+    "f",
+    "I understand, and the food was excellent, apart from that. But I don't think we should pay the full price."
+   ],
+   [
+    "m",
+    "That's fair. What if I took the cold dish off the bill and offered you all a dessert?"
+   ],
+   [
+    "f",
+    "That's kind, but we'd rather not stay any longer. The babysitter leaves at eleven."
+   ],
+   [
+    "m",
+    "Then how about twenty per cent off? Otherwise I can give you a voucher for next time."
+   ],
+   [
+    "f",
+    "Twenty per cent would be fine. Thank you for listening."
+   ],
+   [
+    "m",
+    "Thank you for telling me. Most people just smile, leave, and write a terrible review."
+   ],
+   [
+    "f",
+    "To be honest, I was going to do that. My husband said I should ask first."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with the meal?",
+    "o": [
+     "One dish was cold and the service was slow.",
+     "The food was too salty and too expensive.",
+     "The waiter brought the wrong main course.",
+     "The kitchen had closed before they ordered."
+    ],
+    "w": "Esperaron cincuenta minutos y “one of the dishes was cold”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was the restaurant in trouble that night?",
+    "o": [
+     "A cook was ill.",
+     "A waiter had left.",
+     "The owner was away.",
+     "The oven was broken."
+    ],
+    "w": "“One of our cooks is ill.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "In the end they get ___ per cent off.",
+    "a": [
+     "twenty",
+     "20"
+    ],
+    "w": "“Twenty per cent would be fine.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why don't they want dessert?",
+    "o": [
+     "They have to get home for the babysitter.",
+     "They have already eaten too much.",
+     "They don't like anything on the menu.",
+     "They are too angry to stay there."
+    ],
+    "w": "“The babysitter leaves at eleven.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What would probably have happened without her husband's advice?",
+    "o": [
+     "She would have written a bad review.",
+     "She would have paid only half of the bill.",
+     "She would have shouted at the waiter.",
+     "She would have asked for the voucher."
+    ],
+    "w": "“I was going to do that”: pensaba irse y escribir una mala reseña."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be broke",
+   "p": "bi ˈbrəʊk",
+   "m": "estar sin blanca",
+   "x": "I can't go out. I [am broke] until Friday.",
+   "i": "have no money at all",
+   "a": [
+    "'m broke"
+   ],
+   "c": [
+    0.2,
+    4.31
+   ]
+  },
+  {
+   "e": "make ends meet",
+   "p": "ˌmeɪk ˌendz ˈmiːt",
+   "m": "llegar a fin de mes",
+   "x": "Many families can't [make ends meet].",
+   "i": "have enough money for the month",
+   "c": [
+    4.76,
+    8.93
+   ]
+  },
+  {
+   "e": "be better off",
+   "p": "bi ˌbetər ˈɒf",
+   "m": "estar mejor, salir ganando",
+   "x": "You'd [be better off] renting a smaller flat.",
+   "i": "be in a better situation",
+   "c": [
+    9.38,
+    12.84
+   ]
+  },
+  {
+   "e": "rip off",
+   "p": "ˌrɪp ˈɒf",
+   "m": "timar",
+   "x": "Some shops [rip off] tourists.",
+   "i": "charge far too much",
+   "c": [
+    13.29,
+    16.62
+   ]
+  },
+  {
+   "e": "drive a hard bargain",
+   "p": "ˌdraɪv ə ˌhɑːd ˈbɑːɡɪn",
+   "m": "ser duro negociando",
+   "x": "You [drive a hard bargain], but I accept.",
+   "i": "negotiate very firmly",
+   "c": [
+    17.07,
+    21.69
+   ]
+  },
+  {
+   "e": "save for a rainy day",
+   "p": "ˌseɪv fər ə ˌreɪni ˈdeɪ",
+   "m": "ahorrar para cuando haga falta",
+   "x": "Don't spend it all: [save for a rainy day].",
+   "i": "keep some money for difficult times",
+   "c": [
+    22.14,
+    26.97
+   ]
+  },
+  {
+   "e": "no strings attached",
+   "p": "nəʊ ˌstrɪŋz əˈtætʃt",
+   "m": "sin condiciones, sin compromiso",
+   "x": "It's a free trial, [no strings attached].",
+   "i": "with no hidden conditions",
+   "c": [
+    27.42,
+    31.99
+   ]
+  },
+  {
+   "e": "sleep on it",
+   "p": "ˈsliːp ɒn ɪt",
+   "m": "consultarlo con la almohada",
+   "x": "Don't answer now. [Sleep on it].",
+   "i": "wait until tomorrow before you decide",
+   "c": [
+    32.44,
+    36.93
+   ]
+  },
+  {
+   "e": "it's not worth the risk",
+   "p": "ɪts ˌnɒt wɜːθ ðə ˈrɪsk",
+   "m": "no merece la pena arriesgarse",
+   "x": "Don't lie on your CV. [It's not worth the risk].",
+   "i": "the danger is bigger than the possible gain",
+   "a": [
+    "it isn't worth the risk"
+   ],
+   "c": [
+    37.38,
+    42.12
+   ]
+  },
+  {
+   "e": "go for it",
+   "p": "ˈɡəʊ fər ɪt",
+   "m": "lanzarse, ir a por ello",
+   "x": "If you want that job, [go for it]!",
+   "i": "try to get it and don't be afraid",
+   "c": [
+    42.57,
+    46.1
+   ]
+  },
+  {
+   "e": "have a lot to lose",
+   "p": "hæv ə ˌlɒt tə ˈluːz",
+   "m": "tener mucho que perder",
+   "x": "Think carefully: you [have a lot to lose].",
+   "i": "risk important things if it goes wrong",
+   "c": [
+    46.55,
+    50.2
+   ]
+  },
+  {
+   "e": "split the bill",
+   "p": "ˌsplɪt ðə ˈbɪl",
+   "m": "pagar a medias",
+   "x": "Let's [split the bill]: it's ten pounds each.",
+   "i": "each pay a part of the total",
+   "c": [
+    50.65,
+    55.0
+   ]
+  }
+ ],
+ "video": {
+  "title": "Are you a tenant or home owner?",
+  "who": "Billie, de Camerún, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-011-BILLIE-HOME-OWNER-OR-TENANT.htm",
+  "embed": "https://player.vimeo.com/video/1058142741?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Does Billie own a house?",
+    "o": [
+     "No, she rents one.",
+     "Yes, in Cameroon.",
+     "Yes, in South Africa.",
+     "No, she lives with family."
+    ],
+    "w": "Vive de alquiler: es tenant."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What would Billie need to buy a house?",
+    "o": [
+     "More savings and planning",
+     "A job in a different city",
+     "Help from her landlord",
+     "Permission from the government"
+    ],
+    "w": "Necesitaría ahorrar más y planificarlo mejor."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is Billie happy with her situation?",
+    "o": [
+     "She has less responsibility.",
+     "She pays no rent at all.",
+     "She can change the house.",
+     "She lives near her work."
+    ],
+    "w": "Si algo se rompe, lo arregla el propietario."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Billie do if something is broken?",
+    "o": [
+     "She asks the landlord to fix it.",
+     "She fixes it on her own.",
+     "She moves to another house.",
+     "She calls her family."
+    ],
+    "w": "Se lo pide al propietario."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Billie says you can get “decent” properties. What does “decent” mean?",
+    "o": [
+     "good enough",
+     "extremely cheap",
+     "very modern",
+     "far from the city"
+    ],
+    "w": "Decent = aceptable, bastante bueno."
+   }
+  ]
+ }
+}

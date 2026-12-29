@@ -1,0 +1,591 @@
+{
+ "id": "u25",
+ "title": "What's for lunch?",
+ "topic": "Contables, incontables, some, any y how much",
+ "theory": [
+  {
+   "t": "Contables e incontables",
+   "p": "Contables: a carrot, two carrots. Incontables: pasta, milk, meat, sugar. No tienen plural ni llevan a. El verbo va en singular: The milk is cold.",
+   "x": [
+    "I need an onion.",
+    "There is some meat in the fridge."
+   ],
+   "w": "The pasta are ready ✗. Incontable, en singular: The pasta is ready."
+  },
+  {
+   "t": "Some, any y no",
+   "p": "Some: afirmativas, ofrecimientos y peticiones. Any: negativas y preguntas. No + nombre equivale a not any, con el verbo en afirmativo.",
+   "x": [
+    "Would you like some soup?",
+    "We haven't got any forks.",
+    "There's no salt."
+   ],
+   "w": "There isn't no bread ✗. Una sola negación: There isn't any bread."
+  },
+  {
+   "t": "How much y how many",
+   "p": "How much + incontable: How much flour? How many + plural: How many plates? Con precios, How much is…? o How much are…?, según haya uno o varios.",
+   "x": [
+    "How much rice do we need?",
+    "How many eggs are there?",
+    "How much are the crisps?"
+   ],
+   "w": "How many money? ✗. Money es incontable: How much money?"
+  },
+  {
+   "t": "Too much, too many, a few, a little",
+   "p": "Too much y too many: demasiado. A few (plural) y a little (incontable): un poco, unos pocos. Much y a little van con incontables; many y a few, con plurales.",
+   "x": [
+    "There's too much sugar in this.",
+    "I've got a few crackers.",
+    "Just a little milk, please."
+   ],
+   "w": "A few water ✗. Agua es incontable: a little water."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ some milk in the fridge.",
+   "o": [
+    "is",
+    "are",
+    "be",
+    "have"
+   ],
+   "w": "Milk es incontable: verbo en singular.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you like ___ cake?",
+   "o": [
+    "some",
+    "an",
+    "many",
+    "a few"
+   ],
+   "w": "Es un ofrecimiento: some.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "How ___ plates do we need?",
+   "o": [
+    "many",
+    "much",
+    "any",
+    "some"
+   ],
+   "w": "Plates es plural: how many.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I can't sleep after ___ cola.",
+   "o": [
+    "too much",
+    "too many",
+    "a few",
+    "many"
+   ],
+   "w": "Cola es incontable: too much.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "How ___ are these sandwiches? “Three pounds each.”",
+   "a": [
+    "much"
+   ],
+   "w": "Es una pregunta por el precio: how much.",
+   "h": "Pregunta por el precio.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "There are only ___ biscuits left.",
+   "o": [
+    "a few",
+    "a little",
+    "much",
+    "any"
+   ],
+   "w": "Biscuits es plural: a few.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We can't make an omelette because there aren't ___ eggs.",
+   "a": [
+    "any"
+   ],
+   "w": "Negativa con plural: any.",
+   "h": "Son tres letras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which word has no plural? I need some ___.",
+   "o": [
+    "flour",
+    "carrot",
+    "onion",
+    "egg"
+   ],
+   "w": "Flour (harina) es incontable. Con some, los demás irían en plural.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There isn't any cheese. (no)",
+   "st": "There",
+   "a": [
+    "is no cheese",
+    "'s no cheese"
+   ],
+   "w": "Is no cheese = isn't any cheese.",
+   "h": "El verbo va en afirmativo.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Tell me the number of students in your class.",
+   "st": "How",
+   "a": [
+    "many students are there in your class",
+    "many students are in your class"
+   ],
+   "w": "Students es plural: how many.",
+   "h": "Usa many y are there.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't want a lot of sugar in my tea.",
+   "st": "I only want",
+   "a": [
+    "a little sugar in my tea",
+    "a little sugar"
+   ],
+   "w": "Una cantidad pequeña de algo incontable: a little.",
+   "h": "¿A few o a little?",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Ten people are coming and we have forty pizzas!",
+   "st": "We have",
+   "a": [
+    "too many pizzas"
+   ],
+   "w": "Pizzas es plural: too many.",
+   "h": "Son más de las necesarias: too…",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The canteen without a menu",
+  "text": [
+   "At Northfield School, nobody asks “What's for lunch?” because nobody knows. The cook, Mr Okoro, gets a box of food from the local shops every morning. It's food that the shops can't sell: ugly carrots, small apples, yesterday's bread. Then he looks at it and decides.",
+   "“Some days there's a lot of rice and not much meat,” he says. “Other days there are too many bananas.” Last week there were two hundred bananas in the box. He made bread, ice cream and even a banana curry. “It was orange and it looked terrible,” says Dina, from 1A, “but there wasn't any left at the end.”",
+   "There are a few rules. You must try a little of everything, and you mustn't put food in the bin. How much food does the school save? About sixty kilos a week. The canteen costs less money too, so now there is some for a school garden.",
+   "The students have only one complaint. “My grandmother always asks for the recipes,” says Dina, “and there aren't any! Mr Okoro never writes anything down. He says a recipe is like a photo of a river.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does the food come from?",
+    "o": [
+     "Local shops",
+     "The students' homes",
+     "The school garden",
+     "A supermarket in another town"
+    ],
+    "w": "“A box of food from the local shops.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The students didn't like the banana curry.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "No quedó nada: “there wasn't any left at the end”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What can the school do with the money it saves?",
+    "o": [
+     "Make a garden",
+     "Buy more meat",
+     "Pay the cook",
+     "Write a recipe book"
+    ],
+    "w": "“There is some for a school garden.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “the place where you throw things you don't want”.",
+    "a": [
+     "bin"
+    ],
+    "w": "Bin = cubo de basura: “put food in the bin”.",
+    "h": "Son tres letras."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Mr Okoro mean with “a photo of a river”?",
+    "o": [
+     "His dishes are never the same twice.",
+     "He likes taking photos.",
+     "You need a lot of water for his recipes.",
+     "His recipes are secret."
+    ],
+    "w": "Un río cambia siempre, y sus platos también."
+   }
+  ]
+ },
+ "listening": {
+  "title": "A birthday picnic",
+  "lines": [
+   [
+    "m",
+    "OK, let's make a list for the picnic. How many people are coming?"
+   ],
+   [
+    "f",
+    "Nine, with us. So we need a lot of sandwiches."
+   ],
+   [
+    "m",
+    "Is there any bread at home?"
+   ],
+   [
+    "f",
+    "There's a little, but it isn't enough. Let's buy two loaves."
+   ],
+   [
+    "m",
+    "And what do we put in them? Cheese?"
+   ],
+   [
+    "f",
+    "Cheese and tomato. But remember, Lily doesn't eat cheese."
+   ],
+   [
+    "m",
+    "Then some tuna for her. How much juice do we need?"
+   ],
+   [
+    "f",
+    "Four bottles. And no crisps! Last time there were too many, and nobody ate the fruit."
+   ],
+   [
+    "m",
+    "Fine. And the cake?"
+   ],
+   [
+    "f",
+    "My aunt is making it. It's got carrots in it."
+   ],
+   [
+    "m",
+    "Carrots? In a cake?"
+   ],
+   [
+    "f",
+    "Trust me. The only problem is that we haven't got any candles."
+   ],
+   [
+    "m",
+    "How old is Sam? Twelve? I've got twelve at home. They're a bit short, but they work!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many people are going to the picnic?",
+    "o": [
+     "Nine",
+     "Two",
+     "Twelve",
+     "Ten"
+    ],
+    "w": "“Nine, with us.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is special about Lily?",
+    "o": [
+     "She doesn't eat cheese.",
+     "She doesn't like tuna.",
+     "She makes the cake.",
+     "It's her birthday."
+    ],
+    "w": "“Lily doesn't eat cheese.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They need four ___ of juice.",
+    "a": [
+     "bottles"
+    ],
+    "w": "“Four bottles.”",
+    "h": "Son recipientes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why don't they buy crisps?",
+    "o": [
+     "They want people to eat the fruit.",
+     "They're too expensive.",
+     "Sam and Lily don't like them very much.",
+     "There are some at home."
+    ],
+    "w": "La última vez hubo demasiadas y “nobody ate the fruit”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the boy think about the cake at first?",
+    "o": [
+     "He's surprised by it.",
+     "He's hungry.",
+     "He's angry.",
+     "He knows the recipe."
+    ],
+    "w": "“Carrots? In a cake?” muestra sorpresa."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be thirsty",
+   "p": "bi ˈθɜːsti",
+   "m": "tener sed",
+   "x": "I [am thirsty]. Is there any water?",
+   "i": "need a drink",
+   "a": [
+    "'m thirsty"
+   ],
+   "c": [
+    0.2,
+    5.07
+   ]
+  },
+  {
+   "e": "a slice of",
+   "p": "ə ˈslaɪs əv",
+   "m": "una rebanada de, una loncha de",
+   "x": "Do you want [a slice of] ham?",
+   "i": "a thin flat piece of",
+   "c": [
+    5.52,
+    9.3
+   ]
+  },
+  {
+   "e": "packed lunch",
+   "p": "ˌpækt ˈlʌntʃ",
+   "m": "almuerzo que se lleva de casa",
+   "x": "I take a [packed lunch] on school trips.",
+   "i": "food I bring from home",
+   "c": [
+    9.75,
+    13.7
+   ]
+  },
+  {
+   "e": "main course",
+   "p": "ˈmeɪn kɔːs",
+   "m": "plato principal",
+   "x": "For the [main course], there's chicken.",
+   "i": "the biggest dish",
+   "c": [
+    14.15,
+    18.62
+   ]
+  },
+  {
+   "e": "junk food",
+   "p": "ˈdʒʌŋk fuːd",
+   "m": "comida basura",
+   "x": "He eats too much [junk food].",
+   "i": "food that is bad for your health",
+   "c": [
+    19.07,
+    22.69
+   ]
+  },
+  {
+   "e": "have a snack",
+   "p": "ˌhæv ə ˈsnæk",
+   "m": "picar algo, merendar",
+   "x": "We [have a snack] at five o'clock.",
+   "i": "eat something small",
+   "c": [
+    23.14,
+    27.44
+   ]
+  },
+  {
+   "e": "the bill",
+   "p": "ðə ˈbɪl",
+   "m": "la cuenta (restaurante)",
+   "x": "Can we have [the bill], please?",
+   "i": "the paper with the price",
+   "c": [
+    27.89,
+    31.15
+   ]
+  },
+  {
+   "e": "sweet tooth",
+   "p": "ˌswiːt ˈtuːθ",
+   "m": "gusto por lo dulce",
+   "x": "My dad has got a [sweet tooth].",
+   "i": "love of cakes and sugar",
+   "c": [
+    31.6,
+    35.98
+   ]
+  },
+  {
+   "e": "be allergic to",
+   "p": "bi əˈlɜːdʒɪk tə",
+   "m": "ser alérgico a",
+   "x": "She [is allergic to] nuts.",
+   "i": "feel ill if you eat",
+   "a": [
+    "'s allergic to"
+   ],
+   "c": [
+    36.43,
+    40.76
+   ]
+  },
+  {
+   "e": "shopping list",
+   "p": "ˈʃɒpɪŋ lɪst",
+   "m": "lista de la compra",
+   "x": "Put eggs on the [shopping list].",
+   "i": "the paper with things to buy",
+   "c": [
+    41.21,
+    45.45
+   ]
+  },
+  {
+   "e": "smell good",
+   "p": "ˌsmel ˈɡʊd",
+   "m": "oler bien",
+   "x": "Your cookies [smell good]!",
+   "i": "be nice for your nose",
+   "c": [
+    45.9,
+    48.93
+   ]
+  },
+  {
+   "e": "help yourself",
+   "p": "ˌhelp jɔːˈself",
+   "m": "sírvete tú mismo",
+   "x": "There's a lot of food, so [help yourself].",
+   "i": "take what you want",
+   "c": [
+    49.38,
+    55.06
+   ]
+  }
+ ],
+ "video": {
+  "title": "What foods do you like together?",
+  "who": "Elisabeth, de Estados Unidos, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-020-ELISABETH-WHAT-FOODS-DO-YOU-LIKE-TOGETHER.htm",
+  "embed": "https://player.vimeo.com/video/1057720749?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Elisabeth like with peanut butter?",
+    "o": [
+     "Banana",
+     "Cheese",
+     "Rice",
+     "Chocolate"
+    ],
+    "w": "Le gusta la crema de cacahuete con plátano y con mermelada."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which foods does Elisabeth NOT like together?",
+    "o": [
+     "Beans and cheese",
+     "Beans and rice",
+     "Avocado and toast",
+     "Chocolate and nuts"
+    ],
+    "w": "No le gustan las alubias con queso."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What type of mix does Elisabeth love?",
+    "o": [
+     "Sweet and salty",
+     "Hot and cold",
+     "Meat and fish",
+     "Raw and cooked"
+    ],
+    "w": "Le encanta mezclar dulce y salado."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Elisabeth like with salmon?",
+    "o": [
+     "Vegetables",
+     "Peaches",
+     "Nuts",
+     "Oranges"
+    ],
+    "w": "Salmón con verduras."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Elisabeth says “for example, I like chocolate and nuts”. What does “for example” do?",
+    "o": [
+     "It introduces an example.",
+     "It changes the topic.",
+     "It asks a new question.",
+     "It says goodbye."
+    ],
+    "w": "For example = por ejemplo."
+   }
+  ]
+ }
+}

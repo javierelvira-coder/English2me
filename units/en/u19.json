@@ -1,0 +1,100 @@
+{
+ "id": "u19",
+ "topic": "There is, there are and prepositions of place",
+ "who": "Lyra, from Kosovo, about 1 minute",
+ "theory": [
+  {
+   "t": "There is and there are",
+   "p": "Use there is with one thing and there are with two or more. When you speak, there is becomes there's.",
+   "w": "There are a bank ✗. It is only one: There is a bank."
+  },
+  {
+   "t": "Isn't, aren't and questions",
+   "p": "Negative: there isn't a… and there aren't any… In questions, is or are goes first: Is there a…? Are there any…?",
+   "w": "There is a chemist's? ✗. Question: Is there a chemist's?"
+  },
+  {
+   "t": "In, on, under, next to, between, behind, opposite",
+   "p": "In: inside. On: on top. Under: below. Next to: beside. Between: with one thing on each side. Behind: at the back. Opposite: face to face, across the street.",
+   "w": "The book is in the table ✗. It is on top: on the table."
+  },
+  {
+   "t": "This, that, these, those",
+   "p": "Near you: this (one) and these (more than one). Far from you: that (one) and those (more than one).",
+   "w": "This shoes are nice ✗. More than one: These shoes are nice."
+  }
+ ],
+ "grammar": [
+  "Two chairs is plural: there are.",
+  "It is inside: in.",
+  "It asks about one: Is there.",
+  "The stars are far away and there are many: those.",
+  [
+   "Buses is plural: there aren't.",
+   "Is it one or more than one?"
+  ],
+  "There is one building on each side: between.",
+  [
+   "It is only one tree: there is.",
+   "There is only one."
+  ],
+  "He is far away (over there) and he is one person: that.",
+  [
+   "There are + plural.",
+   "Use are."
+  ],
+  [
+   "In questions, some changes to any.",
+   "Change some to any."
+  ],
+  [
+   "Below the chair = under the chair.",
+   "Use a word that means below."
+  ],
+  [
+   "Face to face, across the street: opposite.",
+   "It begins with o."
+  ]
+ ],
+ "reading": [
+  "“It's on a river in the centre of the city.”",
+  "There are “boxes with clothes under it”: under the bed.",
+  "“There isn't a sofa.” They sit on cushions.",
+  [
+   "Roof = the top of a house: “flowers on the roof”.",
+   "There are flowers there."
+  ],
+  "When a boat goes past, “everything moves”, so soup is not a good idea."
+ ],
+ "listening": [
+  "“There's a desk between the bed and the window.”",
+  "“There are two bathrooms.” Three is the number of people.",
+  [
+   "“There's a supermarket behind the station.”",
+   "There are trains there."
+  ],
+  "“Yes, in the kitchen.”",
+  "It is on the sixth floor and “there isn't a lift”: you have to walk up."
+ ],
+ "video": [
+  "There are three parks: two small ones and a big one.",
+  "It has tall trees, but it doesn't have colourful flowers.",
+  "Lyra hopes that a lot of people visit it.",
+  "The favourite activity is taking walks.",
+  "Grown-ups = adults."
+ ],
+ "vocab": [
+  "beside",
+  "before, not behind",
+  "very near, in the next street",
+  "on a higher floor",
+  "the floor of a building at street level",
+  "the room with the sofa and the TV",
+  "a machine that cleans clothes",
+  "the place where you wait for a bus",
+  "the place where you send letters",
+  "the middle part of a city",
+  "not near",
+  "in that place, not here"
+ ]
+}

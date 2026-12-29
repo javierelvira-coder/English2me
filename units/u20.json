@@ -1,0 +1,596 @@
+{
+ "id": "u20",
+ "title": "Turn left!",
+ "topic": "Can, imperativo y pronombres de objeto",
+ "theory": [
+  {
+   "t": "Can y can't: poder y saber hacer",
+   "p": "Can sirve para lo que sabes hacer, lo que es posible y lo que está permitido. Es igual con todas las personas y el verbo que sigue va sin to.",
+   "x": [
+    "I can swim.",
+    "She can't drive.",
+    "You can park here."
+   ],
+   "w": "He can to cook ✗. Sin to: He can cook."
+  },
+  {
+   "t": "Can you…? Preguntar y pedir",
+   "p": "En las preguntas, can va delante de la persona. Can you…? sirve también para pedir algo, y Can I…?, para pedir permiso.",
+   "x": [
+    "Can you play chess?",
+    "Can you help me, please?",
+    "Can I sit here?"
+   ],
+   "w": "Do you can swim? ✗. Can no necesita do: Can you swim?"
+  },
+  {
+   "t": "Turn left! Dar instrucciones",
+   "p": "Para dar una instrucción, usa el verbo solo, sin persona. Para decir que no se haga, don't + verbo.",
+   "x": [
+    "Turn left.",
+    "Go straight on.",
+    "Don't touch it!"
+   ],
+   "w": "No run! ✗. Se dice: Don't run!"
+  },
+  {
+   "t": "Me, you, him, her, it, us, them",
+   "p": "Van detrás del verbo o de una preposición. I → me, he → him, she → her, we → us, they → them.",
+   "x": [
+    "Call me.",
+    "I know her.",
+    "Come with us."
+   ],
+   "w": "I love he ✗. Detrás del verbo: I love him."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister can ___ three languages.",
+   "o": [
+    "speak",
+    "speaks",
+    "to speak",
+    "speaking"
+   ],
+   "w": "Detrás de can, el verbo va sin -s y sin to.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ open the window, please. It's cold.",
+   "o": [
+    "Don't",
+    "Not",
+    "No",
+    "Doesn't"
+   ],
+   "w": "Para decir que no se haga algo: don't + verbo.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Where's Tom? I can't see ___.",
+   "o": [
+    "him",
+    "he",
+    "his",
+    "it"
+   ],
+   "w": "Detrás del verbo, he cambia a him.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ you help me with this box?",
+   "o": [
+    "Can",
+    "Do",
+    "Are",
+    "Have"
+   ],
+   "w": "Para pedir ayuda: Can you…?",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It's Sunday. We ___ (not can) buy bread because the shop is closed.",
+   "a": [
+    "can't",
+    "cannot",
+    "can not"
+   ],
+   "w": "No es posible: can't.",
+   "h": "Es la negación de can.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "These shoes are nice. Can I try ___ (they) on?",
+   "a": [
+    "them"
+   ],
+   "w": "Shoes es plural y va detrás del verbo: them.",
+   "h": "They cambia detrás de un verbo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Where's the museum?” “___ straight on and turn right.”",
+   "o": [
+    "Go",
+    "Goes",
+    "You going",
+    "To go"
+   ],
+   "w": "Es una instrucción: el verbo solo.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Can Ana drive?” “No, ___.”",
+   "o": [
+    "she can't",
+    "she doesn't",
+    "she isn't",
+    "can't she"
+   ],
+   "w": "La respuesta corta repite can: she can't.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I know how to ride a bike.",
+   "st": "I",
+   "a": [
+    "can ride a bike"
+   ],
+   "w": "Saber hacer algo = can.",
+   "h": "Usa can.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You can't run here. (instrucción)",
+   "st": "Don't",
+   "a": [
+    "run here",
+    "run"
+   ],
+   "w": "Don't + verbo.",
+   "h": "Después de don't, solo el verbo.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I work with Paul and Lisa.",
+   "st": "I work with",
+   "a": [
+    "them"
+   ],
+   "w": "Paul and Lisa = they, y detrás de with, them.",
+   "h": "Usa una sola palabra.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I want to use your phone. Is it OK?",
+   "st": "Can",
+   "a": [
+    "I use your phone",
+    "I use your phone please"
+   ],
+   "w": "Can I…? sirve para pedir permiso.",
+   "h": "Sigue con I.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The dog that can take the bus",
+  "text": [
+   "Every morning, a black dog waits at the bus stop in Mill Street. His name is Olly. When the number 12 bus comes, he gets on, sits next to the driver and looks out of the window. He can't read, but he knows his stop.",
+   "Four stops later, Olly gets off. He goes straight on, turns left at the baker's and crosses the street with the other people. He waits when they wait. Then he goes into the park and plays with his friends for an hour.",
+   "“The first time, I was worried,” says his owner, Mrs Hill. “I can't walk very well now, so I can't go to the park with him every day. But Olly can go without me!” The driver knows him and never asks for a ticket.",
+   "There's a small note on Olly's collar. It says: “I'm not lost. Please don't call my owner. Don't give me food. I can go home alone.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Olly go to the park?",
+    "o": [
+     "By bus",
+     "By taxi",
+     "By car",
+     "By bike"
+    ],
+    "w": "“When the number 12 bus comes, he gets on.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Olly do at the baker's?",
+    "o": [
+     "He turns left.",
+     "He turns right.",
+     "He buys bread.",
+     "He gets on the bus."
+    ],
+    "w": "“Turns left at the baker's.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why doesn't Mrs Hill go with him every day?",
+    "o": [
+     "She can't walk very well.",
+     "She works all day.",
+     "She doesn't like the park.",
+     "She can't take the bus."
+    ],
+    "w": "“I can't walk very well now.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “the person an animal lives with”.",
+    "a": [
+     "owner"
+    ],
+    "w": "Owner = dueño, dueña: “his owner, Mrs Hill”.",
+    "h": "Empieza por o."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is there a note on Olly's collar?",
+    "o": [
+     "Because people think he's lost",
+     "Because he bites",
+     "Because he needs food",
+     "Because he hasn't got a ticket"
+    ],
+    "w": "La nota dice “I'm not lost”: la gente se preocupa al verlo solo."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Where's the swimming pool?",
+  "lines": [
+   [
+    "f",
+    "Excuse me, can you help me? I can't find the swimming pool."
+   ],
+   [
+    "m",
+    "Yes, of course. It isn't far. Go straight on and turn left at the bank."
+   ],
+   [
+    "f",
+    "At the bank. OK. And then?"
+   ],
+   [
+    "m",
+    "Then take the second street on the right. The pool is opposite the library."
+   ],
+   [
+    "f",
+    "Can I walk there?"
+   ],
+   [
+    "m",
+    "Yes, you can. It's ten minutes on foot. But don't go now!"
+   ],
+   [
+    "f",
+    "Why not?"
+   ],
+   [
+    "m",
+    "Because it's closed now. It opens at four o'clock."
+   ],
+   [
+    "f",
+    "Oh no! My daughter can't wait. It's her first swimming class today."
+   ],
+   [
+    "m",
+    "Can she swim?"
+   ],
+   [
+    "f",
+    "Not yet. She's five."
+   ],
+   [
+    "m",
+    "Well, there's a lovely playground next to the library. Take her there first."
+   ],
+   [
+    "f",
+    "That's a great idea. Thank you!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where do you turn left?",
+    "o": [
+     "At the bank",
+     "At the library",
+     "At the pool",
+     "At the park"
+    ],
+    "w": "“Turn left at the bank.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the pool?",
+    "o": [
+     "Opposite the library",
+     "Next to the bank",
+     "Behind the playground",
+     "In the first street"
+    ],
+    "w": "“The pool is opposite the library.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The swimming pool opens at ___ o'clock.",
+    "a": [
+     "four",
+     "4"
+    ],
+    "w": "“It opens at four.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Can the girl swim?",
+    "o": [
+     "No, she can't.",
+     "Yes, she can.",
+     "Yes, very well.",
+     "Her mother doesn't know."
+    ],
+    "w": "“Not yet.” Todavía no: es su primera clase."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where are they probably going now?",
+    "o": [
+     "To the playground",
+     "To the pool",
+     "To the bank",
+     "Home"
+    ],
+    "w": "La piscina está cerrada y la idea del parque infantil le parece “a great idea”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "turn left",
+   "p": "ˌtɜːn ˈleft",
+   "m": "girar a la izquierda",
+   "x": "[Turn left] after the bridge.",
+   "i": "go to the side that isn't right",
+   "c": [
+    0.2,
+    3.58
+   ]
+  },
+  {
+   "e": "go straight on",
+   "p": "ˌɡəʊ ˌstreɪt ˈɒn",
+   "m": "seguir recto",
+   "x": "[Go straight on] for two minutes.",
+   "i": "walk and don't turn",
+   "a": [
+    "go straight ahead"
+   ],
+   "c": [
+    4.03,
+    8.4
+   ]
+  },
+  {
+   "e": "cross the street",
+   "p": "ˌkrɒs ðə ˈstriːt",
+   "m": "cruzar la calle",
+   "x": "Look before you [cross the street].",
+   "i": "walk to the other side",
+   "a": [
+    "cross the road"
+   ],
+   "c": [
+    8.85,
+    12.23
+   ]
+  },
+  {
+   "e": "ride a bike",
+   "p": "ˌraɪd ə ˈbaɪk",
+   "m": "montar en bicicleta",
+   "x": "Can your son [ride a bike]?",
+   "i": "travel on two wheels with no motor",
+   "c": [
+    12.68,
+    16.24
+   ]
+  },
+  {
+   "e": "play the guitar",
+   "p": "ˌpleɪ ðə ɡɪˈtɑː",
+   "m": "tocar la guitarra",
+   "x": "I can [play the guitar], but I can't sing.",
+   "i": "make music with six strings",
+   "c": [
+    16.69,
+    21.45
+   ]
+  },
+  {
+   "e": "of course",
+   "p": "əv ˈkɔːs",
+   "m": "por supuesto",
+   "x": "“Can I sit here?” “[Of course]!”",
+   "i": "yes, certainly",
+   "c": [
+    21.9,
+    27.01
+   ]
+  },
+  {
+   "e": "on foot",
+   "p": "ɒn ˈfʊt",
+   "m": "a pie",
+   "x": "I go to work [on foot].",
+   "i": "walking, not by car",
+   "c": [
+    27.46,
+    30.85
+   ]
+  },
+  {
+   "e": "traffic lights",
+   "p": "ˈtræfɪk laɪts",
+   "m": "semáforo",
+   "x": "Stop at the [traffic lights].",
+   "i": "the red and green lights in the street",
+   "c": [
+    31.3,
+    35.46
+   ]
+  },
+  {
+   "e": "be careful",
+   "p": "bi ˈkeəfl",
+   "m": "tener cuidado",
+   "x": "[Be careful]! The floor is wet.",
+   "i": "look out for danger",
+   "c": [
+    35.91,
+    39.63
+   ]
+  },
+  {
+   "e": "hurry up",
+   "p": "ˌhʌri ˈʌp",
+   "m": "darse prisa",
+   "x": "[Hurry up]! The bus is here.",
+   "i": "be quick",
+   "c": [
+    40.08,
+    44.85
+   ]
+  },
+  {
+   "e": "sit down",
+   "p": "ˌsɪt ˈdaʊn",
+   "m": "sentarse",
+   "x": "Please [sit down] and listen.",
+   "i": "take a chair",
+   "c": [
+    45.3,
+    49.08
+   ]
+  },
+  {
+   "e": "come in",
+   "p": "ˌkʌm ˈɪn",
+   "m": "pasar, entrar",
+   "x": "“Can I [come in]?” “Yes, the door is open.”",
+   "i": "enter",
+   "c": [
+    49.53,
+    54.83
+   ]
+  }
+ ],
+ "video": {
+  "title": "What can you do in the park?",
+  "who": "Todd, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/A2BEG/A2-039-TODD-CAN-KOREA.htm",
+  "embed": "https://player.vimeo.com/video/1057707874?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Todd?",
+    "o": [
+     "In Seoul, in Korea",
+     "In Tokyo, in Japan",
+     "In New York",
+     "In London"
+    ],
+    "w": "Está en un parque de Seúl."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why can you see all the city from the park?",
+    "o": [
+     "It's on a hill.",
+     "It's near the river.",
+     "There's a tall building.",
+     "There aren't any trees."
+    ],
+    "w": "El parque está en una colina."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where can you play sports?",
+    "o": [
+     "In the parks near the river",
+     "In this park",
+     "In the street",
+     "On the hill"
+    ],
+    "w": "En este parque no se puede; en los del río, sí."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can you do in the park where Todd is?",
+    "o": [
+     "Read a book",
+     "Play football",
+     "Ride a bike",
+     "Lift weights"
+    ],
+    "w": "Es un sitio tranquilo: se puede leer y descansar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Todd says you don't have to go to a “gym” in Korea. What do people do in a gym?",
+    "o": [
+     "Exercise",
+     "Sleep",
+     "Eat",
+     "Work with computers"
+    ],
+    "w": "Gym = gimnasio."
+   }
+  ]
+ }
+}

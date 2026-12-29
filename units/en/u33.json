@@ -1,0 +1,100 @@
+{
+ "id": "u33",
+ "topic": "Narrative tenses",
+ "who": "Olivia, from the USA, about 1 minute",
+ "theory": [
+  {
+   "t": "Past simple and past continuous in a story",
+   "p": "The past simple moves the story forward; the past continuous sets the scene or shows an action that another one interrupts. State verbs (know, want, be) don't take -ing.",
+   "w": "I was knowing the answer ✗. State verb: I knew the answer."
+  },
+  {
+   "t": "Past perfect: before another past event",
+   "p": "Had + past participle, for what had already happened. If before or after makes the order clear, the past simple is enough.",
+   "w": "When I arrived, the bus already left ✗. It happened earlier: had already left."
+  },
+  {
+   "t": "Past perfect continuous: how long",
+   "p": "Had been + -ing stresses the duration of something still going on, or just finished, at a past moment. It often goes with for and since.",
+   "w": "I was waiting for an hour when he came ✗. Duration up to then: I had been waiting."
+  },
+  {
+   "t": "By the time, as, until: ordering events",
+   "p": "By the time + past usually goes with the past perfect in the other part. As = while, or just when. Until marks the limit. Use during with a noun and while with a verb.",
+   "w": "During we were flying ✗. With a verb: While we were flying."
+  }
+ ],
+ "grammar": [
+  "Action in progress interrupted by another: were walking.",
+  "It happened earlier: past perfect.",
+  "Flight is a noun: during.",
+  "Had been + -ing.",
+  [
+   "Up to that moment: had ever seen.",
+   "Use had and put ever in the middle."
+  ],
+  [
+   "Duration up to a past moment: had been walking.",
+   "Stress the duration: had been…"
+  ],
+  "By the time + past needs the past perfect in the other part.",
+  "Understand is a state verb: no -ing form.",
+  [
+   "It closed before they arrived: had closed.",
+   "Use the past perfect."
+  ],
+  [
+   "From nine to eleven: had been queuing for two hours.",
+   "Work out the hours and use had been."
+  ],
+  [
+   "During + noun.",
+   "After during comes a noun."
+  ],
+  [
+   "At that moment: had never been before.",
+   "Use never been… before."
+  ]
+ ],
+ "reading": [
+  "The airport was very small: “no harbour and no opera house”.",
+  "“It has happened to other people since then.”",
+  "After hours comparing prices at night, “they saw a bargain”.",
+  [
+   "Bargain: “they saw a bargain”.",
+   "It comes after they saw a…"
+  ],
+  "He thinks that a trip with no surprises is not very interesting."
+ ],
+ "listening": [
+  "“They said the motor had broken.”",
+  "A family of four, Helen and her brother, and the old man.",
+  [
+   "“My battery had died.”",
+   "You have to charge it."
+  ],
+  "“After an hour the lights went out, and that's when I started to worry.”",
+  "He had worked there for thirty years and “it had stopped so many times”."
+ ],
+ "video": [
+  "Olivia went to Spain.",
+  "She had lived there for three years and wanted to show it to her boyfriend.",
+  "She left that part to him, so everything was a surprise.",
+  "She visited two friends she had met while living in Spain.",
+  "Be desperate to = want something very much."
+ ],
+ "vocab": [
+  "far from the places tourists usually visit",
+  "begin a journey",
+  "be stuck somewhere with no way to leave",
+  "go somewhere quiet to escape daily life",
+  "travel spending very little",
+  "feel tired after a long flight",
+  "happen as you expected",
+  "meet someone by chance",
+  "enjoy yourself enormously",
+  "want to travel or move somewhere new",
+  "visit the famous places of a city",
+  "in a remote place"
+ ]
+}

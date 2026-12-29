@@ -1,0 +1,109 @@
+{
+ "id": "u39",
+ "topic": "Conditionals, wish and alternatives to if",
+ "who": "Arthur, from Australia, about 1 minute",
+ "theory": [
+  {
+   "t": "From fact to conditional",
+   "p": "The key to these transformations: the conditional says the opposite of the fact. Present fact: second conditional. Past fact: third. I'm tired, so I won't go = If I weren't tired, I'd go.",
+   "w": "If I didn't sleep, I wouldn't fail ✗ for a past fact: If I had slept, I wouldn't have failed."
+  },
+  {
+   "t": "Wish: from fact to wish",
+   "p": "It also changes from positive to negative. I don't have time = I wish I had time. I ate too much = I wish I hadn't eaten so much. It's a pity and I regret are common clues.",
+   "w": "I regret I didn't go = I wish I went ✗. Past fact: I wish I had gone."
+  },
+  {
+   "t": "Unless, provided that, as long as",
+   "p": "Unless = if not. Provided that and as long as = only if. Use the present after them, even about the future.",
+   "w": "Unless you don't rest ✗. Already negative: Unless you rest."
+  },
+  {
+   "t": "In case, otherwise and or else",
+   "p": "In case = as a precaution; it does not mean if. Otherwise and or else = if not. If you don't stop, you'll get ill = Stop, otherwise you'll get ill.",
+   "w": "Call me in case you need help ✗ if you mean only when you need it: Call me if you need help."
+  }
+ ],
+ "grammar": [
+  "Past fact: third conditional.",
+  "Present fact: wish + past.",
+  "Only if the doctor agrees: provided that.",
+  "As a precaution: in case.",
+  [
+   "Present fact: If I had…, I could…",
+   "Can't becomes positive: could."
+  ],
+  [
+   "Can't becomes could.",
+   "Use could."
+  ],
+  [
+   "Unless = if not, with a positive verb.",
+   "Begin with unless."
+  ],
+  [
+   "Otherwise = if not. Or is also possible.",
+   "It means if not."
+  ],
+  [
+   "Past fact: would not have been + participle.",
+   "Use wouldn't have been."
+  ],
+  [
+   "Regret about the past: wish + past perfect.",
+   "Make not going positive."
+  ],
+  [
+   "Only if = as long as.",
+   "Continue with long as."
+  ],
+  [
+   "Without = if… hadn't.",
+   "Use hadn't helped her."
+  ]
+ ],
+ "reading": [
+  "One in five wouldn't go “if they weren't lonely”.",
+  "The link worker “goes along the first time”.",
+  [
+   "Crucial: “That last part is crucial”.",
+   "It is an adjective that Dr Nwosu uses."
+  ],
+  [
+   "Safe: “a safe place to walk”.",
+   "It describes a place to walk."
+  ],
+  "She shares some doubts, “A choir doesn't replace therapy”, but she sees results."
+ ],
+ "listening": [
+  "She falls asleep in class, and “at night I'm wide awake”.",
+  "“Charge it in the kitchen.”",
+  [
+   "“No coffee after four.”",
+   "It is a drink."
+  ],
+  "“A video of a cat on a skateboard.”",
+  "She wrote about it “in capital letters”, and he thinks that sleep would have helped."
+ ],
+ "video": [
+  "He prefers modern medicine, although he has used both.",
+  "They use traditional Chinese medicine: boiled roots and herbs.",
+  "Because there is research and proof behind each treatment.",
+  "He trained as a health professional.",
+  "Ailment = an illness, usually not a serious one."
+ ],
+ "vocab": [
+  "food with the right mix for your health",
+  "feel very worried and tense",
+  "get well after an illness",
+  "it's better to avoid a problem than to solve it",
+  "be likely to suffer from something",
+  "a way of living with very little exercise",
+  "the state of being healthy and happy",
+  "not sleepy at all",
+  "an extra, usually bad, result of a medicine",
+  "have a bad effect after some time",
+  "not too much",
+  "a feeling of not being worried"
+ ]
+}

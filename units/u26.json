@@ -1,0 +1,599 @@
+{
+ "id": "u26",
+ "title": "Then and now",
+ "topic": "Present continuous e introducción al pasado",
+ "theory": [
+  {
+   "t": "Present continuous: ahora mismo",
+   "p": "Am, is o are + verbo en -ing. Ojo con la ortografía: make → making, swim → swimming, study → studying.",
+   "x": [
+    "She's making a cake.",
+    "They're swimming.",
+    "What are you doing?"
+   ],
+   "w": "He is swiming ✗. Se dobla la consonante: He is swimming."
+  },
+  {
+   "t": "Was y were: el pasado de be",
+   "p": "I, he, she, it was. You, we, they were. Negativa: wasn't, weren't. En la pregunta van delante: Were you…? There was y there were = había.",
+   "x": [
+    "I was ill yesterday.",
+    "Were you at home?",
+    "There were two cinemas."
+   ],
+   "w": "We was happy ✗. Con we: We were happy."
+  },
+  {
+   "t": "Past simple regular: -ed",
+   "p": "Los verbos regulares añaden -ed con todas las personas: play → played, stop → stopped, study → studied, live → lived. No hay -s en he o she.",
+   "x": [
+    "We watched a film.",
+    "She studied all night.",
+    "It rained yesterday."
+   ],
+   "w": "He plaied ✗. Vocal + y no cambia: He played."
+  },
+  {
+   "t": "Yesterday, last, ago",
+   "p": "Marcan el pasado: yesterday, last week, in 2015, two years ago. Ago va detrás del tiempo. No se pone the delante de last.",
+   "x": [
+    "I visited Rome last summer.",
+    "They moved here five years ago."
+   ],
+   "w": "Ago two years ✗. Ago va detrás: two years ago."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Look! The cat ___ on my homework.",
+   "o": [
+    "is sleeping",
+    "sleeps",
+    "sleeping",
+    "slept"
+   ],
+   "w": "Pasa ahora mismo (Look!): is sleeping.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My grandparents ___ teachers.",
+   "o": [
+    "were",
+    "was",
+    "are be",
+    "did"
+   ],
+   "w": "Con they: were.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ tennis last Sunday.",
+   "o": [
+    "played",
+    "play",
+    "plaied",
+    "are playing"
+   ],
+   "w": "Last Sunday es pasado: played.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I started this school two years ___.",
+   "o": [
+    "ago",
+    "last",
+    "before",
+    "yesterday"
+   ],
+   "w": "Ago va detrás del tiempo: two years ago.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Be quiet! Dad ___ (write) an email.",
+   "a": [
+    "is writing",
+    "'s writing"
+   ],
+   "w": "Write pierde la e: is writing.",
+   "h": "Write pierde la e final.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ you at the concert last night?",
+   "o": [
+    "Were",
+    "Was",
+    "Did",
+    "Are"
+   ],
+   "w": "Con you, la pregunta empieza por Were.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The bus ___ (stop) in front of the museum.",
+   "a": [
+    "stopped"
+   ],
+   "w": "Se dobla la p: stopped.",
+   "h": "Fíjate en la última consonante.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "There ___ (not be) any computers in 1950s classrooms.",
+   "a": [
+    "weren't",
+    "were not"
+   ],
+   "w": "Any computers, plural y pasado: weren't.",
+   "h": "Es plural y pasado.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm not hungry now. (yesterday)",
+   "st": "I",
+   "a": [
+    "wasn't hungry yesterday",
+    "was not hungry yesterday"
+   ],
+   "w": "El pasado de am not es wasn't.",
+   "h": "Cambia am not al pasado.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Lucy studies French. (last year)",
+   "st": "Lucy",
+   "a": [
+    "studied French last year"
+   ],
+   "w": "Study → studied, sin -s.",
+   "h": "La y cambia a -ied.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's 2026. We moved to this flat in 2023.",
+   "st": "We moved to this flat",
+   "a": [
+    "three years ago",
+    "3 years ago"
+   ],
+   "w": "De 2023 a 2026 van tres años: three years ago.",
+   "h": "Usa ago.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Tell me your activity at this moment.",
+   "st": "What",
+   "a": [
+    "are you doing",
+    "are you doing now",
+    "are you doing at the moment",
+    "are you doing at this moment"
+   ],
+   "w": "Pregunta por algo que ocurre ahora: What are you doing?",
+   "h": "Usa do en -ing.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "Two photos of the same beach",
+  "text": [
+   "Lola is standing on the beach at Port Ellis with an old photo in her hand. In the photo there are two girls in funny hats, and behind them there are ten small white houses. Lola is looking at the same place, but she isn't seeing white houses. She's looking at a big hotel and a car park.",
+   "“The girl on the left is my grandmother,” she says. “She was twelve, like me. The photo is from 1968.” In those days there weren't any cars on the beach road, and there was only one telephone in the village. It was in the baker's.",
+   "Every summer her grandmother stayed there for two months. The children played outside all day, collected shells and helped the fishermen in the evening. “They weren't bored,” says Lola. “I asked her. She laughed for five minutes.”",
+   "Today Lola is making a new photo. Her grandmother is standing on the left again, and she's wearing the same hat. It's a bit small now. “One, two, three!” Lola's phone is taking twenty photos a second. In 1968, the photographer had only one try."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is the girl on the left of the old photo?",
+    "o": [
+     "Lola's grandmother",
+     "Lola",
+     "Lola's mother",
+     "A friend of Lola's"
+    ],
+    "w": "“The girl on the left is my grandmother.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where was the telephone in 1968?",
+    "o": [
+     "In the baker's",
+     "In the hotel",
+     "On the beach",
+     "In the white houses"
+    ],
+    "w": "“It was in the baker's.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is there now in the place of the white houses?",
+    "o": [
+     "A hotel and a car park",
+     "A baker's",
+     "A new village",
+     "A fishing boat"
+    ],
+    "w": "“A big hotel and a car park.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “with nothing interesting to do”.",
+    "a": [
+     "bored"
+    ],
+    "w": "Bored = aburrido: “They weren't bored”.",
+    "h": "Va después de weren't."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did her grandmother laugh for five minutes?",
+    "o": [
+     "Lola's question was funny to her.",
+     "She was wearing a small hat.",
+     "She remembered a joke.",
+     "She didn't understand Lola."
+    ],
+    "w": "Lola le preguntó si se aburrían, y a ella la idea le pareció divertida."
+   }
+  ]
+ },
+ "listening": {
+  "title": "A video call from the past",
+  "lines": [
+   [
+    "f",
+    "Hi, Grandpa! Can you see me?"
+   ],
+   [
+    "m",
+    "I can see your nose. Move the phone a little."
+   ],
+   [
+    "f",
+    "Is that better? What are you doing?"
+   ],
+   [
+    "m",
+    "I'm sitting in the kitchen and I'm cleaning my old radio. It was my father's."
+   ],
+   [
+    "f",
+    "Does it work?"
+   ],
+   [
+    "m",
+    "It worked until last week! When I was a boy, we listened to it every night after dinner."
+   ],
+   [
+    "f",
+    "Didn't you watch TV?"
+   ],
+   [
+    "m",
+    "There wasn't one in our house. Our neighbours had one, so on Saturdays there were fifteen people in their living room."
+   ],
+   [
+    "f",
+    "Fifteen! I'm watching a series on my phone in bed."
+   ],
+   [
+    "m",
+    "Alone?"
+   ],
+   [
+    "f",
+    "Well, yes. But I'm chatting about it with my friends at the same time."
+   ],
+   [
+    "m",
+    "So you're in a big living room too. A strange one!"
+   ],
+   [
+    "f",
+    "Ha! Yes. Grandpa, can you bring the radio on Sunday? I want to see it."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the grandfather cleaning?",
+    "o": [
+     "A radio",
+     "A phone",
+     "A TV",
+     "The kitchen"
+    ],
+    "w": "“I'm cleaning my old radio.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did his family listen to the radio?",
+    "o": [
+     "After dinner",
+     "Before school",
+     "On Saturdays",
+     "In the morning"
+    ],
+    "w": "“Every night after dinner.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "On Saturdays there were ___ people in the neighbours' living room.",
+    "a": [
+     "fifteen",
+     "15"
+    ],
+    "w": "“There were fifteen people.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Where is the girl watching her series?",
+    "o": [
+     "In bed",
+     "In the kitchen",
+     "In the living room",
+     "At a friend's house"
+    ],
+    "w": "“On my phone in bed.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does he mean with “you're in a big living room too”?",
+    "o": [
+     "She watches with other people, but online.",
+     "Her bedroom is very big.",
+     "She's at the neighbours' house.",
+     "Her phone is too small."
+    ],
+    "w": "Ella ve la serie sola, pero la comenta con amigos: es como estar juntos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "last night",
+   "p": "ˌlɑːst ˈnaɪt",
+   "m": "anoche",
+   "x": "I didn't sleep well [last night].",
+   "i": "yesterday evening",
+   "c": [
+    0.2,
+    3.98
+   ]
+  },
+  {
+   "e": "the day before yesterday",
+   "p": "ðə ˌdeɪ bɪˌfɔː ˈjestədeɪ",
+   "m": "anteayer",
+   "x": "It rained [the day before yesterday].",
+   "i": "two days ago",
+   "c": [
+    4.43,
+    9.37
+   ]
+  },
+  {
+   "e": "take a photo",
+   "p": "ˌteɪk ə ˈfəʊtəʊ",
+   "m": "hacer una foto",
+   "x": "Can you [take a photo] of us?",
+   "i": "use my camera",
+   "a": [
+    "take a picture"
+   ],
+   "c": [
+    9.82,
+    13.1
+   ]
+  },
+  {
+   "e": "be born",
+   "p": "bi ˈbɔːn",
+   "m": "nacer",
+   "x": "My sister [was born] in 2020.",
+   "i": "start your life",
+   "a": [
+    "were born"
+   ],
+   "c": [
+    13.55,
+    18.53
+   ]
+  },
+  {
+   "e": "grow up",
+   "p": "ˌɡrəʊ ˈʌp",
+   "m": "crecer, hacerse mayor",
+   "x": "Children [grow up] very quickly.",
+   "i": "become an adult",
+   "c": [
+    18.98,
+    21.95
+   ]
+  },
+  {
+   "e": "in the old days",
+   "p": "ɪn ði ˈəʊld deɪz",
+   "m": "antiguamente",
+   "x": "[In the old days], people wrote letters.",
+   "i": "a long time ago",
+   "c": [
+    22.4,
+    27.53
+   ]
+  },
+  {
+   "e": "go on holiday",
+   "p": "ˌɡəʊ ɒn ˈhɒlədeɪ",
+   "m": "irse de vacaciones",
+   "x": "We [go on holiday] in August.",
+   "i": "travel somewhere to rest",
+   "c": [
+    27.98,
+    31.45
+   ]
+  },
+  {
+   "e": "at the seaside",
+   "p": "ət ðə ˈsiːsaɪd",
+   "m": "en la costa, en la playa",
+   "x": "They've got a flat [at the seaside].",
+   "i": "in a town by the sea",
+   "c": [
+    31.9,
+    36.45
+   ]
+  },
+  {
+   "e": "move house",
+   "p": "ˌmuːv ˈhaʊs",
+   "m": "mudarse",
+   "x": "We want to [move house] next year.",
+   "i": "go to live in another place",
+   "c": [
+    36.9,
+    40.34
+   ]
+  },
+  {
+   "e": "at the moment",
+   "p": "ət ðə ˈməʊmənt",
+   "m": "en este momento",
+   "x": "I'm busy [at the moment].",
+   "i": "now",
+   "c": [
+    40.79,
+    44.59
+   ]
+  },
+  {
+   "e": "pack a suitcase",
+   "p": "ˌpæk ə ˈsuːtkeɪs",
+   "m": "hacer la maleta",
+   "x": "I need to [pack a suitcase] tonight.",
+   "i": "put my clothes in a bag for a trip",
+   "a": [
+    "pack a bag"
+   ],
+   "c": [
+    45.04,
+    49.19
+   ]
+  },
+  {
+   "e": "these days",
+   "p": "ˌðiːz ˈdeɪz",
+   "m": "hoy en día",
+   "x": "[These days], everybody has a phone.",
+   "i": "in our times",
+   "c": [
+    49.64,
+    54.37
+   ]
+  }
+ ],
+ "video": {
+  "title": "How was your day?",
+  "who": "Todd, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-014-TODD-PAST-TENSE.htm",
+  "embed": "https://player.vimeo.com/video/1057737854?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Todd do first?",
+    "o": [
+     "He read a book.",
+     "He went to the beach.",
+     "He had lunch.",
+     "He went to work."
+    ],
+    "w": "Se levantó pronto y leyó un rato."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did he do at the beach?",
+    "o": [
+     "Nothing special",
+     "He swam.",
+     "He played with a ball.",
+     "He took photos."
+    ],
+    "w": "Se sentó a mirar el mar, sin hacer nada."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did he buy that day?",
+    "o": [
+     "Lunch",
+     "A book",
+     "Nothing",
+     "Clothes"
+    ],
+    "w": "Primero dice que nada, pero luego recuerda que compró el almuerzo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What day of the week was it?",
+    "o": [
+     "Sunday",
+     "Saturday",
+     "Monday",
+     "Friday"
+    ],
+    "w": "Era domingo, y al día siguiente trabajaba."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Todd “didn't feel stressed”. How did he feel?",
+    "o": [
+     "Relaxed",
+     "Angry",
+     "Worried",
+     "Bored"
+    ],
+    "w": "Stressed = estresado. Estuvo relajado todo el día."
+   }
+  ]
+ }
+}

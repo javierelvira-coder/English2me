@@ -1,0 +1,587 @@
+{
+ "id": "u40",
+ "title": "Given a chance",
+ "topic": "Pasiva con dos objetos e impersonal",
+ "theory": [
+  {
+   "t": "Pasiva con dos objetos",
+   "p": "Con give, offer, send, show, tell, teach o pay, lo habitual es empezar por la persona: She was given a prize. También es posible: A prize was given to her.",
+   "x": [
+    "I was offered a job.",
+    "The visitors were shown the laboratory."
+   ],
+   "w": "To her was given a prize ✗. Se dice: She was given a prize."
+  },
+  {
+   "t": "It is said that… y He is said to…",
+   "p": "Con say, think, believe, know, expect o report: People say that he is rich = It is said that he is rich = He is said to be rich.",
+   "x": [
+    "It is believed that the site is Roman.",
+    "The site is believed to be Roman."
+   ],
+   "w": "He is said that he is rich ✗. O It is said that…, o He is said to be…"
+  },
+  {
+   "t": "He is said to have…: algo anterior",
+   "p": "Si lo que se dice ocurrió antes, to have + participio: They think she invented it = She is thought to have invented it.",
+   "x": [
+    "The ship is believed to have sunk in 1702.",
+    "He is known to have lied."
+   ],
+   "w": "She is thought to invent it in 1900 ✗. Ocurrió antes: to have invented."
+  },
+  {
+   "t": "Be made to, be allowed to y verbos con preposición",
+   "p": "Make pierde to en activa, pero lo recupera en pasiva: They made me wait = I was made to wait. La preposición se queda junto al verbo: The patient was looked after.",
+   "x": [
+    "We were made to sign it.",
+    "The idea was laughed at."
+   ],
+   "w": "I was made wait ✗. En pasiva, con to: I was made to wait."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The winner ___ a cheque for 5,000 euros.",
+   "o": [
+    "was given",
+    "gave",
+    "was giving",
+    "has given"
+   ],
+   "w": "La persona recibe: was given.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It ___ that the universe is still growing.",
+   "o": [
+    "is believed",
+    "believes",
+    "is believing",
+    "has believed"
+   ],
+   "w": "Estructura impersonal: It is believed that.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We were made ___ our phones outside.",
+   "o": [
+    "to leave",
+    "leave",
+    "leaving",
+    "left"
+   ],
+   "w": "Make en pasiva lleva to.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The painting is thought ___ in 1650.",
+   "o": [
+    "to have been stolen",
+    "to be stealing",
+    "that was stolen",
+    "to steal"
+   ],
+   "w": "Ocurrió antes: to have been + participio.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The university offered her a place.",
+   "st": "She",
+   "a": [
+    "was offered a place by the university",
+    "was offered a place"
+   ],
+   "w": "Se empieza por la persona: was offered.",
+   "h": "Usa was offered.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "People say that this method is safe.",
+   "st": "It is",
+   "a": [
+    "said that this method is safe"
+   ],
+   "w": "It is said that + frase completa.",
+   "h": "Sigue con said that.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The teacher made us repeat the experiment.",
+   "st": "We were",
+   "a": [
+    "made to repeat the experiment by the teacher",
+    "made to repeat the experiment"
+   ],
+   "w": "En pasiva, made to.",
+   "h": "No olvides to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The new telescope is expected ___ (send) its first images in May.",
+   "a": [
+    "to send"
+   ],
+   "w": "Is expected + to + infinitivo.",
+   "h": "Usa un infinitivo.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Experts believe that the virus is harmless.",
+   "st": "The virus",
+   "a": [
+    "is believed to be harmless by experts",
+    "is believed to be harmless"
+   ],
+   "w": "Sujeto + is believed + to be.",
+   "h": "Usa is believed to…",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They think that a student discovered the comet.",
+   "st": "A student",
+   "a": [
+    "is thought to have discovered the comet"
+   ],
+   "w": "Ocurrió antes: is thought to have + participio.",
+   "h": "Usa to have discovered.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody sent me the wrong results.",
+   "st": "I",
+   "a": [
+    "was sent the wrong results"
+   ],
+   "w": "Con send, la persona puede ser el sujeto.",
+   "h": "Usa was sent.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The nurses looked after the children very well.",
+   "st": "The children",
+   "a": [
+    "were looked after very well by the nurses",
+    "were looked after very well",
+    "were very well looked after by the nurses",
+    "were very well looked after"
+   ],
+   "w": "La preposición after se mantiene.",
+   "h": "No pierdas after.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The scientists nobody was looking for",
+  "text": [
+   "In 2007, a group of internet users was given a job that computers could not do well at that time: looking at photographs of galaxies and describing their shape. The project was called Galaxy Zoo. The organisers are said to have expected it to take years. Within a day of the launch they were receiving almost seventy thousand answers an hour.",
+   "Among the volunteers was a Dutch schoolteacher, Hanny van Arkel. She noticed a strange green cloud beside one of the galaxies and asked the professionals what it was. They did not know. The object, which is now known as Hanny's Voorwerp (“Hanny's object” in Dutch), is believed to have been lit up by a galaxy whose centre has since gone quiet. A telescope in space was later used to study it.",
+   "Citizen science, as it is called, is much older than the internet. Birds have been counted by amateurs for over a century, and weather records kept by farmers and priests are still being used by climate researchers. What has changed is the scale. Today, anyone with a phone can be asked to identify a whale, read an old diary or listen for frogs.",
+   "Some scientists were doubtful at first. Can people who have not been trained be trusted? The answer seems to be yes, as long as the same picture is shown to many of them and their answers are compared. There is, however, a more uncomfortable question. Volunteers are rarely paid, and they are not always mentioned when the results are published. If somebody gives you a discovery, the least you can do is say thank you."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Galaxy Zoo grew more slowly than the organisers had expected.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Esperaban años y “within a day” ya recibían miles de respuestas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Hanny van Arkel do when she saw the green cloud?",
+    "o": [
+     "She asked the experts about it.",
+     "She gave it the name of her school.",
+     "She studied it with a space telescope.",
+     "She published an article about galaxies."
+    ],
+    "w": "“Asked the professionals what it was.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means the OPPOSITE of “professionals”.",
+    "a": [
+     "amateurs"
+    ],
+    "w": "Amateurs = aficionados: “counted by amateurs”.",
+    "h": "Cuentan pájaros desde hace un siglo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “not certain, not convinced”.",
+    "a": [
+     "doubtful"
+    ],
+    "w": "Doubtful = que tiene dudas: “doubtful at first”.",
+    "h": "Se forma con doubt."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What criticism does the text make?",
+    "o": [
+     "The volunteers' work isn't always recognised.",
+     "The volunteers' answers are usually wrong.",
+     "The volunteers discover things by accident.",
+     "The volunteers are too young to be trained."
+    ],
+    "w": "“They are not always mentioned when the results are published.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The prize that arrived late",
+  "lines": [
+   [
+    "f",
+    "Good morning. You're listening to Lab Notes. This week a scientific prize was given to a woman of ninety-one. Tom, what's the story?"
+   ],
+   [
+    "m",
+    "Well, Ruth Calder worked as a laboratory assistant in the nineteen-sixties. She was asked to test a new glue, and she noticed that it stopped bacteria."
+   ],
+   [
+    "f",
+    "That sounds important!"
+   ],
+   [
+    "m",
+    "It was. But she was told to go back to work. Then, two years later, the same discovery was published by her boss."
+   ],
+   [
+    "f",
+    "And her name wasn't mentioned?"
+   ],
+   [
+    "m",
+    "No. She's reported to have found out from a magazine at the dentist's."
+   ],
+   [
+    "f",
+    "That's terrible. So how was the truth discovered?"
+   ],
+   [
+    "m",
+    "Her notebooks were given to a museum last year, and a student was asked to read them. The dates were clear."
+   ],
+   [
+    "f",
+    "And what about the boss?"
+   ],
+   [
+    "m",
+    "He died in 1998. He's thought to have regretted it, because a letter was found in his desk. It was addressed to her, but it had never been sent."
+   ],
+   [
+    "f",
+    "What did Ruth say about the prize?"
+   ],
+   [
+    "m",
+    "She said, “I was given flowers and a very heavy glass thing. What I'd really like is my notebooks back.”"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Ruth's job?",
+    "o": [
+     "Laboratory assistant",
+     "Journalist",
+     "Museum guide",
+     "Dentist"
+    ],
+    "w": "“Worked as a laboratory assistant.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Ruth discover about the glue?",
+    "o": [
+     "It stopped bacteria.",
+     "It was too weak.",
+     "It was dangerous.",
+     "It smelled terrible."
+    ],
+    "w": "“She noticed that it stopped bacteria.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The truth was discovered when a student read her ___.",
+    "a": [
+     "notebooks"
+    ],
+    "w": "“Her notebooks were given to a museum.”",
+    "h": "Allí apuntaba sus resultados."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did Ruth learn that her boss had published it?",
+    "o": [
+     "She read about it in a magazine.",
+     "She received a letter from him.",
+     "A student told her last year.",
+     "She saw it at the museum."
+    ],
+    "w": "“From a magazine at the dentist's.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the letter suggest about the boss?",
+    "o": [
+     "He felt guilty about what he had done.",
+     "He wanted Ruth to come back to work.",
+     "He never knew that Ruth was right.",
+     "He was planning to give her the prize."
+    ],
+    "w": "Nunca se envió, pero hace pensar que “regretted it”: se arrepintió."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "break new ground",
+   "p": "ˌbreɪk ˌnjuː ˈɡraʊnd",
+   "m": "ser pionero, abrir camino",
+   "x": "Her research [breaks new ground].",
+   "i": "do something that nobody has done before",
+   "a": [
+    "break new ground"
+   ],
+   "c": [
+    0.2,
+    3.96
+   ]
+  },
+  {
+   "e": "carry out",
+   "p": "ˌkæri ˈaʊt",
+   "m": "llevar a cabo",
+   "x": "They will [carry out] more tests.",
+   "i": "do or complete",
+   "c": [
+    4.41,
+    8.01
+   ]
+  },
+  {
+   "e": "a breakthrough",
+   "p": "ə ˈbreɪkθruː",
+   "m": "un avance decisivo",
+   "x": "The vaccine was [a breakthrough] in medicine.",
+   "i": "a very important discovery",
+   "c": [
+    8.46,
+    11.88
+   ]
+  },
+  {
+   "e": "make a discovery",
+   "p": "ˌmeɪk ə dɪˈskʌvəri",
+   "m": "hacer un descubrimiento",
+   "x": "Anyone can [make a discovery] if they look carefully.",
+   "i": "find something that nobody knew about",
+   "c": [
+    12.33,
+    17.38
+   ]
+  },
+  {
+   "e": "be aware of",
+   "p": "bi əˈweər əv",
+   "m": "ser consciente de",
+   "x": "Few people [are aware of] the risks.",
+   "i": "know about",
+   "c": [
+    17.83,
+    21.14
+   ]
+  },
+  {
+   "e": "as far as we know",
+   "p": "əz ˌfɑːr əz wi ˈnəʊ",
+   "m": "que sepamos",
+   "x": "[As far as we know], the planet has no water.",
+   "i": "with the information we have today",
+   "c": [
+    21.59,
+    25.86
+   ]
+  },
+  {
+   "e": "turn out to be",
+   "p": "ˌtɜːn ˈaʊt tə bi",
+   "m": "resultar ser",
+   "x": "The green light could [turn out to be] a star.",
+   "i": "be, in the end, when the truth is known",
+   "c": [
+    26.31,
+    30.25
+   ]
+  },
+  {
+   "e": "account for",
+   "p": "əˈkaʊnt fə",
+   "m": "explicar, ser la causa de",
+   "x": "How do you [account for] these results?",
+   "i": "explain the reason for",
+   "c": [
+    30.7,
+    34.25
+   ]
+  },
+  {
+   "e": "get credit for",
+   "p": "ˌɡet ˈkredɪt fə",
+   "m": "recibir el reconocimiento por",
+   "x": "She never [got credit for] her work.",
+   "i": "be recognised for",
+   "a": [
+    "get credit for"
+   ],
+   "c": [
+    34.7,
+    38.23
+   ]
+  },
+  {
+   "e": "in the name of",
+   "p": "ɪn ðə ˈneɪm əv",
+   "m": "en nombre de",
+   "x": "Mistakes were made [in the name of] progress.",
+   "i": "using as a reason or excuse",
+   "c": [
+    38.68,
+    42.86
+   ]
+  },
+  {
+   "e": "be ahead of your time",
+   "p": "bi əˌhed əv jɔː ˈtaɪm",
+   "m": "adelantarse a su tiempo",
+   "x": "Ada Lovelace [was ahead of her time].",
+   "i": "have ideas too modern for your period",
+   "a": [
+    "be ahead of your time"
+   ],
+   "c": [
+    43.31,
+    47.13
+   ]
+  },
+  {
+   "e": "put to the test",
+   "p": "ˌpʊt tə ðə ˈtest",
+   "m": "poner a prueba",
+   "x": "The new material will be [put to the test].",
+   "i": "check the quality of",
+   "c": [
+    47.58,
+    51.64
+   ]
+  }
+ ],
+ "video": {
+  "title": "Will robots be more helpful or harmful?",
+  "who": "Preah, de Belice, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-032-Preah-Robots-Helpful-Harmful.htm",
+  "embed": "https://player.vimeo.com/video/1149851189?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Is Preah sure about the answer to the question?",
+    "o": [
+     "No, not at first",
+     "Yes, completely",
+     "Yes, and she explains why",
+     "No, and she says nothing else"
+    ],
+    "w": "Empieza diciendo que no sabe bien qué opinar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who would benefit most from a robot at home, in her opinion?",
+    "o": [
+     "People with a disability",
+     "Athletes",
+     "Young children",
+     "People who travel a lot"
+    ],
+    "w": "Personas que no pueden hacer las cosas por sí mismas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she think robots could be harmful?",
+    "o": [
+     "Healthy people would become less active.",
+     "They would be too expensive to repair.",
+     "They would make mistakes in the kitchen.",
+     "They would take jobs in factories."
+    ],
+    "w": "Nos volveríamos perezosos y dependientes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which jobs does she imagine the robot doing?",
+    "o": [
+     "Housework",
+     "Driving",
+     "Teaching",
+     "Gardening"
+    ],
+    "w": "Cocinar, limpiar, lavar y ordenar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "People could be less “inclined” to exercise. What does “inclined” mean here?",
+    "o": [
+     "likely or willing",
+     "strong enough",
+     "afraid",
+     "allowed"
+    ],
+    "w": "Inclined to = dispuesto a, con tendencia a."
+   }
+  ]
+ }
+}

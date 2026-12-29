@@ -1,0 +1,100 @@
+{
+ "id": "u25",
+ "topic": "Countable, uncountable, some, any and how much",
+ "who": "Elisabeth, from the USA, less than 1 minute",
+ "theory": [
+  {
+   "t": "Countable and uncountable",
+   "p": "Countable: a carrot, two carrots. Uncountable: pasta, milk, meat, sugar. They have no plural and no a. The verb is singular: The milk is cold.",
+   "w": "The pasta are ready ✗. Uncountable, so singular: The pasta is ready."
+  },
+  {
+   "t": "Some, any and no",
+   "p": "Some: positive sentences, offers and requests. Any: negatives and questions. No + noun means the same as not any, with a positive verb.",
+   "w": "There isn't no bread ✗. Only one negative: There isn't any bread."
+  },
+  {
+   "t": "How much and how many",
+   "p": "How much + uncountable: How much flour? How many + plural: How many plates? With prices, How much is…? or How much are…?, for one thing or more.",
+   "w": "How many money? ✗. Money is uncountable: How much money?"
+  },
+  {
+   "t": "Too much, too many, a few, a little",
+   "p": "Too much and too many: more than you want. A few (plural) and a little (uncountable): a small amount. Much and a little go with uncountable nouns; many and a few, with plurals.",
+   "w": "A few water ✗. Water is uncountable: a little water."
+  }
+ ],
+ "grammar": [
+  "Milk is uncountable: singular verb.",
+  "It is an offer: some.",
+  "Plates is plural: how many.",
+  "Cola is uncountable: too much.",
+  [
+   "It asks about the price: how much.",
+   "It asks about the price."
+  ],
+  "Biscuits is plural: a few.",
+  [
+   "Negative with a plural: any.",
+   "Three letters."
+  ],
+  "Flour is uncountable. After some, the others need a plural.",
+  [
+   "Is no cheese = isn't any cheese.",
+   "Use a positive verb."
+  ],
+  [
+   "Students is plural: how many.",
+   "Use many and are there."
+  ],
+  [
+   "A small amount of something uncountable: a little.",
+   "A few or a little?"
+  ],
+  [
+   "Pizzas is plural: too many.",
+   "It is more than you need: too…"
+  ]
+ ],
+ "reading": [
+  "“A box of food from the local shops.”",
+  "It all went: “there wasn't any left at the end”.",
+  "“There is some for a school garden.”",
+  [
+   "Bin: “put food in the bin”.",
+   "It has three letters."
+  ],
+  "A river always changes, and so do his dishes."
+ ],
+ "listening": [
+  "“Nine, with us.”",
+  "“Lily doesn't eat cheese.”",
+  [
+   "“Four bottles.”",
+   "You can put juice in them."
+  ],
+  "Last time there were too many and “nobody ate the fruit”.",
+  "“Carrots? In a cake?” shows surprise."
+ ],
+ "video": [
+  "Elisabeth likes peanut butter with banana and with jelly.",
+  "Elisabeth doesn't like beans and cheese together.",
+  "Elisabeth loves sweet and salty foods together.",
+  "Salmon with vegetables.",
+  "It shows that an example is coming."
+ ],
+ "vocab": [
+  "need to drink",
+  "a thin flat piece of food",
+  "food you bring from home to school",
+  "the biggest dish of a meal",
+  "unhealthy fast food",
+  "eat something small between meals",
+  "the paper with the price in a restaurant",
+  "when you love sugar and cakes",
+  "feel ill if you eat or touch something",
+  "the things you need to buy",
+  "have a nice smell",
+  "take what you want"
+ ]
+}

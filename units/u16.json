@@ -1,0 +1,599 @@
+{
+ "id": "u16",
+ "title": "Nice to meet you",
+ "topic": "Be, pronombres y artículos",
+ "theory": [
+  {
+   "t": "El verbo be: am, is, are",
+   "p": "Be significa ser y estar. Con I se usa am; con he, she e it, is; con you, we y they, are. Al hablar se acorta: I'm, he's, they're.",
+   "x": [
+    "I'm Laura.",
+    "She's my teacher.",
+    "We're from Spain."
+   ],
+   "w": "Is my friend ✗. En inglés siempre hay sujeto: He is my friend."
+  },
+  {
+   "t": "Negación y preguntas con be",
+   "p": "Para negar, añade not: I'm not, he isn't, they aren't. Para preguntar, pon el verbo delante: Are you…? Is she…?",
+   "x": [
+    "I'm not tired.",
+    "Are you Tom?",
+    "Where is your sister?"
+   ],
+   "w": "You are Spanish? ✗. El verbo va primero: Are you Spanish?"
+  },
+  {
+   "t": "A y an",
+   "p": "A y an significan un o una. A va delante de un sonido de consonante y an, delante de un sonido de vocal. Se usan también con los trabajos.",
+   "x": [
+    "a book",
+    "an apple",
+    "My mum is a doctor."
+   ],
+   "w": "I am student ✗. Con los trabajos hace falta a o an: I am a student."
+  },
+  {
+   "t": "The: el, la, los, las",
+   "p": "The sirve para masculino, femenino, singular y plural. Se usa cuando los dos sabéis de qué cosa habláis. No se usa con los nombres de casi todos los países.",
+   "x": [
+    "The door is open.",
+    "The keys are on the table."
+   ],
+   "w": "I'm from the Spain ✗. Sin the: I'm from Spain."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My name ___ Hugo.",
+   "o": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "w": "My name = it, así que el verbo es is.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ twelve years old.",
+   "o": [
+    "am",
+    "have",
+    "is",
+    "are"
+   ],
+   "w": "La edad se dice con be, no con have: I am twelve.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She's ___ engineer.",
+   "o": [
+    "an",
+    "a",
+    "the",
+    "one"
+   ],
+   "w": "Engineer empieza por vocal: an engineer.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ you from Italy?",
+   "o": [
+    "Are",
+    "Is",
+    "Am",
+    "Be"
+   ],
+   "w": "Con you, la pregunta empieza por Are.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Anna and Paul ___ (be) my friends.",
+   "a": [
+    "are",
+    "'re"
+   ],
+   "w": "Anna and Paul = they: are.",
+   "h": "Son dos personas: they.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It's not cold today. It ___ (not be) winter.",
+   "a": [
+    "isn't",
+    "is not",
+    "'s not"
+   ],
+   "w": "It + is + not: isn't.",
+   "h": "Usa la negación de is.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "There's only one window here. Can you close ___ window, please?",
+   "o": [
+    "the",
+    "a",
+    "an",
+    "one"
+   ],
+   "w": "Los dos saben qué ventana es: the window.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This is Marta. ___ is my cousin.",
+   "o": [
+    "She",
+    "He",
+    "It",
+    "Her"
+   ],
+   "w": "Marta es una chica: she.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He is a teacher. (pregunta)",
+   "st": "Is",
+   "a": [
+    "he a teacher"
+   ],
+   "w": "En la pregunta, is va delante de he.",
+   "h": "Cambia el orden: primero is, después he.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They are at home. (negativa)",
+   "st": "They",
+   "a": [
+    "aren't at home",
+    "are not at home",
+    "'re not at home"
+   ],
+   "w": "Are + not = aren't.",
+   "h": "Añade not detrás de are.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Lucas works in a school. He teaches music.",
+   "st": "Lucas is a",
+   "a": [
+    "music teacher",
+    "teacher",
+    "teacher of music"
+   ],
+   "w": "Con los trabajos se usa a: a music teacher.",
+   "h": "¿Qué trabajo tiene?",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Me and my brother are from Peru.",
+   "st": "We",
+   "a": [
+    "are from Peru",
+    "'re from Peru"
+   ],
+   "w": "My brother and I = we.",
+   "h": "We va con are.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The new neighbours",
+  "text": [
+   "Hello! My name is Sofia and I'm nine years old. I'm from Portugal, but now my family and I are in London. Our new flat is small and the kitchen is yellow.",
+   "Today is our first day here. There is a box in front of the door. It isn't a letter and it isn't a pizza. It's a chocolate cake! There is a card too: “Welcome to the building! We are Ben and Rose, from flat 12.”",
+   "Ben is seventy-five and he's a photographer. Rose is seventy and she's a dentist, but she isn't at work today. They are very friendly. Their cat is orange and its name is Marmalade.",
+   "My dad is happy because the cake is very good. My mum is happy because the neighbours are nice. And me? I'm happy because the cat is on my bed!"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Sofia from?",
+    "o": [
+     "Portugal",
+     "England",
+     "Spain",
+     "Brazil"
+    ],
+    "w": "Lo dice al principio: “I'm from Portugal”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is in the box?",
+    "o": [
+     "A cake",
+     "A letter",
+     "A pizza",
+     "A cat"
+    ],
+    "w": "“It's a chocolate cake!”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Rose's job?",
+    "o": [
+     "She's a dentist.",
+     "She's a photographer.",
+     "She's a teacher.",
+     "She's a cook."
+    ],
+    "w": "Rose es dentista: “she's a dentist”. El fotógrafo es Ben."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “nice and kind to other people”.",
+    "a": [
+     "friendly"
+    ],
+    "w": "Friendly = simpático, amable: “They are very friendly”.",
+    "h": "Empieza por f."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where is Marmalade at the end of the story?",
+    "o": [
+     "In Sofia's flat",
+     "In flat 12",
+     "In the street",
+     "In the box"
+    ],
+    "w": "El gato está en la cama de Sofia: “the cat is on my bed”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "At the language school",
+  "lines": [
+   [
+    "f",
+    "Good morning! Welcome to the English class. What's your name?"
+   ],
+   [
+    "m",
+    "Hello. My name is Pablo."
+   ],
+   [
+    "f",
+    "Nice to meet you, Pablo. I'm Mrs Green. Where are you from?"
+   ],
+   [
+    "m",
+    "I'm from Mexico, but my wife is from Spain."
+   ],
+   [
+    "f",
+    "Great! And how old are you, Pablo?"
+   ],
+   [
+    "m",
+    "I'm thirty-four."
+   ],
+   [
+    "f",
+    "Are you a student?"
+   ],
+   [
+    "m",
+    "No, I'm not. I'm a cook. The restaurant is near here."
+   ],
+   [
+    "f",
+    "How interesting! OK, your class is in room seven."
+   ],
+   [
+    "m",
+    "Room eleven?"
+   ],
+   [
+    "f",
+    "No, room seven. And the class is at ten o'clock, so you are early."
+   ],
+   [
+    "m",
+    "That's good. Is there a coffee machine?"
+   ],
+   [
+    "f",
+    "Yes, it's next to the door."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Pablo from?",
+    "o": [
+     "Mexico",
+     "Spain",
+     "England",
+     "Italy"
+    ],
+    "w": "Él es de México: “I'm from Mexico”. España es el país de su mujer."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Pablo's job?",
+    "o": [
+     "He's a cook.",
+     "He's a teacher.",
+     "He's a student.",
+     "He's a waiter."
+    ],
+    "w": "“I'm a cook.” Cook = cocinero."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The class is in room ___.",
+    "a": [
+     "seven",
+     "7"
+    ],
+    "w": "La profesora repite: “No, room seven”.",
+    "h": "No es el once."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How old is Pablo?",
+    "o": [
+     "34",
+     "43",
+     "24",
+     "40"
+    ],
+    "w": "“I'm thirty-four.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What time is it now?",
+    "o": [
+     "Before ten o'clock",
+     "Ten o'clock",
+     "After ten o'clock",
+     "Eleven o'clock"
+    ],
+    "w": "La clase es a las diez y él llega pronto: “you are early”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "nice to meet you",
+   "p": "ˌnaɪs tə ˈmiːt juː",
+   "m": "encantado de conocerte",
+   "x": "Hi, I'm Eva. [Nice to meet you]!",
+   "i": "I'm happy to know you now",
+   "c": [
+    0.2,
+    5.2
+   ]
+  },
+  {
+   "e": "where are you from?",
+   "p": "ˌweər ə ju ˈfrɒm",
+   "m": "¿de dónde eres?",
+   "x": "[Where are you from]? I'm from Chile.",
+   "i": "What is your country?",
+   "c": [
+    5.65,
+    10.97
+   ]
+  },
+  {
+   "e": "see you later",
+   "p": "ˌsiː ju ˈleɪtə",
+   "m": "hasta luego",
+   "x": "I'm going to class now. [See you later]!",
+   "i": "Goodbye for now",
+   "c": [
+    11.42,
+    16.0
+   ]
+  },
+  {
+   "e": "how are you?",
+   "p": "ˌhaʊ ˈɑː juː",
+   "m": "¿cómo estás?",
+   "x": "Hi, Sam. [How are you]? I'm fine, thanks.",
+   "i": "Are you well?",
+   "c": [
+    16.45,
+    23.17
+   ]
+  },
+  {
+   "e": "how old are you?",
+   "p": "ˌhaʊ ˈəʊld ə juː",
+   "m": "¿cuántos años tienes?",
+   "x": "[How old are you]? I'm fifteen.",
+   "i": "What is your age?",
+   "c": [
+    23.62,
+    27.68
+   ]
+  },
+  {
+   "e": "first name",
+   "p": "ˈfɜːst neɪm",
+   "m": "nombre de pila",
+   "x": "My [first name] is Alicia.",
+   "i": "the name before the family name",
+   "c": [
+    28.13,
+    32.24
+   ]
+  },
+  {
+   "e": "surname",
+   "p": "ˈsɜːneɪm",
+   "m": "apellido",
+   "x": "His [surname] is García.",
+   "i": "family name",
+   "a": [
+    "last name"
+   ],
+   "c": [
+    32.69,
+    35.69
+   ]
+  },
+  {
+   "e": "phone number",
+   "p": "ˈfəʊn ˌnʌmbə",
+   "m": "número de teléfono",
+   "x": "What's your [phone number]?",
+   "i": "the numbers I use to call you",
+   "c": [
+    36.14,
+    39.78
+   ]
+  },
+  {
+   "e": "excuse me",
+   "p": "ɪkˈskjuːz miː",
+   "m": "perdona (para llamar la atención)",
+   "x": "[Excuse me], is this seat free?",
+   "i": "Hello, can I ask you a question?",
+   "c": [
+    40.23,
+    44.02
+   ]
+  },
+  {
+   "e": "good night",
+   "p": "ˌɡʊd ˈnaɪt",
+   "m": "buenas noches (al irse a dormir)",
+   "x": "I'm tired. [Good night]!",
+   "i": "Sleep well",
+   "c": [
+    44.47,
+    49.26
+   ]
+  },
+  {
+   "e": "you're welcome",
+   "p": "jɔː ˈwelkəm",
+   "m": "de nada",
+   "x": "Thank you! [You're welcome].",
+   "i": "It's no problem",
+   "a": [
+    "you are welcome"
+   ],
+   "c": [
+    49.71,
+    52.92
+   ]
+  },
+  {
+   "e": "at home",
+   "p": "ət ˈhəʊm",
+   "m": "en casa",
+   "x": "My parents are [at home] today.",
+   "i": "in my house",
+   "c": [
+    53.37,
+    57.33
+   ]
+  }
+ ],
+ "video": {
+  "title": "Where are you from?",
+  "who": "Maggie, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-041-MAGGIE-WHERE-ARE-YOU-FROM.html",
+  "embed": "https://player.vimeo.com/video/1056639048?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Maggie from?",
+    "o": [
+     "Springfield",
+     "New York",
+     "Boston",
+     "London"
+    ],
+    "w": "Es de Springfield, una ciudad de Estados Unidos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Is Maggie's city big?",
+    "o": [
+     "No, it isn't.",
+     "Yes, it's very big.",
+     "Yes, it's the biggest in America.",
+     "She doesn't know."
+    ],
+    "w": "Dice que su Springfield no es grande."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is special about the name Springfield?",
+    "o": [
+     "There are many cities with this name.",
+     "It is a very new name.",
+     "It is a Spanish name.",
+     "It is the name of her family."
+    ],
+    "w": "Hay 67 ciudades con ese nombre en el país."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is there in Springfield?",
+    "o": [
+     "Rivers and lakes",
+     "Beaches",
+     "Mountains",
+     "An airport on the sea"
+    ],
+    "w": "Hay muchos ríos y lagos, pero ni playas ni montañas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Missouri is in the “middle” of America. What does “middle” mean?",
+    "o": [
+     "centre",
+     "north",
+     "coast",
+     "border"
+    ],
+    "w": "Middle = centro."
+   }
+  ]
+ }
+}

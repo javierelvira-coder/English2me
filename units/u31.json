@@ -1,0 +1,588 @@
+{
+ "id": "u31",
+ "title": "Lights, camera, action",
+ "topic": "Relativas y pronombres indefinidos",
+ "theory": [
+  {
+   "t": "Who, which y that",
+   "p": "Unen dos frases y explican de quién o de qué hablas. Who, para personas; which, para cosas; that, para las dos. No se repite el sujeto.",
+   "x": [
+    "She's the actor who won the prize.",
+    "This is a song that makes me happy."
+   ],
+   "w": "The man who he sings ✗. Sin repetir: The man who sings."
+  },
+  {
+   "t": "Where, when y whose",
+   "p": "Where, para lugares; when, para momentos; whose, para indicar de quién es algo (cuyo). Whose va seguido de un nombre.",
+   "x": [
+    "That's the cinema where we met.",
+    "I know a girl whose dad is a singer."
+   ],
+   "w": "The city where I was born in it ✗. Con where basta: The city where I was born."
+  },
+  {
+   "t": "Quitar el relativo",
+   "p": "Who, which y that se pueden quitar cuando detrás viene otro sujeto: the film (that) I saw. No se pueden quitar si son el sujeto: the film that won.",
+   "x": [
+    "The book I'm reading is great.",
+    "The people who live here are friendly."
+   ],
+   "w": "The film I saw it ✗. Sin it: The film I saw."
+  },
+  {
+   "t": "Someone, anything, nowhere, everybody",
+   "p": "Some-, any-, no- y every- se combinan con -one, -body, -thing y -where. Some-, en afirmativas; any-, en negativas y preguntas; no-, con verbo afirmativo. Todos llevan el verbo en singular.",
+   "x": [
+    "Somebody is at the door.",
+    "I didn't see anything.",
+    "Everybody knows this song."
+   ],
+   "w": "Everybody like it ✗. Verbo en singular: Everybody likes it."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "That's the woman ___ wrote the script.",
+   "o": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "w": "Una persona: who.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This is the street ___ they filmed the first scene.",
+   "o": [
+    "where",
+    "which",
+    "who",
+    "when"
+   ],
+   "w": "Un lugar: where.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There's ___ in my popcorn. Yuck!",
+   "o": [
+    "something",
+    "anything",
+    "nobody",
+    "somewhere"
+   ],
+   "w": "Frase afirmativa y una cosa: something.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Everybody ___ the ending.",
+   "o": [
+    "loves",
+    "love",
+    "loving",
+    "are love"
+   ],
+   "w": "Everybody lleva el verbo en singular: loves.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She's the singer ___ brother plays in my band.",
+   "a": [
+    "whose"
+   ],
+   "w": "El hermano de ella: whose.",
+   "h": "Indica posesión.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The film ___ last night was three hours long.",
+   "o": [
+    "we saw",
+    "we saw it",
+    "who we saw",
+    "saw we"
+   ],
+   "w": "Se puede quitar that, y no se añade it.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I looked for the tickets, but I couldn't find them ___.",
+   "a": [
+    "anywhere"
+   ],
+   "w": "Negativa y lugar: anywhere.",
+   "h": "Any + lugar.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I don't like films ___ are too violent.",
+   "o": [
+    "which",
+    "who",
+    "they",
+    "where"
+   ],
+   "w": "Cosas: which o that.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I've got a friend. She works in a theatre.",
+   "st": "I've got a friend",
+   "a": [
+    "who works in a theatre",
+    "that works in a theatre"
+   ],
+   "w": "Who sustituye a she.",
+   "h": "Une las frases con who y quita she.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We stayed in that hotel. (where)",
+   "st": "That's the hotel",
+   "a": [
+    "where we stayed"
+   ],
+   "w": "Un lugar: where. No hace falta in.",
+   "h": "Usa where y no repitas in.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There isn't anybody in the studio.",
+   "st": "There is",
+   "a": [
+    "nobody in the studio",
+    "no one in the studio"
+   ],
+   "w": "Isn't anybody = is nobody.",
+   "h": "El verbo ya es afirmativo: no-…",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My uncle gave me a camera. I love it.",
+   "st": "I love the camera",
+   "a": [
+    "my uncle gave me",
+    "that my uncle gave me",
+    "which my uncle gave me"
+   ],
+   "w": "Se puede decir con that o sin él, pero sin it.",
+   "h": "Sigue con my uncle, sin repetir it.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The noise maker",
+  "text": [
+   "When somebody in a film walks through snow, you probably don't think about potatoes. But the sound you hear might be a woman in socks who is walking on a bag of potato flour. Her name is Bea Lindqvist, and she's a Foley artist: a person who makes the everyday sounds of a film.",
+   "Why does anyone need her? “On a film set, the microphones are for the voices,” Bea explains. “Almost everything else has to be added later.” She works in a dark room that looks like a garage sale. There are eighty pairs of shoes, a car door which isn't on any car, and a bath where she records rivers, storms and, once, a whale.",
+   "Some tricks are old. Coconut shells are still the best horses, and celery makes the sound of a breaking bone. Others are her own. For a monster whose skin was wet and heavy, she used a mop and a bowl of jelly. “I couldn't eat jelly for a year,” she admits.",
+   "The strange thing about her job is that nobody notices it when it's good. “Friends say: I didn't hear anything special,” Bea laughs. “That's the nicest thing you can tell me.” She only knows one person who always hears her work: her son, who's four. Last week he pointed at a dinosaur and shouted, “That's our kitchen door!”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Bea use to make the sound of snow?",
+    "o": [
+     "Potato flour",
+     "Coconut shells",
+     "Celery",
+     "Jelly"
+    ],
+    "w": "Camina sobre “a bag of potato flour”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Bea record rivers?",
+    "o": [
+     "In a bath",
+     "In a garage",
+     "In the kitchen",
+     "In the countryside"
+    ],
+    "w": "“A bath where she records rivers, storms.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does a film need a Foley artist?",
+    "o": [
+     "The microphones on the set are for the voices.",
+     "Actors always make too much noise on the set.",
+     "Films don't have music.",
+     "Voices are added later."
+    ],
+    "w": "“The microphones are for the voices.” Lo demás se añade después."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “sees or hears something and pays attention to it”.",
+    "a": [
+     "notices"
+    ],
+    "w": "Notice = darse cuenta: “nobody notices it when it's good”. No es noticia.",
+    "h": "Es un falso amigo y va detrás de nobody."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is “I didn't hear anything special” a nice thing to say to Bea?",
+    "o": [
+     "It means her sounds seem real.",
+     "It means the film was quiet.",
+     "Her friends are polite.",
+     "She doesn't like her job."
+    ],
+    "w": "Si nadie los nota, es que parecen reales."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Extras",
+  "lines": [
+   [
+    "m",
+    "Jess! Is it true that you were in a film?"
+   ],
+   [
+    "f",
+    "Yes! Last month somebody came to my street with a list and asked: does anybody want to be an extra?"
+   ],
+   [
+    "m",
+    "An extra? What's that?"
+   ],
+   [
+    "f",
+    "Someone who's in the background and doesn't say anything. I was “woman who is waiting for a bus”."
+   ],
+   [
+    "m",
+    "And did you meet anyone famous?"
+   ],
+   [
+    "f",
+    "Well, I stood behind Marco Dell for six hours. The man who sells coffee was friendlier."
+   ],
+   [
+    "m",
+    "Six hours for one scene?"
+   ],
+   [
+    "f",
+    "Yes, because there was a pigeon that walked in front of the camera every time!"
+   ],
+   [
+    "m",
+    "Did they pay you?"
+   ],
+   [
+    "f",
+    "Sixty pounds and a sandwich which had nothing in it. But listen, I saw the film yesterday."
+   ],
+   [
+    "m",
+    "And? Can you see yourself?"
+   ],
+   [
+    "f",
+    "You can see my left arm. And the pigeon. The pigeon is there for four seconds!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is an extra?",
+    "o": [
+     "A person in the background of a film",
+     "The person who pays the actors",
+     "A famous actor",
+     "The person who carries the camera around"
+    ],
+    "w": "“Someone who's in the background and doesn't say anything.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long did the scene take?",
+    "o": [
+     "Six hours",
+     "Four seconds",
+     "Sixty minutes",
+     "One month"
+    ],
+    "w": "“I stood behind Marco Dell for six hours.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The scene was slow because of a ___.",
+    "a": [
+     "pigeon"
+    ],
+    "w": "“There was a pigeon that walked in front of the camera.” Pigeon = paloma.",
+    "h": "Es un pájaro de ciudad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was wrong with the sandwich?",
+    "o": [
+     "It was empty.",
+     "It was cold.",
+     "It was for the actor.",
+     "It was too expensive."
+    ],
+    "w": "Había “nothing in it”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is funny at the end?",
+    "o": [
+     "The bird appears more than she does.",
+     "She is the star of the film.",
+     "She fell asleep during the whole film.",
+     "The actor remembers her name."
+    ],
+    "w": "De ella solo se ve un brazo, y la paloma sale cuatro segundos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be on",
+   "p": "bi ˈɒn",
+   "m": "emitirse, estar en cartelera",
+   "x": "What [is on] at the cinema tonight?",
+   "i": "be shown on TV or at the cinema",
+   "a": [
+    "'s on"
+   ],
+   "c": [
+    0.2,
+    3.41
+   ]
+  },
+  {
+   "e": "play the part of",
+   "p": "ˌpleɪ ðə ˈpɑːt əv",
+   "m": "hacer el papel de",
+   "x": "She will [play the part of] the queen.",
+   "i": "act as",
+   "a": [
+    "play the role of"
+   ],
+   "c": [
+    3.86,
+    7.94
+   ]
+  },
+  {
+   "e": "a happy ending",
+   "p": "ə ˌhæpi ˈendɪŋ",
+   "m": "un final feliz",
+   "x": "I prefer films with [a happy ending].",
+   "i": "a finish where everything goes well",
+   "c": [
+    8.39,
+    12.46
+   ]
+  },
+  {
+   "e": "be based on",
+   "p": "bi ˈbeɪst ɒn",
+   "m": "estar basado en",
+   "x": "The film [is based on] a true story.",
+   "i": "take its idea from",
+   "c": [
+    12.91,
+    17.3
+   ]
+  },
+  {
+   "e": "sold out",
+   "p": "ˌsəʊld ˈaʊt",
+   "m": "agotado (sin entradas)",
+   "x": "Sorry, the concert is [sold out].",
+   "i": "with no tickets left",
+   "c": [
+    17.75,
+    21.73
+   ]
+  },
+  {
+   "e": "special effects",
+   "p": "ˌspeʃl ɪˈfekts",
+   "m": "efectos especiales",
+   "x": "The [special effects] cost a fortune.",
+   "i": "images made with a computer for a film",
+   "c": [
+    22.18,
+    27.24
+   ]
+  },
+  {
+   "e": "the main character",
+   "p": "ðə ˌmeɪn ˈkærəktə",
+   "m": "el protagonista",
+   "x": "[The main character] is a detective.",
+   "i": "the most important person in the story",
+   "c": [
+    27.69,
+    32.39
+   ]
+  },
+  {
+   "e": "sing along",
+   "p": "ˌsɪŋ əˈlɒŋ",
+   "m": "cantar a la vez que la música",
+   "x": "It's a great song to [sing along] to.",
+   "i": "join in with the words of a song",
+   "c": [
+    32.84,
+    36.72
+   ]
+  },
+  {
+   "e": "live music",
+   "p": "ˌlaɪv ˈmjuːzɪk",
+   "m": "música en directo",
+   "x": "There's [live music] here on Fridays.",
+   "i": "musicians who play in front of you",
+   "c": [
+    37.17,
+    41.02
+   ]
+  },
+  {
+   "e": "catchy tune",
+   "p": "ˌkætʃi ˈtjuːn",
+   "m": "melodía pegadiza",
+   "x": "It's a [catchy tune]. I can't stop singing it!",
+   "i": "music that stays in your head",
+   "c": [
+    41.47,
+    46.88
+   ]
+  },
+  {
+   "e": "turn up",
+   "p": "ˌtɜːn ˈʌp",
+   "m": "subir (el volumen)",
+   "x": "Can you [turn up] the volume?",
+   "i": "make louder",
+   "c": [
+    47.33,
+    49.94
+   ]
+  },
+  {
+   "e": "fall in love with",
+   "p": "ˌfɔːl ɪn ˈlʌv wɪð",
+   "m": "enamorarse de",
+   "x": "In the film, two spies [fall in love with] each other.",
+   "i": "start to love",
+   "c": [
+    50.39,
+    55.76
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your favorite movie?",
+  "who": "Rocio, de Colombia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-048-Rocio-Favorite-Movie.htm",
+  "embed": "https://player.vimeo.com/video/1136705183?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which film does Rocio choose?",
+    "o": [
+     "Love Actually",
+     "Home Alone",
+     "Frozen",
+     "Titanic"
+    ],
+    "w": "Elige Love Actually."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the film about?",
+    "o": [
+     "Several love stories",
+     "One married couple",
+     "A family who gets lost",
+     "Two friends who travel"
+    ],
+    "w": "Son unas diez historias distintas sobre el amor."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "When does Rocio usually watch it?",
+    "o": [
+     "Every December",
+     "Every summer",
+     "On rainy days",
+     "On birthdays"
+    ],
+    "w": "Lo ve cada diciembre, por Navidad."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who does Rocio watch it with?",
+    "o": [
+     "Family",
+     "Classmates",
+     "Nobody",
+     "A neighbour"
+    ],
+    "w": "Con su madre o con su familia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Rocio says it's “hard to pick one”. What does “pick” mean?",
+    "o": [
+     "choose",
+     "forget",
+     "find",
+     "understand"
+    ],
+    "w": "Pick = elegir."
+   }
+  ]
+ }
+}

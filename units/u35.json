@@ -1,0 +1,589 @@
+{
+ "id": "u35",
+ "title": "Ten years from now",
+ "topic": "Futuros avanzados",
+ "theory": [
+  {
+   "t": "Will, going to, present continuous y present simple",
+   "p": "Will: predicciones y decisiones del momento. Going to: intenciones o indicios. Present continuous: citas ya cerradas. Present simple: horarios y calendarios.",
+   "x": [
+    "The train leaves at 9.05.",
+    "I'm seeing the dentist on Friday.",
+    "Look out! It's going to fall."
+   ],
+   "w": "The exam will starts at ten ✗. Horario: The exam starts at ten."
+  },
+  {
+   "t": "Future continuous: will be + -ing",
+   "p": "Algo que estará en marcha en un momento futuro. También sirve para preguntar por los planes de alguien con cortesía: Will you be using the car tonight?",
+   "x": [
+    "This time next week we'll be lying on a beach.",
+    "In 2050 people will be living on Mars."
+   ],
+   "w": "At eight I'll have dinner ✗ si quieres decir que estarás en ello: I'll be having dinner."
+  },
+  {
+   "t": "Future perfect: will have + participio",
+   "p": "Algo que ya estará terminado antes de un momento futuro. Suele ir con by. Will have been + -ing destaca la duración hasta ese momento.",
+   "x": [
+    "By June I'll have finished my degree.",
+    "In May I'll have been working here for a year."
+   ],
+   "w": "Until Friday I will have finished ✗. Fecha límite: By Friday."
+  },
+  {
+   "t": "Be about to, be due to, be likely to",
+   "p": "Be about to: estar a punto de. Be due to: estar previsto. Be likely to: ser probable que. Los tres van seguidos de infinitivo.",
+   "x": [
+    "The film is about to start.",
+    "She's due to arrive at six.",
+    "Prices are likely to rise."
+   ],
+   "w": "It is likely that rains ✗. Se dice: It is likely to rain."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Hurry! The last bus ___ at midnight.",
+   "o": [
+    "leaves",
+    "will have left",
+    "is leave",
+    "leaving"
+   ],
+   "w": "Es un horario: present simple.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Don't call at nine. I ___ a football match on TV.",
+   "o": [
+    "'ll be watching",
+    "'ll have watched",
+    "watch",
+    "'ve watched"
+   ],
+   "w": "Estará en marcha a esa hora: will be + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'll have finished the report ___ Monday.",
+   "o": [
+    "by",
+    "until",
+    "since",
+    "in"
+   ],
+   "w": "Fecha límite: by.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Quick, take a photo! The sun is ___ to go down.",
+   "o": [
+    "about",
+    "due for",
+    "near",
+    "likely that"
+   ],
+   "w": "Be about to = estar a punto de.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "This time tomorrow, we ___ (fly) over the Atlantic.",
+   "a": [
+    "will be flying",
+    "'ll be flying"
+   ],
+   "w": "En marcha en un momento futuro: will be flying.",
+   "h": "This time tomorrow pide will be…",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "By 2035, the city ___ (plant) a million trees.",
+   "a": [
+    "will have planted"
+   ],
+   "w": "Terminado antes de 2035: will have planted.",
+   "h": "By + fecha: will have…",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "House prices are ___ to fall next year, according to experts.",
+   "o": [
+    "likely",
+    "probably",
+    "possible",
+    "maybe"
+   ],
+   "w": "Be likely to + infinitivo. Probably iría con will.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We ___ Laura for lunch on Sunday. She's already booked the table.",
+   "o": [
+    "'re meeting",
+    "meet",
+    "'ll have met",
+    "will to meet"
+   ],
+   "w": "Cita ya cerrada: present continuous.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The new hospital will probably open in March. (likely)",
+   "st": "The new hospital is",
+   "a": [
+    "likely to open in March"
+   ],
+   "w": "Will probably = is likely to.",
+   "h": "Sigue con likely to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I started working here in June 2025. (by next June, for two years)",
+   "st": "By June 2027, I will",
+   "a": [
+    "have been working here for two years",
+    "have worked here for two years",
+    "have been working here for 2 years"
+   ],
+   "w": "Duración hasta un momento futuro: will have been working.",
+   "h": "Usa have been working.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "What are your plans for this time next year? Travelling around Asia?",
+   "st": "Will you be",
+   "a": [
+    "travelling around Asia this time next year",
+    "traveling around Asia this time next year",
+    "travelling around Asia"
+   ],
+   "w": "Algo en marcha en un momento futuro.",
+   "h": "Usa el verbo en -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The plane should land at 18.40, according to the timetable. (due)",
+   "st": "The plane is",
+   "a": [
+    "due to land at 18.40",
+    "due to land at 18:40"
+   ],
+   "w": "Be due to = estar previsto.",
+   "h": "Usa due to.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Letters to my future self",
+  "text": [
+   "Every September, the first class at Ashdown College is the same. The students write a letter to themselves, put it in an envelope and give it to Ms Rahman, the chemistry teacher. She doesn't open the letters. She keeps them in a metal box and posts them exactly ten years later.",
+   "This autumn she is about to post the hundredth one. “I'm likely to lose some of them, because people move,” she says, “but parents are very helpful.” Most students write about jobs and houses. A few make predictions, and they are usually wrong. In 2016, one boy was sure that by now nobody would be driving. Another wrote only one line: “I hope you've learned to cook.”",
+   "Not all of them enjoy the experience. Freya Dunn, now 26, opened hers in the kitchen of a flat she shares with three other people. “By the time you read this, you'll have become a surgeon and you'll be living in Canada,” it said. She works in a garden centre, forty minutes from the college. “I cried for ten minutes,” she says. “And then I laughed, because at sixteen I fainted every time I saw blood.”",
+   "Freya has written a new letter, although nobody asked her to. This one contains no plans, just questions. Will you be sleeping well? Will you have forgiven your brother? “Ten years from now, I don't want to be reading a list of things I haven't done,” she explains. Ms Rahman, who is due to retire in the spring, has already chosen the colleague who will be looking after the box. She has also written a letter of her own. She won't say what's in it."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Ms Rahman do with the letters?",
+    "o": [
+     "She sends them after ten years.",
+     "She reads them to the class every year.",
+     "She gives them back in the spring.",
+     "She sends them to the students' parents."
+    ],
+    "w": "“Posts them exactly ten years later.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Ms Rahman has been doing this for a hundred years.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Lo que llega a cien son las cartas: “the hundredth one”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Freya laugh in the end?",
+    "o": [
+     "Her old plan was never realistic.",
+     "Her flatmates told her a good joke.",
+     "She has finally moved to Canada.",
+     "Somebody else had written the letter."
+    ],
+    "w": "Quería ser cirujana y se desmayaba al ver sangre: “I fainted every time I saw blood”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “stopped being angry with somebody”.",
+    "a": [
+     "forgiven"
+    ],
+    "w": "Forgive, forgave, forgiven = perdonar.",
+    "h": "Es un participio y habla del hermano."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How is Freya's new letter different?",
+    "o": [
+     "It asks how she is, not what she has achieved.",
+     "It is addressed to Ms Rahman and her colleague.",
+     "It gives more details about her future career.",
+     "It will be opened much sooner than the first one."
+    ],
+    "w": "Ya no lleva planes, “just questions”, y las preguntas hablan de su bienestar."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The city of 2040",
+  "lines": [
+   [
+    "m",
+    "Good evening. The city council has just presented its plan for 2040, and Dr Lena Fox helped to write it. Dr Fox, what will our streets look like?"
+   ],
+   [
+    "f",
+    "Greener and quieter. By 2040 we'll have replaced a third of the car parks with gardens."
+   ],
+   [
+    "m",
+    "A third! And where will people be leaving their cars?"
+   ],
+   [
+    "f",
+    "Many of them won't own one. They'll be sharing cars, or using the new tram, which is due to open in 2031."
+   ],
+   [
+    "m",
+    "Some shop owners say they're likely to lose customers."
+   ],
+   [
+    "f",
+    "I understand the worry. But in other cities, sales went up when the cars left. People who walk stop more often."
+   ],
+   [
+    "m",
+    "What about older people, who can't walk far?"
+   ],
+   [
+    "f",
+    "That's a fair question, and the first plan didn't answer it. So we've added electric minibuses. They'll be running every ten minutes."
+   ],
+   [
+    "m",
+    "And the cost?"
+   ],
+   [
+    "f",
+    "High. I'm not going to hide that. But we'll have saved the same amount in health care by about 2050."
+   ],
+   [
+    "m",
+    "Will you still be living here then?"
+   ],
+   [
+    "f",
+    "I hope so! I'll be seventy-eight, and I'm planning to use those minibuses."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What will take the place of some car parks?",
+    "o": [
+     "Gardens",
+     "Tram stops",
+     "New shops",
+     "Health centres"
+    ],
+    "w": "“Replaced a third of the car parks with gardens.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When is the tram going to open?",
+    "o": [
+     "In 2031",
+     "In 2030",
+     "In 2040",
+     "In 2050"
+    ],
+    "w": "“Which is due to open in 2031.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The minibuses will be running every ten ___.",
+    "a": [
+     "minutes"
+    ],
+    "w": "“They'll be running every ten minutes.”",
+    "h": "Es una unidad de tiempo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does Dr Fox answer the shop owners?",
+    "o": [
+     "She gives the example of other cities.",
+     "She says that they are not telling the truth.",
+     "She promises them free car parks.",
+     "She admits that they will lose money."
+    ],
+    "w": "“In other cities, sales went up when the cars left.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Dr Fox admit about the first plan?",
+    "o": [
+     "It forgot some people's needs.",
+     "It was too cheap to be serious.",
+     "It was copied from another city.",
+     "It had already been rejected twice."
+    ],
+    "w": "No respondía a los mayores: “the first plan didn't answer it”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "in the near future",
+   "p": "ɪn ðə ˌnɪə ˈfjuːtʃə",
+   "m": "en un futuro próximo",
+   "x": "We hope to move [in the near future].",
+   "i": "quite soon",
+   "c": [
+    0.2,
+    4.23
+   ]
+  },
+  {
+   "e": "have high hopes for",
+   "p": "hæv ˌhaɪ ˈhəʊps fə",
+   "m": "tener muchas esperanzas puestas en",
+   "x": "We [have high hopes for] this project.",
+   "i": "expect great success from",
+   "c": [
+    4.68,
+    8.72
+   ]
+  },
+  {
+   "e": "pursue a career",
+   "p": "pəˌsjuː ə kəˈrɪə",
+   "m": "dedicarse profesionalmente a algo",
+   "x": "She wants to [pursue a career] in music.",
+   "i": "follow a profession",
+   "c": [
+    9.17,
+    13.25
+   ]
+  },
+  {
+   "e": "keep your options open",
+   "p": "ˌkiːp jɔːr ˈɒpʃnz ˌəʊpən",
+   "m": "no cerrarse puertas",
+   "x": "Don't sign yet: [keep your options open].",
+   "i": "wait before you decide",
+   "c": [
+    13.7,
+    18.24
+   ]
+  },
+  {
+   "e": "follow your heart",
+   "p": "ˌfɒləʊ jɔː ˈhɑːt",
+   "m": "seguir los dictados del corazón",
+   "x": "If you can't decide, [follow your heart].",
+   "i": "do what you feel is right for you",
+   "c": [
+    18.69,
+    22.72
+   ]
+  },
+  {
+   "e": "aim for",
+   "p": "ˈeɪm fə",
+   "m": "aspirar a",
+   "x": "You should [aim for] a better mark.",
+   "i": "try to achieve",
+   "c": [
+    23.17,
+    26.63
+   ]
+  },
+  {
+   "e": "in the pipeline",
+   "p": "ɪn ðə ˈpaɪplaɪn",
+   "m": "en preparación, en proyecto",
+   "x": "There are two new films [in the pipeline].",
+   "i": "being prepared now",
+   "c": [
+    27.08,
+    30.66
+   ]
+  },
+  {
+   "e": "a dead-end job",
+   "p": "ə ˌded end ˈdʒɒb",
+   "m": "un trabajo sin futuro",
+   "x": "He left [a dead-end job] to study design.",
+   "i": "work with no possibility of promotion",
+   "c": [
+    31.11,
+    35.53
+   ]
+  },
+  {
+   "e": "earn a living",
+   "p": "ˌɜːn ə ˈlɪvɪŋ",
+   "m": "ganarse la vida",
+   "x": "It's hard to [earn a living] as a writer.",
+   "i": "make enough money to live on",
+   "a": [
+    "make a living"
+   ],
+   "c": [
+    35.98,
+    39.67
+   ]
+  },
+  {
+   "e": "take a gap year",
+   "p": "ˌteɪk ə ˈɡæp jɪə",
+   "m": "tomarse un año sabático",
+   "x": "I'd like to [take a gap year] before university.",
+   "i": "stop studying for twelve months",
+   "c": [
+    40.12,
+    44.62
+   ]
+  },
+  {
+   "e": "it's only a matter of time",
+   "p": "ɪts ˌəʊnli ə ˌmætər əv ˈtaɪm",
+   "m": "es solo cuestión de tiempo",
+   "x": "They'll find out. [It's only a matter of time].",
+   "i": "It will happen, we just don't know when",
+   "a": [
+    "it is only a matter of time"
+   ],
+   "c": [
+    45.07,
+    50.78
+   ]
+  },
+  {
+   "e": "get off the ground",
+   "p": "ˌɡet ɒf ðə ˈɡraʊnd",
+   "m": "arrancar, ponerse en marcha",
+   "x": "The project will never [get off the ground] without money.",
+   "i": "start successfully",
+   "c": [
+    51.23,
+    55.77
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your dream job?",
+  "who": "Eulices, de Costa Rica, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-036-Eulices-Dream-Job.htm",
+  "embed": "https://player.vimeo.com/video/744883167?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which industry would Eulices like to work in?",
+    "o": [
+     "Video games",
+     "Tourism",
+     "Music",
+     "Cinema"
+    ],
+    "w": "Siempre ha querido entrar en el sector de los videojuegos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What else would Eulices like to do, apart from making games?",
+    "o": [
+     "Write about them",
+     "Sell them in a shop",
+     "Translate them",
+     "Teach people to play"
+    ],
+    "w": "Le gustaría cubrir el sector como periodista."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Eulices say about games compared with other media?",
+    "o": [
+     "They keep innovating more than the others.",
+     "They are cheaper to make than films.",
+     "They are easier to understand.",
+     "They are losing popularity."
+    ],
+    "w": "Cree que avanzan de un modo que otros medios no logran."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What problem is there in Costa Rica?",
+    "o": [
+     "Few games are developed there.",
+     "Computers are too expensive.",
+     "There are no conventions at all.",
+     "Nobody there likes video games."
+    ],
+    "w": "No es un país con mucho desarrollo de videojuegos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Journalists “cover” an event. What do they do?",
+    "o": [
+     "They report on it.",
+     "They hide it.",
+     "They pay for it.",
+     "They organise it."
+    ],
+    "w": "Cover = informar sobre algo."
+   }
+  ]
+ }
+}

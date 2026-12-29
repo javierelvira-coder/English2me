@@ -1,0 +1,592 @@
+{
+ "id": "u48",
+ "title": "Thought to be lost",
+ "topic": "Pasiva impersonal y have something done",
+ "theory": [
+  {
+   "t": "Impersonal con distancia: is thought to, is alleged to",
+   "p": "Say, think, believe, allege, claim, rumour y understand permiten informar sin comprometerse: He is alleged to be hiding abroad. Con there: There are thought to be only six left.",
+   "x": [
+    "The painting is understood to be genuine.",
+    "There is believed to be a second copy."
+   ],
+   "w": "It is thought to be six copies ✗. Con there y plural: There are thought to be six copies."
+  },
+  {
+   "t": "El infinitivo marca el tiempo",
+   "p": "To be: ahora. To be doing: en marcha. To have done: antes. To have been done: antes y en pasiva. He is said to have been offered a fortune.",
+   "x": [
+    "She is reported to be writing a book.",
+    "The jewels are believed to have been sold."
+   ],
+   "w": "The ship is thought to sink in 1780 ✗. Ocurrió antes: to have sunk."
+  },
+  {
+   "t": "Have o get something done, más allá del encargo",
+   "p": "Encargo: We had it valued. Desgracia: He had his licence taken away. Logro con esfuerzo: We finally got it finished. Won't have + persona + -ing expresa que no se tolera algo.",
+   "x": [
+    "I won't have you speaking to her like that.",
+    "Did you get the lock changed?"
+   ],
+   "w": "I won't have you to speak like that ✗. Con -ing: I won't have you speaking like that."
+  },
+  {
+   "t": "Pasivas con -ing, being y need",
+   "p": "Detrás de preposición o de verbos como remember, resent y avoid: being + participio. Need, want y deserve + -ing equivalen a una pasiva. Be to be + participio: lo que está previsto o debe hacerse.",
+   "x": [
+    "She resents being ignored.",
+    "The roof wants mending.",
+    "The files are to be destroyed."
+   ],
+   "w": "He denied to be paid ✗. Con -ing: He denied being paid."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ thought to be fewer than twenty of these stamps left.",
+   "o": [
+    "are",
+    "is",
+    "have",
+    "it is"
+   ],
+   "w": "Con there, el verbo concuerda con twenty stamps: are.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The thieves are believed ___ through the roof.",
+   "o": [
+    "to have got in",
+    "to get in",
+    "getting in",
+    "that they got in"
+   ],
+   "w": "Ocurrió antes: to have + participio.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We should have the necklace ___ before we sell it.",
+   "o": [
+    "valued",
+    "to value",
+    "valuing",
+    "value"
+   ],
+   "w": "Have + cosa + participio.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He strongly objects to ___ as an amateur.",
+   "o": [
+    "being described",
+    "be described",
+    "describing",
+    "be describing"
+   ],
+   "w": "To es preposición: being + participio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The minister is rumoured ___ (consider) her resignation at this very moment.",
+   "a": [
+    "to be considering"
+   ],
+   "w": "En marcha ahora mismo: to be + -ing.",
+   "h": "At this very moment: infinitivo continuo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I won't have you ___ my guests like that.",
+   "o": [
+    "insulting",
+    "to insult",
+    "insulted",
+    "have insulted"
+   ],
+   "w": "Won't have + persona + -ing: no lo tolero.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "All the documents are ___ (return) by noon tomorrow.",
+   "a": [
+    "to be returned"
+   ],
+   "w": "Be to be + participio: instrucción o plan oficial.",
+   "h": "Instrucción oficial en pasiva: to be…",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "It ___ that the two men had never met.",
+   "o": [
+    "was alleged",
+    "alleged",
+    "was alleging",
+    "has alleged"
+   ],
+   "w": "Pasiva impersonal: It was alleged that.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People say the letters were burned by his widow.",
+   "st": "The letters are",
+   "a": [
+    "said to have been burned by his widow",
+    "said to have been burnt by his widow"
+   ],
+   "w": "Anterior y en pasiva: to have been burned.",
+   "h": "Infinitivo perfecto pasivo: to have been…",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Experts think that there is a secret room behind the wall.",
+   "st": "There",
+   "a": [
+    "is thought to be a secret room behind the wall",
+    "is thought by experts to be a secret room behind the wall"
+   ],
+   "w": "There is thought to be + nombre.",
+   "h": "Usa is thought to be.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They took away his passport at the border. (had)",
+   "st": "He",
+   "a": [
+    "had his passport taken away at the border",
+    "had his passport taken away"
+   ],
+   "w": "Desgracia: had + cosa + participio.",
+   "h": "Usa had his passport…",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't remember anyone telling me about the auction.",
+   "st": "I don't remember",
+   "a": [
+    "being told about the auction",
+    "having been told about the auction"
+   ],
+   "w": "Remember + being + participio.",
+   "h": "Usa being told.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The map in the wrong drawer",
+  "text": [
+   "For a hundred and forty years, the Halloran map was one of those objects more useful to novelists than to historians. It was known to have existed, since two travellers had described it. It was alleged to show a harbour on a stretch of coast where no harbour has ever been found. And it was generally assumed to have been destroyed in the fire that swept through the Halloran family library in 1883. Three books had been written about it, none of which had been troubled by the absence of the map itself.",
+   "In March, a trainee archivist named Yusuf Demir was having a filing cabinet moved in a provincial records office when a drawer fell open. Inside, catalogued in immaculate handwriting as “Wallpaper sample, damaged”, lay a sheet of vellum with a coastline on it. “I'd love to say that I recognised it,” Demir told reporters. “I had it photographed because I thought the wallpaper was rather nice.”",
+   "The photograph did what a century of scholarship had not. Within a week the sheet had been examined by four specialists, three of whom declared it genuine. The fourth, Dr Marguerite Sallis, is understood to be preparing a dissenting report. The ink, she points out, has yet to be tested, and she resents being portrayed as a killjoy. “Everybody wants it to be real,” she says. “That is precisely the moment at which one should have things checked.”",
+   "As for the harbour, it is there, neatly drawn, with an anchor beside it. Local fishermen, on being shown the image, were unimpressed. The inlet, they explained, silts up every few decades and is then reopened by a storm; their grandparents had sheltered in it. Nobody had thought to mention it, because nobody had ever asked. The records office has since had every drawer in the building opened. So far, it has found two more wallpaper samples. They are believed to be wallpaper."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the three books about the map have in common?",
+    "o": [
+     "Their authors had never seen the map.",
+     "Their authors believed that it was a fake.",
+     "They were written by the Halloran family.",
+     "They were destroyed in the fire of 1883."
+    ],
+    "w": "Ninguno se vio afectado por “the absence of the map itself”: ironía."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Yusuf Demir have the sheet photographed?",
+    "o": [
+     "He liked the look of what he took for wallpaper.",
+     "He realised at once that it was the lost map.",
+     "He was told to record everything in the cabinet.",
+     "He wanted to send it to a group of specialists."
+    ],
+    "w": "“I thought the wallpaper was rather nice.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Dr Sallis's position?",
+    "o": [
+     "The enthusiasm is a reason to be more careful.",
+     "The map has already been proved to be false.",
+     "The other experts were paid to declare it genuine.",
+     "The ink shows that the map is quite recent."
+    ],
+    "w": "No afirma que sea falso: pide pruebas, porque “everybody wants it to be real”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “a person who spoils other people's enjoyment”.",
+    "a": [
+     "killjoy"
+    ],
+    "w": "Killjoy = aguafiestas: “portrayed as a killjoy”.",
+    "h": "Es una palabra compuesta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the reaction of the fishermen show?",
+    "o": [
+     "Local knowledge had been ignored by the experts.",
+     "The fishermen had been hiding the harbour.",
+     "The harbour on the map had been invented.",
+     "Storms had destroyed all proof of the harbour."
+    ],
+    "w": "Lo sabían desde siempre, pero “nobody had ever asked”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The restorer",
+  "lines": [
+   [
+    "m",
+    "My guest today has spent thirty years having other people's treasures delivered to her kitchen table. Imogen Farr, welcome."
+   ],
+   [
+    "f",
+    "Thank you. It's a studio now, I should say. I had the kitchen table taken away after an incident with some soup."
+   ],
+   [
+    "m",
+    "I'm almost afraid to ask."
+   ],
+   [
+    "f",
+    "A seventeenth-century portrait. No lasting damage. In fact it was the soup that revealed the second face."
+   ],
+   [
+    "m",
+    "The second face?"
+   ],
+   [
+    "f",
+    "While I was getting the stain off, I noticed an eye where no eye was supposed to be. I had it X-rayed, and there was another portrait underneath. A woman, thought to have been the painter's first wife."
+   ],
+   [
+    "m",
+    "And he'd simply painted over her?"
+   ],
+   [
+    "f",
+    "Well, it was his second wife who'd commissioned the new one. She's said to have chosen the canvas herself."
+   ],
+   [
+    "m",
+    "Ouch! So what did the owner want done with it?"
+   ],
+   [
+    "f",
+    "He wanted the top layer removed. I refused. I won't have a painting destroyed to satisfy somebody's curiosity."
+   ],
+   [
+    "m",
+    "Even when what's underneath is better?"
+   ],
+   [
+    "f",
+    "Particularly then. It isn't better, it's only hidden, and we mistake one for the other all the time."
+   ],
+   [
+    "m",
+    "Did he accept that?"
+   ],
+   [
+    "f",
+    "He had it hung exactly as it was, with the X-ray beside it. I'm told that visitors walk straight past the portrait and queue up for the photograph."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happened to the kitchen table?",
+    "o": [
+     "She got rid of it after an accident.",
+     "She had it restored by a colleague.",
+     "She sold it together with a portrait.",
+     "She had it moved to the museum."
+    ],
+    "w": "“I had the kitchen table taken away after an incident with some soup.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who was probably the woman underneath?",
+    "o": [
+     "The painter's first wife",
+     "The painter's second wife",
+     "The owner's grandmother",
+     "An unknown queen"
+    ],
+    "w": "“Thought to have been the painter's first wife.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The hidden portrait was confirmed when she had the painting ___.",
+    "a": [
+     "X-rayed",
+     "xrayed",
+     "x rayed"
+    ],
+    "w": "“I had it X-rayed.”",
+    "h": "Lo mismo que se hace con un hueso roto."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Imogen refuse to remove the top layer?",
+    "o": [
+     "She will not destroy one work to see another.",
+     "She was afraid of damaging the woman's face.",
+     "She had been told that it was against the law.",
+     "She thought the second portrait was a fake."
+    ],
+    "w": "“I won't have a painting destroyed to satisfy somebody's curiosity.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What point does she make about hidden things?",
+    "o": [
+     "People tend to assume that they are more valuable.",
+     "They should always be shown to the public.",
+     "They are usually hidden for a good reason.",
+     "Modern technology can no longer find them."
+    ],
+    "w": "“We mistake one for the other all the time”: confundimos oculto con mejor."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "come to light",
+   "p": "ˌkʌm tə ˈlaɪt",
+   "m": "salir a la luz",
+   "x": "New evidence has [come to light].",
+   "i": "become known after being hidden for a long time",
+   "c": [
+    0.2,
+    3.16
+   ]
+  },
+  {
+   "e": "leave no stone unturned",
+   "p": "ˌliːv nəʊ ˌstəʊn ʌnˈtɜːnd",
+   "m": "no dejar piedra sin remover",
+   "x": "The police will [leave no stone unturned].",
+   "i": "search in absolutely every place",
+   "c": [
+    3.61,
+    8.14
+   ]
+  },
+  {
+   "e": "vanish into thin air",
+   "p": "ˌvænɪʃ ˌɪntə ˌθɪn ˈeə",
+   "m": "desaparecer sin dejar rastro",
+   "x": "A painting that size can't [vanish into thin air].",
+   "i": "disappear completely and mysteriously",
+   "c": [
+    8.59,
+    12.97
+   ]
+  },
+  {
+   "e": "a red herring",
+   "p": "ə ˌred ˈherɪŋ",
+   "m": "una pista falsa",
+   "x": "The letter turned out to be [a red herring].",
+   "i": "a false clue that distracts from the truth",
+   "c": [
+    13.42,
+    17.11
+   ]
+  },
+  {
+   "e": "piece together",
+   "p": "ˌpiːs təˈɡeðə",
+   "m": "reconstruir (hechos)",
+   "x": "Historians have tried to [piece together] what happened.",
+   "i": "reconstruct from small bits of information",
+   "c": [
+    17.56,
+    21.47
+   ]
+  },
+  {
+   "e": "the jury is still out on",
+   "p": "ðə ˌdʒʊəri ɪz ˌstɪl ˈaʊt ɒn",
+   "m": "aún no hay veredicto sobre",
+   "x": "[The jury is still out on] whether the map is real.",
+   "i": "nobody has decided yet about",
+   "c": [
+    21.92,
+    27.09
+   ]
+  },
+  {
+   "e": "in the wake of",
+   "p": "ɪn ðə ˈweɪk əv",
+   "m": "a raíz de, tras",
+   "x": "Security was improved [in the wake of] the robbery.",
+   "i": "after and as a result of",
+   "c": [
+    27.54,
+    31.39
+   ]
+  },
+  {
+   "e": "hush up",
+   "p": "ˌhʌʃ ˈʌp",
+   "m": "silenciar, tapar (un escándalo)",
+   "x": "The museum tried to [hush up] the mistake.",
+   "i": "prevent people from finding out about",
+   "c": [
+    31.84,
+    35.58
+   ]
+  },
+  {
+   "e": "stand up to scrutiny",
+   "p": "ˌstænd ˌʌp tə ˈskruːtəni",
+   "m": "resistir un examen riguroso",
+   "x": "His story doesn't [stand up to scrutiny].",
+   "i": "still seem true when you examine it closely",
+   "c": [
+    36.03,
+    39.66
+   ]
+  },
+  {
+   "e": "unearth",
+   "p": "ʌnˈɜːθ",
+   "m": "desenterrar, sacar a la luz",
+   "x": "Researchers hope to [unearth] more letters.",
+   "i": "find, after a lot of searching,",
+   "c": [
+    40.11,
+    43.83
+   ]
+  },
+  {
+   "e": "follow a lead",
+   "p": "ˌfɒləʊ ə ˈliːd",
+   "m": "seguir una pista",
+   "x": "The detectives decided to [follow a lead] in Lisbon.",
+   "i": "investigate a promising piece of information",
+   "c": [
+    44.28,
+    48.16
+   ]
+  },
+  {
+   "e": "be shrouded in mystery",
+   "p": "bi ˌʃraʊdɪd ɪn ˈmɪstəri",
+   "m": "estar envuelto en misterio",
+   "x": "Her last years [are shrouded in mystery].",
+   "i": "be impossible to explain because so little is known",
+   "c": [
+    48.61,
+    52.6
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is something that is a sign of the times?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-006-OLIVIA-SIGN-OF-THE-TIMES.htm",
+  "embed": "https://player.vimeo.com/video/1043178780?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which trend does Olivia describe?",
+    "o": [
+     "A girl who films herself dancing on the underground",
+     "A singer who gives concerts in train stations",
+     "A dance competition held at fashion shows",
+     "A game played by passengers on the bus"
+    ],
+    "w": "Habla de tube girl: una chica que se graba bailando en el metro."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the result of the videos for the girl?",
+    "o": [
+     "She was offered a lot of work.",
+     "She was forbidden to use the tube.",
+     "She lost most of her friends.",
+     "She had to stop recording herself."
+    ],
+    "w": "Se hicieron virales y le dieron mucho trabajo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What contrast does Olivia notice?",
+    "o": [
+     "It looks great on the phone, but silly in real life.",
+     "It seems spontaneous, but it is written by experts.",
+     "It looks dangerous, but it is perfectly safe.",
+     "It is popular with adults, but not with teenagers."
+    ],
+    "w": "Queda muy bien en pantalla y ridículo en directo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Would Olivia do the same in public?",
+    "o": [
+     "No, it isn't something she would want to do.",
+     "Yes, and she has already tried it.",
+     "Yes, but only with some friends.",
+     "No, because it is not allowed in London."
+    ],
+    "w": "Le parece valiente, pero no lo haría."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "People “place so much weight on” their online presence. What does that mean?",
+    "o": [
+     "They consider it very important.",
+     "They find it difficult to control.",
+     "They try to make it look heavier.",
+     "They spend too little time on it."
+    ],
+    "w": "Place weight on = dar mucha importancia a."
+   }
+  ]
+ }
+}
