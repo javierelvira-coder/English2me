@@ -7,7 +7,10 @@ service cloud.firestore {
     function me() { return request.auth.token.email.split('[.]')[0]; }
     function nick(s) { return get(/databases/$(db)/documents/nicks/$(s)).data; }
     function conf() { return get(/databases/$(db)/documents/config/invite).data; }
-    function own(s) { return signed() && request.auth.token.email == mail(s, nick(s).v); }
+    function ident(s) { return signed() && request.auth.token.email == mail(s, nick(s).v); }
+    // Bloqueos: blocks/{nick} con a (acceso) y r (reportes). Sin acceso no se puede leer ni guardar nada
+    function off(s, k) { return exists(/databases/$(db)/documents/blocks/$(s)) && get(/databases/$(db)/documents/blocks/$(s)).data[k]; }
+    function own(s) { return ident(s) && !off(s, 'a'); }
     function fresh(s) { return signed() && request.auth.token.email == mail(s, 1); }
     function member() { return signed() && own(me()); }
     function admin() { return member() && me() == conf().admin; }
@@ -55,7 +58,9 @@ service cloud.firestore {
     }
     match /users/{s} {
       allow read: if member();
-      allow create: if fresh(s) && okUser() && !exists(/databases/$(db)/documents/nicks/$(s)) && existsAfter(/databases/$(db)/documents/nicks/$(s));
+      allow create: if (fresh(s) && okUser() && !exists(/databases/$(db)/documents/nicks/$(s)) && existsAfter(/databases/$(db)/documents/nicks/$(s)))
+        // Al desbloquear, el administrador devuelve la ficha tal como se guardó
+        || (admin() && request.resource.data == get(/databases/$(db)/documents/blocks/$(s)).data.u);
       allow update: if own(s) && okUser() && request.resource.data.nick == resource.data.nick;
       allow delete: if own(s) || admin();
     }
@@ -77,13 +82,50 @@ service cloud.firestore {
         && exists(/databases/$(db)/documents/users/$(request.resource.data.b))
         && request.resource.data.h in [1, 6, 24] && request.resource.data.st == 'pend'
         && request.resource.data.pa == 0 && request.resource.data.pb == 0 && request.resource.data.at == request.time;
-      allow update: if member() && part() && (
+      // El administrador cancela los retos sin terminar de un usuario bloqueado
+      allow update: if (admin() && resource.data.st in ['pend', 'on'] && changed().hasOnly(['st']) && request.resource.data.st == 'no'
+          && (off(resource.data.a, 'a') || off(resource.data.b, 'a')))
+        || member() && part() && (
         (resource.data.st == 'pend' && me() == resource.data.b && changed().hasOnly(['st', 'start']) && request.resource.data.st == 'on'
           && request.resource.data.start == request.time && request.time < resource.data.at + duration.value(24, 'h'))
         || (resource.data.st == 'pend' && changed().hasOnly(['st']) && request.resource.data.st == 'no')
         || (resource.data.st == 'on' && !over() && me() == resource.data.a && changed().hasOnly(['pa']) && rises('pa'))
         || (resource.data.st == 'on' && !over() && me() == resource.data.b && changed().hasOnly(['pb']) && rises('pb'))
         || (resource.data.st == 'on' && over() && changed().hasOnly(['st', 'win']) && request.resource.data.st == 'end' && request.resource.data.win == winner()));
+    }
+
+    // Bloqueos: solo los gestiona el administrador. El afectado puede leer el suyo para saber qué le pasa
+    match /blocks/{s} {
+      allow read: if admin();
+      allow get: if ident(s);
+      allow create, update: if admin() && s != me() && exists(/databases/$(db)/documents/nicks/$(s))
+        && request.resource.data.keys().hasOnly(['a', 'r', 'u']) && request.resource.data.a is bool && request.resource.data.r is bool;
+      allow delete: if admin() || (own(s) && !existsAfter(/databases/$(db)/documents/nicks/$(s)));
+    }
+
+    // Reportes: el identificador lleva usuario, día (UTC) y número del 1 al 5, así nadie pasa de 5 al día
+    function text(k, top) { return request.resource.data[k] is string && request.resource.data[k].size() <= top; }
+    match /issues/{id} {
+      allow read: if admin() || (member() && resource.data.s == me());
+      allow create: if member() && !off(me(), 'r')
+        && id.matches(me() + '-' + string(request.time.year() * 10000 + request.time.month() * 100 + request.time.day()) + '-[1-5]')
+        && request.resource.data.keys().hasOnly(['n', 's', 'why', 'det', 'ex', 'q', 'ans', 'ver', 'dev', 'st', 'at'])
+        && request.resource.data.s == me() && request.resource.data.st == 'new' && request.resource.data.at == request.time
+        && request.resource.data.why in ['key', 'text', 'expl', 'media', 'load', 'points', 'duels', 'look', 'other']
+        && text('det', 200) && text('ex', 20) && text('q', 300) && text('ans', 120) && text('ver', 20) && text('dev', 40)
+        && request.resource.data.n is int
+        && getAfter(/databases/$(db)/documents/counters/issues).data == {'n': request.resource.data.n, 'id': id};
+      allow update: if admin() && changed().hasOnly(['st']) && request.resource.data.st in ['new', 'dev', 'ok', 'ign'];
+      // El autor solo los borra al eliminar su usuario
+      allow delete: if admin() || (own(resource.data.s) && !existsAfter(/databases/$(db)/documents/users/$(resource.data.s)));
+    }
+    // Numeración correlativa: solo avanza de uno en uno y junto con su reporte
+    match /counters/issues {
+      allow get: if member();
+      allow create, update: if member() && request.resource.data.keys().hasOnly(['n', 'id'])
+        && request.resource.data.n == (resource == null ? 1 : resource.data.n + 1)
+        && !exists(/databases/$(db)/documents/issues/$(request.resource.data.id))
+        && getAfter(/databases/$(db)/documents/issues/$(request.resource.data.id)).data.n == request.resource.data.n;
     }
   }
 }

@@ -31,6 +31,7 @@ const FILES=[
  "js/config.js",
  "js/greetings.js",
  "js/i18n.js",
+ "js/issues.js",
  "js/store.js",
  "js/update.js",
  "js/version.js",

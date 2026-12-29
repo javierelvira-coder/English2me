@@ -30,8 +30,12 @@ export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s
  catch(e){try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw say(e)}}
 export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!/^\d{4}$/.test(pin))throw fail(L('El PIN debe tener 4 cifras.','The PIN must have 4 digits.'));
  try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail(L('No existe ningún usuario con ese nickname.','There is no user with that nickname.'));const{v,open}=n.data();
-  if(open){try{await F.createUserWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}await F.updateDoc(ref('nicks',slug),{open:false})}
-  else await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));return slug}catch(e){throw say(e)}}
+  const enter=async()=>{if((await block(slug)).a){await F.signOut(auth);throw fail(BLOCKED())}};
+  if(open){try{await F.createUserWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}await enter();await F.updateDoc(ref('nicks',slug),{open:false})}
+  else{await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));await enter()}return slug}catch(e){throw say(e)}}
+export const BLOCKED=()=>L('Tu acceso está bloqueado.','Your access is blocked.');
+// Bloqueos propios: a, acceso; r, reportes. Si no se pueden leer, no hay bloqueo que mostrar: las reglas mandan igualmente.
+export const block=async s=>{try{const d=await F.getDoc(ref('blocks',s));return d.exists()?d.data():{}}catch{return{}}};
 export const logout=()=>F.signOut(auth);
 export async function load(s){const d=await F.getDoc(ref('progress',s));return d.exists()?JSON.parse(d.data().j):null}
 export async function save(s,p,sum){const b=F.writeBatch(db);b.set(ref('progress',s),{j:JSON.stringify(p)});b.update(ref('users',s),sum);await b.commit()}
@@ -43,10 +47,31 @@ export const challenge=(a,b,h)=>F.addDoc(F.collection(db,'duels'),{a,b,h,st:'pen
 export const reply=(id,yes)=>F.updateDoc(ref('duels',id),yes?{st:'on',start:F.serverTimestamp()}:{st:'no'}).catch(e=>{throw say(e)});
 export const points=(id,k,n)=>F.updateDoc(ref('duels',id),{[k]:n});
 export const finish=async id=>{const d=(await F.getDoc(ref('duels',id))).data();if(d.st=='on')await F.updateDoc(ref('duels',id),{st:'end',win:d.pa>d.pb?'a':d.pb>d.pa?'b':d.pa?'=':''})};
-async function wipe(s,slot){const b=F.writeBatch(db);for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
+// ---------- reportes de problemas
+const asIssue=d=>({id:d.id,...d.data(),at:ms(d.data().at)}),newest=a=>a.sort((x,y)=>y.n-x.n);
+const written=async s=>(await F.getDocs(F.query(F.collection(db,'issues'),F.where('s','==',s)))).docs;
+export const issues=async s=>newest((await written(s)).map(asIssue));
+export const DAILY=5;
+export async function report(s,x){const go=async()=>{const day=s+'-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-',used=new Set((await written(s)).map(d=>d.id));let k=1;while(used.has(day+k))k++;
+  if(k>DAILY)throw fail(L(`Has llegado al límite de ${DAILY} reportes por día. Inténtalo mañana.`,`You have reached the limit of ${DAILY} reports a day. Try again tomorrow.`));
+  const id=day+k,c=await F.getDoc(ref('counters','issues')),n=(c.data()?.n||0)+1,b=F.writeBatch(db);b.set(ref('counters','issues'),{n,id});b.set(ref('issues',id),{n,s,st:'new',at:F.serverTimestamp(),...x});await b.commit();return n};
+ // Si dos usuarios reportan a la vez, el segundo pierde el número y lo intenta de nuevo.
+ for(let i=0;;i++)try{return await go()}catch(e){if(!denied(e)||i>1)throw say(e);if((await block(s)).r)throw fail(MUTED())}}
+export const MUTED=()=>L('El envío de reportes está desactivado para tu usuario.','Sending reports is turned off for your user.');
+async function wipe(s,slot){const b=F.writeBatch(db);let own=[];try{own=await written(s)}catch(e){if(!denied(e))throw e}for(const d of own)b.delete(ref('issues',d.id));
+ if((await block(s)).r!=null)b.delete(ref('blocks',s));for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
 export async function removeMe(s,pin){try{const n=(await F.getDoc(ref('nicks',s))).data();const u=(await F.signInWithEmailAndPassword(auth,mail(s,n.v),pass(s,pin))).user;await wipe(s,n.slot);await F.deleteUser(u)}catch(e){throw say(e)}}
 export const admin={
  async code(){try{return(await F.getDoc(ref('config','invite'))).data()?.code??null}catch{return null}},
  setCode:c=>F.updateDoc(ref('config','invite'),{code:c}).catch(e=>{throw say(e)}),
  async resetPin(s){try{const n=(await F.getDoc(ref('nicks',s))).data();await F.updateDoc(ref('nicks',s),{v:n.v+1,open:true})}catch(e){throw say(e)}},
- async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}}};
+ async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}},
+ async issues(){return newest((await F.getDocs(F.collection(db,'issues'))).docs.map(asIssue))},
+ async blocks(){return(await F.getDocs(F.collection(db,'blocks'))).docs.map(d=>({s:d.id,...d.data()}))},
+ state:(id,st)=>F.updateDoc(ref('issues',id),{st}).catch(e=>{throw say(e)}),
+ drop:async id=>{try{const b=F.writeBatch(db);b.delete(ref('issues',id));await b.commit()}catch(e){throw say(e)}},
+ async mute(s,r){try{const o=await F.getDoc(ref('blocks',s)),b=F.writeBatch(db),d=o.data()||{a:false};if(!r&&!d.a)b.delete(ref('blocks',s));else b.set(ref('blocks',s),{...d,r});await b.commit()}catch(e){throw say(e)}},
+ // Bloquear el acceso guarda la ficha del usuario fuera del ranking; desbloquear la devuelve. El progreso no se toca.
+ async bar(s,list){try{const[u,o]=await Promise.all([F.getDoc(ref('users',s)),F.getDoc(ref('blocks',s))]);if(o.data()?.a)return;const b=F.writeBatch(db);b.set(ref('blocks',s),{a:true,r:!!o.data()?.r,u:u.data()});b.delete(ref('users',s));await b.commit();
+   await Promise.allSettled(list.filter(d=>(d.a==s||d.b==s)&&['pend','on'].includes(d.st)).map(d=>F.updateDoc(ref('duels',d.id),{st:'no'})))}catch(e){throw say(e)}},
+ async unbar(s){try{const o=(await F.getDoc(ref('blocks',s))).data();if(!o?.a)return;const b=F.writeBatch(db);b.set(ref('users',s),o.u);if(o.r)b.set(ref('blocks',s),{a:false,r:true});else b.delete(ref('blocks',s));await b.commit()}catch(e){throw say(e)}}};

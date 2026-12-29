@@ -24,8 +24,25 @@ export default {
 
 Estos valores son públicos por diseño. El código de invitación, en cambio, no debe escribirse nunca en el repositorio.
 
-7. **Regístrate tú primero**, con el nickname que pusiste en `admin`. Verás una pestaña Admin en el menú: cambiar el código, restablecer un PIN o eliminar usuarios.
+7. **Regístrate tú primero**, con el nickname que pusiste en `admin`. Verás una pestaña Admin en el menú, con el resumen, los usuarios y los issues.
+
+## Al cambiar las reglas
+
+Las reglas no se publican solas. Cuando cambie `firestore.rules`, repite el paso 4 en cada proyecto de Firebase (pruebas y producción) **antes** de publicar la versión de la app que las necesita. Las reglas nuevas funcionan también con la versión anterior de la app.
 
 Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija. Hasta que lo haga, la cuenta queda abierta, así que conviene hacerlo en el momento.
+
+## Reportes de problemas
+
+Cada usuario puede enviar 5 reportes al día (día UTC) y solo ve los suyos: número, fecha, problema y estado. No hay respuestas ni mensajes. El estado «Ignorado» lo ve como «Cerrado». Un issue borrado desaparece también de su lista. Al eliminar un usuario se borran sus reportes.
+
+## Bloqueos
+
+En Admin → Usuarios → Gestionar:
+
+- **Bloquear reportes:** sigue usando la app, pero no puede enviar reportes.
+- **Bloquear acceso:** no puede entrar ni guardar, sale del ranking y se cancelan sus retos sin terminar. Conserva la plaza y el progreso, y se puede desbloquear. Con el código de invitación podría registrarse con otro nickname, así que conviene cambiarlo.
+
+## Límites
 
 Los puntos se calculan en cada dispositivo. Las reglas impiden tocar los datos de otros, pero no que alguien con conocimientos falsee los suyos.
