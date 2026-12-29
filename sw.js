@@ -31,6 +31,8 @@ const FILES=[
  "js/config.js",
  "js/i18n.js",
  "js/store.js",
+ "js/update.js",
+ "js/version.js",
  "units/u1.json",
  "units/u2.json",
  "units/u3.json",
@@ -67,7 +69,7 @@ const FILES=[
 ];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PRE)&&x!=VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||!DEV&&u.pathname.startsWith(BASE+'dev/'))return;
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||u.pathname==BASE+'js/version.js'&&u.search||!DEV&&u.pathname.startsWith(BASE+'dev/'))return;
  const fixed=/\.(mp3|png|webp|woff2)$|\/vendor\//.test(u.pathname);
  const net=()=>fetch(e.request,fixed?{}:{cache:'no-cache'}).then(r=>{if(r.status==200){const c=r.clone();e.waitUntil(caches.open(VERSION).then(x=>x.put(e.request,c)))}return r});
  e.respondWith(fixed?caches.match(e.request).then(r=>r||net()):net().catch(()=>caches.match(e.request,{ignoreSearch:true}).then(r=>r||Response.error())))});

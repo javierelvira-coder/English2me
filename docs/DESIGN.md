@@ -56,4 +56,6 @@ La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día gua
 
 ## Estados que hay que cubrir
 
+Aviso de versión nueva (`#update`, bajo la cabecera): no sale durante un ejercicio ni mientras se escribe en un formulario.
+
 Sin conexión, sin repasos pendientes, ranking vacío, reto recibido, enviado, en curso, cerrándose, rechazado y caducado, 15 plazas ocupadas, PIN o código incorrectos, y modo local (`js/config.js` con `null`), donde la portada muestra «Empezar» y solo sale la primera vez.

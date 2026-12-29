@@ -2,6 +2,7 @@
 import * as G from './store.js';
 import * as C from './cloud.js';
 import * as I from './i18n.js';
+import * as V2 from './update.js';
 const L=I.L;
 const {S,U,IT,UNITS,SECTIONS}=G,$=s=>document.querySelector(s),V=$('#view');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -34,6 +35,8 @@ const nav=h=>{$('#gear').toggleAttribute('aria-current',h=='ajustes');$('#nav').
 // Retos usa el marcador de la app: dos bloques desiguales.
 const ICONS={admin:'<path d="M12 3l7 3v5c0 4.6-2.9 8.2-7 10-4.1-1.8-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/>',inicio:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',unidades:'<path d="M12 6c-2-1.600-5-2-8-2v14c3 0 6 .4 8 2 2-1.600 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/>',retos:'<path d="M3 5h18v14H3zM10 5v14"/><path d="M3 5h7v14H3z" fill="currentColor"/>',ranking:'<path d="M4 20v-7h5v7M9.500 20V5h5v15M15 20v-10h5v10M3 20h18"/>',perfil:'<circle cx="12" cy="8" r="4"/><path d="M4 20.500c1-4 4-6 8-6s7 2 8 6"/>'};
 const mode=(m='')=>{document.body.className=m};
+// Con un ejercicio a medias o un formulario en uso no se enseña el aviso de versión nueva.
+const occupied=()=>!!(R&&R.i<R.ids.length&&R.li!==0&&(!R.inline||R.i>0||cur?.done||cur?.tr||$('#a')?.value))||!!document.activeElement?.closest('main form');
 // Escena del diseño elegido: 'full' ocupa la pantalla, 'band' es una franja arriba y 'none' la quita. Las imágenes están en css/designs.css.
 const scene=(s,kind='none',u='')=>Object.assign(document.body.dataset,{s,scene:kind,u}),paisajes=()=>I.design=='paisajes';
 const pending=t=>`<h1>${t}</h1><p class="notice">${L(`Disponible cuando se conecte la base de datos. Mientras tanto, tu progreso se guarda en este dispositivo.`,`Available once the database is connected. Until then, your progress is saved on this device.`)}</p>`;
@@ -153,7 +156,7 @@ const answerOf=it=>it.t=='mc'?it.o[0]:(it.st?it.st+' ':'')+it.a[0].replace(/\bi\
 // La frase completa con la solución marcada; vacío si el enunciado no tiene hueco.
 const filled=it=>{if(!it.q.includes('___'))return'';const v=it.k=='v'&&U[it.u].vocab[+it.id.match(/v(\d+)/)[1]].x.match(/\[(.+?)\]/)[1];return it.q.replace(/___(?: \([^)]*\))?/,()=>`<mark>${v||answerOf(it)}</mark>`)};
 const mistakes=()=>R.bad.length?`<h2>${L('Lo que has fallado','What you got wrong')}</h2><ul class="mistakes">${R.bad.map(id=>{const it=IT[id],f=filled(it);return`<li><p ${ui(it)?'':'class="en" lang="en"'}>${f||it.q}</p>${f?'':`<p class="en" lang="en"><mark>${answerOf(it)}</mark></p>`}${it.k=='v'?'':`<p class="muted small">${it.w}</p>`}</li>`}).join('')}</ul>`:'';
-function ask(){const q=$('#q');if(!q)return;const n=R.ids.length,st=$('#steps'),dq=$('#dq');document.querySelectorAll('#text mark').forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()});
+function ask(){const q=$('#q');if(!q)return;queueMicrotask(V2.show);const n=R.ids.length,st=$('#steps'),dq=$('#dq');document.querySelectorAll('#text mark').forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()});
  if(st)st.innerHTML=R.ids.map((_,i)=>`<i class="${i<R.i?'past':i==R.i?'now':''}"></i>`).join('');if($('#count'))$('#count').textContent=R.i<n?L(`${R.i+1} de ${n}`,`${R.i+1} of ${n}`):'';strip();
  if(!R.inline)$('.session').style.paddingBottom='';if(R.i>=n||R.li===0){if(dq)dq.textContent=L(`Lectura terminada`,`Reading finished`);return finish(q)}const it=IT[R.ids[R.i]];cur={it,tr:0,done:0};if(!R.inline)document.body.dataset.u=it.u;if(dq)dq.textContent=L(`Pregunta ${R.i+1} de ${n}`,`Question ${R.i+1} of ${n}`);
  q.innerHTML=`<div class="exercise"><div class="row between small muted">${R.inline?'':`<h1>${R.title}</h1>`}<span>${LV[it.s]}, ${it.s*10} XP</span>${R.li!=null?`<span>${L(`Fallos: ${3-R.li} de 3`,`Mistakes: ${3-R.li} of 3`)}</span>`:R.co>2?`<span>${L(`${R.co} seguidas, +5 XP`,`${R.co} in a row, +5 XP`)}</span>`:''}${st?'':`<span class="meta">${R.i+1} ${L('de','of')} ${n}</span>`}</div>
@@ -163,7 +166,7 @@ function resolve(q,own){if(cur.done)return;cur.done=1;const it=cur.it;R.co=q==1?
  const sol=answerOf(it),full=filled(it);if(full)$('.question').innerHTML=full;
  document.querySelectorAll('.options button,#f-ans button,#f-ans input').forEach(z=>z.disabled=true);const seen=evidence(it);
  $('#fb').innerHTML=`<div class="feedback done ${q?'yes':'no'}"><p><b class="${q?'good':'bad'}">${q?`${q==1?L('Correcto','Correct'):L('Correcto al segundo intento','Correct on the second try')}, +${x} XP`:L('No es correcto','Not correct')}</b></p>${it.t=='mc'||q==1?'':`<p>${L('Solución','Answer')}: <b lang="en">${sol}</b></p>`}<p>${it.w}</p>${ipa(it.p)}${seen?`<p class="muted small">${L('Lo tienes marcado en el texto.','It is highlighted in the text.')}</p>`:''}<div class="row" style="margin-top:16px"><button class="primary" data-next>${L('Continuar','Continue')}</button>${hearable(it)?`<button data-hear>${L('Oír','Listen')}</button>`:''}${!q&&own?`<button data-mine>${L('Mi respuesta también es válida','My answer is also valid')}</button>`:''}</div></div>`;$('[data-next]').focus({preventScroll:true});if(!R.inline)$('.session').style.paddingBottom=getComputedStyle($('.done')).position=='fixed'?$('.done').offsetHeight+16+'px':'';$('#fb').scrollIntoView({block:'nearest'})}
-function finish(q){const n=R.ids.length,pass=R.li!==0;if(!R.end){R.end=1;if(R.kind=='final'&&pass){S.p.bo[R.u]=1;G.give(100);R.xp+=100}if(R.kind=='daily')S.p.ch[R.day]??=R.ok;G.keep();later()}
+function finish(q){queueMicrotask(V2.show);const n=R.ids.length,pass=R.li!==0;if(!R.end){R.end=1;if(R.kind=='final'&&pass){S.p.bo[R.u]=1;G.give(100);R.xp+=100}if(R.kind=='daily')S.p.ch[R.day]??=R.ok;G.keep();later()}
  q.innerHTML=`<div class="exercise"><h2 style="margin-top:0">${R.kind=='final'?pass?L(`Prueba superada`,`Test passed`):L(`Prueba no superada`,`Test not passed`):L(`Sesión terminada`,`Session finished`)}</h2><p class="${R.inline?'lead':'result'}">${R.ok} ${L('de','of')} ${n}</p><p>${L(`Has ganado ${R.xp} XP.`,`You earned ${R.xp} XP.`)}${R.ok<n?L(' Los fallos volverán en el repaso de mañana.',' Your mistakes will come back in tomorrow\'s review.'):''}</p><div class="row" style="margin-top:24px"><a class="button primary" href="${R.inline?'#'+R.u:'#inicio'}">${R.inline?L(`Seguir con la unidad`,`Continue the unit`):L(`Volver a Hoy`,`Back to Today`)}</a><button data-again>${R.kind=='daily'?L(`Ver ranking`,`See ranking`):R.kind=='duel'?L(`Ver marcador`,`See score`):L(`Repetir`,`Repeat`)}</button></div></div>`;
  if(!R.inline&&R.kind!='demo'){const w=R.bad.length,k=R.kind,back=`<a class="button" href="${R.back}" data-quit>${R.back=='#inicio'?L('Volver a Hoy','Back to Today'):R.back=='#retos'?L('Volver a Retos','Back to Duels'):L('Volver a la unidad','Back to the unit')}</a>`,
   main=k=='daily'&&C.on?`<button class="primary" data-again>${L('Ver ranking','See ranking')}</button>`:k=='duel'?`<button class="primary" data-again>${L('Ver marcador','See score')}</button>`:k=='final'?`<button class="primary" data-again>${L('Repetir la prueba','Repeat the test')}</button>`:w?`<button class="primary" data-go="bad">${L(w>1?`Repetir los ${w} fallos`:'Repetir el fallo',w>1?`Retry ${w} mistakes`:'Retry 1 mistake')}</button>`:'';
@@ -172,7 +175,7 @@ function finish(q){const n=R.ids.length,pass=R.li!==0;if(!R.end){R.end=1;if(R.ki
  const tr=$('#tr');if(tr)tr.innerHTML=`<h2>${L('Transcripción','Transcript')}</h2><div class="text" lang="en">${U[R.u].listening.lines.map(([v,x])=>`<p>${x}</p>`).join('')}</div>`}
 // ---------- navegación
 const here=()=>location.hash.slice(1)||'inicio';
-function route(){hush();const h=here(),[u,s='']=h.split('-');if(S.key==DEMO){G.ls.del(DEMO);S.key=S.p=null;if(!C.on)G.open('local')}mode();status();nav(u);if(h=='ajustes')return settings();if(visitor())return C.on&&(err||h=='entrar')?access('in'):C.on&&h=='crear'?access():landing();if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile(),...(isAdmin?{admin:()=>administration()}:{})}[u]||home)()}
+function route(){hush();queueMicrotask(V2.show);const h=here(),[u,s='']=h.split('-');if(S.key==DEMO){G.ls.del(DEMO);S.key=S.p=null;if(!C.on)G.open('local')}mode();status();nav(u);if(h=='ajustes')return settings();if(visitor())return C.on&&(err||h=='entrar')?access('in'):C.on&&h=='crear'?access():landing();if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile(),...(isAdmin?{admin:()=>administration()}:{})}[u]||home)()}
 const go=()=>{if(['crear','entrar'].includes(here()))history.replaceState(null,'','#inicio');route();scrollTo(0,0)};
 const live=()=>['ranking','retos','admin'].includes(here())&&!R;
 async function reload(){if(!me)return;await refresh();if(!R&&me&&(['ranking','retos','inicio','unidades'].includes(here())||here()=='admin'&&!$('[data-sure]')&&(!$('#code')||$('#code').value==invite))&&!V.contains(document.activeElement?.closest('form')))route();else nav(here().split('-')[0])}
@@ -226,4 +229,5 @@ try{const get=async f=>{const r=await fetch(f);if(!r.ok)throw 0;return r.json()}
  ready=true;if(!C.on)G.open('local');else if(s){me=s;nick=s;G.open(s);route();await enter(s)}
  if(!R)route();else nav(here().split('-')[0])}
 catch{V.innerHTML=`<p>${L('No se ha podido cargar la app. Comprueba la conexión y vuelve a abrirla.','The app could not be loaded. Check your connection and reopen it.')}</p>`}
+V2.init({busy:occupied,before:push});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
