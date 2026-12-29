@@ -1,0 +1,595 @@
+{
+ "id": "u58",
+ "title": "Rules of the game",
+ "topic": "Must, have to, should y can",
+ "theory": [
+  {
+   "t": "Can y can't: permiso",
+   "p": "Can: está permitido. Can't: no está permitido. En la pregunta, Can I…? El verbo va sin to.",
+   "x": [
+    "You can take three steps.",
+    "You can't touch the ball.",
+    "Can I play?"
+   ],
+   "w": "Can I to play? ✗. Sin to: Can I play?"
+  },
+  {
+   "t": "Must y mustn't: normas claras",
+   "p": "Must: obligatorio. Mustn't: prohibido. Son iguales con todas las personas y van sin to.",
+   "x": [
+    "Players must wear a helmet.",
+    "You mustn't push."
+   ],
+   "w": "He musts wear it ✗. Sin -s: He must wear it."
+  },
+  {
+   "t": "Have to y don't have to",
+   "p": "Have to: es necesario; con he o she, has to. Don't have to: no es necesario, pero puedes. No es lo mismo que mustn't.",
+   "x": [
+    "We have to train on Tuesdays.",
+    "You don't have to be tall."
+   ],
+   "w": "You mustn't bring water, we've got some ✗. No es prohibición: You don't have to bring water."
+  },
+  {
+   "t": "Should y shouldn't: buenos consejos",
+   "p": "Dan un consejo, no una orden. Para pedirlo: What should I do? I think you should…, I don't think you should…",
+   "x": [
+    "You should warm up first.",
+    "You shouldn't eat before you swim."
+   ],
+   "w": "I think you should to rest ✗. Sin to: you should rest."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "In football, only the goalkeeper ___ touch the ball with their hands.",
+   "o": [
+    "can",
+    "must to",
+    "should to",
+    "has"
+   ],
+   "w": "Está permitido solo para el portero: can.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ get up at six to train.",
+   "o": [
+    "has to",
+    "have to",
+    "must to",
+    "is have to"
+   ],
+   "w": "Con she: has to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ run near the pool. It's forbidden.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "should",
+    "must"
+   ],
+   "w": "Prohibido: mustn't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You look ill. You ___ play today.",
+   "o": [
+    "shouldn't",
+    "should",
+    "must",
+    "have to"
+   ],
+   "w": "Un consejo negativo: shouldn't.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The gym is free, so we ___ pay.",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "have to",
+    "can't"
+   ],
+   "w": "No es necesario: don't have to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What ___ I do? My ankle hurts.",
+   "a": [
+    "should"
+   ],
+   "w": "Para pedir consejo: What should I do?",
+   "h": "Pide un consejo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ (you, have to) wear a uniform for karate? “Yes, we do.”",
+   "a": [
+    "do you have to"
+   ],
+   "w": "La respuesta con do indica Do you have to…?",
+   "h": "Empieza con do.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“___ I borrow your racket?” “Yes, of course.”",
+   "o": [
+    "Can",
+    "Must",
+    "Should",
+    "Have"
+   ],
+   "w": "Pide permiso: Can I…?",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Mobile phones are forbidden in the match.",
+   "st": "You",
+   "a": [
+    "mustn't use mobile phones in the match",
+    "must not use mobile phones in the match",
+    "can't use mobile phones in the match",
+    "mustn't use your mobile phone in the match",
+    "can't use your mobile phone in the match"
+   ],
+   "w": "Prohibido: mustn't.",
+   "h": "Usa mustn't use.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't necessary to be fast in this game.",
+   "st": "You don't",
+   "a": [
+    "have to be fast in this game",
+    "need to be fast in this game"
+   ],
+   "w": "No es necesario: don't have to.",
+   "h": "Sigue con have to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My advice is to drink more water.",
+   "st": "You",
+   "a": [
+    "should drink more water"
+   ],
+   "w": "Un consejo: should.",
+   "h": "Usa should.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's necessary for Max to train every day.",
+   "st": "Max",
+   "a": [
+    "has to train every day",
+    "must train every day"
+   ],
+   "w": "Con he: has to.",
+   "h": "Usa has to.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The sport with a chicken",
+  "text": [
+   "Every sport has some strange rules, but few are as strange as the ones at Dunmore School. Last year the students were bored with football, so their PE teacher, Ms Quill, gave them an old rubber chicken and said: “Invent a sport. You have to finish before lunch.”",
+   "The result is called Chicken Run, and now the whole school plays it. There are two teams of six. You must carry the chicken to the other side of the field, but you can't run when you have it. You can only hop! If you drop it, you have to make the noise of a chicken, and the other team gets it.",
+   "You don't have to be strong or fast. In fact, the best player is Milo, who is small and very bad at football. “In football I always had to wait on the bench,” he says. “Here you have to think. And you mustn't laugh, because then you fall.”",
+   "There's one more rule, and it's the most important. After every match, each player must say one good thing about a player from the other team. “At first they didn't want to do it,” says Ms Quill. “Now I have to stop them. We should really start the next class!”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who invented the sport?",
+    "o": [
+     "The students",
+     "Ms Quill",
+     "Milo's father",
+     "A football player"
+    ],
+    "w": "La profesora les dio el pollo y dijo “Invent a sport”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How do you move with the chicken?",
+    "o": [
+     "You hop.",
+     "You run.",
+     "You swim.",
+     "You walk backwards."
+    ],
+    "w": "“You can only hop!” Hop = saltar a la pata coja."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What happens if you drop the chicken?",
+    "o": [
+     "You make a noise and lose it.",
+     "You wait on the bench.",
+     "You must leave the field.",
+     "Your team gets a point."
+    ],
+    "w": "Hay que cacarear y “the other team gets it”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “a long seat for players who aren't playing”.",
+    "a": [
+     "bench"
+    ],
+    "w": "Bench = banquillo: “wait on the bench”.",
+    "h": "Milo esperaba ahí."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the last paragraph show?",
+    "o": [
+     "The students enjoy saying nice things now.",
+     "The students don't like the last rule.",
+     "Ms Quill wants to change the sport.",
+     "The matches are too short."
+    ],
+    "w": "Ahora no paran: “I have to stop them”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "First day at the climbing wall",
+  "lines": [
+   [
+    "f",
+    "Hi! Is this your first time here?"
+   ],
+   [
+    "m",
+    "Yes. Do I have to bring anything?"
+   ],
+   [
+    "f",
+    "No, you don't have to bring anything. We've got shoes and helmets here. What size are your feet?"
+   ],
+   [
+    "m",
+    "Thirty-nine. Can I climb in my trainers?"
+   ],
+   [
+    "f",
+    "No, you can't. You must wear the special shoes. They should feel a bit tight."
+   ],
+   [
+    "m",
+    "OK. And what are the rules?"
+   ],
+   [
+    "f",
+    "There are three. You must check your rope before you climb. You mustn't walk under another climber. And you have to tell somebody if you're scared."
+   ],
+   [
+    "m",
+    "I'm not scared."
+   ],
+   [
+    "f",
+    "You should be, a little! It helps you to be careful."
+   ],
+   [
+    "m",
+    "How high is it?"
+   ],
+   [
+    "f",
+    "Twelve metres. But you don't have to go to the top today."
+   ],
+   [
+    "m",
+    "What's at the top?"
+   ],
+   [
+    "f",
+    "A bell. When you ring it, everybody has to clap."
+   ],
+   [
+    "m",
+    "Everybody? Then I have to do it!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the boy have to bring?",
+    "o": [
+     "Nothing",
+     "His shoes",
+     "A helmet",
+     "A rope"
+    ],
+    "w": "“You don't have to bring anything.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How high is the wall?",
+    "o": [
+     "12 metres",
+     "20 metres",
+     "39 metres",
+     "3 metres"
+    ],
+    "w": "“Twelve metres.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "You must check your ___ before you climb.",
+    "a": [
+     "rope"
+    ],
+    "w": "“You must check your rope.” Rope = cuerda.",
+    "h": "Te sujeta si te caes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why should climbers be a little scared?",
+    "o": [
+     "They are more careful.",
+     "They climb faster.",
+     "They can shout louder.",
+     "They don't get tired."
+    ],
+    "w": "“It helps you to be careful.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does he want to go to the top?",
+    "o": [
+     "He wants everybody to clap.",
+     "He wants to see the city.",
+     "He has to get a bottle of water.",
+     "His friend is up there."
+    ],
+    "w": "Al tocar la campana, “everybody has to clap”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "win a match",
+   "p": "ˌwɪn ə ˈmætʃ",
+   "m": "ganar un partido",
+   "x": "We never [win a match], but we have fun.",
+   "i": "get more points than the other team",
+   "c": [
+    0.2,
+    4.12
+   ]
+  },
+  {
+   "e": "break a rule",
+   "p": "ˌbreɪk ə ˈruːl",
+   "m": "incumplir una norma",
+   "x": "If you [break a rule], you stop for five minutes.",
+   "i": "do something that isn't allowed",
+   "c": [
+    4.57,
+    9.71
+   ]
+  },
+  {
+   "e": "take turns",
+   "p": "ˌteɪk ˈtɜːnz",
+   "m": "hacer turnos",
+   "x": "There's only one racket, so [take turns].",
+   "i": "first you, then me, then you again",
+   "c": [
+    10.16,
+    15.41
+   ]
+  },
+  {
+   "e": "warm clothes",
+   "p": "ˌwɔːm ˈkləʊðz",
+   "m": "ropa de abrigo",
+   "x": "Bring [warm clothes] for the ski trip.",
+   "i": "jumpers and coats for cold days",
+   "c": [
+    15.86,
+    20.74
+   ]
+  },
+  {
+   "e": "be careful with",
+   "p": "bi ˈkeəfl wɪð",
+   "m": "tener cuidado con",
+   "x": "[Be careful with] that ball: there are windows!",
+   "i": "try not to break",
+   "c": [
+    21.19,
+    25.24
+   ]
+  },
+  {
+   "e": "join a team",
+   "p": "ˌdʒɔɪn ə ˈtiːm",
+   "m": "apuntarse a un equipo",
+   "x": "I'd like to [join a team] this year.",
+   "i": "become one of the players of a group",
+   "c": [
+    25.69,
+    29.7
+   ]
+  },
+  {
+   "e": "do your best",
+   "p": "ˌduː jɔː ˈbest",
+   "m": "hacerlo lo mejor posible",
+   "x": "It isn't important to win. [Do your best]!",
+   "i": "try as hard as you can",
+   "c": [
+    30.15,
+    34.64
+   ]
+  },
+  {
+   "e": "swimming pool",
+   "p": "ˈswɪmɪŋ puːl",
+   "m": "piscina",
+   "x": "You must wear a cap in the [swimming pool].",
+   "i": "the place with blue water where you train",
+   "c": [
+    35.09,
+    39.43
+   ]
+  },
+  {
+   "e": "it's not fair",
+   "p": "ɪts ˌnɒt ˈfeə",
+   "m": "no es justo",
+   "x": "He has two and I have one! [It's not fair]!",
+   "i": "We should all get the same",
+   "a": [
+    "it isn't fair"
+   ],
+   "c": [
+    39.88,
+    44.66
+   ]
+  },
+  {
+   "e": "break your leg",
+   "p": "ˌbreɪk jɔː ˈleɡ",
+   "m": "romperse la pierna",
+   "x": "Ski slowly or you'll [break your leg].",
+   "i": "hurt a bone so badly that you can't walk",
+   "c": [
+    45.11,
+    49.13
+   ]
+  },
+  {
+   "e": "stay healthy",
+   "p": "ˌsteɪ ˈhelθi",
+   "m": "mantenerse sano",
+   "x": "Eat fruit and sleep well to [stay healthy].",
+   "i": "not get ill",
+   "c": [
+    49.58,
+    53.65
+   ]
+  },
+  {
+   "e": "have a rest",
+   "p": "ˌhæv ə ˈrest",
+   "m": "descansar",
+   "x": "You're tired. Sit down and [have a rest].",
+   "i": "stop and relax",
+   "c": [
+    54.1,
+    59.36
+   ]
+  }
+ ],
+ "video": {
+  "title": "What sport uses gloves?",
+  "who": "Lesya, de Ucrania, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-024-LESYA-WHAT-SPORT-USES-GLOVES.htm",
+  "embed": "https://player.vimeo.com/video/1057721033?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which sport does Lesya talk about first?",
+    "o": [
+     "Boxing",
+     "Baseball",
+     "Hockey",
+     "Football"
+    ],
+    "w": "Empieza por el boxeo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How many gloves does a baseball player use?",
+    "o": [
+     "Only one",
+     "Two",
+     "Three",
+     "None"
+    ],
+    "w": "En béisbol se usa solo uno."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why do boxers and hockey players need gloves?",
+    "o": [
+     "They mustn't hurt their hands.",
+     "They have to catch the ball.",
+     "They must look the same.",
+     "Their hands are cold."
+    ],
+    "w": "Protegen las manos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do hockey players hold?",
+    "o": [
+     "A stick",
+     "A ball",
+     "A net",
+     "A bag"
+    ],
+    "w": "Sujetan el palo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Players “catch” the ball. What do they do?",
+    "o": [
+     "They take it in the air with their hands.",
+     "They hit it with their foot.",
+     "They throw it very far.",
+     "They lose it."
+    ],
+    "w": "Catch = atrapar."
+   }
+  ]
+ }
+}

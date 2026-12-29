@@ -1,0 +1,610 @@
+{
+ "id": "u110",
+ "title": "The business trip",
+ "topic": "Situación: viaje, visita al cliente y comida de trabajo",
+ "theory": [
+  {
+   "t": "Recibir y ser recibido",
+   "p": "Did you have any trouble finding us? How was your trip? Can I get you anything? Respuestas: None at all, thank you. It was fine, thanks. First names pronto: Please, call me Ana.",
+   "x": [
+    "Welcome to Leeds. Did you have a good flight?",
+    "Please, call me Ana."
+   ],
+   "w": "Did you have a good travel? ✗. Travel no es contable: a good trip o journey."
+  },
+  {
+   "t": "Conversación antes de los negocios",
+   "p": "Temas seguros: el viaje, la ciudad, la comida, el fin de semana. Evita sueldos, política y salud. Para pasar al trabajo: Well, shall we get started? I know you're busy, so…",
+   "x": [
+    "Is this your first time in Porto?",
+    "Have you been here long?"
+   ],
+   "w": "How much do you earn? ✗. Demasiado personal para un contacto nuevo."
+  },
+  {
+   "t": "En la comida: pedir, invitar, rechazar",
+   "p": "What would you recommend? I'll have the… Is there anything you don't eat? Pagar: This is on us. Let me get this. Rechazar: It looks delicious, but I'm afraid I don't eat meat.",
+   "x": [
+    "I'll have the soup, please.",
+    "Please, this is on us."
+   ],
+   "w": "I invite you ✗ (para decir «pago yo»). Se dice: It's on me, o This is on us."
+  },
+  {
+   "t": "Despedirse y dar seguimiento",
+   "p": "Thank you for having us. It's been a pleasure. We'll be in touch. Al día siguiente: It was a pleasure to meet you yesterday. As promised, I attach…",
+   "x": [
+    "It was great to meet you in person. As promised, here are the figures."
+   ],
+   "w": "Nice to meet you ✗ si ya os conocéis. Se dice: Nice to see you again."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Did you have any trouble ___ us?",
+   "o": [
+    "finding",
+    "to find",
+    "find",
+    "for finding"
+   ],
+   "w": "Have trouble + -ing.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Please don't worry about the bill. Lunch is ___ us.",
+   "o": [
+    "on",
+    "for",
+    "by",
+    "to"
+   ],
+   "w": "It's on us = invitamos.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We've met before. “___!”",
+   "o": [
+    "Nice to see you again",
+    "Nice to meet you",
+    "How do you do",
+    "Pleased to know you"
+   ],
+   "w": "See again, no meet.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“Did you have a good ___?” “Yes, the train was on time.”",
+   "o": [
+    "journey",
+    "travel",
+    "travelling",
+    "voyage out"
+   ],
+   "w": "Travel no es contable.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Thank you for ___ (have) us today.",
+   "a": [
+    "having"
+   ],
+   "w": "Thank you for + -ing.",
+   "h": "Lleva -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "As ___, I'm sending you the contract.",
+   "o": [
+    "promised",
+    "promising",
+    "I promise",
+    "a promise"
+   ],
+   "w": "As promised = tal como te dije.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which topic is safest with a new client? ___",
+   "o": [
+    "The local food",
+    "Their salary",
+    "The next election",
+    "Their health"
+   ],
+   "w": "La comida local no incomoda a nadie.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It looks delicious, but I'm ___ I don't eat fish.",
+   "a": [
+    "afraid"
+   ],
+   "w": "I'm afraid suaviza el rechazo.",
+   "h": "Es un adjetivo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We'll pay for lunch. (on)",
+   "st": "Lunch",
+   "a": [
+    "is on us"
+   ],
+   "w": "To be on somebody.",
+   "h": "Tres palabras.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Which dish is good here? (recommend)",
+   "st": "What",
+   "a": [
+    "would you recommend",
+    "do you recommend"
+   ],
+   "w": "What would you recommend?",
+   "h": "Usa would.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'd like to show you the factory before lunch. (Would you like)",
+   "st": "Would you like",
+   "a": [
+    "to see the factory before lunch",
+    "to visit the factory before lunch",
+    "me to show you the factory before lunch"
+   ],
+   "w": "Would you like + to.",
+   "h": "Usa to see.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Let's begin the meeting. (shall)",
+   "st": "Well,",
+   "a": [
+    "shall we get started",
+    "shall we begin",
+    "shall we start",
+    "shall we begin the meeting",
+    "shall we start the meeting"
+   ],
+   "w": "Shall we…? pasa del saludo al trabajo.",
+   "h": "Sigue con shall we.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The four-hour lunch",
+  "text": [
+   "In her first month as export manager, Greta Lindahl flew from Malmö to a small town in the hills behind Genoa to sell a machine that folds cardboard boxes. She had prepared twenty-two slides. The client, a family that had been making pasta for five generations, had prepared lunch. By the third course, she had been shown photographs of eleven grandchildren, and she was beginning to look at her watch.",
+   "“I thought they were avoiding the subject,” she says. “Every time I mentioned the machine, somebody passed me the bread.” She tried to open her laptop between the fish and the cheese. The grandmother, Signora Ottavia, who had not spoken until then, closed it again, kindly, with two fingers. Then she asked Greta what her own grandmother had done for a living. She had been a baker. For the next half hour, nobody mentioned boxes, and Greta found herself explaining, with the help of a napkin, how to make cardamom buns.",
+   "At four o'clock the coffee arrived, and with it the youngest son, who asked three questions about the machine. They were the right three. It became clear that the family had read everything she had sent weeks before, had already chosen the model, and had only wanted to find out one thing that wasn't in the brochure. “If something breaks in the middle of December,” he said, “we needed to know who would pick up the phone.”",
+   "Lindahl now trains new sales staff, and she sends them abroad with a single slide. She is careful to add that what works in Liguria may well fail in Zurich, where she was once thanked, at the eighteenth minute, for not wasting anyone's time. The skill, in her view, lies in noticing which table you are sitting at. The machine has broken down only once, on the twentieth of December. She picked up the phone. It was Signora Ottavia, who wanted to know how much cardamom."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Greta think during the meal?",
+    "o": [
+     "That the family didn't want to talk business",
+     "That the food was going to make her ill",
+     "That the grandmother didn't like her at all",
+     "That her machine was too expensive for them"
+    ],
+    "w": "“I thought they were avoiding the subject.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had the family already done?",
+    "o": [
+     "They had studied the information and made a choice.",
+     "They had bought a machine from another company.",
+     "They had visited the factory in Malmö last year.",
+     "They had asked their son to sell the business."
+    ],
+    "w": "“Had read everything” y “had already chosen the model”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the real purpose of the lunch?",
+    "o": [
+     "To see whether they could trust her",
+     "To celebrate the end of the negotiation",
+     "To convince her to lower the price",
+     "To teach her about Italian cooking"
+    ],
+    "w": "Querían saber “who would pick up the phone”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “a small magazine with information about a product”.",
+    "a": [
+     "brochure"
+    ],
+    "w": "Brochure = folleto: “wasn't in the brochure”.",
+    "h": "Lleva fotos e información."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she mention Zurich?",
+    "o": [
+     "To show that customs differ from place to place",
+     "To prove that short meetings are always better",
+     "To criticise the way business is done in Italy",
+     "To explain where she sold the second machine"
+    ],
+    "w": "Lo que funciona en Liguria “may well fail in Zurich”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Reception, nine fifteen",
+  "lines": [
+   [
+    "f",
+    "Good morning. I'm here to see Mr Adair. Paula Reyes, from Cadiz Instruments."
+   ],
+   [
+    "m",
+    "Ms Reyes! I'm Callum Adair. Did you have any trouble finding us?"
+   ],
+   [
+    "f",
+    "None at all, thank you. The taxi driver used to work here."
+   ],
+   [
+    "m",
+    "Did he? What was his name?"
+   ],
+   [
+    "f",
+    "Big Sandy. He told me not to eat in the canteen."
+   ],
+   [
+    "m",
+    "Ha! He was the cook. Can I get you anything? Coffee? Tea?"
+   ],
+   [
+    "f",
+    "Coffee would be lovely."
+   ],
+   [
+    "m",
+    "Is this your first time in Aberdeen?"
+   ],
+   [
+    "f",
+    "It is. I'd been told it was grey, but nobody had mentioned that it sparkles."
+   ],
+   [
+    "m",
+    "That's the granite. Say that at lunch and you'll have friends for life. Is there anything you don't eat, by the way?"
+   ],
+   [
+    "f",
+    "No, I eat everything. Although I'm a little nervous about haggis."
+   ],
+   [
+    "m",
+    "Then we'll share one. Shall we get started? I thought I'd show you the workshop first and leave the figures till afterwards."
+   ],
+   [
+    "f",
+    "Perfect. I've brought a sample of the sensor. Oh dear."
+   ],
+   [
+    "m",
+    "What's the matter?"
+   ],
+   [
+    "f",
+    "I think I've left my case in the taxi."
+   ],
+   [
+    "m",
+    "Grey, with a red ribbon? Turn round. Big Sandy's at the door."
+   ],
+   [
+    "f",
+    "He's brought it back! How kind."
+   ],
+   [
+    "m",
+    "And he's looking at the canteen. Quick, let's go before he sees the menu."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did Paula get to the company?",
+    "o": [
+     "By taxi",
+     "By train",
+     "In Mr Adair's car",
+     "On foot"
+    ],
+    "w": "“The taxi driver used to work here.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What will they do first?",
+    "o": [
+     "Visit the workshop",
+     "Look at the figures",
+     "Have lunch together",
+     "Test the new sensor"
+    ],
+    "w": "“I thought I'd show you the workshop first.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Paula says that the city ___ because of its stone.",
+    "a": [
+     "sparkles"
+    ],
+    "w": "“Nobody had mentioned that it sparkles.”",
+    "h": "Brilla con pequeños destellos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What makes Paula a good guest?",
+    "o": [
+     "She shows interest in the place and the people.",
+     "She gets straight to the subject of the figures.",
+     "She refuses to try any of the local dishes.",
+     "She criticises the canteen in front of the staff."
+    ],
+    "w": "Comenta la ciudad con gracia y acepta probar la comida."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Mr Adair want to leave quickly?",
+    "o": [
+     "The former cook might criticise the new menu.",
+     "The taxi driver might ask them for more money.",
+     "They are already late for the meeting in the workshop.",
+     "He doesn't want Paula to lose her case again."
+    ],
+    "w": "Big Sandy fue el cocinero y está mirando la cantina."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "wine and dine",
+   "p": "ˌwaɪn ən ˈdaɪn",
+   "m": "agasajar con comidas",
+   "x": "They like to [wine and dine] new clients.",
+   "i": "take to expensive restaurants",
+   "c": [
+    0.2,
+    4.97
+   ]
+  },
+  {
+   "e": "it's on me",
+   "p": "ɪts ˌɒn ˈmiː",
+   "m": "invito yo",
+   "x": "Put your wallet away: [it's on me].",
+   "i": "I'm paying",
+   "a": [
+    "it is on me"
+   ],
+   "c": [
+    5.42,
+    9.2
+   ]
+  },
+  {
+   "e": "break the journey",
+   "p": "ˌbreɪk ðə ˈdʒɜːni",
+   "m": "hacer una parada en el viaje",
+   "x": "We'll [break the journey] in Lyon.",
+   "i": "stop for a night",
+   "c": [
+    9.65,
+    12.75
+   ]
+  },
+  {
+   "e": "a red-eye flight",
+   "p": "ə ˌred aɪ ˈflaɪt",
+   "m": "un vuelo nocturno",
+   "x": "I took [a red-eye flight] from New York.",
+   "i": "the plane that leaves at midnight",
+   "c": [
+    13.2,
+    17.26
+   ]
+  },
+  {
+   "e": "live out of a suitcase",
+   "p": "ˌlɪv ˌaʊt əv ə ˈsuːtkeɪs",
+   "m": "vivir con la maleta a cuestas",
+   "x": "I'm tired of having to [live out of a suitcase].",
+   "i": "be in a different hotel every night",
+   "c": [
+    17.71,
+    21.76
+   ]
+  },
+  {
+   "e": "when in Rome",
+   "p": "wen ɪn ˈrəʊm",
+   "m": "donde fueres, haz lo que vieres",
+   "x": "Lunch at noon? Well, [when in Rome]…",
+   "i": "if that's what people do here",
+   "c": [
+    22.21,
+    26.54
+   ]
+  },
+  {
+   "e": "mix business with pleasure",
+   "p": "ˌmɪks ˌbɪznəs wɪð ˈpleʒə",
+   "m": "mezclar trabajo y placer",
+   "x": "Stay for the weekend and [mix business with pleasure].",
+   "i": "enjoy the city as well as working",
+   "c": [
+    26.99,
+    31.36
+   ]
+  },
+  {
+   "e": "lay the groundwork for",
+   "p": "ˌleɪ ðə ˈɡraʊndwɜːk fə",
+   "m": "sentar las bases de",
+   "x": "This visit will [lay the groundwork for] the contract.",
+   "i": "prepare the way for",
+   "c": [
+    31.81,
+    36.63
+   ]
+  },
+  {
+   "e": "claim expenses",
+   "p": "ˌkleɪm ɪkˈspensɪz",
+   "m": "pasar los gastos",
+   "x": "Keep the receipt so that you can [claim expenses].",
+   "i": "get the money back from the company",
+   "c": [
+    37.08,
+    41.19
+   ]
+  },
+  {
+   "e": "get off on the right foot",
+   "p": "ɡet ˌɒf ɒn ðə ˌraɪt ˈfʊt",
+   "m": "empezar con buen pie",
+   "x": "A small present helps you to [get off on the right foot].",
+   "i": "begin the relationship well",
+   "c": [
+    41.64,
+    47.09
+   ]
+  },
+  {
+   "e": "have a soft spot for",
+   "p": "ˌhæv ə ˌsɒft ˈspɒt fə",
+   "m": "tener debilidad por",
+   "x": "He seems to [have a soft spot for] Spanish clients.",
+   "i": "be especially fond of",
+   "c": [
+    47.54,
+    51.95
+   ]
+  },
+  {
+   "e": "pencil in",
+   "p": "ˌpensl ˈɪn",
+   "m": "apuntar provisionalmente",
+   "x": "Let's [pencil in] the tenth of May.",
+   "i": "choose, for now,",
+   "c": [
+    52.4,
+    55.91
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you travel much for business?",
+  "who": "Rocio, de Colombia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-026-Rocio-Travel-for-Business.htm",
+  "embed": "https://player.vimeo.com/video/700615160?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Rocio's job?",
+    "o": [
+     "Journalist",
+     "Pilot",
+     "Hotel manager",
+     "Tour guide"
+    ],
+    "w": "Es periodista."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How often does Rocio travel for work?",
+    "o": [
+     "At least twice a month",
+     "Every single day",
+     "Once a year",
+     "Only in summer"
+    ],
+    "w": "Al menos 2 veces al mes."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Rocio feel about so much travelling?",
+    "o": [
+     "Rocio really enjoys it.",
+     "Rocio finds it exhausting.",
+     "Rocio would like to stop.",
+     "Rocio is afraid of flying."
+    ],
+    "w": "Le encanta: conoce sitios, gente y comidas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Rocio travel?",
+    "o": [
+     "To different cities in Colombia",
+     "To the capitals of Europe",
+     "To the same beach every time",
+     "To small towns in Spain"
+    ],
+    "w": "A distintas ciudades de su país."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "An “unforgettable” experience is one that…",
+    "o": [
+     "you'll always remember",
+     "you'd like to forget",
+     "nobody believes",
+     "costs too much"
+    ],
+    "w": "Unforgettable = inolvidable."
+   }
+  ]
+ }
+}

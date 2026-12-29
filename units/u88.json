@@ -1,0 +1,589 @@
+{
+ "id": "u88",
+ "title": "Seen from afar",
+ "topic": "Participios y nominalización",
+ "theory": [
+  {
+   "t": "Participios que resumen una frase",
+   "p": "Activo: Walking home, I saw it (= while I was walking). Pasivo: Seen from afar, it looks small (= if it is seen). Anterior: Having finished, she left. Negativo: Not knowing what to say, I smiled.",
+   "x": [
+    "Built in 1901, the tower still leans.",
+    "Having been warned, we took a map."
+   ],
+   "w": "Having not eaten ✗ (poco natural). Se prefiere: Not having eaten."
+  },
+  {
+   "t": "El participio colgante",
+   "p": "El sujeto del participio tiene que ser el de la frase principal. Si no, el sentido es absurdo. Solución: cambiar el sujeto o usar una frase completa.",
+   "x": [
+    "Walking home, I was hit by a branch.",
+    "As I was walking home, a branch hit me."
+   ],
+   "w": "Walking home, a branch hit me ✗ (¿caminaba la rama?)."
+  },
+  {
+   "t": "Sujeto propio y with + participio",
+   "p": "En textos formales o literarios, el participio puede llevar sujeto propio: The meeting over, they left. Weather permitting, we'll sail. Más habitual: with + nombre + participio.",
+   "x": [
+    "With the children asleep, the house was silent.",
+    "All things being equal, I'd rather stay."
+   ],
+   "w": "With the lights were off ✗. Sin verbo conjugado: With the lights off."
+  },
+  {
+   "t": "Nominalización: del verbo al nombre",
+   "p": "Condensa y da tono académico: They decided to close it, which surprised us = The decision to close it surprised us. Ojo con las preposiciones: a rise in, demand for, reliance on, failure to. Con exceso, el texto se vuelve pesado.",
+   "x": [
+    "His refusal to answer spoke for itself.",
+    "Her insistence on accuracy paid off."
+   ],
+   "w": "His refuse to answer ✗. El nombre es refusal."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ from the air, the fields look like a chessboard.",
+   "o": [
+    "Seen",
+    "Seeing",
+    "Having seen",
+    "To see"
+   ],
+   "w": "Pasivo: los campos son vistos.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ the book already, I knew how the film would end.",
+   "o": [
+    "Having read",
+    "Reading",
+    "Read",
+    "Being read"
+   ],
+   "w": "Acción anterior: having read.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Which sentence is correct? ___",
+   "o": [
+    "Opening the drawer, she found a letter.",
+    "Opening the drawer, a letter fell out.",
+    "Opening the drawer, there was a letter.",
+    "Opening the drawer, the letter surprised her."
+   ],
+   "w": "Quien abre es she: mismo sujeto.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Her ___ on absolute silence annoyed everyone.",
+   "o": [
+    "insistence",
+    "insist",
+    "insisting",
+    "insistent"
+   ],
+   "w": "Nombre de insist: insistence on.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ (not, know) the code, he had to wait outside.",
+   "a": [
+    "Not knowing"
+   ],
+   "w": "Not + -ing para la causa.",
+   "h": "Not va delante.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "With only two minutes ___, they scored again.",
+   "o": [
+    "remaining",
+    "remained",
+    "remain",
+    "to be remained"
+   ],
+   "w": "With + nombre + -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The sudden rise ___ prices took everyone by surprise.",
+   "a": [
+    "in"
+   ],
+   "w": "A rise in + lo que sube.",
+   "h": "Es una preposición de dos letras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We'll leave at dawn, weather ___.",
+   "o": [
+    "permitting",
+    "permits",
+    "permitted",
+    "to permit"
+   ],
+   "w": "Expresión fija: weather permitting.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Because she had been warned, she took another road.",
+   "st": "Having",
+   "a": [
+    "been warned, she took another road"
+   ],
+   "w": "Pasiva anterior: having been + participio.",
+   "h": "Usa been warned.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They failed to reply, which offended him.",
+   "st": "Their failure",
+   "a": [
+    "to reply offended him"
+   ],
+   "w": "Fail to → failure to.",
+   "h": "Sigue con to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He refused to apologise, and this made things worse.",
+   "st": "His refusal",
+   "a": [
+    "to apologise made things worse",
+    "to apologize made things worse"
+   ],
+   "w": "Refuse to → refusal to.",
+   "h": "Sigue con to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The engine was running, and he sat in the car. (with)",
+   "st": "He sat in the car",
+   "a": [
+    "with the engine running"
+   ],
+   "w": "With + nombre + -ing.",
+   "h": "Usa running.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The town that moved uphill",
+  "text": [
+   "Seen from the motorway, Upper Farrow looks like any other small town: a church, a water tower, a scattering of roofs. Only on foot does the visitor become aware of something odd. The streets are too wide for the houses. The church, whose foundation stone is dated 1312, stands on concrete. And in the square, set into the pavement, runs a line of brass studs leading downhill, through a gate and straight into a reservoir.",
+   "Flooded in 1961 to supply a city eighty kilometres away, the original village was taken apart in eleven months and rebuilt, more or less, on the slope above. The engineers were proud of their consideration. Each family was given a house facing the same direction as the old one, with the same number of windows. What had not been anticipated was the wind. Having lived for centuries in the shelter of the valley, the inhabitants found that their doors slammed, their hedges died and their conversations, traditionally held over garden walls, could no longer be heard.",
+   "It would be tempting to read the story as one of loss, and visiting journalists, notebooks at the ready, generally do. Marian Teague, who was nine at the time of the move, has grown rather weary of them. “They want me to gaze at the water,” she says. “I gaze at it when I'm waiting for the bus.” Her mother, she recalls, wept for the old kitchen, and then discovered electric light. The nostalgia came later, with the retirement of people who had been children then, and with the realisation that the reservoir was good for tourism.",
+   "In dry summers, the level of the water drops, exposing the stumps of walls and, once, in 2022, the whole of the old bridge. Thousands came to see it. Teague went down too, not having intended to, and stood where her front door had been. A young man asked whether she would mind moving out of his photograph. She did so without a word. “He was quite right,” she says. “Nobody lives there.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the first sign that the town isn't what it seems?",
+    "o": [
+     "Its layout doesn't match its buildings.",
+     "Its church is newer than the houses.",
+     "Its roofs are visible from the road.",
+     "Its square is lower than the reservoir."
+    ],
+    "w": "“The streets are too wide for the houses.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did the engineers overlook?",
+    "o": [
+     "The effect of the exposed position on daily life",
+     "The direction in which each of the houses faced",
+     "The number of windows that each family needed",
+     "The distance between the village and the city"
+    ],
+    "w": "No previeron el viento: puertas, setos y conversaciones."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “tired, because something has been repeated too often”.",
+    "a": [
+     "weary"
+    ],
+    "w": "Weary = cansado, harto: “rather weary of them”.",
+    "h": "Va seguido de of."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Marian Teague view nostalgia for the village?",
+    "o": [
+     "With scepticism: it arrived late and has its uses",
+     "With anger: it is an insult to those who suffered",
+     "With sympathy: she shares it with every visitor",
+     "With surprise: she had never come across it before"
+    ],
+    "w": "Llegó más tarde, y además el embalse “was good for tourism”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does her last remark suggest?",
+    "o": [
+     "A calm acceptance that the place belongs to the past",
+     "A deep resentment of the young man's bad manners",
+     "A wish that the village had never been rediscovered",
+     "A hope that people will one day return to the valley"
+    ],
+    "w": "Se aparta sin protestar: “Nobody lives there”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The view from the crane",
+  "lines": [
+   [
+    "f",
+    "My guest today spends eleven hours a day alone, sixty metres above the ground. Dominic, you're a crane operator. What do you see from up there?"
+   ],
+   [
+    "m",
+    "Hats, mainly. Seen from above, people are hats with feet."
+   ],
+   [
+    "f",
+    "And do you get lonely?"
+   ],
+   [
+    "m",
+    "Not having to make small talk is one of the attractions. But I do get attached. There's a woman who feeds the pigeons at ten past seven. When she didn't turn up for a week, I nearly rang the police."
+   ],
+   [
+    "f",
+    "What had happened to her?"
+   ],
+   [
+    "m",
+    "Holiday. She came back with a tan. I was furious."
+   ],
+   [
+    "f",
+    "Having watched the city from that height for twenty years, has your idea of it changed?"
+   ],
+   [
+    "m",
+    "Completely. On the ground, everything's about who's first. From up here you realise that they all get to the traffic lights at the same time."
+   ],
+   [
+    "f",
+    "That's practically philosophy."
+   ],
+   [
+    "m",
+    "It's practically boredom. Weather permitting, I read. With the wind above fifty kilometres an hour, I'm not allowed to work, so windy days are for Russian novels."
+   ],
+   [
+    "f",
+    "And what will you do when you retire?"
+   ],
+   [
+    "m",
+    "I've been offered a flat on the ninth floor, with a balcony."
+   ],
+   [
+    "f",
+    "Will you take it?"
+   ],
+   [
+    "m",
+    "Too low. You can see their faces."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do people look like to Dominic?",
+    "o": [
+     "Moving hats",
+     "Small birds",
+     "Traffic lights",
+     "Tall towers"
+    ],
+    "w": "“People are hats with feet.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was he “furious” with the woman?",
+    "o": [
+     "He had worried about her for nothing.",
+     "She had stopped feeding the pigeons.",
+     "She had called the police about him.",
+     "She had complained about the crane."
+    ],
+    "w": "Creía que le había pasado algo, y estaba de vacaciones: “She came back with a tan”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Dominic can't work when it is too ___.",
+    "a": [
+     "windy"
+    ],
+    "w": "“Windy days are for Russian novels.”",
+    "h": "Es un adjetivo sobre el tiempo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What has he learned from watching the traffic?",
+    "o": [
+     "Rushing gets you nowhere faster.",
+     "Drivers are ruder than pedestrians.",
+     "The city needs more traffic lights.",
+     "Everybody wants to live higher up."
+    ],
+    "w": "“They all get to the traffic lights at the same time.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does his last answer reveal?",
+    "o": [
+     "He values distance from other people.",
+     "He is afraid of heights after all.",
+     "He would like to know his neighbours.",
+     "He can't afford a flat with a balcony."
+    ],
+    "w": "Un noveno le parece bajo: “You can see their faces”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "put things into perspective",
+   "p": "ˌpʊt ˌθɪŋz ˌɪntə pəˈspektɪv",
+   "m": "relativizar las cosas",
+   "x": "A walk in the mountains helps to [put things into perspective].",
+   "i": "remind you what really matters",
+   "c": [
+    0.2,
+    5.38
+   ]
+  },
+  {
+   "e": "from a distance",
+   "p": "frəm ə ˈdɪstəns",
+   "m": "de lejos",
+   "x": "[From a distance], it looks like a castle.",
+   "i": "if you're not standing close",
+   "c": [
+    5.83,
+    10.17
+   ]
+  },
+  {
+   "e": "a bird's-eye view",
+   "p": "ə ˌbɜːdz aɪ ˈvjuː",
+   "m": "una vista de pájaro",
+   "x": "The tower gives you [a bird's-eye view] of the city.",
+   "i": "the chance to look down on the whole",
+   "c": [
+    10.62,
+    14.04
+   ]
+  },
+  {
+   "e": "in the grand scheme of things",
+   "p": "ɪn ðə ˌɡrænd ˈskiːm əv ˌθɪŋz",
+   "m": "en el fondo, bien mirado",
+   "x": "It's a small problem [in the grand scheme of things].",
+   "i": "when you consider everything",
+   "c": [
+    14.49,
+    19.47
+   ]
+  },
+  {
+   "e": "lose sight of",
+   "p": "ˌluːz ˈsaɪt əv",
+   "m": "perder de vista",
+   "x": "We mustn't [lose sight of] our goal.",
+   "i": "forget",
+   "c": [
+    19.92,
+    23.44
+   ]
+  },
+  {
+   "e": "can't see the wood for the trees",
+   "p": "ˌkɑːnt siː ðə ˌwʊd fə ðə ˈtriːz",
+   "m": "los árboles no le dejan ver el bosque",
+   "x": "He's so busy with details that he [can't see the wood for the trees].",
+   "i": "misses what really matters",
+   "a": [
+    "cannot see the wood for the trees"
+   ],
+   "c": [
+    23.89,
+    29.86
+   ]
+  },
+  {
+   "e": "be a stone's throw from",
+   "p": "bi ə ˌstəʊnz ˈθrəʊ frəm",
+   "m": "estar a tiro de piedra de",
+   "x": "The hotel is said to [be a stone's throw from] the sea.",
+   "i": "be very near",
+   "c": [
+    30.31,
+    34.86
+   ]
+  },
+  {
+   "e": "as the crow flies",
+   "p": "əz ðə ˌkrəʊ ˈflaɪz",
+   "m": "en línea recta",
+   "x": "It's ten kilometres [as the crow flies].",
+   "i": "in a straight line",
+   "c": [
+    35.31,
+    39.62
+   ]
+  },
+  {
+   "e": "stand out",
+   "p": "ˌstænd ˈaʊt",
+   "m": "destacar",
+   "x": "Her red coat made her [stand out].",
+   "i": "easy to notice in the crowd",
+   "c": [
+    40.07,
+    43.2
+   ]
+  },
+  {
+   "e": "weather permitting",
+   "p": "ˌweðə pəˈmɪtɪŋ",
+   "m": "si el tiempo lo permite",
+   "x": "We'll eat outside, [weather permitting].",
+   "i": "if it's sunny",
+   "c": [
+    43.65,
+    47.31
+   ]
+  },
+  {
+   "e": "loom large",
+   "p": "ˌluːm ˈlɑːdʒ",
+   "m": "cernerse, pesar mucho",
+   "x": "The exams began to [loom large].",
+   "i": "seem very close and worrying",
+   "c": [
+    47.76,
+    50.99
+   ]
+  },
+  {
+   "e": "a world away from",
+   "p": "ə ˌwɜːld əˈweɪ frəm",
+   "m": "a años luz de",
+   "x": "Life here is [a world away from] the city.",
+   "i": "completely unlike life in",
+   "c": [
+    51.44,
+    55.44
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are your thoughts about gentrification?",
+  "who": "Billy, de Sudáfrica, alrededor de 2 minutos",
+  "url": "https://elllo.org/video/C1ADV/C1-002-BILLIE-GENTRIFICATION.htm",
+  "embed": "https://player.vimeo.com/video/1043178196?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Billy define gentrification?",
+    "o": [
+     "Wealthier people move into a poor area and it changes.",
+     "Poor families buy new houses in a rich neighbourhood.",
+     "The government builds cheap homes outside the city.",
+     "Old buildings are turned into museums for tourists."
+    ],
+    "w": "Gente con dinero llega a una zona pobre, que se moderniza."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Billy see as the main drawback?",
+    "o": [
+     "Long-time residents are forced to leave.",
+     "New buildings are often badly designed.",
+     "The area gets a worse reputation.",
+     "Investors lose most of their money."
+    ],
+    "w": "Quienes llevan años allí tienen que irse porque sube el alquiler."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Billy's overall position?",
+    "o": [
+     "It helps the economy, but not always the people.",
+     "It should be completely forbidden by law.",
+     "It is good for everyone in the long term.",
+     "It has no real effect on the housing market."
+    ],
+    "w": "Beneficia a la economía y a la vivienda, no siempre a los vecinos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Billy ask newcomers to do?",
+    "o": [
+     "Be considerate of the people already there",
+     "Pay part of their neighbours' rent",
+     "Avoid moving to that kind of area",
+     "Keep the old houses as they are"
+    ],
+    "w": "Tener en cuenta a quienes ya viven allí."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If somebody is “displaced”, that person…",
+    "o": [
+     "has to leave his or her home",
+     "feels out of fashion",
+     "has lost something valuable",
+     "is put in charge"
+    ],
+    "w": "Displaced = desplazado."
+   }
+  ]
+ }
+}

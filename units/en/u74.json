@@ -1,0 +1,100 @@
+{
+ "id": "u74",
+ "topic": "Modals of deduction and speculation",
+ "who": "Lilit, from Armenia, about 1 minute",
+ "theory": [
+  {
+   "t": "How sure you are, in the present",
+   "p": "Must be: surely yes. May, might, could be: perhaps. Can't be: impossible. For actions in progress: must be doing.",
+   "w": "It mustn't be true, he's never lied ✗. Negative deduction: It can't be true."
+  },
+  {
+   "t": "Deductions about the past",
+   "p": "Modal + have + participle. Must have: surely it happened. Can't have or couldn't have: it is impossible that it happened. May, might or could have: perhaps it happened.",
+   "w": "He must had forgotten ✗. After the modal, always have: must have forgotten."
+  },
+  {
+   "t": "Past in progress and passive",
+   "p": "Must have been + -ing: something in progress in the past. Must have been + participle: passive.",
+   "w": "He must have been steal it ✗. Active: must have stolen; passive: must have been stolen."
+  },
+  {
+   "t": "Careful: had to and didn't have to",
+   "p": "Must have is not a past obligation. For obligation: had to. He must have gone = I'm sure he left. He had to go = it was necessary.",
+   "w": "Yesterday I must have worked late because my boss asked me ✗. Obligation: I had to work late."
+  }
+ ],
+ "grammar": [
+  "It is impossible that she is far away: can't be.",
+  "A sure deduction about the past.",
+  "Perhaps: may have + participle.",
+  "Had to = it was necessary.",
+  [
+   "Must have + participle.",
+   "It is the participle of be."
+  ],
+  [
+   "Can't have + participle.",
+   "It is about the past: use have."
+  ],
+  "Past in progress: have been + -ing.",
+  "Passive: could have been + participle.",
+  [
+   "Must have + participle.",
+   "Take, taken."
+  ],
+  [
+   "Can't have + participle.",
+   "Use have finished."
+  ],
+  [
+   "Might not have + participle.",
+   "Not goes after might."
+  ],
+  [
+   "Present in progress: must be + -ing.",
+   "Use be and -ing."
+  ]
+ ],
+ "reading": [
+  "“The doors had been locked from the inside.”",
+  "He makes a joke: “They must have been very elegant cats”.",
+  "She recognised it “at once”, but said nothing for an hour.",
+  [
+   "Cellar: “hidden in the cellar”.",
+   "The manager was counting bottles there."
+  ],
+  "What bothers him is that nobody told them “about the soup”."
+ ],
+ "listening": [
+  "“He was much taller.”",
+  "“Local typist breaks record.”",
+  [
+   "“Around 1962.”",
+   "It is a year."
+  ],
+  "“Look at the car.”",
+  "Perhaps she accepted the dinner: they still play cards on Thursdays."
+ ],
+ "video": [
+  "It looks like a horror film, but it is really about suspense.",
+  "Spooky background music all the time.",
+  "Nothing happens: the audience is left wondering.",
+  "It would be called Suspense.",
+  "Leave somebody hanging = leave them waiting for an answer."
+ ],
+ "vocab": [
+  "suspect that something is wrong or dishonest",
+  "get no answer or result",
+  "very probably",
+  "certain",
+  "knowing no more than before",
+  "it isn't logical",
+  "feel that something is true without proof",
+  "leave no sign that you were there",
+  "a point where you can't make progress",
+  "find somebody while they are doing something wrong",
+  "with no clear cause",
+  "reveal a secret by accident"
+ ]
+}

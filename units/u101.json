@@ -1,0 +1,583 @@
+{
+ "id": "u101",
+ "title": "Mystery at school",
+ "topic": "Reto: un caso que mezcla los tiempos verbales",
+ "theory": [
+  {
+   "t": "Presente: pistas de cada día",
+   "p": "Present simple para lo habitual: He always eats at one. Present continuous para lo que ves ahora: He's hiding something! En tercera persona, -s.",
+   "x": [
+    "The caretaker opens the door at eight.",
+    "Look! Somebody is running."
+   ],
+   "w": "He always hide the key ✗. Con he, -s: He always hides the key."
+  },
+  {
+   "t": "Past simple: qué pasó",
+   "p": "Acciones terminadas: The cup disappeared on Monday. Irregulares: take, took; see, saw; find, found. Preguntas: What did you see?",
+   "x": [
+    "I found a glove.",
+    "Did you hear anything?"
+   ],
+   "w": "Did you saw him? ✗. Con did, verbo normal: Did you see him?"
+  },
+  {
+   "t": "Past continuous: qué estaba pasando",
+   "p": "Was o were + -ing para una acción en marcha: What were you doing at ten? Cuando algo la interrumpe: I was reading when the light went out.",
+   "x": [
+    "We were having lunch when we heard a noise."
+   ],
+   "w": "I reading when… ✗. Falta was: I was reading when…"
+  },
+  {
+   "t": "Futuro: el plan del detective",
+   "p": "Be going to para un plan: I'm going to wait here. Will para predecir o prometer: He'll come back. If + presente, will: If he comes back, we'll see him.",
+   "x": [
+    "If we hide, he won't see us."
+   ],
+   "w": "If he will come, we'll see him ✗. Detrás de if, presente: If he comes."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Quiet! Somebody ___ behind the door.",
+   "o": [
+    "is listening",
+    "listens",
+    "listened",
+    "listen"
+   ],
+   "w": "Quiet! = ahora: is listening.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Who ___ the last person in the room yesterday?",
+   "o": [
+    "was",
+    "were",
+    "is",
+    "did"
+   ],
+   "w": "Yesterday: was.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "What ___ at ten o'clock last night?",
+   "o": [
+    "were you doing",
+    "did you doing",
+    "are you doing",
+    "you were doing"
+   ],
+   "w": "Acción en marcha en el pasado.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If we wait here, the thief ___ back.",
+   "o": [
+    "will come",
+    "comes",
+    "came",
+    "coming"
+   ],
+   "w": "If + presente, will.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The cleaner usually ___ (finish) at six.",
+   "a": [
+    "finishes"
+   ],
+   "w": "Costumbre: con she o he, -es.",
+   "h": "Añade -es.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I ___ (find) this key under the table this morning.",
+   "a": [
+    "found"
+   ],
+   "w": "Find es irregular: found.",
+   "h": "Rima con sound.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We ___ (play) football when the window broke.",
+   "a": [
+    "were playing"
+   ],
+   "w": "Were + -ing para lo que estaba en marcha.",
+   "h": "Usa were.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I've got a plan! I ___ take photos of everybody's shoes.",
+   "o": [
+    "am going to",
+    "going to",
+    "will to",
+    "go to"
+   ],
+   "w": "Un plan: am going to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She saw a man near the gym. (pregunta)",
+   "st": "What",
+   "a": [
+    "did she see"
+   ],
+   "w": "Did + she + see.",
+   "h": "Usa did.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I was having a shower. The phone rang. (when)",
+   "st": "I was having a shower",
+   "a": [
+    "when the phone rang"
+   ],
+   "w": "When + past simple.",
+   "h": "Empieza por when.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Hide, or he will see us. (if)",
+   "st": "If we hide, he",
+   "a": [
+    "won't see us",
+    "will not see us"
+   ],
+   "w": "If + presente, won't.",
+   "h": "En negativo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I eat in the canteen every day. (now)",
+   "st": "I'm",
+   "a": [
+    "eating in the canteen now",
+    "eating in the canteen"
+   ],
+   "w": "Now: am + -ing.",
+   "h": "Usa eating.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The case of the missing trombone",
+  "text": [
+   "On Monday morning, Mr Finch opened the music room and shouted. The school trombone wasn't in its box. In its place there was a carrot. “Who took it?” he asked. Nobody knew. But Zadie Cole, from 1B, was already writing in her notebook.",
+   "Zadie wants to be a detective. She always carries a torch, and she never believes the first answer. “What were you doing on Friday at four?” she asked everyone. The caretaker was painting a door. The basketball team was training. Leo, from 2C, was feeding the school rabbits. His face went red when she asked him.",
+   "On Tuesday, Zadie found another carrot, near the stairs. On Wednesday, she heard a strange noise from the garden: a long, low, sad note. She was walking to the rabbit house when she saw a light inside. She opened the door very slowly.",
+   "Leo was sitting on the floor with the trombone. Six rabbits were listening. “They sleep better with music,” he said quietly. “I was going to bring it back, but I can't play in front of people.” Zadie closed her notebook. The school concert is next Friday. Leo is going to play, and he won't see the public, because the rabbits will be in the first row."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in the trombone's box?",
+    "o": [
+     "A vegetable",
+     "A notebook",
+     "A rabbit",
+     "A torch"
+    ],
+    "w": "“There was a carrot.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the caretaker doing on Friday at four?",
+    "o": [
+     "Painting a door",
+     "Playing basketball",
+     "Feeding the rabbits",
+     "Opening the music room"
+    ],
+    "w": "“The caretaker was painting a door.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Leo take the trombone?",
+    "o": [
+     "He played for the rabbits.",
+     "He wanted to sell it.",
+     "He was angry with Mr Finch.",
+     "He needed it for the concert."
+    ],
+    "w": "“They sleep better with music.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a small light that you carry in your hand”.",
+    "a": [
+     "torch"
+    ],
+    "w": "Torch = linterna: “She always carries a torch”.",
+    "h": "Los detectives la usan."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why will the rabbits be in the first row?",
+    "o": [
+     "To help Leo to feel calm",
+     "To eat carrots",
+     "To make people laugh",
+     "To show them to Mr Finch"
+    ],
+    "w": "Leo se pone nervioso con público; con los conejos, no."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Who ate the cake?",
+  "lines": [
+   [
+    "f",
+    "OK, Max. Where were you at half past three?"
+   ],
+   [
+    "m",
+    "I was in the library. Why?"
+   ],
+   [
+    "f",
+    "Because somebody ate my birthday cake, and you've got chocolate on your nose."
+   ],
+   [
+    "m",
+    "That's not chocolate! It's… paint. We were painting in Art."
+   ],
+   [
+    "f",
+    "You don't have Art on Thursdays. You have Science."
+   ],
+   [
+    "m",
+    "Oh. Right. Well, I wasn't alone! Olga was with me."
+   ],
+   [
+    "f",
+    "Olga is ill. She's sleeping at home."
+   ],
+   [
+    "m",
+    "You're a good detective, Ines."
+   ],
+   [
+    "f",
+    "I know. Why did you do it?"
+   ],
+   [
+    "m",
+    "I was hungry! I only wanted a small piece. Then I was talking to the dog, and when I looked down, it wasn't there."
+   ],
+   [
+    "f",
+    "So the dog ate it?"
+   ],
+   [
+    "m",
+    "We ate it together. I'm really sorry. I'm going to make you a new one."
+   ],
+   [
+    "f",
+    "Can you cook?"
+   ],
+   [
+    "m",
+    "No. But the dog's going to help me."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has Max got on his nose?",
+    "o": [
+     "Chocolate",
+     "Paint",
+     "Flour",
+     "Nothing"
+    ],
+    "w": "Dice que es “paint”, pero es de la tarta."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which subject does Max have on Thursdays?",
+    "o": [
+     "Science",
+     "Art",
+     "Music",
+     "History"
+    ],
+    "w": "“You have Science.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Olga is ___ today.",
+    "a": [
+     "ill"
+    ],
+    "w": "“Olga is ill.”",
+    "h": "No está bien."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Max going to do?",
+    "o": [
+     "Make another cake",
+     "Buy a new dog",
+     "Go to the library",
+     "Phone Olga"
+    ],
+    "w": "“I'm going to make you a new one.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did Ines know that Max wasn't telling the truth?",
+    "o": [
+     "His answers didn't match the facts.",
+     "The dog told her everything.",
+     "She saw him in the kitchen.",
+     "Olga phoned her from home."
+    ],
+    "w": "Ese día no hay Arte, y Olga está en casa."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "look for clues",
+   "p": "ˌlʊk fə ˈkluːz",
+   "m": "buscar pistas",
+   "x": "Detectives [look for clues].",
+   "i": "try to find small signs",
+   "c": [
+    0.2,
+    3.72
+   ]
+  },
+  {
+   "e": "under arrest",
+   "p": "ˌʌndər əˈrest",
+   "m": "detenido",
+   "x": "You're [under arrest]!",
+   "i": "coming to the police station",
+   "c": [
+    4.17,
+    8.08
+   ]
+  },
+  {
+   "e": "hide the truth",
+   "p": "ˌhaɪd ðə ˈtruːθ",
+   "m": "ocultar la verdad",
+   "x": "Don't [hide the truth] from me.",
+   "i": "keep secrets",
+   "c": [
+    8.53,
+    11.77
+   ]
+  },
+  {
+   "e": "steal money",
+   "p": "ˌstiːl ˈmʌni",
+   "m": "robar dinero",
+   "x": "It's wrong to [steal money].",
+   "i": "take cash from other people",
+   "c": [
+    12.22,
+    16.11
+   ]
+  },
+  {
+   "e": "catch a thief",
+   "p": "ˌkætʃ ə ˈθiːf",
+   "m": "atrapar a un ladrón",
+   "x": "How can we [catch a thief]?",
+   "i": "stop somebody who takes our things",
+   "c": [
+    16.56,
+    19.73
+   ]
+  },
+  {
+   "e": "whose is this?",
+   "p": "ˈhuːz ɪz ðɪs",
+   "m": "¿de quién es esto?",
+   "x": "I found a glove. [Whose is this?]",
+   "i": "Who does it belong to?",
+   "c": [
+    20.18,
+    25.56
+   ]
+  },
+  {
+   "e": "go missing",
+   "p": "ˌɡəʊ ˈmɪsɪŋ",
+   "m": "desaparecer, perderse",
+   "x": "Things [go missing] at school every day.",
+   "i": "are lost",
+   "c": [
+    26.01,
+    30.02
+   ]
+  },
+  {
+   "e": "lock the door",
+   "p": "ˌlɒk ðə ˈdɔː",
+   "m": "cerrar con llave",
+   "x": "Always [lock the door] at night.",
+   "i": "use your key when you leave",
+   "c": [
+    30.47,
+    34.25
+   ]
+  },
+  {
+   "e": "ask questions",
+   "p": "ˌɑːsk ˈkwestʃənz",
+   "m": "hacer preguntas",
+   "x": "Good detectives [ask questions].",
+   "i": "want to know everything",
+   "c": [
+    34.7,
+    39.01
+   ]
+  },
+  {
+   "e": "be guilty",
+   "p": "bi ˈɡɪlti",
+   "m": "ser culpable",
+   "x": "He's crying: he must [be guilty]!",
+   "i": "be the thief",
+   "c": [
+    39.46,
+    43.47
+   ]
+  },
+  {
+   "e": "have an idea",
+   "p": "ˌhæv ən aɪˈdɪə",
+   "m": "tener una idea",
+   "x": "Wait! I [have an idea]!",
+   "i": "know what we can do",
+   "c": [
+    43.92,
+    47.98
+   ]
+  },
+  {
+   "e": "follow me",
+   "p": "ˈfɒləʊ mi",
+   "m": "sígueme",
+   "x": "I know the way. [Follow me]!",
+   "i": "Come with me",
+   "c": [
+    48.43,
+    52.94
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is on your schedule today?",
+  "who": "Nerry, de Belice, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-050-NERRY-WHAT-IS-ON-YOUR-SCHEDULE-TODAY.htm",
+  "embed": "https://player.vimeo.com/video/1057708209?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Nerry going later today?",
+    "o": [
+     "To the gym",
+     "To the cinema",
+     "To work",
+     "To the beach"
+    ],
+    "w": "Va al gimnasio."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why isn't Nerry busy today?",
+    "o": [
+     "Nerry is on holiday.",
+     "Nerry is ill.",
+     "It's a Sunday.",
+     "Nerry has no computer."
+    ],
+    "w": "Está de vacaciones."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Nerry like days like this?",
+    "o": [
+     "There isn't much hard work.",
+     "There is a lot of homework.",
+     "There is a party in the evening.",
+     "There are many people at home."
+    ],
+    "w": "No hay que trabajar mucho."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Nerry do in the morning?",
+    "o": [
+     "Nerry cleaned the house.",
+     "Nerry went to the gym.",
+     "Nerry visited a friend.",
+     "Nerry made lunch."
+    ],
+    "w": "Limpió la casa."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Nerry doing now?",
+    "o": [
+     "Working on a computer",
+     "Running in the gym",
+     "Cleaning the kitchen",
+     "Sleeping on the sofa"
+    ],
+    "w": "Trabaja con el ordenador."
+   }
+  ]
+ }
+}

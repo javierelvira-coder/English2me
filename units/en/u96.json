@@ -1,0 +1,103 @@
+{
+ "id": "u96",
+ "topic": "Situation: lose your wallet, see a doctor and complain",
+ "who": "Doron, who lives in New Orleans, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Explaining what has happened",
+   "p": "Present perfect for the news: I've lost my wallet. Past simple for the details: I left it on the bus this morning. Past continuous for the situation: I was sitting at the back.",
+   "w": "I have lost it yesterday ✗. With yesterday: I lost it yesterday."
+  },
+  {
+   "t": "At the doctor's",
+   "p": "I've got a pain in my… My… hurts. I feel sick, dizzy, tired. How long? → I've had it for two days, since Monday. With parts of the body use my, not the.",
+   "w": "Me hurts the back ✗. Say: My back hurts."
+  },
+  {
+   "t": "Describing a lost object",
+   "p": "It's made of leather. It's got a zip. It's about this big. There was some money in it. Order of adjectives: size, colour, material: a small black leather wallet.",
+   "w": "a leather black small wallet ✗. Order: a small black leather wallet."
+  },
+  {
+   "t": "Complaining politely",
+   "p": "I'm sorry, but there's a problem with… I bought this… and it doesn't… I'd like a refund (money) or I'd like to exchange it (another one). Is there anything you can do?",
+   "w": "Give me my money! ✗. Better: I'd like a refund, please."
+  }
+ ],
+ "grammar": [
+  "The news, with no date: present perfect.",
+  "For + how long.",
+  "Size, colour, material.",
+  "I'd like + to.",
+  [
+   "With last night, past simple.",
+   "Leave is irregular."
+  ],
+  [
+   "How long + present perfect.",
+   "The participle of have is had."
+  ],
+  "Refund = your money back.",
+  [
+   "Made of + material.",
+   "A preposition."
+  ],
+  [
+   "My + part of the body + hurts.",
+   "Use hurts."
+  ],
+  [
+   "Present perfect + since.",
+   "Use been."
+  ],
+  [
+   "I'd like to exchange it.",
+   "Use to exchange."
+  ],
+  [
+   "Passive: has been + participle.",
+   "Steal, stolen."
+  ]
+ ],
+ "reading": [
+  "“Only forty pounds and the photograph.”",
+  "“He slipped on the wet steps.”",
+  "“There was no address in it.”",
+  [
+   "Slip: “he slipped on the wet steps”.",
+   "It ends in -ed."
+  ],
+  "“It makes people smile, and they need it.”"
+ ],
+ "listening": [
+  "“The problem is that it talks.”",
+  "“I bought this kettle here last Friday.”",
+  [
+   "“This one's ten pounds cheaper.”",
+   "It is a number."
+  ],
+  "“I'll give you a refund for the difference.”",
+  "She jokes that nobody will call her “beautiful”."
+ ],
+ "video": [
+  "Pretty much never.",
+  "Things are far away, and Doron recently had a baby.",
+  "Walking.",
+  "About 10 years ago, in Japan.",
+  "Essential = completely necessary."
+ ],
+ "vocab": [
+  "the place for things that people leave behind",
+  "tell the bank to stop it",
+  "be hotter than normal because you're ill",
+  "say that you aren't satisfied",
+  "it doesn't work well",
+  "receive again what I paid",
+  "hurt your foot by turning it badly",
+  "visit somebody who can cure you",
+  "tell the police that something was stolen",
+  "everything goes badly today",
+  "find an answer to the problem",
+  "find something good in a bad situation"
+ ]
+}

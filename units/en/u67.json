@@ -1,0 +1,100 @@
+{
+ "id": "u67",
+ "topic": "Modals of deduction",
+ "who": "Nev, from Canada, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Must: almost certainly yes",
+   "p": "Must + verb with no to for a conclusion: You've walked ten miles. You must be tired. It is not an obligation.",
+   "w": "They must to be at home ✗. No to: They must be at home."
+  },
+  {
+   "t": "Can't: almost certainly not",
+   "p": "The opposite of must is can't, not mustn't: That can't be Tom. He's in France.",
+   "w": "That mustn't be Tom, he's in France ✗. It is a deduction: can't be."
+  },
+  {
+   "t": "Might, may and could: perhaps",
+   "p": "They show a possibility. All three work in positive sentences. In negatives, might not or may not (couldn't means it is impossible).",
+   "w": "It could not be true, I'm not sure ✗. Perhaps not: It might not be true."
+  },
+  {
+   "t": "Deductions about now: be + -ing",
+   "p": "For something in progress, modal + be + -ing: They must be sleeping. He might be working.",
+   "w": "He must sleeping ✗. Be is missing: He must be sleeping."
+  }
+ ],
+ "grammar": [
+  "Almost certain: must.",
+  "Impossible: can't.",
+  "Not certain: might.",
+  "Must + be + -ing.",
+  [
+   "It is impossible: can't be.",
+   "It is not mustn't."
+  ],
+  [
+   "In progress: must be having.",
+   "Use be and -ing."
+  ],
+  "The museum has checked it: it is impossible.",
+  "A possibility: could be.",
+  [
+   "I'm sure it is = must.",
+   "Use must be."
+  ],
+  [
+   "I'm sure it isn't = can't.",
+   "Use can't be."
+  ],
+  [
+   "Perhaps = might, may or could.",
+   "Use might be."
+  ],
+  [
+   "Must + be + -ing.",
+   "Use must be."
+  ]
+ ],
+ "reading": [
+  "They looked pushed, but “there are never any footprints”.",
+  "Pieces of ice, moved by the wind, push the stones.",
+  "A joke: “nobody could explain why aliens would be interested in stones”.",
+  [
+   "Footprints: “never any footprints”.",
+   "A compound word with foot."
+  ],
+  "“It happens so rarely, and so slowly.”"
+ ],
+ "listening": [
+  "“There's no road up there.”",
+  "“For the fourth night this week.”",
+  [
+   "“Is that… singing?”",
+   "You do it with your voice."
+  ],
+  "“Mr Vidal, from the bakery.”",
+  "Snails come out after the rain."
+ ],
+ "video": [
+  "The answer is no.",
+  "Nev works in a kindergarten.",
+  "Nev is sensitive and couldn't deal with people in pain.",
+  "Nev loves the job.",
+  "On a daily basis = every day."
+ ],
+ "vocab": [
+  "be clear and logical",
+  "find the answer to something strange",
+  "not know at all",
+  "have no doubt",
+  "certainly not",
+  "the surprising truth is",
+  "think that spirits of dead people are real",
+  "do something to surprise and fool somebody",
+  "try to find the facts",
+  "finally become clear",
+  "with no light",
+  "watch carefully"
+ ]
+}

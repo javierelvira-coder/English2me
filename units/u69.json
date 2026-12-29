@@ -1,0 +1,590 @@
+{
+ "id": "u69",
+ "title": "Next stop: the future",
+ "topic": "Gerundio, infinitivo y conectores",
+ "theory": [
+  {
+   "t": "Verbos seguidos de to + verbo",
+   "p": "Want, hope, decide, plan, need, learn, promise y would like. También detrás de adjetivos (easy to learn) y para decir para qué: I called to ask.",
+   "x": [
+    "I hope to study music.",
+    "She's learning to drive.",
+    "It's hard to choose."
+   ],
+   "w": "I called for ask ✗. Para decir para qué: I called to ask."
+  },
+  {
+   "t": "Verbos seguidos de -ing",
+   "p": "Enjoy, finish, avoid, mind, suggest, keep y can't stand. También detrás de preposiciones: good at drawing, interested in working.",
+   "x": [
+    "I enjoy working with children.",
+    "He's interested in learning Chinese."
+   ],
+   "w": "I'm interested in to work ✗. Detrás de preposición, -ing: in working."
+  },
+  {
+   "t": "-ing como sujeto",
+   "p": "Para empezar una frase con una actividad se usa -ing, con el verbo en singular: Working abroad is a great experience.",
+   "x": [
+    "Learning languages opens doors.",
+    "Swimming is good for you."
+   ],
+   "w": "Learn languages is useful ✗. Con -ing: Learning languages is useful."
+  },
+  {
+   "t": "Conectores: however, although, so, in order to",
+   "p": "Although + frase: aunque. However, con coma: sin embargo. So: así que. In order to + verbo: para. Because + frase; because of + nombre.",
+   "x": [
+    "Although it was late, we kept working.",
+    "It's hard. However, I like it."
+   ],
+   "w": "Although it was late, but we kept working ✗. Solo uno de los dos."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I've decided ___ engineering.",
+   "o": [
+    "to study",
+    "studying",
+    "study",
+    "for study"
+   ],
+   "w": "Decide + to + verbo.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Do you enjoy ___ in a team?",
+   "o": [
+    "working",
+    "to work",
+    "work",
+    "to working"
+   ],
+   "w": "Enjoy + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ a foreign language takes time.",
+   "o": [
+    "Learning",
+    "Learn",
+    "To learning",
+    "Learned"
+   ],
+   "w": "Una actividad como sujeto: -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ I was nervous, the interview went well.",
+   "o": [
+    "Although",
+    "However",
+    "Because of",
+    "So"
+   ],
+   "w": "Although + frase.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She's very good at ___ (solve) problems.",
+   "a": [
+    "solving"
+   ],
+   "w": "Detrás de preposición, -ing.",
+   "h": "At es una preposición.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He's saving money ___ (buy) a camera.",
+   "a": [
+    "to buy"
+   ],
+   "w": "Para decir para qué: to + verbo.",
+   "h": "Dice para qué ahorra.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The match was cancelled ___ the rain.",
+   "o": [
+    "because of",
+    "because",
+    "although",
+    "so"
+   ],
+   "w": "Because of + nombre.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Would you mind ___ the window?",
+   "o": [
+    "opening",
+    "to open",
+    "open",
+    "to opening"
+   ],
+   "w": "Mind + -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's important to have a plan.",
+   "st": "Having a",
+   "a": [
+    "plan is important"
+   ],
+   "w": "-ing como sujeto.",
+   "h": "Sigue con plan is.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She was tired, but she finished the race. (although)",
+   "st": "Although she",
+   "a": [
+    "was tired, she finished the race",
+    "was tired she finished the race"
+   ],
+   "w": "Although sustituye a but.",
+   "h": "Quita but.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I hate getting up early. (stand)",
+   "st": "I can't",
+   "a": [
+    "stand getting up early"
+   ],
+   "w": "Can't stand + -ing.",
+   "h": "Usa stand + -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My dream is to become a pilot. (hope)",
+   "st": "I hope",
+   "a": [
+    "to become a pilot"
+   ],
+   "w": "Hope + to + verbo.",
+   "h": "Usa to become.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The jobs fair for jobs that don't exist",
+  "text": [
+   "Most careers fairs are easy to imagine: long tables, free pens and a man who keeps saying “engineering”. The one at Saltmarsh Secondary School is different. In order to take part, you must invent a job that doesn't exist yet and defend it for five minutes in front of a jury. The jury is a nurse, a plumber and a retired judge.",
+   "Last year's winner, Dorota, wanted to become a “silence designer”. “Cities are getting louder, so somebody will have to plan quiet places,” she explained. The plumber asked her how much she would charge. She hadn't thought about that. However, the judge was so interested in hearing more that they ran out of time.",
+   "Preparing for the fair takes three months. Although the jobs are imaginary, the work is real: students have to interview two professionals, learn to write a budget and practise speaking in public. “At first I couldn't stand talking to strangers,” says Malik, who invented the “robot teacher's assistant”. “Now I keep asking everybody questions. My sister has asked me to stop.”",
+   "What happens after the fair? The school wrote to forty of its old students in order to find out. Only one has the job that he imagined, more or less: he looks after a forest with drones. But thirty-one said the same thing. Inventing a job had helped them to understand what they enjoyed doing. And two of them, because of the fair, had become plumbers."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do students have to do at the fair?",
+    "o": [
+     "Present an invented job",
+     "Find a job for the summer",
+     "Collect free pens",
+     "Interview a judge"
+    ],
+    "w": "“You must invent a job that doesn't exist yet.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Dorota's idea?",
+    "o": [
+     "To create quiet places in cities",
+     "To teach robots to speak",
+     "To build louder machines",
+     "To repair old pipes"
+    ],
+    "w": "Quería ser “silence designer”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What has changed for Malik?",
+    "o": [
+     "He isn't afraid of talking to people.",
+     "He doesn't speak to his sister now.",
+     "He works with robots at school.",
+     "He doesn't want to be a teacher."
+    ],
+    "w": "Antes “couldn't stand talking to strangers”; ahora no para de preguntar."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “the group of people who decide the winner”.",
+    "a": [
+     "jury"
+    ],
+    "w": "Jury = jurado: “in front of a jury”.",
+    "h": "Son tres personas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the real benefit of the fair?",
+    "o": [
+     "Students discover what they like doing.",
+     "Students get the job that they invented.",
+     "Students earn money for the school.",
+     "Students learn that robots are useful."
+    ],
+    "w": "Les ayudó a saber “what they enjoyed doing”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "My first interview",
+  "lines": [
+   [
+    "m",
+    "Come in, Hana. Please sit down. So, why do you want to work at the bike shop this summer?"
+   ],
+   [
+    "f",
+    "Because I love repairing things. I started fixing my neighbours' bikes when I was twelve."
+   ],
+   [
+    "m",
+    "Good. And do you enjoy working with people?"
+   ],
+   [
+    "f",
+    "Yes, although I'm a bit shy at first."
+   ],
+   [
+    "m",
+    "That's honest. What are you bad at?"
+   ],
+   [
+    "f",
+    "Um… getting up early."
+   ],
+   [
+    "m",
+    "We open at eight."
+   ],
+   [
+    "f",
+    "I know. So I've bought two alarm clocks. I'm trying to get better at it."
+   ],
+   [
+    "m",
+    "Ha! And what would you like to do in the future?"
+   ],
+   [
+    "f",
+    "I hope to study mechanical engineering. However, my parents would like me to be a pharmacist."
+   ],
+   [
+    "m",
+    "What do you tell them?"
+   ],
+   [
+    "f",
+    "That bikes are medicine too."
+   ],
+   [
+    "m",
+    "I like that. One last thing. There's a bike outside that nobody has been able to repair. Would you mind looking at it?"
+   ],
+   [
+    "f",
+    "The green one? I noticed it when I came in. The chain's on the wrong way round. I've already fixed it."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did Hana begin to repair bikes?",
+    "o": [
+     "When she was 12",
+     "Last summer",
+     "When she was 8",
+     "Yesterday"
+    ],
+    "w": "“When I was twelve.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Hana bad at?",
+    "o": [
+     "Getting up early",
+     "Talking to people",
+     "Repairing chains",
+     "Studying"
+    ],
+    "w": "“Getting up early.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Hana has bought two alarm ___.",
+    "a": [
+     "clocks"
+    ],
+    "w": "“I've bought two alarm clocks.”",
+    "h": "Suenan por la mañana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do Hana's parents want?",
+    "o": [
+     "They want her to be a pharmacist.",
+     "They want her to open a shop.",
+     "They want her to buy a bike.",
+     "They want her to study engineering."
+    ],
+    "w": "“My parents would like me to be a pharmacist.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Will Hana probably get the job?",
+    "o": [
+     "Yes, because she has shown her skill.",
+     "No, because she arrives late.",
+     "No, because she's too shy.",
+     "Yes, because she knows the owner."
+    ],
+    "w": "Ha arreglado la bici antes de que se lo pidieran."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "look forward to doing",
+   "p": "ˌlʊk ˈfɔːwəd tə ˌduːɪŋ",
+   "m": "tener ganas de hacer",
+   "x": "I [look forward to doing] this course.",
+   "i": "feel happy about a future activity",
+   "c": [
+    0.2,
+    4.14
+   ]
+  },
+  {
+   "e": "work experience",
+   "p": "ˈwɜːk ɪkˌspɪəriəns",
+   "m": "experiencia laboral, prácticas",
+   "x": "You need some [work experience].",
+   "i": "time spent learning in a real company",
+   "c": [
+    4.59,
+    9.1
+   ]
+  },
+  {
+   "e": "get a degree",
+   "p": "ˌɡet ə dɪˈɡriː",
+   "m": "sacarse una carrera",
+   "x": "She wants to [get a degree] in biology.",
+   "i": "finish university successfully",
+   "c": [
+    9.55,
+    13.77
+   ]
+  },
+  {
+   "e": "part-time job",
+   "p": "ˌpɑːt taɪm ˈdʒɒb",
+   "m": "trabajo a tiempo parcial",
+   "x": "He's got a [part-time job] in a cinema.",
+   "i": "work for only a few hours a week",
+   "c": [
+    14.22,
+    18.51
+   ]
+  },
+  {
+   "e": "be keen to",
+   "p": "bi ˈkiːn tə",
+   "m": "tener muchas ganas de",
+   "x": "I [am keen to] learn more.",
+   "i": "want very much to",
+   "a": [
+    "'m keen to"
+   ],
+   "c": [
+    18.96,
+    22.25
+   ]
+  },
+  {
+   "e": "in order to",
+   "p": "ɪn ˈɔːdə tə",
+   "m": "para, con el fin de",
+   "x": "[In order to] apply, send us a letter.",
+   "i": "with the purpose of being able to",
+   "c": [
+    22.7,
+    27.32
+   ]
+  },
+  {
+   "e": "even though",
+   "p": "ˌiːvn ˈðəʊ",
+   "m": "aunque",
+   "x": "[Even though] I was tired, I helped.",
+   "i": "in spite of the fact that",
+   "c": [
+    27.77,
+    31.53
+   ]
+  },
+  {
+   "e": "have an interview",
+   "p": "ˌhæv ən ˈɪntəvjuː",
+   "m": "tener una entrevista",
+   "x": "I [have an interview] on Monday.",
+   "i": "answer questions to get a job",
+   "c": [
+    31.98,
+    35.84
+   ]
+  },
+  {
+   "e": "as well as",
+   "p": "əz ˈwel əz",
+   "m": "además de",
+   "x": "She speaks Polish [as well as] German.",
+   "i": "in addition to",
+   "c": [
+    36.29,
+    40.6
+   ]
+  },
+  {
+   "e": "get paid",
+   "p": "ˌɡet ˈpeɪd",
+   "m": "cobrar",
+   "x": "When do we [get paid]?",
+   "i": "receive our money",
+   "c": [
+    41.05,
+    44.39
+   ]
+  },
+  {
+   "e": "team player",
+   "p": "ˈtiːm ˌpleɪə",
+   "m": "persona que trabaja bien en equipo",
+   "x": "They need a [team player].",
+   "i": "a person who works well with others",
+   "c": [
+    44.84,
+    47.86
+   ]
+  },
+  {
+   "e": "in my opinion",
+   "p": "ɪn ˌmaɪ əˈpɪnjən",
+   "m": "en mi opinión",
+   "x": "[In my opinion], it's a great idea.",
+   "i": "what I think is this:",
+   "c": [
+    48.31,
+    52.76
+   ]
+  }
+ ],
+ "video": {
+  "title": "Did you have a part-time job when you were younger?",
+  "who": "Arthur, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-009-ARTHUR-PART-TIME-JOB.htm",
+  "embed": "https://player.vimeo.com/video/1057776564?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Arthur's first job?",
+    "o": [
+     "Delivering newspapers",
+     "Working in a shop",
+     "Washing cars",
+     "Teaching children"
+    ],
+    "w": "Repartía el periódico del barrio."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When did he do it?",
+    "o": [
+     "On Wednesdays after school",
+     "Every morning",
+     "At weekends",
+     "In the summer"
+    ],
+    "w": "Todos los miércoles, al salir del instituto."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What was hard about the job?",
+    "o": [
+     "He had to walk in all kinds of weather.",
+     "The newspapers were very expensive.",
+     "He worked with people he didn't like.",
+     "He had to get up at five."
+    ],
+    "w": "Caminaba con lluvia, granizo o mucho calor."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Does the newspaper still exist?",
+    "o": [
+     "No, it doesn't.",
+     "Yes, but only online.",
+     "Yes, and he still reads it.",
+     "He doesn't know."
+    ],
+    "w": "Ya no existe."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "He did it every week “without fail”. What does it mean?",
+    "o": [
+     "always, with no exceptions",
+     "with some mistakes",
+     "without money",
+     "not very well"
+    ],
+    "w": "Without fail = sin falta."
+   }
+  ]
+ }
+}

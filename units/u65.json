@@ -1,0 +1,593 @@
+{
+ "id": "u65",
+ "title": "Before they were famous",
+ "topic": "Past perfect y used to",
+ "theory": [
+  {
+   "t": "Past perfect: el pasado del pasado",
+   "p": "Had + participio, igual con todas las personas. Cuenta lo que ya había ocurrido antes de otro momento del pasado.",
+   "x": [
+    "When I arrived, the film had started.",
+    "She had never seen snow before."
+   ],
+   "w": "When I arrived, the film has started ✗. Con had: had started."
+  },
+  {
+   "t": "¿Past simple o past perfect?",
+   "p": "En una cadena de hechos, past simple. Si vuelves atrás para contar algo anterior, past perfect. Pistas: already, just, never, before, by then.",
+   "x": [
+    "I opened my bag and saw that I had forgotten my keys."
+   ],
+   "w": "I saw that I forgot my keys ✗. Las olvidaste antes: I had forgotten."
+  },
+  {
+   "t": "Used to: antes sí, ahora no",
+   "p": "Used to + verbo, para hábitos y situaciones del pasado que han cambiado. Se pronuncia casi como «yus tu».",
+   "x": [
+    "He used to be a waiter.",
+    "We used to share a room."
+   ],
+   "w": "I use to play ✗ en pasado afirmativo: I used to play."
+  },
+  {
+   "t": "Didn't use to y Did you use to…?",
+   "p": "Con did desaparece la -d: didn't use to, did you use to…? Para algo que hiciste una sola vez, past simple, no used to.",
+   "x": [
+    "Did you use to have long hair?",
+    "I didn't use to like olives."
+   ],
+   "w": "I used to visit Rome in 2019 ✗. Una sola vez: I visited Rome in 2019."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By the time we got there, they ___ all the pizza.",
+   "o": [
+    "had eaten",
+    "have eaten",
+    "eat",
+    "had ate"
+   ],
+   "w": "Ocurrió antes: had + eaten.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I recognised her because I ___ her photo before.",
+   "o": [
+    "had seen",
+    "saw",
+    "have seen",
+    "was seeing"
+   ],
+   "w": "Before y un pasado anterior: had seen.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My dad ___ to have a beard, but he doesn't now.",
+   "o": [
+    "used",
+    "use",
+    "uses",
+    "was"
+   ],
+   "w": "Used to: antes sí, ahora no.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Did she ___ to live in Paris?",
+   "o": [
+    "use",
+    "used",
+    "uses",
+    "using"
+   ],
+   "w": "Con did, use sin -d.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He was sad because he ___ (lose) his dog.",
+   "a": [
+    "had lost",
+    "'d lost"
+   ],
+   "w": "Lo perdió antes: had lost.",
+   "h": "Usa had y el participio.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I ___ to like jazz, but now I love it.",
+   "o": [
+    "didn't use",
+    "didn't used",
+    "don't use",
+    "wasn't used"
+   ],
+   "w": "Negativa: didn't use to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It was my first concert. I ___ (never, be) to one before.",
+   "a": [
+    "had never been",
+    "'d never been"
+   ],
+   "w": "Never va entre had y el participio.",
+   "h": "Pon never en medio.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "In 2018 we ___ to Greece for a week.",
+   "o": [
+    "went",
+    "used to go",
+    "had used to go",
+    "use to go"
+   ],
+   "w": "Una sola vez y con fecha: past simple.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "First the train left. Then I got to the station.",
+   "st": "When I got to the station, the train",
+   "a": [
+    "had left",
+    "had already left"
+   ],
+   "w": "El tren salió antes: had left.",
+   "h": "Usa had.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I was a member of the chess club, but I'm not now. (used)",
+   "st": "I",
+   "a": [
+    "used to be a member of the chess club"
+   ],
+   "w": "Ya no es así: used to be.",
+   "h": "Usa used to be.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Mia didn't eat fish in the past, but now she does. (use)",
+   "st": "Mia",
+   "a": [
+    "didn't use to eat fish",
+    "did not use to eat fish"
+   ],
+   "w": "Negativa: didn't use to.",
+   "h": "Sin -d detrás de did.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It was the first time he had flown. (never)",
+   "st": "He",
+   "a": [
+    "had never flown before",
+    "had never flown"
+   ],
+   "w": "Had never + participio.",
+   "h": "Usa had never.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The author who lived in a café",
+  "text": [
+   "In the mid-1990s, a young mother used to push her baby around the streets of Edinburgh until the little girl fell asleep. Then she used to go into a café, order one coffee, and write as fast as she could. Her name was Joanne Rowling. She had been a teacher in Portugal, her marriage had ended, and she had very little money.",
+   "The idea had come to her years earlier, on a train that was four hours late. She hadn't got a pen that worked, so she had simply sat there and imagined a boy who didn't know he was a wizard. By the time the book was finished, she had typed it all on an old typewriter.",
+   "Twelve publishers said no. Then the chairman of a small company in London gave the first chapter to his daughter Alice, who was eight. She came back an hour later and wanted to know what happened next. The company decided to publish it, but only five hundred copies were printed at first. They also told the author to get another job, because nobody earned much money with children's books.",
+   "We often hear stories like this, and we love them because we know the end. But the interesting part is the middle. Nobody in that café knew that she was going to be famous. If you had asked the waiter, he would probably have talked about a tired young woman with a baby, a pen and a cold cup of coffee."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Joanne Rowling use to do when her baby was asleep?",
+    "o": [
+     "Write in a café",
+     "Sleep at home",
+     "Teach at a school",
+     "Walk in the park"
+    ],
+    "w": "“Go into a café, order one coffee, and write.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did she have the idea for the book?",
+    "o": [
+     "On a train",
+     "In a café",
+     "In Portugal",
+     "In a school"
+    ],
+    "w": "“On a train that was four hours late.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was Alice important?",
+    "o": [
+     "She showed that children wanted to read more.",
+     "She found some mistakes in the first chapter.",
+     "She was the first person who said no.",
+     "She drew the pictures for the book."
+    ],
+    "w": "Quiso saber “what happened next”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “before the expected time in the story, in the past”: “years ___”.",
+    "a": [
+     "earlier"
+    ],
+    "w": "Years earlier = años antes.",
+    "h": "Es el comparativo de early."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the writer's main point in the last paragraph?",
+    "o": [
+     "Success looks ordinary before it arrives.",
+     "Waiters never recognise famous people.",
+     "Cafés are the best places for writers.",
+     "Famous people forget their old friends."
+    ],
+    "w": "Nadie podía imaginar entonces lo que pasaría."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The oldest player in the band",
+  "lines": [
+   [
+    "m",
+    "Tonight we're with Stella Moon, whose first album has sold a million copies. Stella, you're sixty-two. Why did you start so late?"
+   ],
+   [
+    "f",
+    "I didn't start late, darling. I started at fourteen! I just wasn't famous."
+   ],
+   [
+    "m",
+    "So what had you done before this album?"
+   ],
+   [
+    "f",
+    "Everything! I used to sing at weddings. I used to clean offices at night, and I sang there too."
+   ],
+   [
+    "m",
+    "And how did it happen?"
+   ],
+   [
+    "f",
+    "Well, my granddaughter had recorded me in the kitchen. I didn't know! When I woke up the next day, two million people had seen the video."
+   ],
+   [
+    "m",
+    "How did you feel?"
+   ],
+   [
+    "f",
+    "Angry! I hadn't combed my hair."
+   ],
+   [
+    "m",
+    "Ha! Did you use to dream about this?"
+   ],
+   [
+    "f",
+    "When I was young, yes. By forty I had stopped. And then I sang better, because I'd stopped trying to be somebody else."
+   ],
+   [
+    "m",
+    "What has changed in your life?"
+   ],
+   [
+    "f",
+    "Not much. I used to take the bus, and I still do. But now the driver asks me to sing."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Stella when she began to sing?",
+    "o": [
+     "14",
+     "40",
+     "62",
+     "24"
+    ],
+    "w": "“I started at fourteen!”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Stella use to do at night?",
+    "o": [
+     "Clean offices",
+     "Drive a bus",
+     "Record videos",
+     "Work in a kitchen"
+    ],
+    "w": "“I used to clean offices at night.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Her ___ had recorded the video in the kitchen.",
+    "a": [
+     "granddaughter"
+    ],
+    "w": "“My granddaughter had recorded me in the kitchen.”",
+    "h": "Es alguien de su familia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was Stella angry about the video?",
+    "o": [
+     "Her hair looked terrible.",
+     "Her voice sounded bad.",
+     "She hadn't been paid for it.",
+     "Too many people had seen it."
+    ],
+    "w": "“I hadn't combed my hair.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did she begin to sing better, in her opinion?",
+    "o": [
+     "She was finally herself.",
+     "She had taken more lessons.",
+     "She practised on the bus.",
+     "She had become famous."
+    ],
+    "w": "“I'd stopped trying to be somebody else.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "at the age of",
+   "p": "ət ði ˈeɪdʒ əv",
+   "m": "a la edad de",
+   "x": "She left school [at the age of] sixteen.",
+   "i": "when she was",
+   "c": [
+    0.2,
+    4.35
+   ]
+  },
+  {
+   "e": "become famous",
+   "p": "bɪˌkʌm ˈfeɪməs",
+   "m": "hacerse famoso",
+   "x": "He [became famous] after one song.",
+   "i": "start to be known by everybody",
+   "a": [
+    "become famous"
+   ],
+   "c": [
+    4.8,
+    9.25
+   ]
+  },
+  {
+   "e": "have a gift for",
+   "p": "ˌhæv ə ˈɡɪft fə",
+   "m": "tener un don para",
+   "x": "You [have a gift for] music.",
+   "i": "be naturally very good at",
+   "c": [
+    9.7,
+    12.87
+   ]
+  },
+  {
+   "e": "drop out of school",
+   "p": "ˌdrɒp ˌaʊt əv ˈskuːl",
+   "m": "dejar los estudios",
+   "x": "He decided to [drop out of school] to work.",
+   "i": "stop studying before the last year",
+   "c": [
+    13.32,
+    18.06
+   ]
+  },
+  {
+   "e": "early life",
+   "p": "ˌɜːli ˈlaɪf",
+   "m": "infancia y juventud",
+   "x": "The book talks about her [early life].",
+   "i": "the first years of a person",
+   "c": [
+    18.51,
+    22.34
+   ]
+  },
+  {
+   "e": "work hard",
+   "p": "ˌwɜːk ˈhɑːd",
+   "m": "trabajar duro",
+   "x": "You have to [work hard] to be a dancer.",
+   "i": "make a big effort every day",
+   "c": [
+    22.79,
+    26.99
+   ]
+  },
+  {
+   "e": "make your dream come true",
+   "p": "ˌmeɪk jɔː ˈdriːm kʌm ˈtruː",
+   "m": "hacer realidad tu sueño",
+   "x": "One phone call can [make your dream come true].",
+   "i": "give you what you have always wanted",
+   "c": [
+    27.44,
+    32.33
+   ]
+  },
+  {
+   "e": "be proud of",
+   "p": "bi ˈpraʊd əv",
+   "m": "estar orgulloso de",
+   "x": "We [are proud of] you.",
+   "i": "feel very pleased about",
+   "a": [
+    "'re proud of"
+   ],
+   "c": [
+    32.78,
+    36.04
+   ]
+  },
+  {
+   "e": "role model",
+   "p": "ˈrəʊl ˌmɒdl",
+   "m": "modelo a seguir",
+   "x": "My grandfather is my [role model].",
+   "i": "a person I'd like to be like",
+   "c": [
+    36.49,
+    40.37
+   ]
+  },
+  {
+   "e": "have a hard time",
+   "p": "ˌhæv ə ˌhɑːd ˈtaɪm",
+   "m": "pasarlo mal",
+   "x": "She [had a hard time] when she moved here.",
+   "i": "be in a difficult situation",
+   "a": [
+    "have a hard time"
+   ],
+   "c": [
+    40.82,
+    45.3
+   ]
+  },
+  {
+   "e": "as a child",
+   "p": "əz ə ˈtʃaɪld",
+   "m": "de niño, de niña",
+   "x": "[As a child], he was afraid of water.",
+   "i": "when he was very young",
+   "c": [
+    45.75,
+    50.23
+   ]
+  },
+  {
+   "e": "little by little",
+   "p": "ˌlɪtl baɪ ˈlɪtl",
+   "m": "poco a poco",
+   "x": "[Little by little], people learned her name.",
+   "i": "slowly, in small steps",
+   "a": [
+    "bit by bit"
+   ],
+   "c": [
+    50.68,
+    55.63
+   ]
+  }
+ ],
+ "video": {
+  "title": "How has your life changed in the last 5 years?",
+  "who": "Preah, de Belice, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-018-PREAH-HOW-LIFE-CHANGED-FIVE-YEARS.htm",
+  "embed": "https://player.vimeo.com/video/1057779698?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Preah doing 5 years ago?",
+    "o": [
+     "Finishing high school",
+     "Working as a teacher",
+     "Travelling in Asia",
+     "Studying at university"
+    ],
+    "w": "Se graduaba en el instituto."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she do now?",
+    "o": [
+     "She teaches and she studies.",
+     "She only looks after her daughter.",
+     "She works for an airline.",
+     "She writes books."
+    ],
+    "w": "Es profesora y está a punto de acabar la universidad."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is she glad that she left her hometown?",
+    "o": [
+     "She has met people and learned a lot.",
+     "She has earned a lot of money.",
+     "She has found a quieter place.",
+     "She has learned to drive."
+    ],
+    "w": "Ha tenido experiencias que no habría tenido allí."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is special about Belize, according to Preah?",
+    "o": [
+     "It's the only English-speaking country in Central America.",
+     "It's the biggest country in Central America.",
+     "It's the newest country in the world.",
+     "It's an island."
+    ],
+    "w": "Es el único país de habla inglesa de Centroamérica."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Preah has “moved around a bit”. What has she done?",
+    "o": [
+     "Lived in different places",
+     "Danced a lot",
+     "Done some sport",
+     "Changed her job"
+    ],
+    "w": "Move around = vivir en varios sitios."
+   }
+  ]
+ }
+}

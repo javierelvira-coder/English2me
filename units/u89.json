@@ -1,0 +1,609 @@
+{
+ "id": "u89",
+ "title": "They must have known",
+ "topic": "Modales en pasado y especulación",
+ "theory": [
+  {
+   "t": "Grados de certeza sobre el pasado",
+   "p": "Must have (seguro), will have (doy por hecho), may, might, could have (quizá), can't o couldn't have (imposible). They'll have landed by now = a estas horas ya habrán aterrizado.",
+   "x": [
+    "You'll have heard the news, I suppose.",
+    "She couldn't have known."
+   ],
+   "w": "They will have landed, but I doubt it ✗ (contradictorio). Mejor: They may have landed."
+  },
+  {
+   "t": "Might as well have, might have + reproche",
+   "p": "Might o could have + participio puede ser un reproche: You might have told me! Might as well have: para lo que habría dado igual: I might as well have stayed at home.",
+   "x": [
+    "You could have knocked!",
+    "He might as well have been talking to the wall."
+   ],
+   "w": "You may have told me! ✗ (como reproche). Se dice: You might have told me!"
+  },
+  {
+   "t": "Alternativas con be: bound to, likely to, sure to",
+   "p": "Be bound to have + participio = seguro que. Be likely to have, be unlikely to have. Con there: There must have been, there can't have been.",
+   "x": [
+    "They're bound to have noticed.",
+    "There must have been a mistake."
+   ],
+   "w": "It must have been a mistake somewhere ✗ (existencia). Se dice: There must have been."
+  },
+  {
+   "t": "Especular sin modales",
+   "p": "Chances are (that)…, In all probability…, It's conceivable that…, I dare say…, presumably, supposedly. Supposedly indica que quien habla lo duda.",
+   "x": [
+    "Presumably, she took the train.",
+    "Chances are they've already left."
+   ],
+   "w": "Probably that they left ✗. Se dice: They've probably left, o It's probable that they've left."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's nine o'clock. Their plane ___ by now.",
+   "o": [
+    "will have landed",
+    "will land",
+    "would land",
+    "can have landed"
+   ],
+   "w": "Doy por hecho algo: will have + participio.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ me you were coming! I'd have cooked something.",
+   "o": [
+    "might have told",
+    "may have told",
+    "must have told",
+    "can have told"
+   ],
+   "w": "Reproche: might have told.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "They're bound ___ the noise; it woke the whole street.",
+   "o": [
+    "to have heard",
+    "to hearing",
+    "having heard",
+    "that they heard"
+   ],
+   "w": "Be bound to + have + participio.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ been some misunderstanding. I never said that.",
+   "o": [
+    "must have",
+    "must",
+    "has to",
+    "should"
+   ],
+   "w": "There must have been.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Nobody listened to me. I ___ (might, well, stay) at home.",
+   "a": [
+    "might as well have stayed",
+    "may as well have stayed"
+   ],
+   "w": "Might as well have + participio.",
+   "h": "Usa as well have.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“___, he's a brain surgeon. I've only ever seen him sell carpets.”",
+   "o": [
+    "Supposedly",
+    "Presumably",
+    "Undoubtedly",
+    "Evidently"
+   ],
+   "w": "Supposedly expresa duda.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She ___ (can't, realise) that the microphone was on.",
+   "a": [
+    "can't have realised",
+    "cannot have realised",
+    "can't have realized"
+   ],
+   "w": "Can't have + participio.",
+   "h": "Es una deducción negativa.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ they've simply forgotten.",
+   "o": [
+    "Chances are",
+    "Chance is",
+    "The chances that",
+    "By chance is"
+   ],
+   "w": "Chances are + frase.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's almost certain that he saw us. (bound)",
+   "st": "He's",
+   "a": [
+    "bound to have seen us"
+   ],
+   "w": "Bound to have + participio.",
+   "h": "Usa bound to have.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I assume you've met my husband. (will)",
+   "st": "You",
+   "a": [
+    "will have met my husband",
+    "'ll have met my husband"
+   ],
+   "w": "Will have para lo que se da por hecho.",
+   "h": "Usa will have.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's unlikely that they took the motorway.",
+   "st": "They're unlikely",
+   "a": [
+    "to have taken the motorway"
+   ],
+   "w": "Unlikely to have + participio.",
+   "h": "Usa to have.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm annoyed that you didn't warn me. (could)",
+   "st": "You",
+   "a": [
+    "could have warned me",
+    "could've warned me"
+   ],
+   "w": "Reproche: could have + participio.",
+   "h": "Usa could have.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The clock that stopped twice",
+  "text": [
+   "At some point between closing time on Saturday and opening time on Monday, the great clock of Saint Alder's stopped at twenty-two minutes past four. This was not in itself remarkable. The clock had been made in 1744 and was, as its keeper liked to say, entitled to the occasional rest. What brought the police to the tower was the discovery that the hands of the smaller clock in the vestry, which ran on an entirely separate mechanism, had stopped at exactly the same minute.",
+   "Theories were not slow in coming. There must have been an earth tremor, said some, though no instrument had recorded one. It might have been lightning. A local writer, who may conceivably have had a book to sell, reminded everyone that the clockmaker had died at twenty-two minutes past four. He could hardly have known this, since the death certificate mentions no hour, but by Wednesday the detail had become a fact, and by Friday there were candles.",
+   "The keeper, Rowena Pask, said little. She had wound both clocks every Saturday for thirty-one years, and she would have been the obvious person to ask. Nobody did. “You'd think someone might have,” she observed later. When at last a constable came back for his gloves and enquired, out of politeness, whether she had any idea what had happened, she told him. She had been climbing down from the tower when her knee gave way. Unable to reach the clocks the next day, she had asked her neighbour's boy to stop them both, so that they shouldn't be damaged by running down.",
+   "And the time? The boy, it turned out, had stopped the first clock when he got there. Then, being a tidy child, he had moved the hands of the second to match. He had been rather hoping that somebody would notice. The explanation satisfied everyone except the writer, who maintains to this day that the boy must have been guided. The boy, now an accountant, says that he may well have been. By his mother, who had told him to be home by five."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why were the police called?",
+    "o": [
+     "Two independent clocks showed the same time.",
+     "The church had been broken into on Sunday.",
+     "The keeper of the clocks had disappeared.",
+     "The larger clock had never stopped before."
+    ],
+    "w": "Mecanismos “entirely separate”, pero la misma hora."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the writer of the text imply about the local author?",
+    "o": [
+     "He invented a detail for his own benefit.",
+     "He was a close relative of the clockmaker.",
+     "He had stopped the clocks to get attention.",
+     "He was the only one to suspect the truth."
+    ],
+    "w": "Quizá tenía “a book to sell”, y era imposible que lo supiera."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “insists that something is true”.",
+    "a": [
+     "maintains"
+    ],
+    "w": "Maintain = sostener: “maintains to this day”.",
+    "h": "Acaba en -s."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Rowena Pask's remark “You'd think someone might have” express?",
+    "o": [
+     "Mild irony at not having been consulted",
+     "Regret that she had kept the secret so long",
+     "Doubt about whether she remembers correctly",
+     "Pride in the work of the police officers"
+    ],
+    "w": "Era “the obvious person to ask”, y nadie lo hizo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the effect of the final sentence?",
+    "o": [
+     "It replaces the mystery with something very ordinary.",
+     "It suggests that the boy was lying about the clocks.",
+     "It confirms that something supernatural took place.",
+     "It blames the boy's mother for the whole confusion."
+    ],
+    "w": "Quien lo guió fue su madre: tenía que estar en casa a las cinco."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The empty chair",
+  "lines": [
+   [
+    "m",
+    "So who was the woman in the green coat?"
+   ],
+   [
+    "f",
+    "I thought she was with you."
+   ],
+   [
+    "m",
+    "With me? I assumed she was one of your cousins."
+   ],
+   [
+    "f",
+    "She can't have been. I've only got two cousins, and they were both singing."
+   ],
+   [
+    "m",
+    "Well, somebody must have invited her. She was in half the photographs."
+   ],
+   [
+    "f",
+    "She gave a speech, Alec. At our wedding."
+   ],
+   [
+    "m",
+    "It was a very good speech. My uncle cried."
+   ],
+   [
+    "f",
+    "She might have been from the hotel?"
+   ],
+   [
+    "m",
+    "Making toasts? No, she knew things. She told the story about the canoe."
+   ],
+   [
+    "f",
+    "Everyone knows about the canoe. You'll have told the taxi driver about the canoe."
+   ],
+   [
+    "m",
+    "True. Hang on, look at this photo. What's that on the chair behind her?"
+   ],
+   [
+    "f",
+    "It's a programme. “Hendry and Moss, two o'clock.”"
+   ],
+   [
+    "m",
+    "Hendry and Moss? That's not us."
+   ],
+   [
+    "f",
+    "That was the wedding in the other garden! She must have come through the wrong gate."
+   ],
+   [
+    "m",
+    "And nobody said a word for five hours."
+   ],
+   [
+    "f",
+    "Including her. She's bound to have realised at some point."
+   ],
+   [
+    "m",
+    "Presumably when she saw the bride. Do you suppose she left them a present?"
+   ],
+   [
+    "f",
+    "Alec. The canoe. Somebody sent us a canoe, and there wasn't a card."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had each of them assumed about the woman?",
+    "o": [
+     "That the other one had invited her",
+     "That she was working for the hotel",
+     "That she had come with a cousin",
+     "That she was the photographer"
+    ],
+    "w": "“I thought she was with you.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why can't she have been one of the cousins?",
+    "o": [
+     "Both cousins were performing.",
+     "Both cousins were in the photographs.",
+     "Both cousins had stayed at home.",
+     "Both cousins wore green coats."
+    ],
+    "w": "“They were both singing.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The woman must have come through the wrong ___.",
+    "a": [
+     "gate"
+    ],
+    "w": "“She must have come through the wrong gate.”",
+    "h": "Es la entrada de un jardín."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Alec find in one of the photos?",
+    "o": [
+     "A clue that she was a guest at another wedding",
+     "Evidence that she had stolen one of the presents",
+     "A card with the woman's name and her address",
+     "A picture of the canoe that they had been given"
+    ],
+    "w": "El programa decía “Hendry and Moss”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the woman conclude at the end?",
+    "o": [
+     "The stranger probably gave them the canoe.",
+     "The canoe was meant for the other couple.",
+     "The stranger must have been a taxi driver.",
+     "The hotel had sent the canoe as a surprise."
+    ],
+    "w": "Contó la historia de la canoa y alguien envió una sin tarjeta."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "read too much into",
+   "p": "ˌriːd tuː ˈmʌtʃ ˌɪntə",
+   "m": "buscarle tres pies al gato, sacar demasiadas conclusiones de",
+   "x": "It was only a smile: don't [read too much into] it.",
+   "i": "give so much importance to",
+   "c": [
+    0.2,
+    4.81
+   ]
+  },
+  {
+   "e": "an educated guess",
+   "p": "ən ˌedʒukeɪtɪd ˈɡes",
+   "m": "una suposición fundada",
+   "x": "I don't know, but I can make [an educated guess].",
+   "i": "a guess based on what I know",
+   "c": [
+    5.26,
+    10.17
+   ]
+  },
+  {
+   "e": "with any luck",
+   "p": "wɪð ˌeni ˈlʌk",
+   "m": "con un poco de suerte",
+   "x": "[With any luck], we'll be home by ten.",
+   "i": "if everything goes well",
+   "c": [
+    10.62,
+    14.35
+   ]
+  },
+  {
+   "e": "your guess is as good as mine",
+   "p": "jɔː ˌɡes ɪz əz ˌɡʊd əz ˈmaɪn",
+   "m": "sé tan poco como tú",
+   "x": "“Who was she?” “[Your guess is as good as mine].”",
+   "i": "I have no more idea than you",
+   "c": [
+    14.8,
+    20.02
+   ]
+  },
+  {
+   "e": "chances are",
+   "p": "ˈtʃɑːnsɪz ɑː",
+   "m": "lo más probable es que",
+   "x": "[Chances are] she's already left.",
+   "i": "it's very likely that",
+   "c": [
+    20.47,
+    24.02
+   ]
+  },
+  {
+   "e": "a fluke",
+   "p": "ə ˈfluːk",
+   "m": "una chiripa",
+   "x": "His first goal was [a fluke].",
+   "i": "pure luck",
+   "c": [
+    24.47,
+    27.77
+   ]
+  },
+  {
+   "e": "beggar belief",
+   "p": "ˌbeɡə bɪˈliːf",
+   "m": "ser increíble",
+   "x": "Some of his stories [beggar belief].",
+   "i": "are too strange to be true",
+   "c": [
+    28.22,
+    31.49
+   ]
+  },
+  {
+   "e": "hazard a guess",
+   "p": "ˌhæzəd ə ˈɡes",
+   "m": "aventurar una respuesta",
+   "x": "If I had to [hazard a guess], I'd say forty.",
+   "i": "say a number without being certain",
+   "c": [
+    31.94,
+    36.43
+   ]
+  },
+  {
+   "e": "in the realm of possibility",
+   "p": "ɪn ðə ˌrelm əv ˌpɒsəˈbɪləti",
+   "m": "dentro de lo posible",
+   "x": "It's unlikely, but it's [in the realm of possibility].",
+   "i": "something that could happen",
+   "c": [
+    36.88,
+    41.69
+   ]
+  },
+  {
+   "e": "there's more to it than meets the eye",
+   "p": "ðeəz ˌmɔː tu ɪt ðən ˌmiːts ði ˈaɪ",
+   "m": "hay más de lo que parece",
+   "x": "It sounds innocent, but [there's more to it than meets the eye].",
+   "i": "it isn't as simple as it seems",
+   "a": [
+    "there is more to it than meets the eye"
+   ],
+   "c": [
+    42.14,
+    47.81
+   ]
+  },
+  {
+   "e": "get wind of",
+   "p": "ˌɡet ˈwɪnd əv",
+   "m": "enterarse de (algo secreto)",
+   "x": "If the press [get wind of] this, we're finished.",
+   "i": "hear about",
+   "c": [
+    48.26,
+    51.92
+   ]
+  },
+  {
+   "e": "draw a veil over",
+   "p": "ˌdrɔː ə ˈveɪl əʊvə",
+   "m": "correr un tupido velo sobre",
+   "x": "Let's [draw a veil over] what happened at the party.",
+   "i": "never mention",
+   "c": [
+    52.37,
+    56.78
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever observed sketchy behavior?",
+  "who": "Rocio, de El Salvador, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-019-Rocio-Sketchy-Behavior.htm",
+  "embed": "https://player.vimeo.com/video/1119044549?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did the incident take place?",
+    "o": [
+     "In a shopping centre",
+     "In a train station",
+     "In the street",
+     "In a cinema"
+    ],
+    "w": "Estaba en un centro comercial esperando a una amistad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was strange about the man?",
+    "o": [
+     "He walked in circles and kept looking.",
+     "He spoke to Rocio in a strange language.",
+     "He tried to take the headphones.",
+     "He followed Rocio out of the building."
+    ],
+    "w": "Caminaba en círculos y no dejaba de mirar."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What conclusion does Rocio draw?",
+    "o": [
+     "It's wiser to move away if something feels wrong.",
+     "It's important to ask strangers what they want.",
+     "It's better not to wear headphones in public.",
+     "It's a mistake to judge people by appearance."
+    ],
+    "w": "Más vale prevenir: alejarse de la situación."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Rocio think at first?",
+    "o": [
+     "That he wanted to ask something",
+     "That he had lost his child",
+     "That he was waiting for the same friend",
+     "That he worked there"
+    ],
+    "w": "Pensó que quería sentarse o preguntar algo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Sketchy” behaviour is…",
+    "o": [
+     "suspicious",
+     "artistic",
+     "childish",
+     "generous"
+    ],
+    "w": "Sketchy = sospechoso, turbio."
+   }
+  ]
+ }
+}

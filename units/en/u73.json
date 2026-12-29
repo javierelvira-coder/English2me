@@ -1,0 +1,103 @@
+{
+ "id": "u73",
+ "topic": "Reported speech and reporting verbs",
+ "who": "Elaine, from England, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Reported speech: changes and exceptions",
+   "p": "With a reporting verb in the past, the tense moves back: “I've lost it” → He said he had lost it. You can keep it if it is still true: She said she lives in Rome. Would, could, might and should don't change.",
+   "w": "She said me that she was tired ✗. Say has no person; use told me: She told me that she was tired."
+  },
+  {
+   "t": "Verb + to, or verb + person + to",
+   "p": "Offer, refuse, promise, agree, threaten and claim + to + verb. Advise, warn, remind, encourage, invite and persuade + person + to + verb; negative, not to.",
+   "w": "He refused helping me ✗. Refuse + to: He refused to help me."
+  },
+  {
+   "t": "Verb + -ing, with or without a preposition",
+   "p": "Deny, admit, suggest and recommend + -ing. With a preposition: apologise for, insist on, accuse somebody of, blame somebody for, congratulate somebody on + -ing.",
+   "w": "He accused me to steal it ✗. Accuse of + -ing: He accused me of stealing it."
+  },
+  {
+   "t": "Reporting without a name: It is said that…",
+   "p": "It + is said, claimed or believed + that + clause. Or with the subject first: The lake is said to be bottomless. For the past, to have + participle.",
+   "w": "He is said that he is rich ✗. Say: He is said to be rich."
+  }
+ ],
+ "grammar": [
+  "Present perfect → past perfect.",
+  "Refuse + to + verb.",
+  "Apologise for + -ing.",
+  "It + passive + that.",
+  [
+   "Warn + person + not to.",
+   "Not goes before to."
+  ],
+  [
+   "Deny + -ing.",
+   "Deny is not followed by to."
+  ],
+  "With a person and no to: told me.",
+  [
+   "Is said + to + verb.",
+   "It is about the present."
+  ],
+  [
+   "Promise + to; you → me.",
+   "You changes to me."
+  ],
+  [
+   "Accuse + person + of + -ing.",
+   "Use of and -ing."
+  ],
+  [
+   "Normal word order and past perfect.",
+   "Did disappears."
+  ],
+  [
+   "Past: to have + participle.",
+   "Use to have."
+  ]
+ ],
+ "reading": [
+  "“A lake with a monster has a restaurant.”",
+  "It was sold “in the station shop”.",
+  "The writer says, as a joke, that it was “rather disappointing”.",
+  [
+   "Deep → depth: “depth of forty-one metres”.",
+   "It is the noun of deep."
+  ],
+  "It uses the engineer's small doubt to keep the legend going."
+ ],
+ "listening": [
+  "“Somebody moved the chairs at night.”",
+  "He mentions “the locks”, “the floors” and “the wiring”.",
+  [
+   "“It stops at the fourth floor every time.”",
+   "It is an ordinal number."
+  ],
+  "Her last flat was flooded twice, and this is on the seventh floor.",
+  "The previous owner lives exactly where the lift stops."
+ ],
+ "video": [
+  "Once or twice a week.",
+  "When she is uncertain or has a decision to make.",
+  "She thinks it can give some insight, but doesn't take it too seriously.",
+  "She says some people use it in the way others use religion.",
+  "Insight = a deeper understanding."
+ ],
+ "vocab": [
+  "directly from the person who knows",
+  "people are saying",
+  "there's an unofficial story",
+  "a modern story that many believe but isn't true",
+  "facts that clearly prove something",
+  "say that something is true, often without proof",
+  "give the true version after a false one",
+  "not do what you promised",
+  "show that a popular belief is false",
+  "say publicly that somebody is guilty",
+  "things you've heard but can't prove",
+  "not be certain; be something people can doubt"
+ ]
+}

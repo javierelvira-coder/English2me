@@ -1,0 +1,608 @@
+{
+ "id": "u87",
+ "title": "Room for improvement",
+ "topic": "Entrevistas, equipo y feedback",
+ "theory": [
+  {
+   "t": "Contar logros en una entrevista",
+   "p": "Past simple para logros con fecha; present perfect para experiencia sin fecha o que continúa. Estructura: situación, tarea, acción, resultado. Usa I, no we, para lo que hiciste tú.",
+   "x": [
+    "I've managed teams for six years. In 2023, I led a project that cut waiting times by half."
+   ],
+   "w": "I have led that project in 2023 ✗. Con fecha: I led that project in 2023."
+  },
+  {
+   "t": "Dar feedback que sirva",
+   "p": "Concreto y sobre hechos, no sobre la persona: When the report arrived late, the client had to wait. Después, una petición: It would help if you + pasado. You might want to + verbo.",
+   "x": [
+    "It would help if you sent me a draft first.",
+    "You might want to check the figures again."
+   ],
+   "w": "It would help if you would send ✗. Con pasado: if you sent."
+  },
+  {
+   "t": "Críticas suaves en inglés",
+   "p": "En inglés se rebaja mucho: It wasn't quite what we needed (= no servía). There's room for improvement (= hay bastante que mejorar). Quite, a bit, not entirely, could be clearer.",
+   "x": [
+    "The introduction could be a bit shorter.",
+    "I'm not entirely sure about the title."
+   ],
+   "w": "Your report is bad ✗ (suena brutal). Mejor: The report could be clearer."
+  },
+  {
+   "t": "Verbos para hablar del equipo",
+   "p": "Encourage, allow, expect, trust + persona + to + verbo. Make y let + persona + verbo sin to. Praise somebody for + -ing; prevent somebody from + -ing.",
+   "x": [
+    "She let me run the meeting.",
+    "He encouraged us to speak up."
+   ],
+   "w": "She let me to run it ✗. Let sin to: She let me run it."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "In my last job, I ___ a team of five for two years. I left in May.",
+   "o": [
+    "managed",
+    "have managed",
+    "manage",
+    "am managing"
+   ],
+   "w": "Trabajo terminado: past simple.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My boss let me ___ the presentation.",
+   "o": [
+    "give",
+    "to give",
+    "giving",
+    "gave"
+   ],
+   "w": "Let + persona + verbo sin to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It would help if you ___ me a draft first.",
+   "o": [
+    "sent",
+    "will send",
+    "would send",
+    "send to"
+   ],
+   "w": "It would help if + pasado.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Which is the most tactful? “___”",
+   "o": [
+    "The ending could be a bit clearer.",
+    "The ending is confusing and bad.",
+    "You didn't write the ending well.",
+    "Nobody will understand your ending."
+   ],
+   "w": "Could be y a bit suavizan.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She encouraged me ___ (apply) for the post.",
+   "a": [
+    "to apply"
+   ],
+   "w": "Encourage + persona + to.",
+   "h": "Lleva to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He praised the team for ___ (finish) on time.",
+   "a": [
+    "finishing",
+    "having finished"
+   ],
+   "w": "Praise for + -ing.",
+   "h": "For es preposición.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“It wasn't quite what we were looking for” probably means… ___",
+   "o": [
+    "we didn't like it",
+    "we liked it a lot",
+    "we haven't seen it",
+    "we'll buy it later"
+   ],
+   "w": "Es una crítica rebajada a la inglesa.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I ___ in sales since 2019, so I know the sector well.",
+   "o": [
+    "have worked",
+    "worked",
+    "am working",
+    "work"
+   ],
+   "w": "Since y continúa: present perfect.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Send me the figures earlier, please. (help)",
+   "st": "It would help if",
+   "a": [
+    "you sent me the figures earlier",
+    "you could send me the figures earlier"
+   ],
+   "w": "It would help if + pasado.",
+   "h": "Usa you sent.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My manager didn't allow us to work from home. (let)",
+   "st": "My manager didn't",
+   "a": [
+    "let us work from home"
+   ],
+   "w": "Let + persona + verbo sin to.",
+   "h": "Quita to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This report isn't clear. (más suave: could)",
+   "st": "This report",
+   "a": [
+    "could be clearer",
+    "could be a bit clearer",
+    "could be a little clearer"
+   ],
+   "w": "Could be + comparativo.",
+   "h": "Usa could be.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I was the leader of the project in 2022. (led)",
+   "st": "In 2022,",
+   "a": [
+    "i led the project"
+   ],
+   "w": "Lead, led, led.",
+   "h": "Usa led.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The interview at the bus stop",
+  "text": [
+   "When Yara Quist needs a new member for her rescue team, she doesn't look at the CV first. She invites the candidates to an address on the edge of town, tells them that a minibus will collect them at nine, and makes sure that it arrives forty minutes late. There is no camera and no trick question. There is only a bus stop, usually some rain, and a driver called Pim, who has been standing among them the whole time with a shopping bag.",
+   "By the time the bus appears, Pim has a fair idea of who shared their umbrella, who rang the office to find out what was going on, and who spent the time explaining to the others what was wrong with the organisation. “Everyone is wonderful in a chair,” says Quist, who has led mountain rescues for nineteen years. “I need to know what they're like when nothing is happening. That's nine tenths of the job.”",
+   "The method has its critics, among them several former candidates. An employment lawyer has described it as unscientific, and Quist doesn't dispute this. She now tells everybody about the bus stop once the day is over, gives each person detailed feedback, and lets them reply. It was one of these replies that made her change the system. A quiet man, whom Pim had marked down as cold, pointed out that he had moved away from the group because a woman was having a difficult phone call and he thought she would prefer some privacy. He was right; Pim had simply failed to see it.",
+   "He got the job, and there are now two Pims at the bus stop, who are not allowed to compare notes until the end. They disagree about roughly one candidate in four, which Quist finds more useful than when they agree. She keeps the lawyer's letter in her desk. As for herself, she admits that she would probably fail. “I can't bear waiting,” she says. “I'd have walked.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the real purpose of the late bus?",
+    "o": [
+     "To observe how people behave while they wait",
+     "To test whether people can find the address",
+     "To see who complains first to the office",
+     "To give the driver more time to get ready"
+    ],
+    "w": "Quist quiere saber cómo son “when nothing is happening”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is Pim?",
+    "o": [
+     "Somebody who secretly watches the candidates",
+     "A candidate who didn't get the job last year",
+     "A lawyer who disagrees with the method",
+     "The person who invented the interview"
+    ],
+    "w": "Está “among them the whole time with a shopping bag”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did the quiet man's reply prove?",
+    "o": [
+     "The same action can be interpreted in different ways.",
+     "Quiet people are usually the best team members.",
+     "Candidates should never see their feedback.",
+     "Phone calls ought to be forbidden at the bus stop."
+    ],
+    "w": "Pim lo creyó frío, y en realidad daba intimidad a otra persona."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “say that something isn't true, argue against”.",
+    "a": [
+     "dispute"
+    ],
+    "w": "Dispute = rebatir: “Quist doesn't dispute this”.",
+    "h": "Va detrás de doesn't."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Quist prefer it when the two observers disagree?",
+    "o": [
+     "It makes her look at the candidate more carefully.",
+     "It saves her from having to choose anybody.",
+     "It shows that one of the observers must be replaced.",
+     "It means that the candidate is obviously not suitable."
+    ],
+    "w": "El desacuerdo le es “more useful”: revela que hay algo que revisar."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Your annual review",
+  "lines": [
+   [
+    "f",
+    "Come in, Gareth. Sit down. This is meant to be a conversation, not a trial."
+   ],
+   [
+    "m",
+    "That's what they told me at my last trial."
+   ],
+   [
+    "f",
+    "Ha. So, let's begin with what's gone well. You've trained three new people this year, and all three asked to stay in your team."
+   ],
+   [
+    "m",
+    "They're a good bunch."
+   ],
+   [
+    "f",
+    "You see? You do that. Every time I praise you, you hand it to somebody else."
+   ],
+   [
+    "m",
+    "Do I?"
+   ],
+   [
+    "f",
+    "When the Lisbon project finished early, you sent an email thanking eleven people. You left yourself out."
+   ],
+   [
+    "m",
+    "I didn't want to sound arrogant."
+   ],
+   [
+    "f",
+    "You sounded absent. The director asked me who had been in charge."
+   ],
+   [
+    "m",
+    "Ah. That wasn't quite the plan."
+   ],
+   [
+    "f",
+    "So here's my one piece of feedback. It would help if you said “I” once in a while."
+   ],
+   [
+    "m",
+    "I'll… I will try."
+   ],
+   [
+    "f",
+    "That's two already. Now your turn. What could I do better?"
+   ],
+   [
+    "m",
+    "Honestly? You reply to emails at midnight. You say there's no hurry, but we all see the time."
+   ],
+   [
+    "f",
+    "Hmm. Nobody's ever mentioned that."
+   ],
+   [
+    "m",
+    "They mentioned it to me. I said I'd tell you."
+   ],
+   [
+    "f",
+    "Thank you. That can't have been easy. Any more?"
+   ],
+   [
+    "m",
+    "No. Although… I did think that last bit was rather brave of me."
+   ],
+   [
+    "f",
+    "That's three, Gareth. You're improving already."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Gareth's trainees want to do?",
+    "o": [
+     "Continue working with him",
+     "Move to the Lisbon office",
+     "Send him an email",
+     "Speak to the director"
+    ],
+    "w": "“All three asked to stay in your team.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with Gareth's email?",
+    "o": [
+     "He didn't mention his own role.",
+     "He sent it at midnight.",
+     "He forgot to thank eleven people.",
+     "He sounded too proud of himself."
+    ],
+    "w": "“You left yourself out.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "She'd like Gareth to say the word “___” more often.",
+    "a": [
+     "I"
+    ],
+    "w": "“It would help if you said “I” once in a while.”",
+    "h": "Es una sola letra."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What criticism does Gareth make of his boss?",
+    "o": [
+     "Her late emails put pressure on people.",
+     "She doesn't reply to emails quickly enough.",
+     "She never thanks her team in public.",
+     "She always says that everything is urgent."
+    ],
+    "w": "“You say there's no hurry, but we all see the time.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is she counting at the end?",
+    "o": [
+     "The times that Gareth has given himself credit",
+     "The mistakes that Gareth has made this year",
+     "The people who have complained about her emails",
+     "The projects that Gareth has finished early"
+    ],
+    "w": "Le había pedido que dijera “I”, y cuenta cada vez que se reconoce algo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "room for improvement",
+   "p": "ˌruːm fər ɪmˈpruːvmənt",
+   "m": "margen de mejora",
+   "x": "It's good, but there's [room for improvement].",
+   "i": "something that could be better",
+   "c": [
+    0.2,
+    4.48
+   ]
+  },
+  {
+   "e": "constructive criticism",
+   "p": "kənˌstrʌktɪv ˈkrɪtɪsɪzəm",
+   "m": "crítica constructiva",
+   "x": "I'm always open to [constructive criticism].",
+   "i": "comments that help me get better",
+   "c": [
+    4.93,
+    9.72
+   ]
+  },
+  {
+   "e": "play to your strengths",
+   "p": "ˌpleɪ tə jɔː ˈstreŋθs",
+   "m": "aprovechar tus puntos fuertes",
+   "x": "In an interview, [play to your strengths].",
+   "i": "show what you do best",
+   "c": [
+    10.17,
+    14.24
+   ]
+  },
+  {
+   "e": "a good fit for",
+   "p": "ə ˌɡʊd ˈfɪt fə",
+   "m": "adecuado para",
+   "x": "We think you'd be [a good fit for] the team.",
+   "i": "very suitable for",
+   "c": [
+    14.69,
+    18.63
+   ]
+  },
+  {
+   "e": "hands-on experience",
+   "p": "ˌhændz ɒn ɪkˈspɪəriəns",
+   "m": "experiencia práctica",
+   "x": "She's got [hands-on experience] with these machines.",
+   "i": "done a lot of real work",
+   "c": [
+    19.08,
+    23.64
+   ]
+  },
+  {
+   "e": "be a quick learner",
+   "p": "bi ə ˌkwɪk ˈlɜːnə",
+   "m": "aprender rápido",
+   "x": "You need to [be a quick learner] here.",
+   "i": "pick things up fast",
+   "c": [
+    24.09,
+    27.76
+   ]
+  },
+  {
+   "e": "track record",
+   "p": "ˈtræk ˌrekɔːd",
+   "m": "trayectoria",
+   "x": "He's got an excellent [track record].",
+   "i": "list of past successes",
+   "c": [
+    28.21,
+    31.73
+   ]
+  },
+  {
+   "e": "step down",
+   "p": "ˌstep ˈdaʊn",
+   "m": "dimitir, dejar el cargo",
+   "x": "The director is going to [step down] in June.",
+   "i": "leave her job",
+   "c": [
+    32.18,
+    36.37
+   ]
+  },
+  {
+   "e": "be a safe pair of hands",
+   "p": "bi ə ˌseɪf ˌpeər əv ˈhændz",
+   "m": "ser alguien de fiar",
+   "x": "They say I'm meant to [be a safe pair of hands].",
+   "i": "be somebody reliable",
+   "c": [
+    36.82,
+    41.37
+   ]
+  },
+  {
+   "e": "sing from the same hymn sheet",
+   "p": "ˌsɪŋ frəm ðə ˌseɪm ˈhɪm ʃiːt",
+   "m": "decir todos lo mismo",
+   "x": "Before we talk to the press, let's [sing from the same hymn sheet].",
+   "i": "agree on what we're going to say",
+   "c": [
+    41.82,
+    47.65
+   ]
+  },
+  {
+   "e": "get the best out of",
+   "p": "ˌɡet ðə ˈbest aʊt əv",
+   "m": "sacar lo mejor de",
+   "x": "A good manager can [get the best out of] anybody.",
+   "i": "bring out the talent in",
+   "c": [
+    48.1,
+    52.64
+   ]
+  },
+  {
+   "e": "pull your weight",
+   "p": "ˌpʊl jɔː ˈweɪt",
+   "m": "arrimar el hombro",
+   "x": "If you don't [pull your weight], the others suffer.",
+   "i": "do your part of the work",
+   "c": [
+    53.09,
+    57.25
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever done multiple rounds of interviews for a job?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-018-Olivia-Interview-Rounds.htm",
+  "embed": "https://player.vimeo.com/video/1119044120?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "For which type of job has Olivia had several interviews?",
+    "o": [
+     "Acting",
+     "Serving coffee",
+     "Working in a shop",
+     "Teaching"
+    ],
+    "w": "Para trabajos como actriz."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is normally the first step for a role?",
+    "o": [
+     "Sending a recorded video",
+     "Meeting the director in person",
+     "Reading a script on the phone",
+     "Signing a contract"
+    ],
+    "w": "Enviar un vídeo grabado por una misma."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Olivia feel about going through several rounds?",
+    "o": [
+     "It's good practice, but annoying if you're not chosen.",
+     "It's a waste of time, and Olivia refuses to do it.",
+     "It's the most enjoyable part of the profession.",
+     "It's unfair, because the best people never win."
+    ],
+    "w": "Es divertido y sirve de práctica, pero se hace ilusiones."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do simple jobs need, according to Olivia?",
+    "o": [
+     "Confidence and communication skills",
+     "A university degree and references",
+     "Many years of experience",
+     "A recorded video and photographs"
+    ],
+    "w": "Seguridad y saber comunicarse."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If you “get your hopes up”, you…",
+    "o": [
+     "begin to expect something good",
+     "give up on something",
+     "improve your skills",
+     "hide your feelings"
+    ],
+    "w": "Get your hopes up = hacerse ilusiones."
+   }
+  ]
+ }
+}

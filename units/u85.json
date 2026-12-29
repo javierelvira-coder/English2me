@@ -1,0 +1,602 @@
+{
+ "id": "u85",
+ "title": "Meet me halfway",
+ "topic": "Ofertas y negociación",
+ "theory": [
+  {
+   "t": "Ofrecer con condiciones",
+   "p": "If + presente + will o can: oferta firme. If + pasado + would o could: tantear sin comprometerse. Di primero la condición: If you ordered 500, we could lower the price.",
+   "x": [
+    "If you sign today, we'll include delivery.",
+    "If we agreed to that, would you extend the contract?"
+   ],
+   "w": "If you would order more, we could… ✗. Detrás de if, pasado: If you ordered more."
+  },
+  {
+   "t": "Provided that, as long as, on condition that, unless",
+   "p": "Más precisos que if. Provided that, as long as y on condition that = siempre que. Van con presente aunque hablen del futuro.",
+   "x": [
+    "We can do it, provided that you pay in advance.",
+    "As long as the quality is the same, we're happy."
+   ],
+   "w": "Provided that you will pay ✗. En presente: Provided that you pay."
+  },
+  {
+   "t": "Decir que no y dejar la puerta abierta",
+   "p": "Suaviza: I'm afraid…, We'd find it difficult to…, That's a little higher than we expected. Después, ofrece algo: What we could do is…",
+   "x": [
+    "I'm afraid we can't go below 900. What we could do is include the installation."
+   ],
+   "w": "No, it's impossible ✗ (cierra la puerta). Mejor: I'm afraid that would be difficult."
+  },
+  {
+   "t": "Preguntar por los intereses y cerrar",
+   "p": "Preguntas abiertas: What matters most to you? How flexible are you on…? Para cerrar: Can we agree on…? Shall we say 950? Then we have a deal.",
+   "x": [
+    "How flexible are you on delivery dates?",
+    "Shall we say the end of March?"
+   ],
+   "w": "We are agree ✗. Agree es verbo: We agree, o we're in agreement."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you ___ 1,000 units, we could offer a discount.",
+   "o": [
+    "ordered",
+    "would order",
+    "will order",
+    "have order"
+   ],
+   "w": "Tantear: if + pasado, could.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We'll sign, ___ the price doesn't change.",
+   "o": [
+    "provided that",
+    "unless",
+    "in case of",
+    "despite"
+   ],
+   "w": "Siempre que = provided that.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm ___ we can't go any lower.",
+   "o": [
+    "afraid",
+    "fear",
+    "sorry for",
+    "scared of"
+   ],
+   "w": "I'm afraid + frase, para suavizar un no.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ we could do is include free training.",
+   "o": [
+    "What",
+    "That",
+    "Which",
+    "How"
+   ],
+   "w": "What we could do is…",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "As long as you ___ (pay) on time, there won't be a problem.",
+   "a": [
+    "pay"
+   ],
+   "w": "As long as + presente.",
+   "h": "No uses will.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If we agreed to your price, ___ (you, extend) the contract?",
+   "a": [
+    "would you extend"
+   ],
+   "w": "Segundo condicional en pregunta.",
+   "h": "Usa would.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "How flexible are you ___ the delivery date?",
+   "o": [
+    "on",
+    "at",
+    "to",
+    "by"
+   ],
+   "w": "Flexible on (o about).",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which answer leaves the door open? “___”",
+   "o": [
+    "That would be difficult, but let's see.",
+    "That is not possible, I'm afraid.",
+    "We never accept things like that.",
+    "Take it or leave it, please."
+   ],
+   "w": "Difficult no es imposible: invita a seguir.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We'll lower the price if you pay in advance. (provided)",
+   "st": "We'll lower the price,",
+   "a": [
+    "provided that you pay in advance",
+    "provided you pay in advance"
+   ],
+   "w": "Provided that + presente.",
+   "h": "Sigue con that you.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Maybe we can offer free delivery. (could)",
+   "st": "What we",
+   "a": [
+    "could do is offer free delivery",
+    "could offer is free delivery"
+   ],
+   "w": "What we could do is + verbo.",
+   "h": "Usa could do is.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "No, 800 is too low. (más suave: afraid)",
+   "st": "I'm",
+   "a": [
+    "afraid 800 is too low",
+    "afraid that 800 is too low",
+    "afraid 800 is a little too low",
+    "afraid 800 is a bit too low"
+   ],
+   "w": "I'm afraid suaviza el no.",
+   "h": "Usa afraid.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You don't order more, so we can't give you a discount.",
+   "st": "If you ordered more,",
+   "a": [
+    "we could give you a discount",
+    "we would give you a discount",
+    "we'd give you a discount",
+    "we would be able to give you a discount",
+    "we'd be able to give you a discount"
+   ],
+   "w": "If + pasado, could o would.",
+   "h": "Usa could.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The orange problem",
+  "text": [
+   "Every course on negotiation sooner or later arrives at the same orange. Two children are fighting over it. Their mother, who is tired, cuts it in half. One child eats the fruit and throws away the peel; the other, who is baking a cake, uses the peel and throws away the fruit. Each of them has got half of what they could have had, and everybody, on the face of it, has been treated fairly.",
+   "Rosalind Achebe has taught this story to police officers, diplomats and, on one memorable occasion, two brothers who jointly owned a brewery. She now regards it as dangerous. “People come away thinking that there's always a hidden orange,” she says. “Sometimes you both want the juice.” In her experience, the real lesson lies elsewhere: neither child was asked a question. The mother heard two positions and split the difference. It was quick, reasonable and wasteful.",
+   "Achebe spends most of her courses, therefore, on what comes before any offer. Participants must find out three things about the other side without revealing that they are looking for them: what they need, what they are afraid of, and who they will have to explain the deal to when they get home. The last of these, she claims, is where agreements go to die. A buyer may be delighted with your price and still say no, because he can't face telling his boss that he asked for ten per cent and got four.",
+   "And the brothers with the brewery? They had not spoken for three years, except through their lawyers. On the second day, Achebe asked each of them to write down what he would do if the other simply gave in. One wrote that he would sell the brewery immediately. So did the other. “It took them eleven minutes to reach an agreement,” she recalls, “and about an hour to stop laughing.” They sent her a crate of the last beer they ever made. It was, she says diplomatically, further evidence that they had made the right decision."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the mother's solution “wasteful”?",
+    "o": [
+     "Each child throws away what the other needs.",
+     "The children no longer want to eat the orange.",
+     "She has to buy another orange for the cake.",
+     "The cake can't be made with only one orange."
+    ],
+    "w": "Uno tira la piel y el otro la pulpa: cada uno tira lo que quería el otro."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the mother fail to do, according to Achebe?",
+    "o": [
+     "Ask the children what they wanted it for",
+     "Cut the orange into two equal parts",
+     "Give the orange to the older child",
+     "Make both of the children apologise"
+    ],
+    "w": "“Neither child was asked a question.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why might a buyer refuse a good price?",
+    "o": [
+     "He's worried about how it will look to his boss.",
+     "He wants to compare it with other suppliers' offers.",
+     "He hasn't understood the conditions of the contract.",
+     "He believes that the seller is hiding something."
+    ],
+    "w": "No quiere contar que pidió diez y “got four”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “owned by two or more people together”, an adverb.",
+    "a": [
+     "jointly"
+    ],
+    "w": "Jointly = conjuntamente: “jointly owned a brewery”.",
+    "h": "Acaba en -ly."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Achebe imply about the brothers' beer?",
+    "o": [
+     "It wasn't very good.",
+     "It was too expensive.",
+     "It was her favourite.",
+     "It was hard to find."
+    ],
+    "w": "Fue otra prueba de que hicieron bien en vender: no estaba buena."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Shall we say nine hundred?",
+  "lines": [
+   [
+    "m",
+    "So, Ms Iyer, you've seen our proposal. A thousand euros a month for the maintenance contract."
+   ],
+   [
+    "f",
+    "I have, thank you. It's very thorough. I'm afraid it's a little higher than we'd expected."
+   ],
+   [
+    "m",
+    "I understand. What figure did you have in mind?"
+   ],
+   [
+    "f",
+    "We were thinking of something closer to eight hundred."
+   ],
+   [
+    "m",
+    "We'd find that difficult, I'll be honest. May I ask what matters most to you? Is it the monthly cost or the total?"
+   ],
+   [
+    "f",
+    "Neither, actually. It's the response time. Last winter our heating was off for three days."
+   ],
+   [
+    "m",
+    "Three days! And how quickly would you need somebody?"
+   ],
+   [
+    "f",
+    "Within four hours."
+   ],
+   [
+    "m",
+    "Right. If we guaranteed four hours, would you consider a two-year contract instead of one?"
+   ],
+   [
+    "f",
+    "Possibly. Provided that the price came down."
+   ],
+   [
+    "m",
+    "Suppose we said nine hundred and fifty, with four hours guaranteed, for two years."
+   ],
+   [
+    "f",
+    "Nine hundred, and you can use our name on your website."
+   ],
+   [
+    "m",
+    "That's… the city opera house on our website."
+   ],
+   [
+    "f",
+    "With a photograph."
+   ],
+   [
+    "m",
+    "Shall we say nine hundred and twenty, and two tickets for the premiere?"
+   ],
+   [
+    "f",
+    "Mr Lund, for nine hundred and twenty you'll be sitting next to me."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the first price that the woman suggests?",
+    "o": [
+     "About 800 euros",
+     "About 900 euros",
+     "About 950 euros",
+     "About 1,000 euros"
+    ],
+    "w": "“Something closer to eight hundred.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is most important for her?",
+    "o": [
+     "How fast they respond",
+     "How much it costs a month",
+     "How long the contract lasts",
+     "How well known the company is"
+    ],
+    "w": "“It's the response time.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They agree on a contract of ___ years.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "w": "“A two-year contract instead of one.”",
+    "h": "Es más de uno."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the woman offer that costs her nothing?",
+    "o": [
+     "The use of the opera house's name",
+     "A photograph of the technicians",
+     "A longer list of possible clients",
+     "A discount on tickets for his staff"
+    ],
+    "w": "“You can use our name on your website.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the negotiation end?",
+    "o": [
+     "Both sides seem satisfied with the deal.",
+     "The woman rejects the final offer politely.",
+     "The man gives up because the price is too low.",
+     "They decide to meet again after the premiere."
+    ],
+    "w": "Acepta con una broma: “you'll be sitting next to me”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "meet somebody halfway",
+   "p": "ˌmiːt ˌsʌmbədi hɑːfˈweɪ",
+   "m": "llegar a un punto medio con alguien",
+   "x": "A good negotiator is ready to [meet somebody halfway].",
+   "i": "give up something to reach a deal",
+   "c": [
+    0.2,
+    5.22
+   ]
+  },
+  {
+   "e": "strike a deal",
+   "p": "ˌstraɪk ə ˈdiːl",
+   "m": "cerrar un trato",
+   "x": "They managed to [strike a deal] at midnight.",
+   "i": "come to an agreement",
+   "c": [
+    5.67,
+    9.67
+   ]
+  },
+  {
+   "e": "the asking price",
+   "p": "ði ˈɑːskɪŋ ˌpraɪs",
+   "m": "el precio de salida",
+   "x": "They paid less than [the asking price].",
+   "i": "what the seller had wanted",
+   "c": [
+    10.12,
+    13.76
+   ]
+  },
+  {
+   "e": "a deal-breaker",
+   "p": "ə ˈdiːl ˌbreɪkə",
+   "m": "un motivo para romper el trato",
+   "x": "For us, a longer contract is [a deal-breaker].",
+   "i": "something we can't accept",
+   "c": [
+    14.21,
+    18.75
+   ]
+  },
+  {
+   "e": "bargaining power",
+   "p": "ˈbɑːɡənɪŋ ˌpaʊə",
+   "m": "poder de negociación",
+   "x": "Small shops have little [bargaining power].",
+   "i": "strength when they discuss prices",
+   "c": [
+    19.2,
+    22.92
+   ]
+  },
+  {
+   "e": "make a concession",
+   "p": "ˌmeɪk ə kənˈseʃn",
+   "m": "hacer una concesión",
+   "x": "Neither side wanted to [make a concession].",
+   "i": "let the other side win a point",
+   "c": [
+    23.37,
+    27.67
+   ]
+  },
+  {
+   "e": "have the upper hand",
+   "p": "ˌhæv ði ˌʌpə ˈhænd",
+   "m": "llevar ventaja",
+   "x": "In this market, buyers [have the upper hand].",
+   "i": "are in the stronger position",
+   "c": [
+    28.12,
+    32.37
+   ]
+  },
+  {
+   "e": "split the difference",
+   "p": "ˌsplɪt ðə ˈdɪfrəns",
+   "m": "partir la diferencia",
+   "x": "You say 900, I say 1,000: let's [split the difference].",
+   "i": "agree on 950",
+   "c": [
+    32.82,
+    38.67
+   ]
+  },
+  {
+   "e": "be open to suggestions",
+   "p": "bi ˌəʊpən tə səˈdʒestʃənz",
+   "m": "estar abierto a propuestas",
+   "x": "It helps to [be open to suggestions].",
+   "i": "be ready to listen to ideas",
+   "c": [
+    39.12,
+    43.09
+   ]
+  },
+  {
+   "e": "seal the agreement",
+   "p": "ˌsiːl ði əˈɡriːmənt",
+   "m": "sellar el acuerdo",
+   "x": "They shook hands to [seal the agreement].",
+   "i": "make it official",
+   "c": [
+    43.54,
+    47.57
+   ]
+  },
+  {
+   "e": "throw in",
+   "p": "ˌθrəʊ ˈɪn",
+   "m": "incluir de regalo",
+   "x": "If you buy two, I'll [throw in] a case.",
+   "i": "add, for free,",
+   "c": [
+    48.02,
+    51.38
+   ]
+  },
+  {
+   "e": "sweeten the deal",
+   "p": "ˌswiːtn ðə ˈdiːl",
+   "m": "mejorar la oferta",
+   "x": "They offered free training to [sweeten the deal].",
+   "i": "make their offer more attractive",
+   "c": [
+    51.83,
+    56.31
+   ]
+  }
+ ],
+ "video": {
+  "title": "What product is in high demand?",
+  "who": "Billy, de Sudáfrica, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-022-BILLIE-PRODUCT-IN-DEMAND.htm",
+  "embed": "https://player.vimeo.com/video/1058140816?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the answer depend on, according to Billy?",
+    "o": [
+     "Who you ask",
+     "How much it costs",
+     "Where it's made",
+     "The time of the year"
+    ],
+    "w": "Depende de a quién preguntes: sexo y edad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which industry is “booming” right now, in Billy's opinion?",
+    "o": [
+     "Cosmetics",
+     "Watches",
+     "Cars",
+     "Clothing"
+    ],
+    "w": "Los cosméticos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which product does Billy think will always be in demand?",
+    "o": [
+     "Food",
+     "Makeup",
+     "Cars",
+     "Medicine"
+    ],
+    "w": "La comida: hace falta más que nunca."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What would Billy like everybody to have?",
+    "o": [
+     "Enough to eat",
+     "A fast car",
+     "An expensive watch",
+     "A good job"
+    ],
+    "w": "Que todo el mundo tenga para comer."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“That's my take” means…",
+    "o": [
+     "that's my opinion",
+     "that's my money",
+     "that's my product",
+     "that's my turn"
+    ],
+    "w": "My take = mi opinión."
+   }
+  ]
+ }
+}

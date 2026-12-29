@@ -1,0 +1,607 @@
+{
+ "id": "u94",
+ "title": "From airport to hotel",
+ "topic": "Situación: llegar y resolver un problema con la reserva",
+ "theory": [
+  {
+   "t": "En el aeropuerto: frases útiles",
+   "p": "Para preguntar: Where is…? Where can I…? How do I get to…? Para presentar documentos: Here's my passport. Se dice baggage o luggage, y no llevan -s.",
+   "x": [
+    "Where can I get a taxi?",
+    "How do I get to the city centre?"
+   ],
+   "w": "Where are my luggages? ✗. Sin -s: Where is my luggage?"
+  },
+  {
+   "t": "En recepción",
+   "p": "I have a booking = tengo una reserva. The name is… I'd like… es más educado que I want. For three nights = para 3 noches.",
+   "x": [
+    "Hello, I have a booking. The name is Vega.",
+    "I'd like a quiet room, please."
+   ],
+   "w": "I want a room! ✗ (brusco). Mejor: I'd like a room, please."
+  },
+  {
+   "t": "Contar un problema",
+   "p": "I'm sorry, but… There's a problem with… It doesn't work = no funciona. There isn't any… There aren't any…",
+   "x": [
+    "There's a problem with the shower.",
+    "The key doesn't work.",
+    "There aren't any towels."
+   ],
+   "w": "The shower doesn't works ✗. Con doesn't, sin -s: doesn't work."
+  },
+  {
+   "t": "Pedir y ofrecer ayuda",
+   "p": "Pedir: Can you…? Could you…? (más educado) + verbo. Ofrecer: Can I…? Shall I…? I'll…",
+   "x": [
+    "Could you call a taxi, please?",
+    "Shall I carry your bag?"
+   ],
+   "w": "Could you to help me? ✗. Sin to: Could you help me?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Excuse me, where ___ I get a bus to the centre?",
+   "o": [
+    "can",
+    "does",
+    "am",
+    "have"
+   ],
+   "w": "Where can I…? = ¿dónde puedo…?",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I have a booking ___ two nights.",
+   "o": [
+    "for",
+    "since",
+    "at",
+    "on"
+   ],
+   "w": "For + duración.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There ___ any towels in my room.",
+   "o": [
+    "aren't",
+    "isn't",
+    "don't",
+    "not"
+   ],
+   "w": "Towels es plural: there aren't.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you ___ me, please?",
+   "o": [
+    "help",
+    "to help",
+    "helping",
+    "helps"
+   ],
+   "w": "Could + verbo sin to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Where ___ (be) my luggage?",
+   "a": [
+    "is"
+   ],
+   "w": "Luggage es singular.",
+   "h": "Luggage no tiene plural.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The air conditioning ___ (not, work).",
+   "a": [
+    "doesn't work",
+    "isn't working",
+    "does not work",
+    "is not working"
+   ],
+   "w": "It doesn't work = no funciona.",
+   "h": "Usa doesn't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“___ like a room with a view, please.”",
+   "o": [
+    "I'd",
+    "I'm",
+    "I",
+    "I've"
+   ],
+   "w": "I'd like = I would like.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“My bags are very heavy.” “___ I carry one?”",
+   "o": [
+    "Shall",
+    "Do",
+    "Am",
+    "Would"
+   ],
+   "w": "Shall I…? para ofrecer.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I want a taxi. (más educado: could)",
+   "st": "Could you",
+   "a": [
+    "call a taxi, please",
+    "call me a taxi, please",
+    "call a taxi please",
+    "call a taxi",
+    "get me a taxi, please"
+   ],
+   "w": "Could you + verbo + please.",
+   "h": "Usa call.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "What is the way to the station? (get)",
+   "st": "How do I",
+   "a": [
+    "get to the station"
+   ],
+   "w": "How do I get to…?",
+   "h": "Usa get to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The lamp in my room is broken. (problem)",
+   "st": "There's",
+   "a": [
+    "a problem with the lamp",
+    "a problem with the lamp in my room"
+   ],
+   "w": "There's a problem with…",
+   "h": "Usa problem with.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I want to stay from Monday to Thursday. (nights)",
+   "st": "I'd like a room",
+   "a": [
+    "for three nights",
+    "for 3 nights"
+   ],
+   "w": "De lunes a jueves: 3 noches.",
+   "h": "Cuenta las noches.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The wrong Mr Brown",
+  "text": [
+   "My plane arrived at eleven at night. I was tired and hungry, and it was my first time in Edinburgh. At the exit there was a man in a black suit. He had a sign: MR BROWN. “That's me!” I said. He smiled and took my suitcase.",
+   "The car was long and black. There was cold water and chocolate. “How kind,” I thought. My hotel was cheap, and I didn't remember a free car. We stopped in front of a beautiful old building with a red carpet.",
+   "The receptionist gave me a big key. “Good evening, Mr Brown. Your piano is in the room.” My piano? I play football. Then a tall man with long white hair walked in. He was wet and angry. “I am Mr Brown,” he said, “and I came by bus!”",
+   "I wanted to disappear. I said sorry ten times. Then the tall man looked at me, and at my football bag, and he began to laugh. “Have you got a ticket for my concert?” he asked. Now I have. We send each other a card every Christmas. He writes, “To the wrong Mr Brown.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the driver have?",
+    "o": [
+     "A sign with a name",
+     "A ticket",
+     "A piano",
+     "A red carpet"
+    ],
+    "w": "“He had a sign: MR BROWN.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in the car?",
+    "o": [
+     "Water and chocolate",
+     "A football",
+     "A big key",
+     "A suitcase of clothes"
+    ],
+    "w": "“There was cold water and chocolate.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the tall man's job?",
+    "o": [
+     "He's a musician.",
+     "He's a driver.",
+     "He's a receptionist.",
+     "He's a football player."
+    ],
+    "w": "Toca el piano y da un “concert”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “the person who works at the desk in a hotel”.",
+    "a": [
+     "receptionist"
+    ],
+    "w": "Receptionist = recepcionista.",
+    "h": "Da la llave."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How do they feel about each other now?",
+    "o": [
+     "They're friends.",
+     "They're angry.",
+     "They're afraid.",
+     "They never speak."
+    ],
+    "w": "“We send each other a card every Christmas.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Room 12",
+  "lines": [
+   [
+    "f",
+    "Good evening. Welcome to the Garden Hotel."
+   ],
+   [
+    "m",
+    "Hello. I have a booking. The name is Costa. C-O-S-T-A."
+   ],
+   [
+    "f",
+    "One moment… I'm sorry, Mr Costa. I can't find your name. When did you book?"
+   ],
+   [
+    "m",
+    "Two weeks ago, on the internet. Here's the email."
+   ],
+   [
+    "f",
+    "Let me see. Ah! This booking is for the Garden Hotel in Dublin."
+   ],
+   [
+    "m",
+    "Yes. And?"
+   ],
+   [
+    "f",
+    "This is Cork."
+   ],
+   [
+    "m",
+    "Oh no! How far is Dublin?"
+   ],
+   [
+    "f",
+    "Three hours by car. And there aren't any trains now."
+   ],
+   [
+    "m",
+    "Have you got a room for tonight?"
+   ],
+   [
+    "f",
+    "We've only got one, room 12. But there's a small problem with it."
+   ],
+   [
+    "m",
+    "The shower doesn't work?"
+   ],
+   [
+    "f",
+    "The shower's fine. It's the cat. She sleeps on the bed."
+   ],
+   [
+    "m",
+    "Is she a quiet cat?"
+   ],
+   [
+    "f",
+    "Very quiet."
+   ],
+   [
+    "m",
+    "Then I'll take the sofa. She was here first."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the man's surname?",
+    "o": [
+     "Costa",
+     "Cork",
+     "Garden",
+     "Coast"
+    ],
+    "w": "“The name is Costa.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What mistake did he make?",
+    "o": [
+     "He went to the wrong city.",
+     "He came on the wrong day.",
+     "He forgot his email.",
+     "He lost his key."
+    ],
+    "w": "Reservó en Dublin y está en Cork."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Dublin is ___ hours away by car.",
+    "a": [
+     "three",
+     "3"
+    ],
+    "w": "“Three hours by car.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the problem with room 12?",
+    "o": [
+     "There's a cat on the bed.",
+     "The shower doesn't work.",
+     "There isn't a sofa.",
+     "It's very expensive."
+    ],
+    "w": "“It's the cat. She sleeps on the bed.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where will the man sleep?",
+    "o": [
+     "On the sofa",
+     "On the bed",
+     "In his car",
+     "On the train"
+    ],
+    "w": "“I'll take the sofa.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "have a booking",
+   "p": "ˌhæv ə ˈbʊkɪŋ",
+   "m": "tener una reserva",
+   "x": "I [have a booking] for two nights.",
+   "i": "asked you for a room",
+   "c": [
+    0.2,
+    3.8
+   ]
+  },
+  {
+   "e": "a single room",
+   "p": "ə ˌsɪŋɡl ˈruːm",
+   "m": "una habitación individual",
+   "x": "I'd like [a single room], please.",
+   "i": "a bedroom for one person",
+   "c": [
+    4.25,
+    9.03
+   ]
+  },
+  {
+   "e": "hand luggage",
+   "p": "ˈhænd ˌlʌɡɪdʒ",
+   "m": "equipaje de mano",
+   "x": "Is this your [hand luggage]?",
+   "i": "small bag for the plane",
+   "c": [
+    9.48,
+    13.21
+   ]
+  },
+  {
+   "e": "passport control",
+   "p": "ˌpɑːspɔːt kənˈtrəʊl",
+   "m": "control de pasaportes",
+   "x": "Go to [passport control] first.",
+   "i": "the desk where they check your documents",
+   "c": [
+    13.66,
+    18.1
+   ]
+  },
+  {
+   "e": "baggage reclaim",
+   "p": "ˈbæɡɪdʒ rɪˌkleɪm",
+   "m": "recogida de equipajes",
+   "x": "I'll meet you at [baggage reclaim].",
+   "i": "the place where the suitcases arrive",
+   "c": [
+    18.55,
+    21.81
+   ]
+  },
+  {
+   "e": "take a taxi",
+   "p": "ˌteɪk ə ˈtæksi",
+   "m": "coger un taxi",
+   "x": "It's late. Let's [take a taxi].",
+   "i": "pay a driver to take us there",
+   "c": [
+    22.26,
+    27.79
+   ]
+  },
+  {
+   "e": "it doesn't work",
+   "p": "ɪt ˌdʌznt ˈwɜːk",
+   "m": "no funciona",
+   "x": "I pressed the button, but [it doesn't work].",
+   "i": "nothing happens",
+   "a": [
+    "it does not work"
+   ],
+   "c": [
+    28.24,
+    32.96
+   ]
+  },
+  {
+   "e": "fill in a form",
+   "p": "ˌfɪl ˌɪn ə ˈfɔːm",
+   "m": "rellenar un formulario",
+   "x": "Please [fill in a form].",
+   "i": "write your details here",
+   "c": [
+    33.41,
+    37.45
+   ]
+  },
+  {
+   "e": "how far is it?",
+   "p": "ˌhaʊ ˈfɑːr ɪz ɪt",
+   "m": "¿a qué distancia está?",
+   "x": "The museum? [How far is it?]",
+   "i": "Is it near here?",
+   "c": [
+    37.9,
+    42.35
+   ]
+  },
+  {
+   "e": "is breakfast included?",
+   "p": "ɪz ˌbrekfəst ɪnˈkluːdɪd",
+   "m": "¿está incluido el desayuno?",
+   "x": "60 euros? [Is breakfast included?]",
+   "i": "Can we eat in the morning for that price?",
+   "c": [
+    42.8,
+    48.98
+   ]
+  },
+  {
+   "e": "wake-up call",
+   "p": "ˈweɪk ʌp ˌkɔːl",
+   "m": "llamada para despertar",
+   "x": "Can I have a [wake-up call] at six?",
+   "i": "phone call to get me out of bed",
+   "c": [
+    49.43,
+    53.24
+   ]
+  },
+  {
+   "e": "have a nice stay",
+   "p": "ˌhæv ə ˌnaɪs ˈsteɪ",
+   "m": "que disfrute de su estancia",
+   "x": "Here's your key. [Have a nice stay]!",
+   "i": "Enjoy your time here",
+   "c": [
+    53.69,
+    59.1
+   ]
+  }
+ ],
+ "video": {
+  "title": "The geography of the Netherlands",
+  "who": "Elise, de los Países Bajos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-033-ELISE-NETHERLANDS.htm",
+  "embed": "https://player.vimeo.com/video/1057715178?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Are there mountains in the Netherlands?",
+    "o": [
+     "No, only low hills",
+     "Yes, very high ones",
+     "Yes, in the north",
+     "No, only volcanoes"
+    ],
+    "w": "No hay montañas, solo colinas bajas en el sur."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the weather like?",
+    "o": [
+     "It can rain on any day.",
+     "It's always hot and dry.",
+     "It snows every month.",
+     "It only rains in winter."
+    ],
+    "w": "Puede llover cualquier día del año."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What must you take when you cycle there?",
+    "o": [
+     "A raincoat",
+     "A map",
+     "A lamp",
+     "A hat"
+    ],
+    "w": "Un chubasquero."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can you find near the coast?",
+    "o": [
+     "Islands",
+     "Rainforests",
+     "Volcanoes",
+     "Mountains"
+    ],
+    "w": "Hay islas frente a la costa."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which of these does the country have?",
+    "o": [
+     "Forests and lakes",
+     "A desert",
+     "Two volcanoes",
+     "A rainforest"
+    ],
+    "w": "Hay bosques y provincias con lagos."
+   }
+  ]
+ }
+}

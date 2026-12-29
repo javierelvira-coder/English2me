@@ -1,0 +1,593 @@
+{
+ "id": "u109",
+ "title": "Crisis meeting",
+ "topic": "Reto: gestionar una incidencia grave",
+ "theory": [
+  {
+   "t": "Los primeros 10 minutos: hechos",
+   "p": "Separa lo que se sabe de lo que se supone: What we know is… What we don't know yet is… It appears that… As far as we can tell… Hora de cada dato: as of nine o'clock.",
+   "x": [
+    "As of ten this morning, three sites are down. The cause appears to be a power cut."
+   ],
+   "w": "The cause is a power cut, I think ✗. Si no es seguro: The cause appears to be…"
+  },
+  {
+   "t": "Dar órdenes claras sin gritar",
+   "p": "Persona + tarea + plazo: Anna, could you call the client by eleven? Prioridad: First of all…, Hold off on + -ing until… En crisis se admite el imperativo con please.",
+   "x": [
+    "Hold off on sending anything until we've checked it."
+   ],
+   "w": "Somebody should call the client ✗ (no lo hará nadie). Nombra a una persona."
+  },
+  {
+   "t": "Comunicar hacia fuera",
+   "p": "Qué ha pasado, a quién afecta, qué haces, cuándo habrá noticias. We're aware of… We're working to… We'll provide an update by… No busques culpables ni prometas lo que no controlas.",
+   "x": [
+    "We are aware of the problem and are working to restore the service. We will provide an update by 3 p.m."
+   ],
+   "w": "We'll fix it in an hour, guaranteed ✗. Mejor: We expect to… We'll update you by…"
+  },
+  {
+   "t": "Después: aprender sin culpar",
+   "p": "Third conditional y should have, sobre el sistema, no sobre la persona: If the alarm had worked, we'd have known earlier. What could have prevented this? Next time, let's…",
+   "x": [
+    "Had we tested the backup, we'd have found the fault."
+   ],
+   "w": "You should have tested it! ✗ (culpa a una persona). Mejor: The backup should have been tested."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ of ten o'clock, two factories are closed.",
+   "o": [
+    "As",
+    "Since",
+    "From",
+    "At"
+   ],
+   "w": "As of + hora = a fecha y hora de.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Hold off on ___ the press release.",
+   "o": [
+    "sending",
+    "to send",
+    "send",
+    "sent"
+   ],
+   "w": "Hold off on + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We'll provide an update ___ 3 p.m. at the latest.",
+   "o": [
+    "by",
+    "until",
+    "within",
+    "for"
+   ],
+   "w": "Límite: by.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The fault ___ to be in the cooling system, but we're not certain.",
+   "o": [
+    "appears",
+    "is sure",
+    "knows",
+    "proves"
+   ],
+   "w": "Appear to be: prudencia.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If the alarm ___ (work), we'd have known earlier.",
+   "a": [
+    "had worked"
+   ],
+   "w": "Tercer condicional: if + had.",
+   "h": "Usa had.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The backup should have ___ (test) every month.",
+   "a": [
+    "been tested"
+   ],
+   "w": "Pasiva: should have been + participio.",
+   "h": "Usa been.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which message is best for customers? “___”",
+   "o": [
+    "We're aware of the issue and working on it.",
+    "It isn't our fault, so please be patient.",
+    "There's a small problem; nothing serious.",
+    "Our supplier has failed us once again."
+   ],
+   "w": "Reconoce y actúa, sin culpar ni quitar importancia.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "As far as we can ___, nobody has been affected.",
+   "o": [
+    "tell",
+    "say to",
+    "know it",
+    "look"
+   ],
+   "w": "As far as we can tell = que sepamos.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We don't know the cause yet. (What)",
+   "st": "What we",
+   "a": [
+    "don't know yet is the cause",
+    "don't know yet is what caused it"
+   ],
+   "w": "What we don't know yet is…",
+   "h": "Sigue con don't know yet is.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We didn't have a plan, so we lost two hours.",
+   "st": "If we had had a plan,",
+   "a": [
+    "we wouldn't have lost two hours",
+    "we would not have lost two hours"
+   ],
+   "w": "Tercer condicional.",
+   "h": "Usa wouldn't have.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You didn't check the valve. (sin culpar: pasiva con should)",
+   "st": "The valve",
+   "a": [
+    "should have been checked"
+   ],
+   "w": "Pasiva: no señala a nadie.",
+   "h": "Usa should have been.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Don't publish anything before we talk to the lawyers. (hold)",
+   "st": "Hold off on",
+   "a": [
+    "publishing anything until we've talked to the lawyers",
+    "publishing anything until we talk to the lawyers",
+    "publishing anything until we have talked to the lawyers"
+   ],
+   "w": "Hold off on + -ing + until.",
+   "h": "Usa publishing y until.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The night the cheese went warm",
+  "text": [
+   "At 2.14 on a Sunday morning in August, a refrigeration unit at the Valdora dairy stopped, and nine hundred tonnes of cheese began, very slowly, to warm up. The alarm sent a message to the telephone of the maintenance manager. The maintenance manager had retired in June. By the time a security guard noticed that the corridor smelled of a picnic, four hours had gone by.",
+   "What followed is now taught in at least two business schools, chiefly because of what the operations director, Sanna Virtanen, wrote on a whiteboard at 6.40. There were three columns: “Know”, “Think” and “Fear”. Anyone who came into the room had to say in which column their information belonged. The first column had two lines in it. The third filled up so fast that somebody had to fetch another board. “People were treating the third column as if it were the first,” she explains. “Once they could see that, their voices dropped.”",
+   "Two decisions were taken before eight. All deliveries were stopped, though most of the cheese was probably fine. And every customer was rung, not emailed, by a person authorised to answer the question “How bad is it?” The answer agreed upon was, “We don't know yet, and we'll ring you again at noon whether we know or not.” At noon, they still didn't know. They rang. It is this second call, Virtanen believes, that saved the company.",
+   "In the end, sixty tonnes were lost. The report, which ran to eleven pages, didn't mention the manager's telephone until page nine, and then only to ask how many other messages in the building were being sent to people who no longer worked there. The answer was twenty-six. One of them, it emerged, had been reaching a retired accountant in Alicante every Friday since 2011. He had assumed that it was somebody being friendly, and had always replied."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did nobody react to the alarm?",
+    "o": [
+     "The message went to someone who had left.",
+     "The security guard had turned off his phone.",
+     "The alarm had been broken since the summer.",
+     "The manager thought it wasn't important."
+    ],
+    "w": "“The maintenance manager had retired in June.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the purpose of the three columns?",
+    "o": [
+     "To separate facts from guesses and worries",
+     "To give each person in the room a task",
+     "To decide which customers to phone first",
+     "To calculate how much cheese had been lost"
+    ],
+    "w": "“Know”, “Think” y “Fear”: hechos, suposiciones y miedos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was the call at noon so important?",
+    "o": [
+     "They kept their promise although there was no news.",
+     "They could finally tell customers what had happened.",
+     "They offered customers their money back that day.",
+     "They blamed the company that had built the fridges."
+    ],
+    "w": "Llamaron “whether we know or not”: cumplieron."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “mainly”.",
+    "a": [
+     "chiefly"
+    ],
+    "w": "Chiefly = principalmente: “chiefly because of”.",
+    "h": "Acaba en -ly."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the structure of the report suggest?",
+    "o": [
+     "They looked for faults in the system, not for culprits.",
+     "They wanted to hide who had been responsible.",
+     "They had forgotten the most important information.",
+     "They thought that the manager should be punished."
+    ],
+    "w": "El teléfono sale en la página nueve, y para buscar fallos parecidos."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Red level",
+  "lines": [
+   [
+    "m",
+    "Is everyone on the line? Good. It's ten past seven. Priya, what do we know?"
+   ],
+   [
+    "f",
+    "As of seven o'clock, the booking system's been down for forty minutes. No customer data has been lost, as far as we can tell."
+   ],
+   [
+    "m",
+    "“As far as we can tell.” How sure are you?"
+   ],
+   [
+    "f",
+    "Ninety per cent. I'll have the other ten by eight."
+   ],
+   [
+    "m",
+    "Fine. Until then, nobody says “safe” to anybody. What do we think caused it?"
+   ],
+   [
+    "f",
+    "An update that went in at half past six. It should have been tested on Friday."
+   ],
+   [
+    "m",
+    "Can we go back to the old version?"
+   ],
+   [
+    "f",
+    "Yes, but it'd take the website down completely for a quarter of an hour."
+   ],
+   [
+    "m",
+    "What time do most people book?"
+   ],
+   [
+    "f",
+    "From half past eight."
+   ],
+   [
+    "m",
+    "Then do it now. I'd rather be closed at seven than broken at nine. Who's writing to the customers?"
+   ],
+   [
+    "f",
+    "Dan's drafted something. “We apologise for any inconvenience this may have caused.”"
+   ],
+   [
+    "m",
+    "“May have”? There's a woman on our front page who can't get home for her own wedding."
+   ],
+   [
+    "f",
+    "I've already moved her to the ten o'clock. She's boarding at gate four."
+   ],
+   [
+    "m",
+    "You did that? When?"
+   ],
+   [
+    "f",
+    "While you were asking whether everyone was on the line."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long has the system been down?",
+    "o": [
+     "40 minutes",
+     "10 minutes",
+     "1 hour",
+     "15 minutes"
+    ],
+    "w": "“Down for forty minutes.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What probably caused the problem?",
+    "o": [
+     "An update that hadn't been tested",
+     "An attack from outside the company",
+     "Too many people booking at once",
+     "A mistake in Dan's message"
+    ],
+    "w": "“It should have been tested on Friday.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Going back to the old version will take a ___ of an hour.",
+    "a": [
+     "quarter"
+    ],
+    "w": "“For a quarter of an hour.”",
+    "h": "Son 15 minutos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why do they decide to act immediately?",
+    "o": [
+     "Few people are booking at that time.",
+     "The website is already closed.",
+     "The wedding is at half past eight.",
+     "Priya has to leave the meeting."
+    ],
+    "w": "La mayoría reserva “from half past eight”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Priya's last answer show?",
+    "o": [
+     "She solved a real problem while others were organising.",
+     "She didn't pay attention to the instructions she was given.",
+     "She thinks that the meeting should have started earlier.",
+     "She knew about the incident before the other people did."
+    ],
+    "w": "Ya había recolocado a la novia mientras él pasaba lista."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "damage control",
+   "p": "ˈdæmɪdʒ kənˌtrəʊl",
+   "m": "control de daños",
+   "x": "The press office is doing [damage control].",
+   "i": "all it can to limit the bad effects",
+   "c": [
+    0.2,
+    3.93
+   ]
+  },
+  {
+   "e": "put out fires",
+   "p": "ˌpʊt ˌaʊt ˈfaɪəz",
+   "m": "apagar fuegos",
+   "x": "I spend my days trying to [put out fires].",
+   "i": "solve one urgent problem after another",
+   "c": [
+    4.38,
+    8.93
+   ]
+  },
+  {
+   "e": "a worst-case scenario",
+   "p": "ə ˌwɜːst ˌkeɪs səˈnɑːriəʊ",
+   "m": "el peor de los casos",
+   "x": "In [a worst-case scenario], we close for a week.",
+   "i": "the most serious situation",
+   "c": [
+    9.38,
+    14.43
+   ]
+  },
+  {
+   "e": "get out of hand",
+   "p": "ɡet ˌaʊt əv ˈhænd",
+   "m": "descontrolarse",
+   "x": "Call me before things [get out of hand].",
+   "i": "become impossible to control",
+   "c": [
+    14.88,
+    18.94
+   ]
+  },
+  {
+   "e": "nip it in the bud",
+   "p": "ˌnɪp ɪt ɪn ðə ˈbʌd",
+   "m": "atajarlo a tiempo",
+   "x": "It's only a rumour, but let's [nip it in the bud].",
+   "i": "stop it before it grows",
+   "c": [
+    19.39,
+    23.99
+   ]
+  },
+  {
+   "e": "own up to",
+   "p": "ˌəʊn ˈʌp tə",
+   "m": "reconocer, confesar",
+   "x": "It's better to [own up to] a mistake.",
+   "i": "admit",
+   "c": [
+    24.44,
+    28.32
+   ]
+  },
+  {
+   "e": "a close call",
+   "p": "ə ˌkləʊs ˈkɔːl",
+   "m": "un susto, por los pelos",
+   "x": "We got the backup working just in time: it was [a close call].",
+   "i": "almost a disaster",
+   "c": [
+    28.77,
+    33.77
+   ]
+  },
+  {
+   "e": "weather the storm",
+   "p": "ˌweðə ðə ˈstɔːm",
+   "m": "capear el temporal",
+   "x": "With good people, we'll [weather the storm].",
+   "i": "get through this difficult time",
+   "c": [
+    34.22,
+    38.43
+   ]
+  },
+  {
+   "e": "go by the book",
+   "p": "ˌɡəʊ baɪ ðə ˈbʊk",
+   "m": "seguir el reglamento al pie de la letra",
+   "x": "In an emergency, [go by the book].",
+   "i": "follow all the rules",
+   "c": [
+    38.88,
+    42.49
+   ]
+  },
+  {
+   "e": "root cause",
+   "p": "ˌruːt ˈkɔːz",
+   "m": "causa raíz",
+   "x": "We still haven't found the [root cause].",
+   "i": "real origin of the problem",
+   "c": [
+    42.94,
+    46.89
+   ]
+  },
+  {
+   "e": "all hands on deck",
+   "p": "ˌɔːl ˌhændz ɒn ˈdek",
+   "m": "todo el mundo a arrimar el hombro",
+   "x": "It's [all hands on deck] until the launch.",
+   "i": "a time for everyone to help",
+   "c": [
+    47.34,
+    51.54
+   ]
+  },
+  {
+   "e": "back to square one",
+   "p": "ˌbæk tə ˌskweə ˈwʌn",
+   "m": "vuelta a empezar",
+   "x": "The repair failed, so we're [back to square one].",
+   "i": "exactly where we started",
+   "c": [
+    51.99,
+    56.74
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is something that stresses you out?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-034-Olivia-Stress-Out.htm",
+  "embed": "https://player.vimeo.com/video/1149851228?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Olivia do because of feeling anxious?",
+    "o": [
+     "Plan everything in great detail",
+     "Avoid meeting other people",
+     "Leave everything for later",
+     "Ask others to make decisions"
+    ],
+    "w": "Planifica una y otra vez."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When does Olivia get really stressed?",
+    "o": [
+     "When other people don't follow the plan",
+     "When there is nothing left to do",
+     "When somebody else arrives too early",
+     "When the day has gone exactly as expected"
+    ],
+    "w": "Si alguien no se ajusta al plan que tiene en la cabeza."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the real cause of the problem, according to Olivia?",
+    "o": [
+     "The plan isn't communicated to the others.",
+     "The others refuse to listen to the plan.",
+     "The plan has too many mistakes in it.",
+     "The others have a much better plan."
+    ],
+    "w": "Da por hecho que todos lo saben y no lo cuenta."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Olivia working on?",
+    "o": [
+     "Communicating more and being more flexible",
+     "Making longer and more detailed plans",
+     "Working on her own whenever possible",
+     "Arriving on time at every appointment"
+    ],
+    "w": "Contar lo que piensa y no agobiarse con los cambios."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "To “adhere to” a plan is to…",
+    "o": [
+     "follow it",
+     "change it",
+     "forget it",
+     "write it"
+    ],
+    "w": "Adhere to = ceñirse a."
+   }
+  ]
+ }
+}

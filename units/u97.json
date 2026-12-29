@@ -1,0 +1,604 @@
+{
+ "id": "u97",
+ "title": "One step from C1",
+ "topic": "Reto: primeras inversiones y condicionales mixtos",
+ "theory": [
+  {
+   "t": "Primeras inversiones",
+   "p": "Never, rarely, not only, no sooner, only when al principio cambian el orden: auxiliar + sujeto. Suenan formales o dramáticas.",
+   "x": [
+    "Never had she felt so free.",
+    "Not only is he late, but he's also lost."
+   ],
+   "w": "Never she had felt so free ✗. Se invierte: Never had she felt."
+  },
+  {
+   "t": "Condicionales mixtos",
+   "p": "Pasado → presente: If I had taken the job, I'd be in Oslo now. Presente → pasado: If I were braver, I'd have said yes.",
+   "x": [
+    "If they hadn't moved, we'd still be neighbours."
+   ],
+   "w": "If I took the job last year, I'd be in Oslo ✗. Causa pasada: had taken."
+  },
+  {
+   "t": "Condicionales sin if",
+   "p": "Formal, con inversión: Had I known (= If I had known); Were I to refuse (= If I refused); Should you need help (= If you need). También otherwise y but for.",
+   "x": [
+    "Should you have any questions, call us.",
+    "Had we left earlier, we'd have seen it."
+   ],
+   "w": "Had I knew ✗. Participio: Had I known."
+  },
+  {
+   "t": "Participios para acortar",
+   "p": "Because I was tired, I left → Being tired, I left. After he had eaten, he slept → Having eaten, he slept. El sujeto debe ser el mismo.",
+   "x": [
+    "Not knowing the way, we asked a policeman."
+   ],
+   "w": "Being tired, the bed looked wonderful ✗ (¿la cama estaba cansada?)."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Never ___ such an honest answer.",
+   "o": [
+    "had he heard",
+    "he had heard",
+    "he heard",
+    "heard he had"
+   ],
+   "w": "Never + auxiliar + sujeto.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I had saved more, I ___ worried about money now.",
+   "o": [
+    "wouldn't be",
+    "wouldn't have been",
+    "won't be",
+    "hadn't been"
+   ],
+   "w": "Efecto ahora: would + verbo.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ you need anything, ring this bell.",
+   "o": [
+    "Should",
+    "Would",
+    "Had",
+    "Were"
+   ],
+   "w": "Should you need = if you need.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ the film before, I knew the ending.",
+   "o": [
+    "Having seen",
+    "Seeing",
+    "Being seen",
+    "To see"
+   ],
+   "w": "Acción anterior: having + participio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Only when the music stopped ___ (we, notice) the silence.",
+   "a": [
+    "did we notice"
+   ],
+   "w": "Only when… + did + sujeto.",
+   "h": "Usa did.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If she ___ (not, be) so stubborn, she would have apologised yesterday.",
+   "a": [
+    "weren't",
+    "wasn't",
+    "were not",
+    "was not"
+   ],
+   "w": "Rasgo permanente: if + pasado.",
+   "h": "Es así siempre: pasado simple.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Hurry up; ___ we'll miss the train.",
+   "o": [
+    "otherwise",
+    "unless",
+    "or not",
+    "should"
+   ],
+   "w": "Otherwise = si no.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ (not, know) what to say, he smiled.",
+   "a": [
+    "Not knowing"
+   ],
+   "w": "Not + -ing para la causa.",
+   "h": "Not va delante.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If I had known, I would have come. (Had)",
+   "st": "Had",
+   "a": [
+    "i known, i would have come",
+    "i known i would have come",
+    "i known, i'd have come"
+   ],
+   "w": "Had + sujeto + participio.",
+   "h": "Sigue con I known.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He plays the violin and he also makes them.",
+   "st": "Not only",
+   "a": [
+    "does he play the violin, but he also makes them",
+    "does he play the violin but he also makes them"
+   ],
+   "w": "Not only + does + sujeto.",
+   "h": "Usa does.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't learn to drive, so I take the bus now.",
+   "st": "If I had learned to drive,",
+   "a": [
+    "i wouldn't take the bus now",
+    "i wouldn't be taking the bus now",
+    "i wouldn't have to take the bus now",
+    "i would not take the bus now"
+   ],
+   "w": "Efecto ahora: wouldn't take.",
+   "h": "No uses have taken.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Because she was ill, she stayed in bed.",
+   "st": "Being",
+   "a": [
+    "ill, she stayed in bed",
+    "ill she stayed in bed"
+   ],
+   "w": "Being + adjetivo para la causa.",
+   "h": "Quita because y she.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The last lighthouse exam",
+  "text": [
+   "Never had so few people wanted a certificate so much. In 1998, when the last lighthouse in the country was automated, the Office of Coastal Lights forgot to abolish the examination for new keepers. Nobody noticed until Iona Reith, a librarian with a dislike of crowds, filled in the form for a joke in 2014. By law, somebody had to examine her.",
+   "The syllabus hadn't been revised since 1953. Not only was she expected to trim an oil lamp and tie eleven kinds of knot, but she also had to spend a month alone on a rock, writing in a logbook every four hours. Had she known about the month, she says, she would never have posted the letter. Having posted it, she felt that it would be rude to withdraw. The Office, equally polite, sent a retired keeper of eighty-four to teach her.",
+   "“If he hadn't been so patient, I'd still be on that rock,” says Reith. What he taught her, mostly, was how to look. For the first week, she wrote “sea, grey” in the book six times a day. Only when he had crossed it out for the seventh day running did she begin to see that it wasn't. There was a green that came before wind, and a flat, oily shine that meant fog by evening. By the end, she needed a second notebook.",
+   "She passed. Since then, a hundred and thirty people have taken the exam, although there isn't a single lighthouse for any of them to keep. Should anyone point this out to her, and journalists invariably do, she has an answer ready. “There isn't a job at the end of a sunset, either.” The old keeper died last winter. His final logbook entry, which hangs in her library, reads: “Sea, grey.” Underneath, in smaller letters, he had added: “Just this once.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the examination still exist?",
+    "o": [
+     "The authorities had forgotten to remove it.",
+     "There were still a few lighthouses with keepers.",
+     "A librarian had asked the Office to keep it.",
+     "The law required everybody to learn about the sea."
+    ],
+    "w": "“Forgot to abolish the examination.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Reith not know when she sent the form?",
+    "o": [
+     "That she'd have to live alone on a rock",
+     "That the last lighthouse was automatic",
+     "That somebody would have to examine her",
+     "That the keeper was eighty-four years old"
+    ],
+    "w": "“Had she known about the month”: un mes sola en una roca."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did the old keeper cross out her notes?",
+    "o": [
+     "She wasn't observing the sea carefully enough.",
+     "She was writing at the wrong hours of the day.",
+     "She had used a notebook that wasn't official.",
+     "She was making a lot of spelling mistakes."
+    ],
+    "w": "Escribía siempre “sea, grey”, y no era verdad."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “change your mind and take back your application”.",
+    "a": [
+     "withdraw"
+    ],
+    "w": "Withdraw = retirarse: “it would be rude to withdraw”.",
+    "h": "Va detrás de to."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What makes the keeper's last entry touching?",
+    "o": [
+     "He allows himself what he never allowed her.",
+     "He admits that he had never really liked the sea.",
+     "He complains that the weather was always the same.",
+     "He asks her to take his place in the lighthouse."
+    ],
+    "w": "Escribe lo que siempre tachaba: “Just this once”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The lift",
+  "lines": [
+   [
+    "f",
+    "Oh no. Has it stopped?"
+   ],
+   [
+    "m",
+    "It would seem so. Never in eleven years has this lift let me down."
+   ],
+   [
+    "f",
+    "Eleven years? Do you live here?"
+   ],
+   [
+    "m",
+    "I repair it."
+   ],
+   [
+    "f",
+    "You're the lift engineer? Then why are we stuck?"
+   ],
+   [
+    "m",
+    "Because it's Sunday, and my tools are in the van. Had I brought them up, we'd be out by now."
+   ],
+   [
+    "f",
+    "This is ridiculous. I've got a job interview in ten minutes."
+   ],
+   [
+    "m",
+    "Where?"
+   ],
+   [
+    "f",
+    "Sixth floor. Harlow and Finch. They want somebody who stays calm in a crisis."
+   ],
+   [
+    "m",
+    "Well. Should they need a reference, I'm happy to give one."
+   ],
+   [
+    "f",
+    "I'm not calm! I'm just not screaming."
+   ],
+   [
+    "m",
+    "That's all calm is."
+   ],
+   [
+    "f",
+    "If I'd taken the stairs, I'd be sitting there now, looking professional."
+   ],
+   [
+    "m",
+    "And sweating. Six floors in that coat? Press the red button. No, longer. There."
+   ],
+   [
+    "f",
+    "Hello? Is that Harlow and Finch? It's Nadia Bell. I'm in your lift. Yes, stuck. With a very nice man who… Oh. I see. Thank you."
+   ],
+   [
+    "m",
+    "What did they say?"
+   ],
+   [
+    "f",
+    "They said the interview started when the doors closed."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is the man?",
+    "o": [
+     "The person who repairs the lift",
+     "The boss of Harlow and Finch",
+     "A resident of the building",
+     "Another candidate for the job"
+    ],
+    "w": "“Do you live here?” “I repair it.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why can't he fix the lift?",
+    "o": [
+     "He hasn't got his tools with him.",
+     "He doesn't work at weekends.",
+     "He isn't allowed to touch it.",
+     "He doesn't know what's wrong."
+    ],
+    "w": "“My tools are in the van.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The interview is on the ___ floor.",
+    "a": [
+     "sixth",
+     "6th"
+    ],
+    "w": "“Sixth floor. Harlow and Finch.”",
+    "h": "Es un número ordinal."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does the man define being calm?",
+    "o": [
+     "Not screaming",
+     "Not feeling afraid",
+     "Being professional",
+     "Taking the stairs"
+    ],
+    "w": "“I'm just not screaming.” “That's all calm is.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we discover at the end?",
+    "o": [
+     "The company had planned the situation as a test.",
+     "The company had already chosen someone else.",
+     "The company had forgotten about the interview.",
+     "The company had called the police to help them."
+    ],
+    "w": "“The interview started when the doors closed.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "should you need",
+   "p": "ʃʊd ju ˈniːd",
+   "m": "si necesitara (formal)",
+   "x": "[Should you need] any help, call us.",
+   "i": "If you require",
+   "c": [
+    0.2,
+    3.52
+   ]
+  },
+  {
+   "e": "in the event of",
+   "p": "ɪn ði ɪˈvent əv",
+   "m": "en caso de (formal)",
+   "x": "[In the event of] fire, use the stairs.",
+   "i": "If there is a",
+   "c": [
+    3.97,
+    8.27
+   ]
+  },
+  {
+   "e": "were it not for",
+   "p": "ˌwɜːr ɪt ˈnɒt fə",
+   "m": "si no fuera por",
+   "x": "[Were it not for] my sister, I'd be lost.",
+   "i": "Without",
+   "c": [
+    8.72,
+    12.77
+   ]
+  },
+  {
+   "e": "be on the brink of",
+   "p": "bi ɒn ðə ˈbrɪŋk əv",
+   "m": "estar al borde de",
+   "x": "The company is said to [be on the brink of] closing.",
+   "i": "be very close to",
+   "c": [
+    13.22,
+    17.71
+   ]
+  },
+  {
+   "e": "a stone's throw away",
+   "p": "ə ˌstəʊnz ˌθrəʊ əˈweɪ",
+   "m": "a un paso, muy cerca",
+   "x": "The beach is [a stone's throw away].",
+   "i": "two minutes from here",
+   "c": [
+    18.16,
+    21.95
+   ]
+  },
+  {
+   "e": "go to great lengths",
+   "p": "ɡəʊ tə ˌɡreɪt ˈleŋθs",
+   "m": "hacer lo imposible",
+   "x": "They [go to great lengths] to please their guests.",
+   "i": "try extremely hard",
+   "c": [
+    22.4,
+    26.75
+   ]
+  },
+  {
+   "e": "be second only to",
+   "p": "bi ˌsekənd ˈəʊnli tə",
+   "m": "ser superado solo por",
+   "x": "As a player, he may [be second only to] his brother.",
+   "i": "be better than everyone except",
+   "c": [
+    27.2,
+    31.94
+   ]
+  },
+  {
+   "e": "nip in the bud",
+   "p": "ˌnɪp ɪn ðə ˈbʌd",
+   "m": "cortar de raíz",
+   "x": "We must [nip in the bud] any sign of trouble.",
+   "i": "stop at an early stage",
+   "c": [
+    32.39,
+    36.58
+   ]
+  },
+  {
+   "e": "come in handy",
+   "p": "ˌkʌm ɪn ˈhændi",
+   "m": "venir de perlas",
+   "x": "Take a torch: it may [come in handy].",
+   "i": "be useful",
+   "c": [
+    37.03,
+    41.53
+   ]
+  },
+  {
+   "e": "at the drop of a hat",
+   "p": "ət ðə ˌdrɒp əv ə ˈhæt",
+   "m": "a la mínima, sin pensarlo",
+   "x": "He'd fly to Rome [at the drop of a hat].",
+   "i": "without thinking twice",
+   "c": [
+    41.98,
+    46.3
+   ]
+  },
+  {
+   "e": "have yet to",
+   "p": "hæv ˈjet tə",
+   "m": "no haber hecho aún",
+   "x": "I [have yet to] meet anyone who dislikes her.",
+   "i": "still haven't managed to",
+   "c": [
+    46.75,
+    50.28
+   ]
+  },
+  {
+   "e": "a tough nut to crack",
+   "p": "ə ˌtʌf ˌnʌt tə ˈkræk",
+   "m": "un hueso duro de roer",
+   "x": "This last exercise is [a tough nut to crack].",
+   "i": "a really difficult one",
+   "c": [
+    50.73,
+    55.58
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is the key to happiness?",
+  "who": "Ahmed, de Egipto, alrededor de 2 minutos",
+  "url": "https://elllo.org/video/B2INT/B2-004-AHMED-EGYPT-KEY-TO-HAPPINESS.htm",
+  "embed": "https://player.vimeo.com/video/1058144575?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What should people focus on, according to Ahmed?",
+    "o": [
+     "Being thankful for what they have",
+     "Making a great effort to be happy",
+     "Earning enough money to relax",
+     "Forgetting about other people"
+    ],
+    "w": "Ser agradecidos por lo que tenemos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Ahmed say we shouldn't take for granted?",
+    "o": [
+     "The people we care about being healthy",
+     "Having a well-paid job",
+     "Living in a safe country",
+     "Being young and strong"
+    ],
+    "w": "Que la gente a la que queremos siga con salud."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Ahmed recommend when the future worries us?",
+    "o": [
+     "Doing our best with what we can influence",
+     "Imagining the result that we would prefer",
+     "Not thinking about it until it happens",
+     "Asking somebody else to decide for us"
+    ],
+    "w": "Hacer lo posible con lo que depende de nosotros."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Ahmed describe himself?",
+    "o": [
+     "As young and with a lot to learn",
+     "As an expert on happiness",
+     "As somebody who is never worried",
+     "As a very practical teacher"
+    ],
+    "w": "Se define, con humor, como un ignorante de 24 años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is an “outcome”?",
+    "o": [
+     "a result",
+     "a plan",
+     "a journey",
+     "a payment"
+    ],
+    "w": "Outcome = resultado."
+   }
+  ]
+ }
+}

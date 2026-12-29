@@ -1,0 +1,601 @@
+{
+ "id": "u79",
+ "title": "On top of that",
+ "topic": "Conectores y cohesión",
+ "theory": [
+  {
+   "t": "Contraste: qué va detrás",
+   "p": "Although, even though y whereas + frase. Despite e in spite of + nombre o -ing. However y nevertheless empiezan frase nueva, con coma.",
+   "x": [
+    "Although she was ill, she came. = Despite being ill, she came. = In spite of her illness, she came."
+   ],
+   "w": "Despite of the rain ✗. Se dice: despite the rain, o in spite of the rain."
+  },
+  {
+   "t": "Causa y consecuencia",
+   "p": "Because, since y as + frase. Because of, due to y owing to + nombre. Consecuencia: so, therefore, as a result, consequently.",
+   "x": [
+    "The match was cancelled due to the snow. = Since it was snowing, the match was cancelled."
+   ],
+   "w": "Due to it was snowing ✗. Con frase: because it was snowing."
+  },
+  {
+   "t": "Finalidad",
+   "p": "To, in order to y so as to + verbo; en negativa, in order not to o so as not to. So that + sujeto + can, could, will o would.",
+   "x": [
+    "She whispered so as not to wake him.",
+    "She whispered so that he wouldn't wake up."
+   ],
+   "w": "I left early for not to be late ✗. Se dice: so as not to be late."
+  },
+  {
+   "t": "Añadir y ordenar en una redacción",
+   "p": "Añadir: moreover, furthermore, besides, in addition to + nombre o -ing. Ordenar: to begin with, on the one hand… on the other hand, to sum up. Evita repetir and y but.",
+   "x": [
+    "In addition to being cheap, it is healthy. Moreover, it's easy to cook."
+   ],
+   "w": "In the one hand ✗. Se dice: On the one hand."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ having little money, they travelled for a year.",
+   "o": [
+    "Despite",
+    "Although",
+    "However",
+    "Even though"
+   ],
+   "w": "Despite + -ing.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The flight was delayed ___ a strike.",
+   "o": [
+    "due to",
+    "since",
+    "because",
+    "therefore"
+   ],
+   "w": "Due to + nombre.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Speak slowly ___ everyone can understand you.",
+   "o": [
+    "so that",
+    "in order to",
+    "so as to",
+    "because of"
+   ],
+   "w": "So that + sujeto + can.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The plan is risky. ___, it's the only one we have.",
+   "o": [
+    "However",
+    "Although",
+    "Despite",
+    "Whereas"
+   ],
+   "w": "Frase nueva con coma: However.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Although he was tired, he finished the essay.",
+   "st": "In spite of",
+   "a": [
+    "being tired, he finished the essay",
+    "his tiredness, he finished the essay"
+   ],
+   "w": "In spite of + -ing o nombre.",
+   "h": "Usa being.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "We couldn't sleep because the music was loud.",
+   "st": "We couldn't sleep because of",
+   "a": [
+    "the loud music"
+   ],
+   "w": "Because of + nombre: the loud music.",
+   "h": "Convierte la frase en adjetivo + nombre.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "She took notes because she didn't want to forget anything.",
+   "st": "She took notes so as",
+   "a": [
+    "not to forget anything"
+   ],
+   "w": "So as not to + verbo.",
+   "h": "Sigue con not to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "In addition to ___ (write) novels, she directs films.",
+   "a": [
+    "writing"
+   ],
+   "w": "To es preposición: + -ing.",
+   "h": "Usa -ing.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Despite her fear of heights, she climbed the tower.",
+   "st": "Even though",
+   "a": [
+    "she was afraid of heights, she climbed the tower",
+    "she feared heights, she climbed the tower",
+    "she had a fear of heights, she climbed the tower"
+   ],
+   "w": "Even though + frase completa.",
+   "h": "Fear → afraid of.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The roads were closed because it had snowed heavily.",
+   "st": "The roads were closed due",
+   "a": [
+    "to the heavy snow",
+    "to heavy snow",
+    "to the heavy snowfall",
+    "to heavy snowfall"
+   ],
+   "w": "Due to + nombre; heavily → heavy.",
+   "h": "Cambia el adverbio por un adjetivo.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He gave me his number so that I could call him.",
+   "st": "He gave me his number in order for",
+   "a": [
+    "me to call him",
+    "me to be able to call him"
+   ],
+   "w": "In order for + persona + to + verbo.",
+   "h": "Sigue con me to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The hotel is expensive and it's also dirty.",
+   "st": "Not only",
+   "a": [
+    "is the hotel expensive, but it's also dirty",
+    "is the hotel expensive but it's also dirty",
+    "is the hotel expensive, but it is also dirty",
+    "is the hotel expensive, it's also dirty",
+    "is the hotel expensive, but also dirty",
+    "is the hotel expensive but also dirty"
+   ],
+   "w": "Not only al principio invierte sujeto y verbo.",
+   "h": "Sigue con is the hotel.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The price of a free bus",
+  "text": [
+   "In 2020, a small European country did something that many cities had only dreamed of. Luxembourg abolished tickets on its buses, trains and trams, so that anyone, whether resident or tourist, could simply get on. The idea sounded perfect. It would reduce traffic, help those on low incomes and, on top of that, be good for the air. Several years later, the picture is rather more complicated, and for that very reason more interesting.",
+   "To begin with, people did use public transport more. However, many of the new passengers were not drivers who had left their cars at home. They were people who had previously walked or cycled. Although the number of journeys rose, the traffic jams did not vanish, since a large proportion of workers live across the border and continue to drive in. A ticket, it turns out, was never the main reason why they took the car. They drove because the bus was slower.",
+   "Supporters argue that judging the measure only by traffic is unfair. In addition to saving families money, free transport has changed something that is harder to measure. Nobody has to hide from an inspector, and nobody has to explain to a child why they are getting off two stops early. Moreover, the country had been spending a surprising amount on selling, printing and checking tickets that covered only a small part of the real cost.",
+   "Critics, on the other hand, insist that nothing is ever free: somebody pays, and in this case it is the taxpayer. They would rather see the money spent on more frequent services. Perhaps both sides are right. Free tickets may not persuade people to leave the car at home, whereas a bus that comes every four minutes might. The ideal solution, therefore, would be a bus that is both. In the meantime, visitors still wander around the stations, looking anxiously for a machine that will take their money."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Tourists have to pay to use the trams in Luxembourg.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Es gratis para todos, “whether resident or tourist”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why didn't free transport end the traffic jams?",
+    "o": [
+     "Many drivers come from other countries, and the car is faster.",
+     "Residents were not informed that the buses were free.",
+     "The number of passengers on public transport fell.",
+     "Most people preferred to walk or to cycle to their work."
+    ],
+    "w": "Muchos viven “across the border”, y “the bus was slower”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that is a SYNONYM of “disappear”.",
+    "a": [
+     "vanish"
+    ],
+    "w": "Vanish = desaparecer: “did not vanish”.",
+    "h": "Es un verbo detrás de did not."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means the OPPOSITE of “introduced” (a law or a rule).",
+    "a": [
+     "abolished"
+    ],
+    "w": "Abolish = suprimir: “abolished tickets”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the writer's conclusion?",
+    "o": [
+     "Price alone isn't enough: services must also be frequent.",
+     "Free transport has been a complete waste of public money.",
+     "Tickets should return so that the taxpayer pays less.",
+     "Only tourists have really benefited from the measure."
+    ],
+    "w": "La solución ideal: un autobús gratis y frecuente."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The debate team",
+  "lines": [
+   [
+    "m",
+    "Two minutes left, Kira. Let me hear your conclusion."
+   ],
+   [
+    "f",
+    "“And homework is bad and it takes time and also students are tired and…”"
+   ],
+   [
+    "m",
+    "Stop. How many times did you say “and”?"
+   ],
+   [
+    "f",
+    "I wasn't counting."
+   ],
+   [
+    "m",
+    "I was. Four in one sentence. Your ideas are good; however, they're holding hands like children crossing a road."
+   ],
+   [
+    "f",
+    "What should I say, then?"
+   ],
+   [
+    "m",
+    "Begin with “To sum up”. Then give me your strongest reason, not all of them."
+   ],
+   [
+    "f",
+    "“To sum up, homework takes up time that teenagers need for sleep.”"
+   ],
+   [
+    "m",
+    "Better. Now add something on top of that."
+   ],
+   [
+    "f",
+    "“Moreover, those who have nobody to help them at home start with a disadvantage.”"
+   ],
+   [
+    "m",
+    "Excellent! That's the best argument you've had all week. Why was it hidden in the middle?"
+   ],
+   [
+    "f",
+    "Because I thought it was too personal. My parents work evenings, so I do it alone."
+   ],
+   [
+    "m",
+    "Then it isn't too personal. It's evidence."
+   ],
+   [
+    "f",
+    "But what if the other team says that homework teaches responsibility?"
+   ],
+   [
+    "m",
+    "Agree with them. “Although it may teach responsibility…”"
+   ],
+   [
+    "f",
+    "“…it teaches it only to those who can afford to learn it.”"
+   ],
+   [
+    "m",
+    "Kira, I've been coaching for fifteen years. Sit down. I need a moment."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with Kira's first version?",
+    "o": [
+     "She repeated the same linker.",
+     "She spoke for too long.",
+     "Her ideas were not good.",
+     "She forgot the conclusion."
+    ],
+    "w": "Repetía “and” cuatro veces en una frase."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which argument does the coach like most?",
+    "o": [
+     "Not everyone has help at home.",
+     "Teenagers don't sleep enough.",
+     "Homework takes too much time.",
+     "Homework teaches responsibility."
+    ],
+    "w": "“That's the best argument you've had all week.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The coach tells Kira to begin with “To sum ___”.",
+    "a": [
+     "up"
+    ],
+    "w": "“Begin with “To sum up”.”",
+    "h": "Son dos letras."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why had Kira hidden that argument?",
+    "o": [
+     "She felt that it was too personal.",
+     "She thought that it was false.",
+     "She had heard it from the other team.",
+     "She didn't have enough time for it."
+    ],
+    "w": "“I thought it was too personal.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the coach need “a moment”?",
+    "o": [
+     "He is impressed by what she has just said.",
+     "He is tired after fifteen years of coaching.",
+     "He disagrees with her about responsibility.",
+     "He wants to prepare the other team's answer."
+    ],
+    "w": "La última frase de Kira le deja sin palabras."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "on top of that",
+   "p": "ɒn ˌtɒp əv ˈðæt",
+   "m": "encima, además",
+   "x": "It's far, and [on top of that], it's expensive.",
+   "i": "what's more",
+   "c": [
+    0.2,
+    4.62
+   ]
+  },
+  {
+   "e": "to begin with",
+   "p": "tə bɪˈɡɪn wɪð",
+   "m": "para empezar",
+   "x": "[To begin with], we need more money.",
+   "i": "first of all",
+   "c": [
+    5.07,
+    9.29
+   ]
+  },
+  {
+   "e": "to sum up",
+   "p": "tə ˌsʌm ˈʌp",
+   "m": "en resumen",
+   "x": "[To sum up], both sides have good reasons.",
+   "i": "putting it briefly",
+   "c": [
+    9.74,
+    13.75
+   ]
+  },
+  {
+   "e": "for instance",
+   "p": "fər ˈɪnstəns",
+   "m": "por ejemplo",
+   "x": "Take Luxembourg, [for instance].",
+   "i": "as an example",
+   "c": [
+    14.2,
+    18.2
+   ]
+  },
+  {
+   "e": "in terms of",
+   "p": "ɪn ˈtɜːmz əv",
+   "m": "en cuanto a",
+   "x": "[In terms of] price, it's perfect.",
+   "i": "if we think only about",
+   "c": [
+    18.65,
+    22.36
+   ]
+  },
+  {
+   "e": "be due to",
+   "p": "bi ˈdjuː tə",
+   "m": "deberse a",
+   "x": "The delay may [be due to] the weather.",
+   "i": "be caused by",
+   "c": [
+    22.81,
+    26.43
+   ]
+  },
+  {
+   "e": "take into account",
+   "p": "ˌteɪk ˌɪntu əˈkaʊnt",
+   "m": "tener en cuenta",
+   "x": "We should [take into account] the cost.",
+   "i": "consider",
+   "c": [
+    26.88,
+    30.11
+   ]
+  },
+  {
+   "e": "a vicious circle",
+   "p": "ə ˌvɪʃəs ˈsɜːkl",
+   "m": "un círculo vicioso",
+   "x": "No job, no experience; no experience, no job: it's [a vicious circle].",
+   "i": "a problem that feeds itself",
+   "c": [
+    30.56,
+    37.81
+   ]
+  },
+  {
+   "e": "to some extent",
+   "p": "tə ˌsʌm ɪkˈstent",
+   "m": "hasta cierto punto",
+   "x": "I agree with you [to some extent].",
+   "i": "partly",
+   "c": [
+    38.26,
+    41.31
+   ]
+  },
+  {
+   "e": "in the first place",
+   "p": "ɪn ðə ˈfɜːst pleɪs",
+   "m": "en primer lugar, para empezar",
+   "x": "Why did you buy it [in the first place]?",
+   "i": "to start with, before all this",
+   "c": [
+    41.76,
+    45.76
+   ]
+  },
+  {
+   "e": "all things considered",
+   "p": "ˌɔːl ˌθɪŋz kənˈsɪdəd",
+   "m": "bien mirado, considerándolo todo",
+   "x": "[All things considered], it was a good idea.",
+   "i": "after thinking about everything",
+   "c": [
+    46.21,
+    50.76
+   ]
+  },
+  {
+   "e": "not to mention",
+   "p": "ˌnɒt tə ˈmenʃn",
+   "m": "por no hablar de",
+   "x": "It's slow and dirty, [not to mention] expensive.",
+   "i": "and, of course,",
+   "c": [
+    51.21,
+    55.87
+   ]
+  }
+ ],
+ "video": {
+  "title": "What worries you more, the environment or the economy?",
+  "who": "Saif, de Pakistán, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-047-Saif-Environment-Economy.htm",
+  "embed": "https://player.vimeo.com/video/1149849451?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What worries Saif more?",
+    "o": [
+     "The environment",
+     "The economy",
+     "Both equally",
+     "Neither of them"
+    ],
+    "w": "Le preocupa más el medio ambiente."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Pakistan's economy greatly depend on, according to Saif?",
+    "o": [
+     "Agriculture",
+     "Tourism",
+     "Technology",
+     "Car production"
+    ],
+    "w": "Es un país agrícola."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Saif connect the two issues?",
+    "o": [
+     "A damaged environment also harms the economy.",
+     "A strong economy always protects the environment.",
+     "The economy has nothing to do with the environment.",
+     "Saving the environment makes the country poorer."
+    ],
+    "w": "Un entorno dañado da malos productos y perjudica la economía."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which of these problems does Saif mention?",
+    "o": [
+     "Deforestation",
+     "Unemployment",
+     "Noise",
+     "Overpopulation"
+    ],
+    "w": "Habla de deforestación, residuos tóxicos y contaminación."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Livestock” means…",
+    "o": [
+     "farm animals",
+     "fresh vegetables",
+     "money in the bank",
+     "living plants"
+    ],
+    "w": "Livestock = ganado."
+   }
+  ]
+ }
+}

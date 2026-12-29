@@ -1,0 +1,100 @@
+{
+ "id": "u94",
+ "topic": "Situation: arrive and solve a booking problem",
+ "who": "Elise, from the Netherlands, about 1 minute",
+ "theory": [
+  {
+   "t": "At the airport: useful phrases",
+   "p": "To ask: Where is…? Where can I…? How do I get to…? To show documents: Here's my passport. Say baggage or luggage, with no -s.",
+   "w": "Where are my luggages? ✗. No -s: Where is my luggage?"
+  },
+  {
+   "t": "At reception",
+   "p": "I have a booking. The name is… I'd like… is more polite than I want. Say how long with for: for three nights.",
+   "w": "I want a room! ✗ (rude). Better: I'd like a room, please."
+  },
+  {
+   "t": "Talking about a problem",
+   "p": "I'm sorry, but… There's a problem with… It doesn't work. There isn't any… There aren't any…",
+   "w": "The shower doesn't works ✗. After doesn't, no -s: doesn't work."
+  },
+  {
+   "t": "Asking for and offering help",
+   "p": "Asking: Can you…? Could you…? (more polite) + verb. Offering: Can I…? Shall I…? I'll…",
+   "w": "Could you to help me? ✗. No to: Could you help me?"
+  }
+ ],
+ "grammar": [
+  "Where can I…? asks what is possible.",
+  "For + how long.",
+  "Towels is plural: there aren't.",
+  "Could + verb with no to.",
+  [
+   "Luggage is singular.",
+   "Luggage has no plural."
+  ],
+  [
+   "It doesn't work = it is broken.",
+   "Use doesn't."
+  ],
+  "I'd like = I would like.",
+  "Shall I…? to offer help.",
+  [
+   "Could you + verb + please.",
+   "Use call."
+  ],
+  [
+   "How do I get to…?",
+   "Use get to."
+  ],
+  [
+   "There's a problem with…",
+   "Use problem with."
+  ],
+  [
+   "From Monday to Thursday: 3 nights.",
+   "Count the nights."
+  ]
+ ],
+ "reading": [
+  "“He had a sign: MR BROWN.”",
+  "“There was cold water and chocolate.”",
+  "He plays the piano and gives a “concert”.",
+  [
+   "Receptionist: “The receptionist gave me a big key”.",
+   "This person gives you the key."
+  ],
+  "“We send each other a card every Christmas.”"
+ ],
+ "listening": [
+  "“The name is Costa.”",
+  "He booked in Dublin, and he is in Cork.",
+  [
+   "“Three hours by car.”",
+   "It is a number."
+  ],
+  "“It's the cat. She sleeps on the bed.”",
+  "“I'll take the sofa.”"
+ ],
+ "video": [
+  "There are no mountains, only low hills in the south.",
+  "It can rain any day of the year.",
+  "A raincoat.",
+  "There are islands off the coast.",
+  "There are forests and provinces with lakes."
+ ],
+ "vocab": [
+  "have a room or table waiting for you",
+  "a hotel bedroom for one person",
+  "the small bag you take on the plane",
+  "the place where they look at your documents",
+  "the place where you get your bags",
+  "go by cab",
+  "there's a problem with a machine",
+  "write your information on a paper",
+  "a question about distance",
+  "a question about the price and the morning meal",
+  "when the hotel phones you in the morning",
+  "words for a new guest"
+ ]
+}

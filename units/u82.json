@@ -1,0 +1,601 @@
+{
+ "id": "u82",
+ "title": "Ready for the exam",
+ "topic": "Práctica con el formato de la prueba de acceso",
+ "theory": [
+  {
+   "t": "El texto: leer antes de contestar",
+   "p": "Lee el texto entero una vez, sin parar en lo que no conoces. Después, lee las preguntas y vuelve al párrafo exacto. En verdadero o falso, copia la frase del texto que lo demuestra, sin añadir nada.",
+   "x": [
+    "True or false? She hated school. → False: “School was her favourite place.”"
+   ],
+   "w": "Contestar true sin copiar la prueba ✗. Comprueba siempre si piden la evidencia."
+  },
+  {
+   "t": "Vocabulario: sinónimos, contrarios y definiciones",
+   "p": "La palabra tiene que ser de la misma categoría: si te dan un verbo en pasado, busca un verbo en pasado. Copia la palabra tal como aparece en el texto.",
+   "x": [
+    "Synonym of “began” → “started”, not “start”."
+   ],
+   "w": "Synonym of “quickly”: rapid ✗. Es un adverbio: rapidly."
+  },
+  {
+   "t": "Transformaciones: las que más se repiten",
+   "p": "Pasiva, estilo indirecto, condicionales, wish, relativas, used to, comparativos, modales perfectos y conectores. Comprueba tres cosas: sentido, tiempo verbal y que uses el principio que te dan.",
+   "x": [
+    "They gave her a prize. → She was given a prize."
+   ],
+   "w": "She was given a prize by them ✗. By them sobra: no aporta nada."
+  },
+  {
+   "t": "La redacción: plan de cuatro partes",
+   "p": "Opinión: introducción con tu tesis, dos párrafos con una razón y un ejemplo cada uno, y conclusión. Usa conectores variados, respeta el número de palabras y reserva 5 minutos para revisar -s, tiempos y artículos.",
+   "x": [
+    "In my view…",
+    "For instance…",
+    "On the other hand…",
+    "To sum up…"
+   ],
+   "w": "People is, the life is hard ✗. Dos errores típicos: People are, life is hard."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm not used to ___ in front of so many people.",
+   "o": [
+    "speaking",
+    "speak",
+    "spoke",
+    "be speaking"
+   ],
+   "w": "Be used to + -ing.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The scientist ___ discovered it was only twenty.",
+   "o": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "w": "Persona sujeto: who.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Neither of my parents ___ English.",
+   "o": [
+    "speaks",
+    "speaking",
+    "are speaking",
+    "have spoke"
+   ],
+   "w": "Neither of + verbo en singular.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By this time next year, I ___ my exams.",
+   "o": [
+    "will have finished",
+    "have finished",
+    "finish",
+    "had finished"
+   ],
+   "w": "By + futuro: will have + participio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "They will announce the results on Friday.",
+   "st": "The results",
+   "a": [
+    "will be announced on friday"
+   ],
+   "w": "Pasiva: will be + participio.",
+   "h": "Usa will be.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "“Did you lock the door?” my father asked me.",
+   "st": "My father asked me",
+   "a": [
+    "if i had locked the door",
+    "whether i had locked the door",
+    "if i'd locked the door"
+   ],
+   "w": "If + past perfect, orden afirmativo.",
+   "h": "Usa if I had.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I don't speak German, so I can't apply for the job.",
+   "st": "If I spoke German,",
+   "a": [
+    "i could apply for the job",
+    "i would be able to apply for the job",
+    "i'd be able to apply for the job",
+    "i would apply for the job",
+    "i'd apply for the job"
+   ],
+   "w": "Segundo condicional.",
+   "h": "Usa could.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I wish I ___ (study) more for the last exam.",
+   "a": [
+    "had studied",
+    "'d studied"
+   ],
+   "w": "Wish sobre el pasado: past perfect.",
+   "h": "Usa had.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "That's the woman. Her son won the competition.",
+   "st": "That's the woman",
+   "a": [
+    "whose son won the competition"
+   ],
+   "w": "Her → whose.",
+   "h": "Usa whose.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My grandmother lived in Ghana, but now she doesn't.",
+   "st": "My grandmother used",
+   "a": [
+    "to live in ghana",
+    "to live in ghana, but now she doesn't"
+   ],
+   "w": "Used to + verbo.",
+   "h": "Sigue con to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It was a mistake to buy that car.",
+   "st": "We",
+   "a": [
+    "shouldn't have bought that car",
+    "should not have bought that car",
+    "should never have bought that car"
+   ],
+   "w": "Fue un error = shouldn't have + participio.",
+   "h": "Buy, bought.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Don't open the envelope,” the teacher told us.",
+   "st": "The teacher told us",
+   "a": [
+    "not to open the envelope"
+   ],
+   "w": "Orden negativa: told + persona + not to.",
+   "h": "Usa not to.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The library that lends people",
+  "text": [
+   "There is a library in Copenhagen where you can borrow a human being for half an hour. The idea, which has since spread to more than eighty countries, was born at a music festival in the year 2000. Its founders wanted to do something about prejudice, and they suspected that posters and speeches were not going to be enough. So they opened a library in which the books could talk.",
+   "The procedure is simple. You choose a title from a catalogue, such as “Police Officer”, “Blind Person” or “Beekeeper”, and then you sit down with your book, who is a volunteer with a story to tell. You may ask anything you like. The book, in turn, is free not to answer. There are only two rules: the reader must return the book on time, and in the same condition in which it was lent.",
+   "What readers discover is seldom what they came for. A typical visitor arrives with one question, usually about the label on the cover, and leaves having spoken about something else entirely, such as a shared fear of dogs. This is precisely the point. It is easy to hold an opinion about a group; it is much harder to keep it while someone from that group is laughing at your joke. Critics have pointed out that thirty minutes cannot change a society, and that those who visit such libraries tend to be tolerant already. They may be right. On the other hand, nobody closes an ordinary library because it is mostly visited by people who read.",
+   "The volunteers themselves often gain as much as their readers. Many describe the experience as tiring, but also as strangely liberating, because they are asked politely, for once, what others only whisper. And from time to time, two books that have nobody to talk to during a quiet afternoon end up borrowing each other."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "The books in this library are allowed to refuse to answer a question.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“The book, in turn, is free not to answer.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was the library created?",
+    "o": [
+     "To fight against prejudice through conversation",
+     "To help musicians who had no place to play",
+     "To encourage young people to read more novels",
+     "To find work for people who had lost their jobs"
+    ],
+    "w": "“Its founders wanted to do something about prejudice.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that is a SYNONYM of “rarely”.",
+    "a": [
+     "seldom"
+    ],
+    "w": "Seldom = rara vez: “seldom what they came for”.",
+    "h": "Es un adverbio."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means the OPPOSITE of “lose”.",
+    "a": [
+     "gain"
+    ],
+    "w": "Gain = ganar: “often gain as much as their readers”.",
+    "h": "Va detrás de often."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the writer answer the critics?",
+    "o": [
+     "By comparing the project with an ordinary library",
+     "By promising that it will change society very soon",
+     "By saying that intolerant people visit it every day",
+     "By suggesting that the meetings should be longer"
+    ],
+    "w": "“Nobody closes an ordinary library because it is mostly visited by people who read.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The night before",
+  "lines": [
+   [
+    "m",
+    "You're still awake? It's half past eleven."
+   ],
+   [
+    "f",
+    "I'm revising phrasal verbs, Dad. The exam's at nine."
+   ],
+   [
+    "m",
+    "And how many new ones have you learned in the last hour?"
+   ],
+   [
+    "f",
+    "Um… two. And I've forgotten six."
+   ],
+   [
+    "m",
+    "Then you're losing. Close the book."
+   ],
+   [
+    "f",
+    "What if the text is about something I know nothing about?"
+   ],
+   [
+    "m",
+    "When I sat that exam, the text was about the history of the potato. I'd never given potatoes a thought."
+   ],
+   [
+    "f",
+    "What did you do?"
+   ],
+   [
+    "m",
+    "I read it twice before I touched the questions. Everything they asked was already there. That's the trick: they're not testing what you know about potatoes."
+   ],
+   [
+    "f",
+    "And the essay?"
+   ],
+   [
+    "m",
+    "I made a plan. Four lines. My friend Omar didn't, and he wrote three wonderful pages about the wrong topic."
+   ],
+   [
+    "f",
+    "Poor Omar!"
+   ],
+   [
+    "m",
+    "He's a judge now, so it can't have done him much harm. Have you got your ID card?"
+   ],
+   [
+    "f",
+    "In my bag. And two pens, and some water."
+   ],
+   [
+    "m",
+    "Good. I'll wake you up at seven."
+   ],
+   [
+    "f",
+    "Dad? What mark did you get?"
+   ],
+   [
+    "m",
+    "Eight point two. And I still know a lot about potatoes."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time is the exam?",
+    "o": [
+     "At nine",
+     "At seven",
+     "At eight",
+     "At half past eleven"
+    ],
+    "w": "“The exam's at nine.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the text about in the father's exam?",
+    "o": [
+     "The history of a vegetable",
+     "The life of a famous judge",
+     "The importance of sleep",
+     "The best way to write an essay"
+    ],
+    "w": "“The history of the potato.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The father read the text ___ before he looked at the questions.",
+    "a": [
+     "twice"
+    ],
+    "w": "“I read it twice.”",
+    "h": "Significa dos veces."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What went wrong for Omar?",
+    "o": [
+     "He wrote about a different subject.",
+     "He forgot to bring his ID card.",
+     "He arrived late because he overslept.",
+     "He didn't have time to finish."
+    ],
+    "w": "“Three wonderful pages about the wrong topic.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the father's main advice?",
+    "o": [
+     "Rest, read carefully and plan",
+     "Learn as many verbs as possible",
+     "Choose topics that you know well",
+     "Write more pages than the others"
+    ],
+    "w": "Le manda cerrar el libro, leer dos veces y hacer un plan."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "sit an exam",
+   "p": "ˌsɪt ən ɪɡˈzæm",
+   "m": "presentarse a un examen",
+   "x": "She'll [sit an exam] in June.",
+   "i": "do an official test",
+   "c": [
+    0.2,
+    3.16
+   ]
+  },
+  {
+   "e": "pass with flying colours",
+   "p": "ˌpɑːs wɪð ˌflaɪɪŋ ˈkʌləz",
+   "m": "aprobar con nota",
+   "x": "Relax: you'll [pass with flying colours].",
+   "i": "get an excellent mark",
+   "c": [
+    3.61,
+    8.11
+   ]
+  },
+  {
+   "e": "learn by heart",
+   "p": "ˌlɜːn baɪ ˈhɑːt",
+   "m": "aprender de memoria",
+   "x": "You don't need to [learn by heart] the whole list.",
+   "i": "memorise",
+   "c": [
+    8.56,
+    12.2
+   ]
+  },
+  {
+   "e": "revise for a test",
+   "p": "rɪˌvaɪz fər ə ˈtest",
+   "m": "repasar para un examen",
+   "x": "It's hard to [revise for a test] with that noise.",
+   "i": "study again before an exam",
+   "c": [
+    12.65,
+    17.27
+   ]
+  },
+  {
+   "e": "be on the safe side",
+   "p": "bi ɒn ðə ˈseɪf saɪd",
+   "m": "ir sobre seguro, por si acaso",
+   "x": "Take two pens, just to [be on the safe side].",
+   "i": "avoid problems",
+   "c": [
+    17.72,
+    22.71
+   ]
+  },
+  {
+   "e": "make a mess of",
+   "p": "ˌmeɪk ə ˈmes əv",
+   "m": "hacer fatal, estropear",
+   "x": "Don't rush or you'll [make a mess of] it.",
+   "i": "ruin",
+   "c": [
+    23.16,
+    27.1
+   ]
+  },
+  {
+   "e": "get good marks",
+   "p": "ˌɡet ˌɡʊd ˈmɑːks",
+   "m": "sacar buenas notas",
+   "x": "You need to [get good marks] to study medicine.",
+   "i": "have good results",
+   "c": [
+    27.55,
+    31.26
+   ]
+  },
+  {
+   "e": "keep calm",
+   "p": "ˌkiːp ˈkɑːm",
+   "m": "mantener la calma",
+   "x": "[Keep calm] and read the question again.",
+   "i": "Don't get nervous",
+   "c": [
+    31.71,
+    35.37
+   ]
+  },
+  {
+   "e": "at the last minute",
+   "p": "ət ðə ˌlɑːst ˈmɪnɪt",
+   "m": "en el último momento",
+   "x": "He always studies [at the last minute].",
+   "i": "the night before",
+   "c": [
+    35.82,
+    39.31
+   ]
+  },
+  {
+   "e": "the deadline",
+   "p": "ðə ˈdedlaɪn",
+   "m": "la fecha límite",
+   "x": "[The deadline] is the third of June.",
+   "i": "The last day to send it",
+   "c": [
+    39.76,
+    43.38
+   ]
+  },
+  {
+   "e": "burn the midnight oil",
+   "p": "ˌbɜːn ðə ˌmɪdnaɪt ˈɔɪl",
+   "m": "quemarse las pestañas",
+   "x": "You don't need to [burn the midnight oil] before an exam.",
+   "i": "study until two in the morning",
+   "c": [
+    43.83,
+    47.99
+   ]
+  },
+  {
+   "e": "practice makes perfect",
+   "p": "ˌpræktɪs ˌmeɪks ˈpɜːfɪkt",
+   "m": "la práctica hace al maestro",
+   "x": "Do another exercise: [practice makes perfect].",
+   "i": "the more you do, the better you get",
+   "c": [
+    48.44,
+    53.35
+   ]
+  }
+ ],
+ "video": {
+  "title": "What would you change about the educational system in your country?",
+  "who": "Alexis, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-046-Alexis-Education-System.htm",
+  "embed": "https://player.vimeo.com/video/1149849436?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Alexis studying to be?",
+    "o": [
+     "A teacher",
+     "A doctor",
+     "A politician",
+     "A lawyer"
+    ],
+    "w": "Le faltan 3 meses para tener el título."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What would Alexis focus on?",
+    "o": [
+     "Making sure that no child is left behind",
+     "Building bigger schools in the cities",
+     "Giving students more exams and homework",
+     "Paying teachers a much better salary"
+    ],
+    "w": "Que ningún niño se quede atrás."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What criticism does Alexis make?",
+    "o": [
+     "Teaching is too general and doesn't fit everyone.",
+     "Students spend too many hours in the classroom.",
+     "Schools don't have enough computers.",
+     "The system is getting worse every year."
+    ],
+    "w": "Es muy general y no se adapta a las necesidades de todos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Alexis see the system overall?",
+    "o": [
+     "It's acceptable, but it can improve.",
+     "It's perfect as it is now.",
+     "It's the worst in the world.",
+     "It hasn't changed for years."
+    ],
+    "w": "En general está bien, pero cambiaría cosas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If a student “falls through the cracks”, that student…",
+    "o": [
+     "doesn't get the help that he or she needs",
+     "has an accident in the playground",
+     "gets better marks than the others",
+     "changes to a different school"
+    ],
+    "w": "Fall through the cracks = quedar desatendido."
+   }
+  ]
+ }
+}

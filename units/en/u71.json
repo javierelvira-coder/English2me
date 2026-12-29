@@ -1,0 +1,100 @@
+{
+ "id": "u71",
+ "topic": "Indirect questions, question tags and short answers",
+ "who": "Nev, from Canada, about 1 minute",
+ "theory": [
+  {
+   "t": "Indirect questions",
+   "p": "Can you tell me…?, Do you know…?, I'd like to know… + normal word order. Do, does or did disappears. With no question word: if or whether.",
+   "w": "Do you know what time does it open? ✗. No does: what time it opens."
+  },
+  {
+   "t": "Question tags",
+   "p": "Positive sentence, negative tag; negative sentence, positive tag. Repeat the auxiliary: You like it, don't you? She can't swim, can she? With I am: aren't I? With let's: shall we?",
+   "w": "You like it, isn't it? ✗. With like: don't you?"
+  },
+  {
+   "t": "Short answers and So do I, Neither do I",
+   "p": "Yes, I do. No, she hasn't. To agree with a positive sentence: So + auxiliary + I. With a negative one: Neither + auxiliary + I. “I'm tired.” “So am I.”",
+   "w": "“I'm hungry.” “So do I.” ✗. With be: So am I."
+  },
+  {
+   "t": "Subject questions and Do you mind if…?",
+   "p": "If who or what is the subject, there is no do: Who called you? Do you mind if I + present? asks for permission; to say yes, answer No, not at all.",
+   "w": "Who did call you? ✗. Who is the subject: Who called you?"
+  }
+ ],
+ "grammar": [
+  "Normal word order.",
+  "Positive with have: haven't you?",
+  "Agreeing with a negative: Neither do I.",
+  "Who is the subject: no did.",
+  [
+   "Negative: a positive tag with does.",
+   "Repeat the auxiliary, in the positive."
+  ],
+  [
+   "Repeat the auxiliary have.",
+   "Look at I've."
+  ],
+  "Yes or no question: whether or if.",
+  "Not at all = it's OK, go ahead.",
+  [
+   "No does, and the verb gets its -s back.",
+   "The verb takes -s."
+  ],
+  [
+   "If + normal word order in the past.",
+   "Win, won."
+  ],
+  [
+   "Positive, present simple: don't you?",
+   "The auxiliary of speak is do."
+  ],
+  [
+   "So + auxiliary + subject.",
+   "Use so can."
+  ]
+ ],
+ "reading": [
+  "“We're waiting for our turn to talk.”",
+  "“Most people run out.”",
+  "“One that grows from the answer you have just heard.”",
+  [
+   "Grateful: “grateful to have been given the choice”.",
+   "It ends in -ful."
+  ],
+  "She is always the one who asks: “Nobody had ever wanted to know that before”."
+ ],
+ "listening": [
+  "“It's under the car park.”",
+  "It is free only for people born there: “Then it's six euros”.",
+  [
+   "“At one.”",
+   "It is time for lunch."
+  ],
+  "“Neither was I.”",
+  "It is her cousin's restaurant: “So that's why you're so helpful”."
+ ],
+ "video": [
+  "They are in Serbia.",
+  "They live in 3 or 4 countries, so meeting is difficult.",
+  "Nev loves travelling, and so does the family.",
+  "She lived in Germany before coming back to Canada.",
+  "Needless to say = of course, as you can imagine."
+ ],
+ "vocab": [
+  "a polite way to ask for permission",
+  "words to give permission",
+  "start talking to somebody",
+  "want to know too much about other people",
+  "say exactly what you think",
+  "misunderstand a situation completely",
+  "unable to speak because of surprise",
+  "talk in a friendly way",
+  "polite talk about unimportant things",
+  "do something with intention",
+  "start talking about something else",
+  "words used when something makes you remember"
+ ]
+}

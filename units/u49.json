@@ -1,0 +1,596 @@
+{
+ "id": "u49",
+ "title": "Right now",
+ "topic": "Present continuous y present simple",
+ "theory": [
+  {
+   "t": "Present continuous: lo que pasa ahora",
+   "p": "Am, is o are + verbo en -ing. Se usa con now, right now, at the moment o Look! Si el verbo acaba en -e, la pierde: make, making.",
+   "x": [
+    "I'm reading.",
+    "It's raining.",
+    "They're having dinner."
+   ],
+   "w": "She cooking ✗. Falta is: She is cooking."
+  },
+  {
+   "t": "Negación y preguntas",
+   "p": "Para negar, not detrás de am, is o are. Para preguntar, am, is o are va delante de la persona.",
+   "x": [
+    "I'm not working today.",
+    "Are you listening?",
+    "What is he doing?"
+   ],
+   "w": "What you are doing? ✗. Are va delante: What are you doing?"
+  },
+  {
+   "t": "¿Ahora o normalmente?",
+   "p": "Present simple, para lo que haces siempre o a menudo. Present continuous, para lo de ahora. Fíjate en usually y now.",
+   "x": [
+    "I usually wear jeans, but today I'm wearing a suit.",
+    "He works in a bank. He isn't working now."
+   ],
+   "w": "I'm going to school every day ✗. Es una rutina: I go to school every day."
+  },
+  {
+   "t": "Verbos que no van en -ing",
+   "p": "Like, love, want, need, know y understand van en present simple, también si hablas de ahora.",
+   "x": [
+    "I want a coffee now.",
+    "I don't understand this word."
+   ],
+   "w": "I'm needing help ✗. Se dice: I need help."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Be quiet, please. The baby ___.",
+   "o": [
+    "is sleeping",
+    "sleeping",
+    "sleeps",
+    "sleep"
+   ],
+   "w": "Pasa ahora: is + sleeping.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ watching TV. You can turn it off.",
+   "o": [
+    "'m not",
+    "don't",
+    "not",
+    "isn't"
+   ],
+   "w": "Negativa con I: I'm not watching.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My dad ___ coffee every morning.",
+   "o": [
+    "drinks",
+    "is drinking",
+    "drinking",
+    "drink"
+   ],
+   "w": "Every morning es una rutina: drinks.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ the answer now! It's Paris.",
+   "o": [
+    "know",
+    "'m knowing",
+    "knowing",
+    "am know"
+   ],
+   "w": "Know no lleva -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Look! It ___ (snow)!",
+   "a": [
+    "is snowing",
+    "'s snowing"
+   ],
+   "w": "Look! indica que pasa ahora: is snowing.",
+   "h": "Usa is y el verbo en -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What ___ (they, do) in the garden?",
+   "a": [
+    "are they doing"
+   ],
+   "w": "Are va delante de they.",
+   "h": "Primero are, después they.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We usually ___ by bus, but today we're walking.",
+   "o": [
+    "go",
+    "are going",
+    "going",
+    "goes"
+   ],
+   "w": "Usually marca la rutina: go.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Do you want some cake?” “No, thanks. I ___ anything.”",
+   "o": [
+    "don't want",
+    "'m not wanting",
+    "not want",
+    "doesn't want"
+   ],
+   "w": "Want va en present simple: don't want.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Tell me what Sara is doing. (cook)",
+   "st": "Sara",
+   "a": [
+    "is cooking",
+    "'s cooking",
+    "is cooking now"
+   ],
+   "w": "Is + cooking.",
+   "h": "Usa is y cook en -ing.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They are playing tennis. (negativa)",
+   "st": "They",
+   "a": [
+    "aren't playing tennis",
+    "are not playing tennis",
+    "'re not playing tennis"
+   ],
+   "w": "Not va detrás de are.",
+   "h": "Añade not.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm wearing a dress now, but it isn't normal for me. (usually, not)",
+   "st": "I don't",
+   "a": [
+    "usually wear a dress",
+    "usually wear dresses"
+   ],
+   "w": "Para lo normal, present simple: don't usually wear.",
+   "h": "Usa usually wear.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She is reading a book. (pregunta)",
+   "st": "What",
+   "a": [
+    "is she reading"
+   ],
+   "w": "Is va delante de she.",
+   "h": "Cambia el orden de she is.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "Live from the window",
+  "text": [
+   "Mr Ito is ninety-one and he can't walk very far. Every morning, he sits at his kitchen window with a cup of green tea and a phone. Then he sends a message to eighty people. This is today's message.",
+   "“Good morning! It's nine o'clock and it's raining a little. The man from number 6 is running to the bus stop. He usually leaves at eight, so he's very late! Two girls are sharing an umbrella and laughing.”",
+   "“The baker is putting bread in the window. It smells wonderful. Mrs Mori isn't walking her dog today. The dog is sitting at the door and she's talking to it. I think it doesn't like the rain.”",
+   "Why do people read this? Some of them live in other countries. “I'm working in Canada now,” writes one man, “and I miss my street. When I read Mr Ito's messages, I'm walking home.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Mr Ito do every morning?",
+    "o": [
+     "He writes about his street.",
+     "He walks to the baker's.",
+     "He goes to the bus stop.",
+     "He runs with his dog."
+    ],
+    "w": "Mira por la ventana y “sends a message to eighty people”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the weather like today?",
+    "o": [
+     "It's raining.",
+     "It's sunny.",
+     "It's snowing.",
+     "It's very hot."
+    ],
+    "w": "“It's raining a little.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is the man from number 6 running?",
+    "o": [
+     "He's late.",
+     "He's doing sport.",
+     "He hasn't got an umbrella.",
+     "He's following a dog."
+    ],
+    "w": "“He usually leaves at eight, so he's very late!”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “an object that you open when it rains”.",
+    "a": [
+     "umbrella"
+    ],
+    "w": "Umbrella = paraguas: “sharing an umbrella”.",
+    "h": "Lo comparten dos chicas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the man in Canada mean by “I'm walking home”?",
+    "o": [
+     "The messages help him to feel at home.",
+     "He's going home on foot now.",
+     "He doesn't like Canada.",
+     "He lives in Mr Ito's house."
+    ],
+    "w": "No camina de verdad: al leer, se siente en su calle."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Where are you?",
+  "lines": [
+   [
+    "f",
+    "Hello? Sam? Where are you?"
+   ],
+   [
+    "m",
+    "Hi, Kate. I'm on the train. What's that noise?"
+   ],
+   [
+    "f",
+    "That's the music. We're having a party for Lucy! Everybody is waiting for you."
+   ],
+   [
+    "m",
+    "Today? Is it today?"
+   ],
+   [
+    "f",
+    "Yes! It's her birthday. What are you wearing?"
+   ],
+   [
+    "m",
+    "I'm wearing my football clothes. I'm going to a match."
+   ],
+   [
+    "f",
+    "Oh, Sam. You always forget! What time does the match start?"
+   ],
+   [
+    "m",
+    "At six. But wait, the train is stopping. It's your station!"
+   ],
+   [
+    "f",
+    "Great! So get off now."
+   ],
+   [
+    "m",
+    "OK, I'm getting off. Is there any cake?"
+   ],
+   [
+    "f",
+    "Yes, a big one. Lucy is looking at it right now. Run!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Sam at the beginning?",
+    "o": [
+     "On a train",
+     "At a party",
+     "At a match",
+     "At home"
+    ],
+    "w": "“I'm on the train.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Kate doing?",
+    "o": [
+     "She's having a party.",
+     "She's playing football.",
+     "She's getting off the train.",
+     "She's buying a cake."
+    ],
+    "w": "“We're having a party for Lucy!”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Sam is wearing his ___ clothes.",
+    "a": [
+     "football"
+    ],
+    "w": "“I'm wearing my football clothes.”",
+    "h": "Es un deporte."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Sam always do?",
+    "o": [
+     "He forgets things.",
+     "He arrives early.",
+     "He eats cake.",
+     "He takes the bus."
+    ],
+    "w": "“You always forget!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where is Sam going now?",
+    "o": [
+     "To Lucy's party",
+     "To the football match",
+     "To his house",
+     "To a different station"
+    ],
+    "w": "Se baja en la estación de Kate y pregunta por la tarta."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "look for",
+   "p": "ˈlʊk fə",
+   "m": "buscar",
+   "x": "Can you [look for] my keys?",
+   "i": "try to find",
+   "a": [
+    "look for"
+   ],
+   "c": [
+    0.2,
+    3.06
+   ]
+  },
+  {
+   "e": "wait for",
+   "p": "ˈweɪt fə",
+   "m": "esperar a",
+   "x": "We [wait for] the bus here.",
+   "i": "stay here until somebody comes",
+   "a": [
+    "wait for"
+   ],
+   "c": [
+    3.51,
+    7.54
+   ]
+  },
+  {
+   "e": "put on",
+   "p": "ˌpʊt ˈɒn",
+   "m": "ponerse (ropa)",
+   "x": "[Put on] your coat. It's cold.",
+   "i": "start wearing",
+   "c": [
+    7.99,
+    13.11
+   ]
+  },
+  {
+   "e": "right now",
+   "p": "ˌraɪt ˈnaʊ",
+   "m": "ahora mismo",
+   "x": "I'm working [right now].",
+   "i": "at this moment",
+   "c": [
+    13.56,
+    17.56
+   ]
+  },
+  {
+   "e": "on the phone",
+   "p": "ɒn ðə ˈfəʊn",
+   "m": "al teléfono",
+   "x": "Mum is [on the phone].",
+   "i": "talking to somebody by phone",
+   "c": [
+    18.01,
+    21.28
+   ]
+  },
+  {
+   "e": "get wet",
+   "p": "ˌɡet ˈwet",
+   "m": "mojarse",
+   "x": "Take an umbrella or you'll [get wet].",
+   "i": "have rain on my clothes",
+   "c": [
+    21.73,
+    26.34
+   ]
+  },
+  {
+   "e": "be busy",
+   "p": "bi ˈbɪzi",
+   "m": "estar ocupado",
+   "x": "I can't talk now. I [am busy].",
+   "i": "have a lot of things to do",
+   "a": [
+    "'m busy"
+   ],
+   "c": [
+    26.79,
+    31.04
+   ]
+  },
+  {
+   "e": "have dinner",
+   "p": "ˌhæv ˈdɪnə",
+   "m": "cenar",
+   "x": "We [have dinner] at nine.",
+   "i": "eat in the evening",
+   "c": [
+    31.49,
+    35.38
+   ]
+  },
+  {
+   "e": "it's windy",
+   "p": "ɪts ˈwɪndi",
+   "m": "hace viento",
+   "x": "[It's windy] today. Hold your hat!",
+   "i": "The air is moving a lot",
+   "a": [
+    "it is windy"
+   ],
+   "c": [
+    35.83,
+    40.53
+   ]
+  },
+  {
+   "e": "make a cake",
+   "p": "ˌmeɪk ə ˈkeɪk",
+   "m": "hacer una tarta",
+   "x": "I want to [make a cake] for his birthday.",
+   "i": "prepare something sweet for a birthday",
+   "c": [
+    40.98,
+    45.96
+   ]
+  },
+  {
+   "e": "take a nap",
+   "p": "ˌteɪk ə ˈnæp",
+   "m": "echarse una siesta",
+   "x": "Grandpa wants to [take a nap].",
+   "i": "sleep for a short time after lunch",
+   "a": [
+    "have a nap"
+   ],
+   "c": [
+    46.41,
+    50.32
+   ]
+  },
+  {
+   "e": "clean the house",
+   "p": "ˌkliːn ðə ˈhaʊs",
+   "m": "limpiar la casa",
+   "x": "They [clean the house] on Fridays.",
+   "i": "wash the floors and take away the dirt",
+   "c": [
+    50.77,
+    55.71
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are you doing right now?",
+  "who": "Elisabeth, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-042-ELISABETH-WHAT-DOING-RIGHT-NOW.htm",
+  "embed": "https://player.vimeo.com/video/1057707897?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Elisabeth working?",
+    "o": [
+     "At home",
+     "In an office in the city",
+     "In a café",
+     "In a school"
+    ],
+    "w": "Trabaja en casa, con el ordenador."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the dog doing?",
+    "o": [
+     "Sleeping",
+     "Eating",
+     "Running",
+     "Playing"
+    ],
+    "w": "Está dormido después de un paseo largo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is the dog tired?",
+    "o": [
+     "He walked two miles.",
+     "He is old.",
+     "He is ill.",
+     "He played with another dog."
+    ],
+    "w": "Elisabeth lo sacó a pasear unas dos millas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Elisabeth drinking?",
+    "o": [
+     "Tea with milk",
+     "Coffee",
+     "Water",
+     "Orange juice"
+    ],
+    "w": "Bebe té de mora con leche."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "There is a lot of “natural light” in the room. Where does natural light come from?",
+    "o": [
+     "The sun",
+     "A lamp",
+     "A computer",
+     "A candle"
+    ],
+    "w": "Natural light = luz natural, la del sol."
+   }
+  ]
+ }
+}

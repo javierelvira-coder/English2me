@@ -1,0 +1,602 @@
+{
+ "id": "u59",
+ "title": "The world of tomorrow",
+ "topic": "Will, be going to y primer condicional",
+ "theory": [
+  {
+   "t": "Will y won't: predicciones",
+   "p": "Will + verbo para lo que crees que pasará, a menudo con I think o probably. Probably va detrás de will y delante de won't.",
+   "x": [
+    "Robots will do the housework.",
+    "We probably won't drive cars."
+   ],
+   "w": "People will to live on the Moon ✗. Sin to: will live."
+  },
+  {
+   "t": "Going to: planes y lo que ya se ve venir",
+   "p": "Para planes ya decididos y para predicciones con una prueba delante: Look at those clouds! It's going to rain.",
+   "x": [
+    "I'm going to study engineering.",
+    "Careful! You're going to fall!"
+   ],
+   "w": "Look out! The robot will fall ✗. Lo estás viendo: The robot is going to fall."
+  },
+  {
+   "t": "Primer condicional: if + presente, will",
+   "p": "Para algo posible en el futuro. If + present simple; en la otra parte, will + verbo. Con if delante, se pone una coma.",
+   "x": [
+    "If we use less plastic, the sea will be cleaner.",
+    "I'll help you if you want."
+   ],
+   "w": "If it will rain, … ✗. Detrás de if, presente: If it rains, …"
+  },
+  {
+   "t": "Might y may: quizá",
+   "p": "Might y may + verbo: algo posible, pero no seguro. Es menos seguro que will. Negativa: might not.",
+   "x": [
+    "We might live under the sea one day.",
+    "It may not work."
+   ],
+   "w": "It might to work ✗. Sin to: It might work."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "In 2050, people ___ probably work fewer hours.",
+   "o": [
+    "will",
+    "are",
+    "going",
+    "do"
+   ],
+   "w": "Una predicción: will.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you ___ that button, the robot will stop.",
+   "o": [
+    "press",
+    "will press",
+    "pressed",
+    "pressing"
+   ],
+   "w": "Detrás de if, presente.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Look at the time! We ___ miss the bus.",
+   "o": [
+    "'re going to",
+    "will to",
+    "might to",
+    "go to"
+   ],
+   "w": "Lo ves venir: going to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm not sure, but I ___ study science.",
+   "o": [
+    "might",
+    "will to",
+    "am",
+    "going to"
+   ],
+   "w": "No es seguro: might.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Cars ___ (not need) drivers in the future.",
+   "a": [
+    "won't need",
+    "will not need"
+   ],
+   "w": "Negativa de will: won't.",
+   "h": "Es una predicción negativa.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If the battery is empty, the drone ___ (not fly).",
+   "a": [
+    "won't fly",
+    "will not fly"
+   ],
+   "w": "Primer condicional: won't.",
+   "h": "Usa won't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "My brother has got a ticket. He ___ visit the space museum tomorrow.",
+   "o": [
+    "is going to",
+    "will to",
+    "might to",
+    "goes to"
+   ],
+   "w": "Es un plan: is going to.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "There ___ life on other planets. Nobody knows.",
+   "o": [
+    "might be",
+    "is",
+    "will",
+    "might"
+   ],
+   "w": "Quizá: might + be.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Study this and you'll understand it. (if)",
+   "st": "If you study this,",
+   "a": [
+    "you'll understand it",
+    "you will understand it"
+   ],
+   "w": "If + presente, will + verbo.",
+   "h": "Usa you'll.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Perhaps robots will teach us English.",
+   "st": "Robots",
+   "a": [
+    "might teach us english",
+    "may teach us english"
+   ],
+   "w": "Perhaps = might o may.",
+   "h": "Usa might.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My plan is to build a robot this summer.",
+   "st": "I'm",
+   "a": [
+    "going to build a robot this summer"
+   ],
+   "w": "Un plan: going to.",
+   "h": "Usa going to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't think schools will disappear.",
+   "st": "Schools",
+   "a": [
+    "probably won't disappear",
+    "won't disappear",
+    "probably will not disappear",
+    "will not disappear"
+   ],
+   "w": "Probably va delante de won't.",
+   "h": "Usa won't.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "A letter to 2076",
+  "text": [
+   "Dear person of 2076, my name is Aina, I'm thirteen, and I'm going to put this letter in a metal box under our school garden. My teacher says that you will open it in fifty years. If the box is still there, of course. If they build a car park, you won't find it.",
+   "I've got some predictions for you. I think you will have robots in every house, but they'll be a bit stupid, like our vacuum cleaner, which always gets stuck under the sofa. You probably won't use keys or money. You might not have exams. If that's true, I'm going to be very angry.",
+   "My friend Ibra says that people will live on Mars. I'm not so sure. If you go to Mars, you'll need air, water, food and a very good reason. I think you'll stay here, because here there are dogs. I hope there will be snow too. Is there any snow?",
+   "I'm also putting some things in the box: a phone, a bus ticket and a tomato seed. The phone won't work. You'll laugh at it, and that's fine. But if you put the seed in the ground and give it some water, something might happen. That's my best prediction. Yours, Aina."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When will people open the box?",
+    "o": [
+     "In 2076",
+     "In 2026",
+     "In thirteen years",
+     "Next summer"
+    ],
+    "w": "“You will open it in fifty years.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Aina think about robots?",
+    "o": [
+     "They won't be very clever.",
+     "They will be dangerous.",
+     "They won't exist.",
+     "They will teach at schools."
+    ],
+    "w": "“They'll be a bit stupid.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Does Aina believe that people will live on Mars?",
+    "o": [
+     "No, she thinks they'll stay on Earth.",
+     "Yes, she's sure about it.",
+     "Yes, if they can take their dogs.",
+     "No, because Mars is too small."
+    ],
+    "w": "Dice “I'm not so sure” y “I think you'll stay here”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “a very small thing that becomes a plant”.",
+    "a": [
+     "seed"
+    ],
+    "w": "Seed = semilla: “a tomato seed”.",
+    "h": "Es de tomate."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is the seed her “best prediction”?",
+    "o": [
+     "Nature may still work when technology doesn't.",
+     "Tomatoes will be very expensive in the future.",
+     "She doesn't like her phone.",
+     "Her teacher gave it to her."
+    ],
+    "w": "El teléfono no funcionará, pero la semilla quizá sí crezca."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The inventor's club",
+  "lines": [
+   [
+    "m",
+    "So, Lina, what are you going to build for the science fair?"
+   ],
+   [
+    "f",
+    "A backpack with an umbrella inside. If it rains, the umbrella will open automatically."
+   ],
+   [
+    "m",
+    "That's brilliant! How will it know that it's raining?"
+   ],
+   [
+    "f",
+    "There's a sensor on the top. If one drop falls on it, it'll open."
+   ],
+   [
+    "m",
+    "And if a bird… you know?"
+   ],
+   [
+    "f",
+    "Oh. Then it'll open too. That might be useful!"
+   ],
+   [
+    "m",
+    "Are you going to test it tomorrow?"
+   ],
+   [
+    "f",
+    "Yes, in the shower. My mum doesn't know yet."
+   ],
+   [
+    "m",
+    "She'll be angry."
+   ],
+   [
+    "f",
+    "She won't be angry if it works. What about you?"
+   ],
+   [
+    "m",
+    "I'm going to make shoes that tell you the way home."
+   ],
+   [
+    "f",
+    "Shoes that talk? People will think you're crazy!"
+   ],
+   [
+    "m",
+    "Maybe. But if I win, they'll want a pair."
+   ],
+   [
+    "f",
+    "Look at the sky, by the way. It's going to rain."
+   ],
+   [
+    "m",
+    "Quick! Where's your backpack?"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What will happen if it rains?",
+    "o": [
+     "The umbrella will open.",
+     "The shoes will talk.",
+     "The backpack will close.",
+     "The sensor will stop."
+    ],
+    "w": "“If it rains, the umbrella will open automatically.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Lina going to test her invention?",
+    "o": [
+     "In the shower",
+     "In the garden",
+     "At school",
+     "In the street"
+    ],
+    "w": "“Yes, in the shower.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The boy is going to make ___ that tell you the way home.",
+    "a": [
+     "shoes"
+    ],
+    "w": "“Shoes that tell you the way home.”",
+    "h": "Se llevan en los pies."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When will Lina's mum be happy?",
+    "o": [
+     "If the backpack works",
+     "If Lina cleans the shower",
+     "If the boy wins",
+     "If it doesn't rain"
+    ],
+    "w": "“She won't be angry if it works.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the boy ask about the backpack at the end?",
+    "o": [
+     "It's the moment to try it.",
+     "He wants to buy it.",
+     "He has lost his shoes.",
+     "His lunch is inside."
+    ],
+    "w": "Va a llover: es la ocasión de probarlo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "in the future",
+   "p": "ɪn ðə ˈfjuːtʃə",
+   "m": "en el futuro",
+   "x": "[In the future], we'll all speak three languages.",
+   "i": "in the years to come",
+   "c": [
+    0.2,
+    5.03
+   ]
+  },
+  {
+   "e": "artificial intelligence",
+   "p": "ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns",
+   "m": "inteligencia artificial",
+   "x": "This app uses [artificial intelligence].",
+   "i": "computers that can learn and answer",
+   "c": [
+    5.48,
+    11.31
+   ]
+  },
+  {
+   "e": "electric car",
+   "p": "ɪˌlektrɪk ˈkɑː",
+   "m": "coche eléctrico",
+   "x": "Our neighbour has got an [electric car].",
+   "i": "a vehicle that doesn't need petrol",
+   "c": [
+    11.76,
+    16.47
+   ]
+  },
+  {
+   "e": "solar panel",
+   "p": "ˌsəʊlə ˈpænl",
+   "m": "placa solar",
+   "x": "There's a [solar panel] on the roof.",
+   "i": "the thing on the roof that uses the sun",
+   "c": [
+    16.92,
+    21.28
+   ]
+  },
+  {
+   "e": "press the button",
+   "p": "ˌpres ðə ˈbʌtn",
+   "m": "pulsar el botón",
+   "x": "[Press the button] and wait.",
+   "i": "push the small round thing to start it",
+   "a": [
+    "push the button"
+   ],
+   "c": [
+    21.73,
+    25.52
+   ]
+  },
+  {
+   "e": "go wrong",
+   "p": "ˌɡəʊ ˈrɒŋ",
+   "m": "salir mal",
+   "x": "If something [goes wrong], turn off the machine.",
+   "i": "have a problem or a mistake",
+   "a": [
+    "go wrong"
+   ],
+   "c": [
+    25.97,
+    30.9
+   ]
+  },
+  {
+   "e": "change the world",
+   "p": "ˌtʃeɪndʒ ðə ˈwɜːld",
+   "m": "cambiar el mundo",
+   "x": "One small idea can [change the world].",
+   "i": "make life different for everybody",
+   "c": [
+    31.35,
+    35.58
+   ]
+  },
+  {
+   "e": "by the way",
+   "p": "ˌbaɪ ðə ˈweɪ",
+   "m": "por cierto",
+   "x": "[By the way], I've found your pen.",
+   "i": "Oh, and another thing",
+   "c": [
+    36.03,
+    40.26
+   ]
+  },
+  {
+   "e": "run on batteries",
+   "p": "ˌrʌn ɒn ˈbætriz",
+   "m": "funcionar con pilas",
+   "x": "These toys [run on batteries].",
+   "i": "get their energy from small power cells",
+   "c": [
+    40.71,
+    45.33
+   ]
+  },
+  {
+   "e": "make a prediction",
+   "p": "ˌmeɪk ə prɪˈdɪkʃn",
+   "m": "hacer una predicción",
+   "x": "Can you [make a prediction] about 2050?",
+   "i": "say what you think will happen",
+   "c": [
+    45.78,
+    51.2
+   ]
+  },
+  {
+   "e": "outer space",
+   "p": "ˌaʊtə ˈspeɪs",
+   "m": "el espacio exterior",
+   "x": "Astronauts travel to [outer space].",
+   "i": "the place where the stars and planets are",
+   "c": [
+    51.65,
+    56.0
+   ]
+  },
+  {
+   "e": "I hope so",
+   "p": "aɪ ˈhəʊp səʊ",
+   "m": "eso espero",
+   "x": "“Will it be sunny?” “[I hope so]!”",
+   "i": "I want the answer to be yes",
+   "c": [
+    56.45,
+    61.27
+   ]
+  }
+ ],
+ "video": {
+  "title": "What will I buy my brother for his birthday?",
+  "who": "Natalie, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-025-NATALIE-WILL-WONT.htm",
+  "embed": "https://player.vimeo.com/video/1057714958?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why won't Natalie be at home for the birthday?",
+    "o": [
+     "She'll be on holiday in Spain.",
+     "She'll be at work.",
+     "She'll be at university.",
+     "She'll be ill."
+    ],
+    "w": "Estará de vacaciones en España."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is it difficult to bring spices?",
+    "o": [
+     "She won't be able to take them on the plane.",
+     "They will be too expensive.",
+     "Her brother won't like them.",
+     "There won't be any shops open."
+    ],
+    "w": "Cree que no podrá llevarlas en el avión."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How will her brother feel about it, in her opinion?",
+    "o": [
+     "He won't mind, because he'll be with friends.",
+     "He'll be very sad and he'll cry.",
+     "He'll be angry with her for a year.",
+     "He'll want to go to Spain with her."
+    ],
+    "w": "Estará ocupado celebrándolo con sus amigos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old will her brother be?",
+    "o": [
+     "18",
+     "16",
+     "20",
+     "21"
+    ],
+    "w": "Cumple dieciocho."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What will Natalie do next year?",
+    "o": [
+     "Take him to a nice restaurant",
+     "Buy him a car",
+     "Go to Spain with him",
+     "Send him a message"
+    ],
+    "w": "El próximo cumpleaños lo llevará a un buen restaurante."
+   }
+  ]
+ }
+}

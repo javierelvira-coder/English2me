@@ -1,0 +1,100 @@
+{
+ "id": "u61",
+ "topic": "Relative clauses with who, which and that",
+ "who": "Rocio, from Colombia, about 1 minute",
+ "theory": [
+  {
+   "t": "Who, which and that",
+   "p": "Who for people; which for things and animals; that for all of them in these sentences. They say which one you mean: The nurse who helped me.",
+   "w": "The nurse which helped me ✗. A person: who or that."
+  },
+  {
+   "t": "Do not repeat the subject or the object",
+   "p": "The relative pronoun already does that job. Say the bus which goes to the beach, not which it goes.",
+   "w": "The bag that I lost it ✗. No it: The bag that I lost."
+  },
+  {
+   "t": "When you can leave it out",
+   "p": "If another subject follows, you can leave it out: the woman (who) I met. If the verb follows, you can't: the woman who lives here.",
+   "w": "The woman lives here is a doctor ✗. The verb follows: who lives here."
+  },
+  {
+   "t": "Where and whose",
+   "p": "Where for places: the café where I work. Whose + noun for the owner: a friend whose mum is a pilot.",
+   "w": "The girl who her dog bit me ✗. Say: whose dog bit me."
+  }
+ ],
+ "grammar": [
+  "A person: who.",
+  "A thing: which or that.",
+  "A place: where.",
+  "Do not repeat the object.",
+  [
+   "The boy's father: whose.",
+   "It shows whose father he is."
+  ],
+  "Another subject follows that: we.",
+  "Who + verb, with no he.",
+  [
+   "People: who or that.",
+   "It is about people."
+  ],
+  [
+   "Who replaces he.",
+   "Take away he."
+  ],
+  [
+   "The object it disappears.",
+   "Do not repeat it."
+  ],
+  [
+   "A place: where.",
+   "Use where."
+  ],
+  [
+   "The woman's car: whose car.",
+   "Use whose."
+  ]
+ ],
+ "reading": [
+  "“The exam that he needed to become a nurse.”",
+  "Her husband did: “her husband, who drove Kemal”.",
+  "He noticed: “you look like someone who needs a window”.",
+  [
+   "Cancelled: “His train was cancelled”.",
+   "It is what happened to the train."
+  ],
+  "Without his bike he had to walk, and he met the mother of his children."
+ ],
+ "listening": [
+  "“Mr Pryce, the caretaker who is leaving Hill Road School.”",
+  "“One day I broke a window.”",
+  [
+   "“It took us three hours.”",
+   "It is a number."
+  ],
+  "Tom learned to repair windows, and now he is a carpenter.",
+  "It's a joke: Mr Pryce himself thinks that he will soon be bored."
+ ],
+ "video": [
+  "Rocio admires the singer Taylor Swift.",
+  "Rocio loves her songwriting.",
+  "She came from a small town and has achieved a lot.",
+  "Rocio knows the lyrics to every song.",
+  "Be close to = have a very good relationship with."
+ ],
+ "vocab": [
+  "help another person",
+  "help with some work",
+  "be similar to an older relative",
+  "want to say thank you for",
+  "ask a company for work",
+  "have a certain profession",
+  "like the same things",
+  "become or make somebody happier",
+  "get paid for your work",
+  "work for all the hours of the week",
+  "famous",
+  "trust somebody to help"
+ ]
+}

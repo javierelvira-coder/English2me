@@ -1,0 +1,587 @@
+{
+ "id": "u80",
+ "title": "Not only that",
+ "topic": "Énfasis e introducción a la inversión",
+ "theory": [
+  {
+   "t": "Inversión con expresiones negativas",
+   "p": "Never, rarely, seldom, hardly ever, not once al principio + auxiliar + sujeto, como en una pregunta. En presente y pasado simple aparecen do, does y did.",
+   "x": [
+    "Never have I seen such a crowd.",
+    "Rarely does she complain."
+   ],
+   "w": "Never I have seen it ✗. Se invierte: Never have I seen it."
+  },
+  {
+   "t": "Not only… but also",
+   "p": "Not only + auxiliar + sujeto + verbo, but + sujeto + also + verbo. Solo se invierte la primera parte.",
+   "x": [
+    "Not only did he forget, but he also blamed me.",
+    "Not only is it cheap, but it's also good."
+   ],
+   "w": "Not only he forgot ✗. Se dice: Not only did he forget."
+  },
+  {
+   "t": "Hardly… when, no sooner… than, only then",
+   "p": "Para dos hechos seguidos: Hardly had I arrived when it rained. No sooner had I arrived than it rained. Con only + tiempo: Only then did I understand; Only when I got home did I see it (se invierte la segunda parte).",
+   "x": [
+    "No sooner had we sat down than the phone rang."
+   ],
+   "w": "No sooner had we sat down when… ✗. Con no sooner, than."
+  },
+  {
+   "t": "Énfasis sin inversión",
+   "p": "Frases divididas: It was… that/who; What I need is… También do, does o did + verbo, y so o such.",
+   "x": [
+    "It was my aunt who taught me.",
+    "I did lock the door!"
+   ],
+   "w": "It was my aunt which taught me ✗. Con personas: who o that."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Never ___ such a beautiful place.",
+   "o": [
+    "have I seen",
+    "I have seen",
+    "I saw",
+    "have seen I"
+   ],
+   "w": "Never al principio: auxiliar + sujeto.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Not only ___ late, but he also forgot the tickets.",
+   "o": [
+    "was he",
+    "he was",
+    "did he be",
+    "he did"
+   ],
+   "w": "Not only + was + sujeto.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "No sooner had we left ___ it started to snow.",
+   "o": [
+    "than",
+    "when",
+    "that",
+    "then"
+   ],
+   "w": "No sooner… than.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ I need is a good night's rest.",
+   "o": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "w": "What I need is…",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I have never been so embarrassed.",
+   "st": "Never",
+   "a": [
+    "have i been so embarrassed"
+   ],
+   "w": "Never + have + sujeto.",
+   "h": "Pon have delante de I.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "She rarely goes to the cinema.",
+   "st": "Rarely",
+   "a": [
+    "does she go to the cinema"
+   ],
+   "w": "Rarely + does + sujeto + verbo sin -s.",
+   "h": "Necesitas does.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I only realised what had happened then.",
+   "st": "Only then",
+   "a": [
+    "did i realise what had happened",
+    "did i realize what had happened"
+   ],
+   "w": "Only then + did + sujeto + verbo.",
+   "h": "Necesitas did.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It was my sister ___ told me the news.",
+   "a": [
+    "who",
+    "that"
+   ],
+   "w": "It was + persona + who.",
+   "h": "Se refiere a una persona.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He speaks Chinese and he also writes it.",
+   "st": "Not only",
+   "a": [
+    "does he speak chinese, but he also writes it",
+    "does he speak chinese but he also writes it"
+   ],
+   "w": "Not only + does he speak, but he also…",
+   "h": "Usa does y but he also.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "As soon as I got into the shower, the phone rang.",
+   "st": "Hardly had",
+   "a": [
+    "i got into the shower when the phone rang",
+    "i gotten into the shower when the phone rang"
+   ],
+   "w": "Hardly had + sujeto + participio + when.",
+   "h": "Usa when.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They didn't complain once.",
+   "st": "Not once",
+   "a": [
+    "did they complain"
+   ],
+   "w": "Not once + did + sujeto + verbo.",
+   "h": "Usa did.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't understand the joke until I got home.",
+   "st": "Only when I got home",
+   "a": [
+    "did i understand the joke"
+   ],
+   "w": "Con only when, se invierte la segunda parte.",
+   "h": "Usa did.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The orchestra of broken things",
+  "text": [
+   "Never has a concert hall sounded so much like a kitchen falling downstairs. That, at any rate, was one critic's description of the first performance given by the Orquestra Remendo, whose violins are made from cooking oil cans and whose double bass was once a wardrobe. The audience laughed for the first ten seconds. Then, according to the same critic, they stopped, and hardly anyone moved for the next hour.",
+   "The orchestra was started by music teacher Graça Tavares in a neighbourhood where there were sixty children who wanted to learn and four instruments. Not only were new violins too expensive, but owning one could also be dangerous for a child walking home alone. “Nobody steals an oil can,” she says. It was a retired carpenter, Seu Olavo, who built the first one, following a video he had watched without sound because his computer had no speakers. The result was ugly, loud and, to everyone's astonishment, perfectly in tune.",
+   "What makes the project different is that the pupils must build what they play. Only when they have finished an instrument are they allowed to take a lesson. It takes some of them months. Tavares used to worry that they would lose interest; what happened was the reverse. “When you've spent a whole winter making a thing,” she explains, “you don't leave it on the bus.” Of the first sixty pupils, fifty-one are still playing.",
+   "Fame has brought its own difficulties. Last year a foundation offered the orchestra forty brand-new instruments. No sooner had the news been announced than the pupils asked for a meeting. They accepted the gift, politely, and then they voted. The new violins are now lent to anyone in the neighbourhood who wants to try one. On stage, however, they still play the cans. Seldom, it must be said, has a refusal sounded so good."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "The audience laughed during the whole of the first concert.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Rieron “for the first ten seconds” y luego callaron."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why were real violins a problem in that neighbourhood?",
+    "o": [
+     "They cost too much and could attract thieves.",
+     "They were too large for such young children.",
+     "They were not loud enough for a concert hall.",
+     "They needed repairs that nobody could do."
+    ],
+    "w": "Eran “too expensive” y volver a casa con uno “could also be dangerous”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that is a SYNONYM of “great surprise”.",
+    "a": [
+     "astonishment"
+    ],
+    "w": "Astonishment = asombro: “to everyone's astonishment”.",
+    "h": "Acaba en -ment."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means the OPPOSITE of “refused” (an offer).",
+    "a": [
+     "accepted"
+    ],
+    "w": "Accept = aceptar: “They accepted the gift”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did the pupils decide to do with the new instruments?",
+    "o": [
+     "To share them with their neighbours",
+     "To use them only in important concerts",
+     "To send them back to the foundation",
+     "To sell them and buy better materials"
+    ],
+    "w": "“Lent to anyone in the neighbourhood who wants to try one.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The goalkeeper's speech",
+  "lines": [
+   [
+    "f",
+    "Ladies and gentlemen, after three hundred matches, our goalkeeper is retiring. Radek, would you say a few words?"
+   ],
+   [
+    "m",
+    "Thank you. I'm not used to this. In twenty years, never have I been asked to speak before a match, only to shout during one."
+   ],
+   [
+    "f",
+    "Tell us about your first game."
+   ],
+   [
+    "m",
+    "Hardly had it started when I let in a goal. Eleven seconds. I think it's still a record."
+   ],
+   [
+    "f",
+    "And you came back the next week?"
+   ],
+   [
+    "m",
+    "What I wanted was to hide. It was my grandmother who took me back. She said, “Not only are you going to play, but you're also going to wash your own shirt.”"
+   ],
+   [
+    "f",
+    "Has she seen you play since then?"
+   ],
+   [
+    "m",
+    "Every match. Not once has she said “well done”. She says “your sock was down”."
+   ],
+   [
+    "f",
+    "Is she here today?"
+   ],
+   [
+    "m",
+    "Third row, with the umbrella. It isn't raining. She just likes to point at people."
+   ],
+   [
+    "f",
+    "And what will you miss most?"
+   ],
+   [
+    "m",
+    "The silence before a penalty. Everyone thinks I'm being brave. In fact, I'm trying to remember whether I've locked the car."
+   ],
+   [
+    "f",
+    "One last question. What advice would you give to young goalkeepers?"
+   ],
+   [
+    "m",
+    "You're going to let goals in. Only when you accept that do you start stopping them. And pull your socks up. She's watching."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long did it take the other team to score in his first match?",
+    "o": [
+     "11 seconds",
+     "11 minutes",
+     "20 minutes",
+     "3 seconds"
+    ],
+    "w": "“Eleven seconds.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who made Radek return after that game?",
+    "o": [
+     "His grandmother",
+     "His first coach",
+     "His best friend",
+     "The other players"
+    ],
+    "w": "“It was my grandmother who took me back.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "His grandmother is sitting in the ___ row.",
+    "a": [
+     "third",
+     "3rd"
+    ],
+    "w": "“Third row, with the umbrella.”",
+    "h": "Es un número ordinal."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Radek usually thinking about before a penalty?",
+    "o": [
+     "Something completely ordinary",
+     "The other player's eyes",
+     "The goals of his first match",
+     "What his grandmother will say"
+    ],
+    "w": "Intenta recordar si “I've locked the car”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the message of his advice?",
+    "o": [
+     "Accepting mistakes helps you to improve.",
+     "Good goalkeepers never let goals in.",
+     "Appearance is the only thing that matters.",
+     "It's better to retire while you are young."
+    ],
+    "w": "Solo cuando aceptas que te meterán goles empiezas a pararlos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "not only that",
+   "p": "ˌnɒt ˈəʊnli ˌðæt",
+   "m": "y no solo eso",
+   "x": "He's kind. [Not only that], he's funny.",
+   "i": "And there's more:",
+   "c": [
+    0.2,
+    4.39
+   ]
+  },
+  {
+   "e": "no sooner said than done",
+   "p": "nəʊ ˌsuːnə ˌsed ðən ˈdʌn",
+   "m": "dicho y hecho",
+   "x": "“A coffee, please.” “[No sooner said than done]!”",
+   "i": "Here it is already",
+   "c": [
+    4.84,
+    10.23
+   ]
+  },
+  {
+   "e": "under no circumstances",
+   "p": "ˌʌndə nəʊ ˈsɜːkəmstənsɪz",
+   "m": "bajo ningún concepto",
+   "x": "[Under no circumstances] should you open that door.",
+   "i": "never, for any reason,",
+   "c": [
+    10.68,
+    15.52
+   ]
+  },
+  {
+   "e": "have the last laugh",
+   "p": "ˌhæv ðə ˌlɑːst ˈlɑːf",
+   "m": "reír el último",
+   "x": "They laughed at her, but she'll [have the last laugh].",
+   "i": "be the one who succeeds",
+   "c": [
+    15.97,
+    20.44
+   ]
+  },
+  {
+   "e": "in tune",
+   "p": "ɪn ˈtjuːn",
+   "m": "afinado",
+   "x": "The piano is old, but it's [in tune].",
+   "i": "producing the right notes",
+   "c": [
+    20.89,
+    24.62
+   ]
+  },
+  {
+   "e": "it's high time",
+   "p": "ɪts ˌhaɪ ˈtaɪm",
+   "m": "ya va siendo hora",
+   "x": "[It's high time] you learned to cook.",
+   "i": "You should already have started:",
+   "a": [
+    "it is high time"
+   ],
+   "c": [
+    25.07,
+    28.55
+   ]
+  },
+  {
+   "e": "a standing ovation",
+   "p": "ə ˌstændɪŋ əʊˈveɪʃn",
+   "m": "una ovación en pie",
+   "x": "They received [a standing ovation].",
+   "i": "the loudest applause possible",
+   "c": [
+    29.0,
+    32.63
+   ]
+  },
+  {
+   "e": "let alone",
+   "p": "ˌlet əˈləʊn",
+   "m": "y mucho menos",
+   "x": "He can't boil an egg, [let alone] make a paella.",
+   "i": "and certainly not",
+   "c": [
+    33.08,
+    37.56
+   ]
+  },
+  {
+   "e": "nothing but",
+   "p": "ˈnʌθɪŋ bət",
+   "m": "nada más que",
+   "x": "He's caused [nothing but] trouble.",
+   "i": "only",
+   "c": [
+    38.01,
+    40.91
+   ]
+  },
+  {
+   "e": "rise to the occasion",
+   "p": "ˌraɪz tə ði əˈkeɪʒn",
+   "m": "estar a la altura de las circunstancias",
+   "x": "It was a hard match, but they managed to [rise to the occasion].",
+   "i": "do well when it mattered",
+   "c": [
+    41.36,
+    46.81
+   ]
+  },
+  {
+   "e": "the last straw",
+   "p": "ðə ˌlɑːst ˈstrɔː",
+   "m": "la gota que colma el vaso",
+   "x": "When he lost my keys, that was [the last straw].",
+   "i": "the thing that finally made me angry",
+   "c": [
+    47.26,
+    51.8
+   ]
+  },
+  {
+   "e": "sing somebody's praises",
+   "p": "ˌsɪŋ ˌsʌmbədiz ˈpreɪzɪz",
+   "m": "deshacerse en elogios sobre alguien",
+   "x": "Teachers love to [sing somebody's praises] at graduation.",
+   "i": "say how wonderful a student is",
+   "c": [
+    52.25,
+    57.78
+   ]
+  }
+ ],
+ "video": {
+  "title": "How do you feel about superhero movies?",
+  "who": "Victoria, de Surinam, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-050-Victoria-Superhero-Movies.htm",
+  "embed": "https://player.vimeo.com/video/1149849497?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Victoria feel about superhero films?",
+    "o": [
+     "Victoria loves them.",
+     "Victoria hates them.",
+     "Victoria is indifferent.",
+     "Victoria has never seen one."
+    ],
+    "w": "Le encantan: le parecen inspiradoras."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the first thing these films offer?",
+    "o": [
+     "An escape from reality",
+     "A lesson in history",
+     "A reason to laugh",
+     "A chance to meet people"
+    ],
+    "w": "Evadirse de la realidad una hora al menos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What idea does Victoria take from them?",
+    "o": [
+     "We can do things that seem impossible.",
+     "We should be careful with power.",
+     "Reality is better than fantasy.",
+     "Heroes don't need help from others."
+    ],
+    "w": "Podemos hacer cosas que no creíamos posibles."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to Victoria, what does everybody dream about?",
+    "o": [
+     "Having superpowers",
+     "Becoming famous",
+     "Making a film",
+     "Flying to Suriname"
+    ],
+    "w": "Tener superpoderes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Something “invigorating” makes you feel…",
+    "o": [
+     "full of energy",
+     "very sleepy",
+     "a little afraid",
+     "completely lost"
+    ],
+    "w": "Invigorating = que da energía, estimulante."
+   }
+  ]
+ }
+}

@@ -1,0 +1,599 @@
+{
+ "id": "u91",
+ "title": "Strong evidence",
+ "topic": "Colocaciones y preposiciones dependientes",
+ "theory": [
+  {
+   "t": "Adjetivo + preposición",
+   "p": "Se aprenden juntos: capable of, prone to, consistent with, devoid of, oblivious to, reminiscent of, subject to, indebted to, conducive to. Detrás, nombre o -ing.",
+   "x": [
+    "He was oblivious to the danger.",
+    "The smell is reminiscent of my childhood."
+   ],
+   "w": "capable to do ✗. Se dice: capable of doing."
+  },
+  {
+   "t": "Verbo + (objeto) + preposición",
+   "p": "Attribute something to, deprive somebody of, distinguish A from B, impose something on, resort to, refrain from, result in (tiene como resultado), result from (es resultado de).",
+   "x": [
+    "The error resulted in a fine.",
+    "The fine resulted from an error."
+   ],
+   "w": "Please refrain to smoke ✗. Se dice: refrain from smoking."
+  },
+  {
+   "t": "Nombre + preposición",
+   "p": "Evidence of o for, access to, an insight into, a solution to, a lack of, an increase in, an objection to, a shortage of, a grudge against, the likelihood of.",
+   "x": [
+    "There's no easy solution to the problem.",
+    "He has access to the files."
+   ],
+   "w": "a solution of the problem ✗. Se dice: a solution to the problem."
+  },
+  {
+   "t": "Colocaciones fuertes",
+   "p": "Strong, compelling o conclusive evidence; a heated debate; a sweeping reform; bear a resemblance to; pay tribute to; pose a threat; draw a distinction; reach a verdict. Traducir palabra por palabra suele fallar.",
+   "x": [
+    "The virus poses a threat to public health.",
+    "They had a heated debate."
+   ],
+   "w": "do a threat to health ✗. Se dice: pose a threat to."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She seemed completely oblivious ___ the noise around her.",
+   "o": [
+    "to",
+    "for",
+    "from",
+    "with"
+   ],
+   "w": "Oblivious to.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Passengers are asked to refrain ___ using their phones.",
+   "o": [
+    "from",
+    "of",
+    "to",
+    "against"
+   ],
+   "w": "Refrain from + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The diaries give us a fascinating insight ___ village life.",
+   "o": [
+    "into",
+    "in",
+    "on",
+    "to"
+   ],
+   "w": "Insight into.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The proposal led to a ___ debate in parliament.",
+   "o": [
+    "heated",
+    "hot",
+    "warmed",
+    "burning"
+   ],
+   "w": "A heated debate.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He's prone ___ exaggeration, so check the figures.",
+   "a": [
+    "to"
+   ],
+   "w": "Prone to + nombre o -ing.",
+   "h": "Es una preposición de dos letras.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The mistake resulted ___ the loss of all the data.",
+   "a": [
+    "in"
+   ],
+   "w": "Result in = tener como consecuencia.",
+   "h": "El error es la causa, no el efecto.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The judge said there was no ___ evidence against her.",
+   "o": [
+    "conclusive",
+    "heavy",
+    "tall",
+    "final-minded"
+   ],
+   "w": "Conclusive evidence = prueba concluyente.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Rising sea levels ___ a serious threat to the islands.",
+   "o": [
+    "pose",
+    "do",
+    "put",
+    "place"
+   ],
+   "w": "Pose a threat.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He can't tell a lie. (incapable)",
+   "st": "He is",
+   "a": [
+    "incapable of telling a lie",
+    "incapable of telling lies",
+    "incapable of lying"
+   ],
+   "w": "Incapable of + -ing.",
+   "h": "Usa of y -ing.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They took away the prisoners' food. (deprived)",
+   "st": "They",
+   "a": [
+    "deprived the prisoners of food",
+    "deprived the prisoners of their food"
+   ],
+   "w": "Deprive somebody of something.",
+   "h": "Persona + of + cosa.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She looks a lot like the queen. (resemblance)",
+   "st": "She bears",
+   "a": [
+    "a strong resemblance to the queen",
+    "a close resemblance to the queen",
+    "a striking resemblance to the queen",
+    "a great resemblance to the queen"
+   ],
+   "w": "Bear a strong resemblance to.",
+   "h": "Sigue con a strong.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Experts say that stress caused his illness. (attribute)",
+   "st": "Experts",
+   "a": [
+    "attribute his illness to stress"
+   ],
+   "w": "Attribute + efecto + to + causa.",
+   "h": "El efecto va primero.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The happiest place on the form",
+  "text": [
+   "Each spring, a table is published in which the countries of the world are ranked in order of happiness, and each spring the same northern names appear at the top, to the bewilderment of many of the people who live there. The method is more modest than the headlines. Respondents are asked to picture a ladder whose top step represents the best possible life for them, and to say on which step they are standing. The word “happy” doesn't come into it.",
+   "Critics have raised a number of objections to the exercise. A ladder, they argue, is an image steeped in competition, and may prompt people to think of money and status rather than of joy. Languages differ, too, in what they are capable of expressing in a single term. And modesty plays havoc with numbers: in some cultures it is considered ill-mannered to claim a nine. Defenders reply that these flaws, though real, are insufficient to account for gaps of three or four steps between countries, which are remarkably consistent from one year to the next.",
+   "What the figures point to is less picturesque than candles and saunas. High scores are associated with good health, with freedom from corruption and, above all, with having somebody to rely on in a crisis. A lost wallet, it turns out, is a surprisingly good test. People who believe that a stranger would return theirs tend to stand higher on the ladder, irrespective of income, and most people everywhere underestimate how honest strangers really are.",
+   "There lies perhaps the only practical advice to be drawn from the whole affair. It isn't within anyone's power to move to the top of the table by trying to be happy; the pursuit is notoriously prone to failure. It is, however, within everyone's power to hand in a wallet. My own, which I left on a tram in November, came back to me within the hour, with a note complaining about the state of the lining. I have seldom been so happy. I'd have said an eight."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What are people actually asked in the survey?",
+    "o": [
+     "How close their life is to the best they can imagine",
+     "How often they have felt joy in the last year",
+     "Whether they are happier than their neighbours",
+     "Which country they would most like to live in"
+    ],
+    "w": "“A ladder whose top step represents the best possible life for them.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How do defenders of the survey respond to criticism?",
+    "o": [
+     "They accept its limits, but consider the results solid.",
+     "They deny that language or culture has any influence.",
+     "They propose replacing the ladder with another image.",
+     "They claim that the critics come from unhappy countries."
+    ],
+    "w": "Los fallos son “real”, pero las diferencias son “remarkably consistent”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “weak points, mistakes in a system”.",
+    "a": [
+     "flaws"
+    ],
+    "w": "Flaw = defecto: “these flaws, though real”.",
+    "h": "Va en plural."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the wallet example show, according to the text?",
+    "o": [
+     "Trust in others matters more than people think.",
+     "Rich countries have fewer thieves than poor ones.",
+     "People lie about their honesty in surveys.",
+     "Losing money has little effect on happiness."
+    ],
+    "w": "Confiar en que un extraño la devuelva va unido a puntuar más alto."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What tone does the writer adopt in the last paragraph?",
+    "o": [
+     "Light and personal",
+     "Bitter and accusing",
+     "Cold and scientific",
+     "Solemn and anxious"
+    ],
+    "w": "Una anécdota propia con humor: “I'd have said an eight”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The witness who saw nothing",
+  "lines": [
+   [
+    "m",
+    "Ms Farrow, you train juries. What's the first thing you tell them?"
+   ],
+   [
+    "f",
+    "That a confident witness and an accurate one are two different people, though they often share a coat."
+   ],
+   [
+    "m",
+    "Meaning?"
+   ],
+   [
+    "f",
+    "Meaning that certainty is terribly persuasive and only loosely related to the truth."
+   ],
+   [
+    "m",
+    "Is that something you've seen for yourself?"
+   ],
+   [
+    "f",
+    "I've done it myself! Years ago I gave evidence about a car accident. I swore that the car was red. I could have painted it for you."
+   ],
+   [
+    "m",
+    "And it was blue."
+   ],
+   [
+    "f",
+    "It was a van. I'd taken the red from a letterbox next to it."
+   ],
+   [
+    "m",
+    "So is memory of any use at all?"
+   ],
+   [
+    "f",
+    "Of enormous use. It simply isn't a camera. It's more like a cook: given a few ingredients, it'll make you a complete meal."
+   ],
+   [
+    "m",
+    "What constitutes strong evidence, then?"
+   ],
+   [
+    "f",
+    "Several weak pieces that have never met. If a ticket, a neighbour and a dog all point to the same Tuesday, I start paying attention."
+   ],
+   [
+    "m",
+    "A dog?"
+   ],
+   [
+    "f",
+    "It didn't bark. I'm indebted to Conan Doyle for that one."
+   ],
+   [
+    "m",
+    "And at home, are you hard to argue with?"
+   ],
+   [
+    "f",
+    "My husband keeps the receipts."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What warning does Ms Farrow give to juries?",
+    "o": [
+     "Confidence doesn't guarantee accuracy.",
+     "Witnesses usually lie on purpose.",
+     "Coats are not reliable evidence.",
+     "Memories improve with time."
+    ],
+    "w": "La certeza solo está “loosely related to the truth”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did she get wrong as a witness?",
+    "o": [
+     "Both the colour and the type of vehicle",
+     "The day on which the accident happened",
+     "The place where the letterbox was",
+     "The number of people who were hurt"
+    ],
+    "w": "Dijo un coche rojo, y era azul: “It was a van”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "She compares memory to a ___.",
+    "a": [
+     "cook"
+    ],
+    "w": "“It's more like a cook.”",
+    "h": "Es una profesión."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she consider strong evidence?",
+    "o": [
+     "Independent facts that agree with each other",
+     "One detailed statement by a calm witness",
+     "A single object that was found at the scene",
+     "The opinion of an experienced detective"
+    ],
+    "w": "“Several weak pieces that have never met.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does her last answer imply?",
+    "o": [
+     "Her husband needs proof when they disagree.",
+     "Her husband spends too much money on shopping.",
+     "She never makes a mistake when she's at home.",
+     "She doesn't like to discuss her work with him."
+    ],
+    "w": "Discutir con ella exige pruebas: “My husband keeps the receipts”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "have a bearing on",
+   "p": "ˌhæv ə ˈbeərɪŋ ɒn",
+   "m": "tener que ver con, influir en",
+   "x": "His age doesn't [have a bearing on] the case.",
+   "i": "affect",
+   "c": [
+    0.2,
+    3.99
+   ]
+  },
+  {
+   "e": "be at odds with",
+   "p": "bi ət ˈɒdz wɪð",
+   "m": "estar en contradicción con",
+   "x": "Her story seems to [be at odds with] the facts.",
+   "i": "contradict",
+   "c": [
+    4.44,
+    8.62
+   ]
+  },
+  {
+   "e": "draw a distinction between",
+   "p": "ˌdrɔː ə dɪˈstɪŋkʃn bɪˌtwiːn",
+   "m": "distinguir entre",
+   "x": "We must [draw a distinction between] opinion and fact.",
+   "i": "separate",
+   "c": [
+    9.07,
+    13.7
+   ]
+  },
+  {
+   "e": "in light of",
+   "p": "ɪn ˈlaɪt əv",
+   "m": "a la luz de",
+   "x": "[In light of] the new evidence, she was freed.",
+   "i": "considering",
+   "c": [
+    14.15,
+    18.39
+   ]
+  },
+  {
+   "e": "irrespective of",
+   "p": "ˌɪrɪˈspektɪv əv",
+   "m": "independientemente de",
+   "x": "Everyone is welcome, [irrespective of] age.",
+   "i": "whatever their",
+   "c": [
+    18.84,
+    23.15
+   ]
+  },
+  {
+   "e": "play havoc with",
+   "p": "ˌpleɪ ˈhævək wɪð",
+   "m": "causar estragos en",
+   "x": "The heat can [play havoc with] the trains.",
+   "i": "cause serious problems for",
+   "c": [
+    23.6,
+    27.59
+   ]
+  },
+  {
+   "e": "shoulder the blame",
+   "p": "ˌʃəʊldə ðə ˈbleɪm",
+   "m": "cargar con la culpa",
+   "x": "She refused to [shoulder the blame] alone.",
+   "i": "say it was all her fault",
+   "c": [
+    28.04,
+    32.09
+   ]
+  },
+  {
+   "e": "be steeped in",
+   "p": "bi ˈstiːpt ɪn",
+   "m": "estar impregnado de",
+   "x": "The city is said to [be steeped in] history.",
+   "i": "be full of",
+   "c": [
+    32.54,
+    36.51
+   ]
+  },
+  {
+   "e": "lend weight to",
+   "p": "ˌlend ˈweɪt tə",
+   "m": "dar peso a, respaldar",
+   "x": "These letters [lend weight to] the theory.",
+   "i": "support",
+   "c": [
+    36.96,
+    40.28
+   ]
+  },
+  {
+   "e": "rightly or wrongly",
+   "p": "ˌraɪtli ɔː ˈrɒŋli",
+   "m": "con razón o sin ella",
+   "x": "[Rightly or wrongly], people don't trust him.",
+   "i": "whether it's fair or not",
+   "c": [
+    40.73,
+    44.83
+   ]
+  },
+  {
+   "e": "be tantamount to",
+   "p": "bi ˈtæntəmaʊnt tə",
+   "m": "equivaler a",
+   "x": "Silence would [be tantamount to] a confession.",
+   "i": "mean the same as",
+   "c": [
+    45.28,
+    49.05
+   ]
+  },
+  {
+   "e": "take issue with",
+   "p": "ˌteɪk ˈɪʃuː wɪð",
+   "m": "discrepar de",
+   "x": "I have to [take issue with] your last point.",
+   "i": "disagree with",
+   "c": [
+    49.5,
+    53.64
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you think poor people are happier than rich people?",
+  "who": "Victoria, de Surinam, alrededor de 2 minutos",
+  "url": "https://elllo.org/video/C1ADV/C1-005-VICTORIA-POOR-PEOPLE-HAPPIER-RICH-PEOPLE.htm",
+  "embed": "https://player.vimeo.com/video/1043178390?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What problem does Victoria find in the question?",
+    "o": [
+     "It generalises too much.",
+     "It's rude to poor people.",
+     "It has only one answer.",
+     "It's impossible to understand."
+    ],
+    "w": "Mete a todos los pobres y a todos los ricos en un mismo grupo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What contributes to happiness, according to Victoria?",
+    "o": [
+     "Being content with what you have",
+     "Having more than other people",
+     "Living in a safe rich country",
+     "Always wanting something new"
+    ],
+    "w": "Estar conforme con lo que se tiene."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why are some rich people unhappy, in Victoria's view?",
+    "o": [
+     "They're never satisfied and always want more.",
+     "They have to work longer than anybody else.",
+     "They worry about natural disasters.",
+     "They have no real friends or family."
+    ],
+    "w": "Nunca se dan por satisfechos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Victoria find it understandable to be unhappy?",
+    "o": [
+     "When people have lost everything in a disaster",
+     "When people have to move to another city",
+     "When people can't buy the things they see",
+     "When people work in a job they don't like"
+    ],
+    "w": "Quien sufre hambre o ha perdido casa y sustento."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Your “livelihood” is…",
+    "o": [
+     "the way you earn your living",
+     "the area where you live",
+     "the energy that you have",
+     "the story of your life"
+    ],
+    "w": "Livelihood = sustento, medio de vida."
+   }
+  ]
+ }
+}

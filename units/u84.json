@@ -1,0 +1,605 @@
+{
+ "id": "u84",
+ "title": "On time, on budget",
+ "topic": "Proyectos y plazos",
+ "theory": [
+  {
+   "t": "By, until, within, in",
+   "p": "By = no más tarde de: by Friday. Until = hasta (algo dura): I'll be here until six. Within = en un plazo máximo de: within two weeks. In = dentro de: in two weeks.",
+   "x": [
+    "We need it by Monday.",
+    "We'll reply within 48 hours."
+   ],
+   "w": "I'll finish until Friday ✗ (fecha límite). Se dice: by Friday."
+  },
+  {
+   "t": "Informar del avance",
+   "p": "Present perfect para lo hecho hasta hoy: We've finished the design. Continuous para lo que está en marcha: We're testing it. By + fecha + will have + participio: By May we'll have tested it.",
+   "x": [
+    "So far, we've completed two phases.",
+    "By June, we'll have launched it."
+   ],
+   "w": "By June we will launch it already ✗. Se dice: By June we'll have launched it."
+  },
+  {
+   "t": "Be supposed to, be due to, be meant to",
+   "p": "Para lo previsto: The parts are due to arrive today. Para lo previsto que no se cumple: They were supposed to arrive yesterday.",
+   "x": [
+    "It was meant to be ready last week.",
+    "The meeting is due to start at ten."
+   ],
+   "w": "They supposed to arrive yesterday ✗. Falta el verbo be: They were supposed to."
+  },
+  {
+   "t": "Pedir plazos y avisar de retrasos",
+   "p": "Di el problema, el efecto y la solución: We're running two days behind, which means… To make up the time, we'll… Preguntas amables: Would it be possible to extend…? How soon could you…?",
+   "x": [
+    "Unless the parts arrive tomorrow, we won't be able to meet the deadline."
+   ],
+   "w": "We have a retard ✗. Se dice: We're running late, o there's a delay."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Please send me the plan ___ Thursday at the latest.",
+   "o": [
+    "by",
+    "until",
+    "within",
+    "since"
+   ],
+   "w": "Fecha límite: by.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We promise to answer ___ 24 hours.",
+   "o": [
+    "within",
+    "by",
+    "until",
+    "on"
+   ],
+   "w": "Plazo máximo: within.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The parts were ___ to arrive yesterday, but they didn't.",
+   "o": [
+    "supposed",
+    "suppose",
+    "due of",
+    "expecting"
+   ],
+   "w": "Be supposed to: lo previsto que no se cumplió.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By next month, we ___ the whole system.",
+   "o": [
+    "will have replaced",
+    "have replaced",
+    "will replaced",
+    "replace"
+   ],
+   "w": "By + futuro: will have + participio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We're running two weeks ___ schedule: we need more people.",
+   "a": [
+    "behind"
+   ],
+   "w": "Behind schedule = con retraso.",
+   "h": "Lo contrario de ahead of.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "So far, we ___ (complete) three of the five stages.",
+   "a": [
+    "have completed",
+    "'ve completed"
+   ],
+   "w": "So far + present perfect.",
+   "h": "Usa have.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The architect stays in the office ___ eight most evenings.",
+   "o": [
+    "until",
+    "by",
+    "within",
+    "in"
+   ],
+   "w": "Dura hasta: until.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ we hire someone soon, we'll miss the deadline.",
+   "o": [
+    "Unless",
+    "If",
+    "As long as",
+    "Provided"
+   ],
+   "w": "Unless = si no.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Could we have more time? (possible)",
+   "st": "Would it",
+   "a": [
+    "be possible to have more time",
+    "be possible for us to have more time",
+    "be possible to get more time"
+   ],
+   "w": "Would it be possible to + verbo.",
+   "h": "Usa be possible to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We'll finish the tests before the end of May. (have)",
+   "st": "By the end of May, we",
+   "a": [
+    "will have finished the tests"
+   ],
+   "w": "Will have + participio.",
+   "h": "Usa will have.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The plan was to open on Monday, but we didn't. (supposed)",
+   "st": "We were",
+   "a": [
+    "supposed to open on monday"
+   ],
+   "w": "Were supposed to + verbo.",
+   "h": "Usa supposed to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We are late with the project. (schedule)",
+   "st": "We are",
+   "a": [
+    "behind schedule",
+    "behind schedule with the project"
+   ],
+   "w": "Behind schedule = con retraso.",
+   "h": "Usa behind.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The bridge that was finished early",
+  "text": [
+   "Large projects are supposed to be late. Researchers who have compared thousands of them, from railways to software, report that the vast majority run over budget, over time, or both. So when the footbridge at Kessock Mill opened five weeks early last autumn, and slightly cheaper than planned, the town council was so unprepared that there was nobody to cut the ribbon. A passing cyclist did it with her teeth.",
+   "Project manager Amara Nwosu puts the result down to pessimism. Before any work began, she gathered the whole team, including the drivers, and asked them to imagine that it was already the following year and that the bridge had been a disaster. “What went wrong?” she asked. In forty minutes they had come up with sixty-one reasons. The technique, known as a premortem, isn't new, but Nwosu took it further: each problem was given an owner, and the owner had to say by when it would be dealt with.",
+   "Number seventeen was otters. A driver had once worked on a site that was shut for a month because a family of otters had moved in. Everybody laughed. In June, the otters duly arrived. By then, however, the team had already obtained a permit to work from the opposite bank, and not a single day was lost. Other items never happened at all. Nobody, for example, was struck by a meteorite, which had been number sixty, and whose owner, the accountant, still receives a card about it every Christmas.",
+   "Is the method worth copying? Up to a point. Nwosu admits that a similar project of hers, two years earlier, finished four months late despite a list just as long. The difference, she believes, was the forty-minute meeting itself, to which, that time, she had invited only managers. “They gave me nine reasons,” she says, “and all nine were somebody else's fault.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was nobody ready for the opening?",
+    "o": [
+     "The project ended before it was expected.",
+     "The council had forgotten the date.",
+     "The bridge had been closed for months.",
+     "The cyclist had arrived much too early."
+    ],
+    "w": "Terminó “five weeks early”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Nwosu ask the team to imagine?",
+    "o": [
+     "That the project had already failed",
+     "That they were crossing the bridge",
+     "That the budget had been doubled",
+     "That they were the town council"
+    ],
+    "w": "“That the bridge had been a disaster.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the otter story illustrate?",
+    "o": [
+     "Even unlikely problems are worth planning for.",
+     "Animals should be protected at any cost.",
+     "Drivers tend to exaggerate their stories.",
+     "Permits usually take too long to arrive."
+    ],
+    "w": "Se rieron, pero los otters llegaron y “not a single day was lost”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “as expected”, an adverb.",
+    "a": [
+     "duly"
+    ],
+    "w": "Duly = como era de esperar, debidamente: “the otters duly arrived”.",
+    "h": "Acaba en -ly y es muy corta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Nwosu believe made the earlier project fail?",
+    "o": [
+     "The people who really did the work weren't consulted.",
+     "The list of possible problems was far too short to help.",
+     "The managers had too many meetings before they began.",
+     "The weather was worse than anybody had predicted."
+    ],
+    "w": "Solo invitó a “managers”, que culparon a otros."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Two days behind",
+  "lines": [
+   [
+    "m",
+    "Hi, Lena. Have you got five minutes? It's about the website for the hotel."
+   ],
+   [
+    "f",
+    "That tone never means good news. How far behind are we?"
+   ],
+   [
+    "m",
+    "Two days. The photos were due to arrive on Monday, and we got them this morning."
+   ],
+   [
+    "f",
+    "OK. And what does that mean for the launch?"
+   ],
+   [
+    "m",
+    "It's still possible by the twentieth, but there's no margin left. Unless we drop something."
+   ],
+   [
+    "f",
+    "What would you drop?"
+   ],
+   [
+    "m",
+    "The booking calendar. We could launch without it and add it within ten days."
+   ],
+   [
+    "f",
+    "A hotel website without a booking calendar, Joel?"
+   ],
+   [
+    "m",
+    "Fair. Then the video."
+   ],
+   [
+    "f",
+    "Better. Who's going to tell the client?"
+   ],
+   [
+    "m",
+    "I was hoping you'd say “we”."
+   ],
+   [
+    "f",
+    "We. But you'll do the talking. Give them the problem, the plan and the new date, in that order, and don't apologise more than once."
+   ],
+   [
+    "m",
+    "And if they ask whose fault it was?"
+   ],
+   [
+    "f",
+    "Whose was it?"
+   ],
+   [
+    "m",
+    "Theirs, technically. They sent the photos to the wrong address."
+   ],
+   [
+    "f",
+    "Then definitely don't mention it. Send them a checklist for next time. They'll work it out."
+   ],
+   [
+    "m",
+    "You're frightening, Lena."
+   ],
+   [
+    "f",
+    "I'm on time."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the project late?",
+    "o": [
+     "The photos came later than planned.",
+     "The client has changed the design.",
+     "The booking calendar doesn't work.",
+     "Joel has been away for two days."
+    ],
+    "w": "“The photos were due to arrive on Monday.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do they decide to leave out for now?",
+    "o": [
+     "The video",
+     "The photos",
+     "The calendar",
+     "The checklist"
+    ],
+    "w": "“Then the video.” “Better.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The launch is planned for the ___ of the month.",
+    "a": [
+     "twentieth",
+     "20th"
+    ],
+    "w": "“It's still possible by the twentieth.”",
+    "h": "Es un número ordinal."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What advice does Lena give about the call?",
+    "o": [
+     "Explain the problem, the plan and the date",
+     "Apologise as many times as necessary",
+     "Say whose fault it was from the beginning",
+     "Let the client do most of the talking"
+    ],
+    "w": "“The problem, the plan and the new date.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Lena suggest a checklist?",
+    "o": [
+     "It tells the client about their mistake tactfully.",
+     "It helps Joel to remember what he has to say.",
+     "It proves that the hotel must pay for the delay.",
+     "It allows the team to finish the video sooner."
+    ],
+    "w": "Así entenderán el error sin que nadie les acuse: “They'll work it out”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "meet a deadline",
+   "p": "ˌmiːt ə ˈdedlaɪn",
+   "m": "cumplir un plazo",
+   "x": "We worked all weekend to [meet a deadline].",
+   "i": "finish something on time",
+   "c": [
+    0.2,
+    3.8
+   ]
+  },
+  {
+   "e": "behind schedule",
+   "p": "bɪˌhaɪnd ˈʃedjuːl",
+   "m": "con retraso",
+   "x": "The project is two weeks [behind schedule].",
+   "i": "later than planned",
+   "c": [
+    4.25,
+    8.26
+   ]
+  },
+  {
+   "e": "ahead of schedule",
+   "p": "əˌhed əv ˈʃedjuːl",
+   "m": "antes de lo previsto",
+   "x": "We finished [ahead of schedule]!",
+   "i": "earlier than planned",
+   "c": [
+    8.71,
+    11.77
+   ]
+  },
+  {
+   "e": "push back",
+   "p": "ˌpʊʃ ˈbæk",
+   "m": "aplazar, retrasar",
+   "x": "Could we [push back] the launch?",
+   "i": "move to a later date",
+   "c": [
+    12.22,
+    15.25
+   ]
+  },
+  {
+   "e": "on track",
+   "p": "ɒn ˈtræk",
+   "m": "bien encaminado, según lo previsto",
+   "x": "Don't worry: we're [on track].",
+   "i": "going as planned",
+   "c": [
+    15.7,
+    18.52
+   ]
+  },
+  {
+   "e": "a tight schedule",
+   "p": "ə ˌtaɪt ˈʃedjuːl",
+   "m": "un calendario muy ajustado",
+   "x": "We're on [a tight schedule].",
+   "i": "a plan with no spare time",
+   "c": [
+    18.97,
+    21.93
+   ]
+  },
+  {
+   "e": "go over budget",
+   "p": "ɡəʊ ˌəʊvə ˈbʌdʒɪt",
+   "m": "pasarse del presupuesto",
+   "x": "We can't [go over budget] again.",
+   "i": "spend more than we planned",
+   "c": [
+    22.38,
+    25.58
+   ]
+  },
+  {
+   "e": "sign off on",
+   "p": "ˌsaɪn ˈɒf ɒn",
+   "m": "dar el visto bueno a",
+   "x": "The client has to [sign off on] the design.",
+   "i": "approve",
+   "c": [
+    26.03,
+    30.31
+   ]
+  },
+  {
+   "e": "allocate resources",
+   "p": "ˌæləkeɪt rɪˈzɔːsɪz",
+   "m": "asignar recursos",
+   "x": "We need to [allocate resources] more carefully.",
+   "i": "share out people and money",
+   "c": [
+    30.76,
+    34.85
+   ]
+  },
+  {
+   "e": "a contingency plan",
+   "p": "ə kənˈtɪndʒənsi ˌplæn",
+   "m": "un plan de contingencia",
+   "x": "Have we got [a contingency plan]?",
+   "i": "an idea of what to do if this fails",
+   "c": [
+    35.3,
+    39.4
+   ]
+  },
+  {
+   "e": "hit a snag",
+   "p": "ˌhɪt ə ˈsnæɡ",
+   "m": "toparse con un problema",
+   "x": "If we [hit a snag], I'll call you.",
+   "i": "have a small problem",
+   "c": [
+    39.85,
+    42.55
+   ]
+  },
+  {
+   "e": "at full capacity",
+   "p": "ət ˌfʊl kəˈpæsəti",
+   "m": "a pleno rendimiento",
+   "x": "The factory is working [at full capacity].",
+   "i": "as much as it possibly can",
+   "c": [
+    43.0,
+    47.54
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you have a timeframe for your future goals?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-003-OLIVIA-TIME-FRAME-GOALS.htm",
+  "embed": "https://player.vimeo.com/video/1043178295?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Olivia's profession?",
+    "o": [
+     "Actor",
+     "Lawyer",
+     "Journalist",
+     "Director"
+    ],
+    "w": "Es actriz."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Olivia need to reach certain goals by a date?",
+    "o": [
+     "To get the next visa",
+     "To pay for a flat",
+     "To finish a degree",
+     "To please the family"
+    ],
+    "w": "Su visado depende de ello."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Olivia have to do in the next year and a half?",
+    "o": [
+     "Work in professional productions",
+     "Learn to speak German well",
+     "Open a theatre company",
+     "Find a job outside acting"
+    ],
+    "w": "Actuar en producciones profesionales, en el Reino Unido y fuera."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where would Olivia like to stay?",
+    "o": [
+     "In London",
+     "In Berlin",
+     "In Washington",
+     "In New York"
+    ],
+    "w": "Quiere seguir en Londres."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is a “timeframe”?",
+    "o": [
+     "the period in which something should happen",
+     "a special clock used in the theatre",
+     "a list of the people in a project",
+     "the time that a film lasts"
+    ],
+    "w": "Timeframe = plazo."
+   }
+  ]
+ }
+}

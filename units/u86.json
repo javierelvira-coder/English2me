@@ -1,0 +1,598 @@
+{
+ "id": "u86",
+ "title": "Let me look into it",
+ "topic": "Clientes e incidencias",
+ "theory": [
+  {
+   "t": "Preguntar con educación",
+   "p": "Preguntas indirectas: Could you tell me what the reference number is? Would you mind + -ing? May I ask…? Orden de frase afirmativa y sin do.",
+   "x": [
+    "Could you tell me when you placed the order?",
+    "Would you mind holding for a moment?"
+   ],
+   "w": "Could you tell me when did you order it? ✗. Se dice: when you ordered it."
+  },
+  {
+   "t": "Disculparse y asumirlo",
+   "p": "Sorry for o apologise for + -ing o nombre. Informal: I'm really sorry about that. Formal: Please accept our apologies for… Evita la pasiva que esconde al culpable: A mistake was made suena a excusa.",
+   "x": [
+    "We apologise for the delay.",
+    "I'm sorry for keeping you waiting."
+   ],
+   "w": "We apologise the delay ✗. Falta for: We apologise for the delay."
+  },
+  {
+   "t": "Comprometerse: I'll, by, as soon as",
+   "p": "Will para lo que decides en el momento: I'll look into it. As soon as, once, when + presente: I'll call you as soon as I know. No prometas lo que no controlas: I'll do my best to…",
+   "x": [
+    "I'll get back to you by noon.",
+    "Once we receive it, we'll send a refund."
+   ],
+   "w": "I'll call you as soon as I will know ✗. En presente: as soon as I know."
+  },
+  {
+   "t": "Tranquilizar a un cliente enfadado",
+   "p": "Reconoce, repite el problema y actúa: I understand how frustrating that must be. So, if I've understood correctly… What I can do right now is… Evita but detrás de una disculpa.",
+   "x": [
+    "I can see why you're upset. Let me see what I can do."
+   ],
+   "w": "Calm down ✗ (enfada más). Mejor: I completely understand."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you tell me what your order number ___?",
+   "o": [
+    "is",
+    "does",
+    "it is",
+    "be"
+   ],
+   "w": "Orden afirmativo: what… is.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We apologise ___ the inconvenience.",
+   "o": [
+    "for",
+    "on",
+    "of",
+    "to"
+   ],
+   "w": "Apologise for.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'll let you know as soon as I ___ from the warehouse.",
+   "o": [
+    "hear",
+    "will hear",
+    "heard",
+    "am hearing"
+   ],
+   "w": "As soon as + presente.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you mind ___ me a photo of the damage?",
+   "o": [
+    "sending",
+    "to send",
+    "send",
+    "sent"
+   ],
+   "w": "Would you mind + -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I'm sorry for ___ (keep) you waiting.",
+   "a": [
+    "keeping",
+    "having kept"
+   ],
+   "w": "Sorry for + -ing.",
+   "h": "For es preposición.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Leave it with me. I ___ into it right away.",
+   "o": [
+    "'ll look",
+    "look",
+    "'m looking",
+    "looked"
+   ],
+   "w": "Decisión del momento: will.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I understand how frustrating that ___.",
+   "o": [
+    "must be",
+    "must to be",
+    "can be to",
+    "should to be"
+   ],
+   "w": "Deducción: must be.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We'll refund the money ___ we receive the item. (en cuanto)",
+   "a": [
+    "once",
+    "as soon as",
+    "when"
+   ],
+   "w": "Once, when o as soon as + presente.",
+   "h": "Empieza por o, w o a.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Where did you buy it?",
+   "st": "Could you tell me",
+   "a": [
+    "where you bought it"
+   ],
+   "w": "Sin did: where you bought it.",
+   "h": "Buy, bought.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We are sorry that we sent the wrong size.",
+   "st": "We apologise for",
+   "a": [
+    "sending the wrong size",
+    "having sent the wrong size",
+    "sending you the wrong size"
+   ],
+   "w": "Apologise for + -ing.",
+   "h": "Usa sending.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Calm down and explain the problem. (más amable)",
+   "st": "Would you",
+   "a": [
+    "mind explaining the problem",
+    "mind explaining the problem to me",
+    "mind telling me what the problem is"
+   ],
+   "w": "Would you mind + -ing.",
+   "h": "Usa mind explaining.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We'll have the part, and then we'll repair the machine. (as soon as)",
+   "st": "We'll repair the machine",
+   "a": [
+    "as soon as we have the part",
+    "as soon as we've got the part",
+    "as soon as we get the part"
+   ],
+   "w": "As soon as + presente.",
+   "h": "Presente detrás de as soon as.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The complaint that was framed",
+  "text": [
+   "On the wall of the staff kitchen at Nordlys Furniture hangs a letter that begins, “To the person who designed the Bergen bookcase: I would like to meet you, in a room with no exits.” It was written in 2017 by a customer called Astrid Holm, who had spent an entire weekend putting the bookcase together, only to discover that the last screw could not be reached by a human hand. She enclosed the screw.",
+   "Most complaints departments would have sent her a voucher. The head of customer service at Nordlys, Idris Kamara, did something less usual: he rang her up and asked if he could watch her build another one. He sat on her floor for three hours, was not allowed to help, and wrote down every word she said, including the ones he later had to leave out of his report. By lunchtime he had identified eleven faults in the instructions. The screw was only the seventh.",
+   "The episode changed the way the firm works. Its engineers used to receive complaints as statistics, a column of figures at the end of the month. Now each of them spends one day every quarter answering the telephone. It isn't popular. “You prepare yourself for anger,” says one, “but what gets to you is politeness. An elderly man apologised to me because our chair had collapsed.” Returns have halved in six years, and the instructions for the bookcase, which used to fill nineteen pages, now fit on four.",
+   "Kamara is often invited to speak about the value of listening, and he always opens with the same warning. Customers, he says, are nearly always right about the problem and nearly always wrong about the solution. Holm, for instance, had demanded a longer screwdriver. What she needed was one screw fewer. The company offered her a job, incidentally. She declined, on the grounds that she had seen the bookcase, but she does get a prototype every autumn, with a stopwatch and a box of biscuits."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with the bookcase?",
+    "o": [
+     "One of the screws was impossible to reach.",
+     "Some of the pieces had not been sent.",
+     "It fell apart after a single weekend.",
+     "It was too heavy for just one person."
+    ],
+    "w": "“The last screw could not be reached by a human hand.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Idris Kamara do?",
+    "o": [
+     "He watched the customer build the product.",
+     "He sent the customer a voucher and a letter.",
+     "He helped the customer to finish the bookcase.",
+     "He dismissed the person who had designed it."
+    ],
+    "w": "“Asked if he could watch her build another one.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do the engineers find hardest about answering the phone?",
+    "o": [
+     "Kind customers who blame themselves",
+     "Furious customers who shout at them",
+     "The number of calls that they receive",
+     "The statistics at the end of the month"
+    ],
+    "w": "“What gets to you is politeness.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “said no to an offer”.",
+    "a": [
+     "declined"
+    ],
+    "w": "Decline = rechazar: “She declined”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the example of the screwdriver show?",
+    "o": [
+     "Customers notice what fails, but not how to fix it.",
+     "Customers should always receive exactly what they ask for.",
+     "Engineers know better than customers what the problem is.",
+     "Good tools are more important than good instructions."
+    ],
+    "w": "“Right about the problem” y “wrong about the solution”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Forty wedding cakes",
+  "lines": [
+   [
+    "m",
+    "Good morning, Bellweather Events, Tomasz speaking. How can I help?"
+   ],
+   [
+    "f",
+    "You can start by explaining why there are forty wedding cakes in my car park."
+   ],
+   [
+    "m",
+    "Forty? Could I take your name, please?"
+   ],
+   [
+    "f",
+    "Mrs Adeyemi. The Riverside Hotel. We ordered four."
+   ],
+   [
+    "m",
+    "I'm so sorry, Mrs Adeyemi. That must be quite a sight. Let me bring up your order. Would you mind spelling the surname?"
+   ],
+   [
+    "f",
+    "A-D-E-Y-E-M-I. And please hurry. It's twenty-nine degrees."
+   ],
+   [
+    "m",
+    "Right, I can see it. Somebody typed an extra zero. That's our mistake, entirely. Are the cakes in the shade?"
+   ],
+   [
+    "f",
+    "They are now. My whole staff is standing round them with umbrellas."
+   ],
+   [
+    "m",
+    "OK. Here's what I can do. A refrigerated van will be with you within forty minutes to collect thirty-six of them."
+   ],
+   [
+    "f",
+    "Thirty-five. The chef has dropped one."
+   ],
+   [
+    "m",
+    "Thirty-five it is. You won't be charged for that, of course, nor for the delivery."
+   ],
+   [
+    "f",
+    "Well. That's something. And the wedding's at two."
+   ],
+   [
+    "m",
+    "I'll stay on the line until the van arrives, if that helps. And I'll call you tomorrow to make sure everything's been put right."
+   ],
+   [
+    "f",
+    "Tomorrow I'll be on holiday, Mr… Tomasz. But I must say, you're the calmest person I've spoken to all day."
+   ],
+   [
+    "m",
+    "That's kind. I'm standing in our car park, and it's empty. I had been wondering why."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many cakes had the hotel ordered?",
+    "o": [
+     "Four",
+     "Forty",
+     "Fourteen",
+     "Thirty-five"
+    ],
+    "w": "“We ordered four.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What caused the problem?",
+    "o": [
+     "A typing mistake",
+     "A wrong address",
+     "A broken van",
+     "A cancelled wedding"
+    ],
+    "w": "“Somebody typed an extra zero.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The van will arrive within ___ minutes.",
+    "a": [
+     "forty",
+     "40"
+    ],
+    "w": "“Within forty minutes.”",
+    "h": "Es el mismo número que el de tartas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Tomasz do well?",
+    "o": [
+     "He admits the error and offers a solution at once.",
+     "He explains that the hotel is partly responsible.",
+     "He passes the call to somebody more experienced.",
+     "He promises that it will never happen again."
+    ],
+    "w": "Dice “That's our mistake, entirely” y manda un vehículo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we learn from his last sentence?",
+    "o": [
+     "He had noticed that something was wrong.",
+     "He had driven the cakes there himself.",
+     "He had sent the cakes to the wrong hotel.",
+     "He had been waiting for Mrs Adeyemi."
+    ],
+    "w": "Su aparcamiento estaba vacío y “I had been wondering why”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "place an order",
+   "p": "ˌpleɪs ən ˈɔːdə",
+   "m": "hacer un pedido",
+   "x": "I'd like to [place an order] for ten chairs.",
+   "i": "ask you to send me something:",
+   "c": [
+    0.2,
+    3.87
+   ]
+  },
+  {
+   "e": "put things right",
+   "p": "ˌpʊt ˌθɪŋz ˈraɪt",
+   "m": "arreglar las cosas",
+   "x": "We'll do everything we can to [put things right].",
+   "i": "correct our mistake",
+   "c": [
+    4.32,
+    8.88
+   ]
+  },
+  {
+   "e": "file a complaint",
+   "p": "ˌfaɪl ə kəmˈpleɪnt",
+   "m": "poner una reclamación",
+   "x": "Where can I [file a complaint]?",
+   "i": "say officially that I'm not satisfied",
+   "c": [
+    9.33,
+    12.64
+   ]
+  },
+  {
+   "e": "at no extra cost",
+   "p": "ət nəʊ ˌekstrə ˈkɒst",
+   "m": "sin coste adicional",
+   "x": "We'll deliver it [at no extra cost].",
+   "i": "for free",
+   "c": [
+    13.09,
+    17.44
+   ]
+  },
+  {
+   "e": "take responsibility for",
+   "p": "ˌteɪk rɪˌspɒnsəˈbɪləti fə",
+   "m": "asumir la responsabilidad de",
+   "x": "The company must [take responsibility for] the error.",
+   "i": "say it's to blame for",
+   "c": [
+    17.89,
+    22.59
+   ]
+  },
+  {
+   "e": "as a gesture of goodwill",
+   "p": "əz ə ˌdʒestʃər əv ˌɡʊdˈwɪl",
+   "m": "como gesto de buena voluntad",
+   "x": "[As a gesture of goodwill], dinner is on us.",
+   "i": "to show that we care",
+   "c": [
+    23.04,
+    27.73
+   ]
+  },
+  {
+   "e": "a teething problem",
+   "p": "ə ˈtiːðɪŋ ˌprɒbləm",
+   "m": "un problema de los comienzos",
+   "x": "It's just [a teething problem] with the new app.",
+   "i": "a small difficulty at the beginning",
+   "c": [
+    28.18,
+    31.84
+   ]
+  },
+  {
+   "e": "escalate the matter",
+   "p": "ˌeskəleɪt ðə ˈmætə",
+   "m": "elevar el asunto a un superior",
+   "x": "If nobody answers, I'll [escalate the matter].",
+   "i": "speak to your manager about it",
+   "c": [
+    32.29,
+    36.98
+   ]
+  },
+  {
+   "e": "wear and tear",
+   "p": "ˌweər ən ˈteə",
+   "m": "desgaste por el uso",
+   "x": "The guarantee doesn't cover [wear and tear].",
+   "i": "damage caused by normal use",
+   "c": [
+    37.43,
+    41.01
+   ]
+  },
+  {
+   "e": "get to the root of",
+   "p": "ˌɡet tə ðə ˈruːt əv",
+   "m": "llegar a la raíz de",
+   "x": "We need to [get to the root of] the problem.",
+   "i": "find the real cause of",
+   "c": [
+    41.46,
+    45.34
+   ]
+  },
+  {
+   "e": "bear with me",
+   "p": "ˌbeə ˈwɪð mi",
+   "m": "un momento, por favor",
+   "x": "[Bear with me] while I find your details.",
+   "i": "Please wait",
+   "c": [
+    45.79,
+    49.36
+   ]
+  },
+  {
+   "e": "go out of your way to",
+   "p": "ɡəʊ ˌaʊt əv jɔː ˈweɪ tə",
+   "m": "desvivirse por",
+   "x": "You don't have to [go out of your way to] please everyone.",
+   "i": "make a special effort to",
+   "c": [
+    49.81,
+    54.42
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a job that would stress you out?",
+  "who": "Elizabeth, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-023-Elisabeth-Stressful-job.htm",
+  "embed": "https://player.vimeo.com/video/1119043276?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which job would be too stressful for Elizabeth?",
+    "o": [
+     "Nurse",
+     "Teacher",
+     "Pilot",
+     "Police officer"
+    ],
+    "w": "Enfermera."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why wouldn't Elizabeth be good at it?",
+    "o": [
+     "She panics and can't stand blood.",
+     "She is too shy to talk to patients.",
+     "She doesn't like working at night.",
+     "She has never studied science."
+    ],
+    "w": "No soporta la sangre y en una emergencia entra en pánico."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Elizabeth feel towards her friends who do that job?",
+    "o": [
+     "Gratitude and respect",
+     "Jealousy",
+     "Surprise that they chose it",
+     "Pity"
+    ],
+    "w": "Está agradecida: son muy competentes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What else does Elizabeth dislike about hospitals?",
+    "o": [
+     "The smell",
+     "The noise",
+     "The food",
+     "The colour of the walls"
+    ],
+    "w": "El olor."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A “squeamish” person…",
+    "o": [
+     "is easily upset by unpleasant things",
+     "is always tired after work",
+     "complains about everything",
+     "likes to help other people"
+    ],
+    "w": "Squeamish = aprensivo."
+   }
+  ]
+ }
+}

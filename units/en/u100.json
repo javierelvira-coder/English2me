@@ -1,0 +1,100 @@
+{
+ "id": "u100",
+ "topic": "Situation: follow a panel discussion",
+ "who": "Saif, from Pakistan, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Recognising who speaks and why",
+   "p": "The chair's signals: Let me bring in…, If I may stop you there, Turning to…, We're running short of time. Taking a turn: Can I just pick up on that?, To come back to your point.",
+   "w": "Let me to finish ✗. No to: Let me finish."
+  },
+  {
+   "t": "Conceding and hitting back",
+   "p": "First they concede: Granted, That may well be true, I take your point. Then comes what matters: that said, having said that, be that as it may, by the same token. Listen to what comes after.",
+   "w": "Taking only the first half (Granted, it's expensive) ✗. The position is in the second."
+  },
+  {
+   "t": "Qualifying and avoiding an answer",
+   "p": "Qualifying: broadly speaking, up to a point, in the vast majority of cases. Avoiding: That's a very good question; I think what people really want to know is… It depends what you mean by…",
+   "w": "Understanding Up to a point as yes ✗. It is a yes with doubts."
+  },
+  {
+   "t": "Attributing and keeping your distance",
+   "p": "Who says it? As X puts it, X would have us believe that… (I don't believe it), so-called, supposedly, the claim that… Whether and the extent to which introduce the debate.",
+   "w": "The question is if it works ✗ (possible in speech). In careful English: whether it works."
+  }
+ ],
+ "grammar": [
+  "Let + me + verb with no to; allow and permit take to.",
+  "That said introduces the contrast.",
+  "Would have us + verb with no to.",
+  "Agreement with reservations.",
+  [
+   "Whether introduces two possibilities.",
+   "It begins with wh."
+  ],
+  [
+   "The extent to which.",
+   "It isn't that."
+  ],
+  "Be that as it may = even if that is true.",
+  "Granted = it is true, I admit it.",
+  [
+   "Pick up on = return to something said.",
+   "Use pick up on."
+  ],
+  [
+   "Up to a point.",
+   "Four words."
+  ],
+  [
+   "Run short of.",
+   "Continue with short."
+  ],
+  [
+   "The question is whether…",
+   "Use is whether."
+  ]
+ ],
+ "reading": [
+  "The concession took “ten seconds”, and the rest “nearly nine minutes”.",
+  "What matters is “whose it was”.",
+  "It is safe, but it never reaches the people it was meant for.",
+  [
+   "Acquire: “had been acquired in ways”.",
+   "It ends in -ed."
+  ],
+  "It was borrowed, and the writer knows “exactly by whom”: the debate applies at home too."
+ ],
+ "listening": [
+  "“Whether cities should ban cars from their centres.”",
+  "“Trade tends to dip for the first six months.”",
+  [
+   "“Where there were no decent buses, it was a disaster.”",
+   "It is a means of transport."
+  ],
+  "She is playing for time: she came by van, which is awkward.",
+  "She is married to a “shopkeeper”, one of those who oppose the idea."
+ ],
+ "video": [
+  "It makes life easier, but it has a negative side that we ignore.",
+  "It can be invasive to our privacy.",
+  "That the machines that serve us could one day be our masters.",
+  "Minors.",
+  "Insomnia = being unable to sleep."
+ ],
+ "vocab": [
+  "in general, without details",
+  "even so; however",
+  "start something that causes many problems",
+  "something people argue about for a long time",
+  "delay in order to think or avoid something",
+  "make people understand your idea",
+  "have a private reason for your opinion",
+  "the less bad of two bad options",
+  "even if that's true",
+  "said without preparation",
+  "refuse to choose a side",
+  "when you're too angry or excited to think"
+ ]
+}

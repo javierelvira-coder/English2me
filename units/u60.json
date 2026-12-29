@@ -1,0 +1,594 @@
+{
+ "id": "u60",
+ "title": "Good value?",
+ "topic": "Comparar, too y enough",
+ "theory": [
+  {
+   "t": "Comparar: -er, more, less",
+   "p": "-er con adjetivos cortos, more con los largos y less para decir menos. Much, a lot y a bit matizan la diferencia: much cheaper, a bit more expensive.",
+   "x": [
+    "This laptop is much lighter than mine.",
+    "The blue one is a bit less expensive."
+   ],
+   "w": "It's very cheaper ✗. Con comparativos: much cheaper."
+  },
+  {
+   "t": "As… as y the same as",
+   "p": "As + adjetivo + as: igual. Not as… as: menos que. Twice as… as: el doble de. The same as compara cosas, no adjetivos.",
+   "x": [
+    "The cheap one is as good as the famous one.",
+    "It cost twice as much as my old phone."
+   ],
+   "w": "It isn't as good than ✗. Se dice: as good as."
+  },
+  {
+   "t": "Too: más de lo que conviene",
+   "p": "Too + adjetivo; too much + incontable; too many + plural. Too + adjetivo + to + verbo: too heavy to carry.",
+   "x": [
+    "It's too small for me.",
+    "I spent too much money.",
+    "It's too late to return it."
+   ],
+   "w": "The shoes are too much big ✗. Con adjetivos, too: too big."
+  },
+  {
+   "t": "Enough: suficiente",
+   "p": "Detrás del adjetivo y delante del nombre: big enough, enough money. Not + adjetivo + enough + to + verbo: not old enough to buy it.",
+   "x": [
+    "Is the bag strong enough?",
+    "We haven't got enough time."
+   ],
+   "w": "It isn't enough big ✗. Va detrás: big enough."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Online shops are often ___ cheaper than the ones in the centre.",
+   "o": [
+    "much",
+    "very",
+    "more",
+    "too"
+   ],
+   "w": "Delante de un comparativo: much.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The second film wasn't as good ___ the first one.",
+   "o": [
+    "as",
+    "than",
+    "like",
+    "that"
+   ],
+   "w": "Not as… as.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This suitcase is ___ heavy to carry.",
+   "o": [
+    "too",
+    "enough",
+    "too much",
+    "very much"
+   ],
+   "w": "Too + adjetivo + to + verbo.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The jacket isn't ___ for winter.",
+   "o": [
+    "warm enough",
+    "enough warm",
+    "too warm enough",
+    "warm too"
+   ],
+   "w": "Enough va detrás del adjetivo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I bought too ___ things in the sale!",
+   "a": [
+    "many"
+   ],
+   "w": "Things es plural: too many.",
+   "h": "Things se puede contar.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We don't have ___ to pay in cash.",
+   "o": [
+    "enough money",
+    "money enough",
+    "enough of money",
+    "too money"
+   ],
+   "w": "Enough va delante del nombre.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My new phone cost twice ___ much as yours.",
+   "a": [
+    "as"
+   ],
+   "w": "Twice as much as = el doble que.",
+   "h": "Es una palabra de dos letras.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The green sofa is ___ comfortable than the grey one, so let's buy the grey one.",
+   "o": [
+    "less",
+    "more",
+    "as",
+    "least"
+   ],
+   "w": "Si compran el gris, el verde es menos cómodo.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The red bike is more expensive than the blue one. (as)",
+   "st": "The blue bike isn't",
+   "a": [
+    "as expensive as the red one",
+    "as expensive as the red bike"
+   ],
+   "w": "Not as… as = menos que.",
+   "h": "Usa as expensive as.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm too short to reach the shelf. (tall)",
+   "st": "I'm not",
+   "a": [
+    "tall enough to reach the shelf"
+   ],
+   "w": "Not tall enough = too short.",
+   "h": "Usa tall enough.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The coffee is very hot and I can't drink it. (too)",
+   "st": "The coffee is",
+   "a": [
+    "too hot to drink",
+    "too hot for me to drink"
+   ],
+   "w": "Too + adjetivo + to + verbo, sin it.",
+   "h": "Usa too… to y no repitas it.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I've never bought anything cheaper than this.",
+   "st": "This is the",
+   "a": [
+    "cheapest thing i've ever bought",
+    "cheapest thing i have ever bought",
+    "cheapest thing that i've ever bought"
+   ],
+   "w": "Superlativo + have ever.",
+   "h": "Usa cheapest thing I've ever…",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The 100-day experiment",
+  "text": [
+   "For one hundred days, journalist Ewa Nowak didn't buy anything new except food, medicine and soap. “I wasn't trying to save the planet,” she says. “I had simply noticed that my wardrobe was full and I still said I had nothing to wear.” On day one she counted her clothes. She had more than two hundred things, and nineteen of them still had the price on.",
+   "The first two weeks were harder than she expected. Shops were not the problem: her phone was. “An advert arrived every time I felt bored. It was much easier to press ‘buy’ than to go for a walk.” So she deleted three apps, and she wrote every wish on a piece of paper. After a month she read the list again. She didn't want eighty per cent of it any more.",
+   "Then, on day fifty-one, her only kettle broke. A new one cost twelve pounds, but her neighbour repaired it for a slice of cake. “It isn't as pretty as before,” says Ewa, “but it's good enough. And now I know my neighbour's name.”",
+   "What did she buy on day one hundred and one? Readers sent hundreds of guesses. Some said shoes; others said a holiday. In fact, she bought a second-hand sewing machine. “It was old, too heavy to carry alone, and worth every penny,” she wrote. “I've already used it more than all those nineteen dresses.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Ewa allowed to buy during the experiment?",
+    "o": [
+     "Food and medicine",
+     "New clothes",
+     "Books and magazines",
+     "Nothing at all"
+    ],
+    "w": "Todo menos “food, medicine and soap” estaba prohibido."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The shops in her street were the biggest temptation.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Shops were not the problem: her phone was.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did the list teach her?",
+    "o": [
+     "Most wishes disappear with time.",
+     "Things are cheaper after a month.",
+     "It's better to shop on paper.",
+     "She needed eighty more things."
+    ],
+    "w": "Al mes ya no quería “eighty per cent of it”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “fixed something that was broken”.",
+    "a": [
+     "repaired"
+    ],
+    "w": "Repaired = reparó: “her neighbour repaired it”.",
+    "h": "Es un verbo en pasado."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she compare the machine with the dresses?",
+    "o": [
+     "To show what is good value for her",
+     "To explain why dresses are expensive",
+     "To say that she sells clothes now",
+     "To complain about the machine"
+    ],
+    "w": "La máquina, vieja y usada, le sirve más que la ropa sin estrenar."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Too good to be true",
+  "lines": [
+   [
+    "m",
+    "Excuse me, how much is this camera?"
+   ],
+   [
+    "f",
+    "That one's forty pounds."
+   ],
+   [
+    "m",
+    "Forty? The same one costs ninety in the shopping centre."
+   ],
+   [
+    "f",
+    "Well, it's second-hand, and the box is damaged. But it works as well as a new one."
+   ],
+   [
+    "m",
+    "Is the battery good enough for a whole day?"
+   ],
+   [
+    "f",
+    "To be honest, no. It lasts about three hours. You'll need another one, and they cost fifteen pounds."
+   ],
+   [
+    "m",
+    "Hmm. So that's fifty-five. It's still much cheaper."
+   ],
+   [
+    "f",
+    "It is. And I'll give you the bag for free."
+   ],
+   [
+    "m",
+    "Can I bring it back if there's a problem?"
+   ],
+   [
+    "f",
+    "You've got thirty days. But keep the receipt, please."
+   ],
+   [
+    "m",
+    "OK, I'll take it. Can I pay by card?"
+   ],
+   [
+    "f",
+    "Sorry, the machine isn't working. Have you got enough cash?"
+   ],
+   [
+    "m",
+    "Let me see… I've got thirty-eight pounds and a bus ticket."
+   ],
+   [
+    "f",
+    "Thirty-eight is fine. Keep the bus ticket. You'll need it to get home!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the camera cheap?",
+    "o": [
+     "It isn't new.",
+     "It doesn't work well.",
+     "It's very small.",
+     "It has no battery."
+    ],
+    "w": "“It's second-hand, and the box is damaged.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long does the battery last?",
+    "o": [
+     "About 3 hours",
+     "A whole day",
+     "30 days",
+     "15 hours"
+    ],
+    "w": "“It lasts about three hours.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The woman gives him the ___ for free.",
+    "a": [
+     "bag"
+    ],
+    "w": "“I'll give you the bag for free.”",
+    "h": "Sirve para llevar la cámara."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How much does he pay for the camera in the end?",
+    "o": [
+     "38 pounds",
+     "40 pounds",
+     "55 pounds",
+     "90 pounds"
+    ],
+    "w": "No lleva bastante y ella acepta: “Thirty-eight is fine”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the seller like?",
+    "o": [
+     "Honest and kind",
+     "Rude and impatient",
+     "Shy and nervous",
+     "Dishonest"
+    ],
+    "w": "Le avisa de los defectos y le deja el billete para volver."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be good value",
+   "p": "bi ˌɡʊd ˈvæljuː",
+   "m": "tener buena relación calidad-precio",
+   "x": "The menu at that café [is good value].",
+   "i": "give you a lot for the money",
+   "a": [
+    "'s good value"
+   ],
+   "c": [
+    0.2,
+    4.05
+   ]
+  },
+  {
+   "e": "in the sales",
+   "p": "ɪn ðə ˈseɪlz",
+   "m": "en las rebajas",
+   "x": "I bought this coat [in the sales].",
+   "i": "when the shops lower their prices",
+   "c": [
+    4.5,
+    8.59
+   ]
+  },
+  {
+   "e": "it doesn't fit",
+   "p": "ɪt ˌdʌznt ˈfɪt",
+   "m": "no me queda bien (de talla)",
+   "x": "I like this jumper, but [it doesn't fit].",
+   "i": "the size is wrong for me",
+   "a": [
+    "it does not fit"
+   ],
+   "c": [
+    9.04,
+    12.95
+   ]
+  },
+  {
+   "e": "get a discount",
+   "p": "ˌɡet ə ˈdɪskaʊnt",
+   "m": "conseguir un descuento",
+   "x": "Students [get a discount] on Tuesdays.",
+   "i": "pay less than the normal price",
+   "c": [
+    13.4,
+    18.3
+   ]
+  },
+  {
+   "e": "take back",
+   "p": "ˌteɪk ˈbæk",
+   "m": "devolver (a la tienda)",
+   "x": "I have to [take back] these shoes. They're too small.",
+   "i": "return to the shop",
+   "c": [
+    18.75,
+    23.07
+   ]
+  },
+  {
+   "e": "spend money on",
+   "p": "ˌspend ˈmʌni ɒn",
+   "m": "gastar dinero en",
+   "x": "I don't [spend money on] magazines.",
+   "i": "pay for",
+   "c": [
+    23.52,
+    27.51
+   ]
+  },
+  {
+   "e": "brand new",
+   "p": "ˌbrænd ˈnjuː",
+   "m": "completamente nuevo, a estrenar",
+   "x": "He sold me a [brand new] phone.",
+   "i": "never used by anyone",
+   "c": [
+    27.96,
+    31.17
+   ]
+  },
+  {
+   "e": "be worth buying",
+   "p": "bi ˌwɜːθ ˈbaɪɪŋ",
+   "m": "valer la pena comprarlo",
+   "x": "Do you think this tablet [is worth buying]?",
+   "i": "be a good idea to pay for",
+   "c": [
+    31.62,
+    35.71
+   ]
+  },
+  {
+   "e": "save up for",
+   "p": "ˌseɪv ˈʌp fə",
+   "m": "ahorrar para",
+   "x": "I want to [save up for] a new guitar.",
+   "i": "keep some money every month to buy",
+   "c": [
+    36.16,
+    39.56
+   ]
+  },
+  {
+   "e": "pay in cash",
+   "p": "ˌpeɪ ɪn ˈkæʃ",
+   "m": "pagar en efectivo",
+   "x": "You can [pay in cash] or by card.",
+   "i": "use coins and notes",
+   "c": [
+    40.01,
+    43.66
+   ]
+  },
+  {
+   "e": "out of stock",
+   "p": "ˌaʊt əv ˈstɒk",
+   "m": "agotado (producto)",
+   "x": "Sorry, that size is [out of stock].",
+   "i": "not available, because we sold them all",
+   "c": [
+    44.11,
+    48.16
+   ]
+  },
+  {
+   "e": "window shopping",
+   "p": "ˈwɪndəʊ ˌʃɒpɪŋ",
+   "m": "mirar escaparates",
+   "x": "We went [window shopping] in the old town.",
+   "i": "looking at shops without buying anything",
+   "c": [
+    48.61,
+    53.07
+   ]
+  }
+ ],
+ "video": {
+  "title": "How do you feel about expensive weddings?",
+  "who": "Rocio, de Colombia, menos de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-042-Rocio-Expensive-Weddings.htm",
+  "embed": "https://player.vimeo.com/video/1136743359?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Would Rocio have an expensive wedding?",
+    "o": [
+     "No, definitely not",
+     "Yes, of course",
+     "Yes, but only in Europe",
+     "Rocio already had one"
+    ],
+    "w": "No está en contra, pero no lo haría."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Rocio think is a better way to spend the money?",
+    "o": [
+     "On a long trip",
+     "On a house",
+     "On clothes",
+     "On a big party"
+    ],
+    "w": "Propone un viaje largo con la pareja."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is a trip better value, according to Rocio?",
+    "o": [
+     "It lasts much longer than a wedding.",
+     "It costs much less than a wedding.",
+     "You can invite more people.",
+     "You don't need to plan it."
+    ],
+    "w": "La boda dura un día; el viaje, quizá un mes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can you do on the trip?",
+    "o": [
+     "Try different food",
+     "Meet famous people",
+     "Learn to dance",
+     "Buy a car"
+    ],
+    "w": "Se conocen sitios y se prueba comida nueva."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A wedding will “last” one day. What does “last” mean here?",
+    "o": [
+     "continue",
+     "cost",
+     "finish early",
+     "be the final one"
+    ],
+    "w": "Last, como verbo, es durar."
+   }
+  ]
+ }
+}

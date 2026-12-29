@@ -1,0 +1,100 @@
+{
+ "id": "u106",
+ "topic": "Situation: apply for a summer camp and plan the trip",
+ "who": "Stacy, from Australia, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "The application email",
+   "p": "Begin with the reason: I am writing to apply for… Show your strong points with the present perfect: I have worked with children. Close: I look forward to hearing from you. No short forms if it is formal.",
+   "w": "I look forward to hear from you ✗. Use -ing: to hearing."
+  },
+  {
+   "t": "Asking for information politely",
+   "p": "Could you tell me whether…? I would be grateful if you could… I was wondering if… Normal word order after them.",
+   "w": "Could you tell me how much does it cost? ✗. No does: how much it costs."
+  },
+  {
+   "t": "Plans, timetables and predictions",
+   "p": "Timetables: present simple (The train leaves at six). Arrangements: present continuous (I'm flying on Monday). Intention: going to. After when, as soon as and until, use the present.",
+   "w": "I'll call when I will arrive ✗. In the present: when I arrive."
+  },
+  {
+   "t": "Conditions and precautions",
+   "p": "In case + present = because it might happen: Take a coat in case it rains. If = on that condition. As long as, provided that = only if. Need + -ing or to be + participle: My passport needs renewing.",
+   "w": "Take a coat if it rains (= it might rain) ✗. Say: in case it rains."
+  }
+ ],
+ "grammar": [
+  "To + verb for the reason.",
+  "In case + present.",
+  "I was wondering if…",
+  "As soon as + present.",
+  [
+   "Look forward to + -ing.",
+   "To is a preposition."
+  ],
+  [
+   "Need + -ing or to be + participle.",
+   "Use -ing."
+  ],
+  "A timetable: present simple.",
+  "Only if = as long as.",
+  [
+   "No does: how long the journey takes.",
+   "Takes with -s."
+  ],
+  [
+   "In case + present.",
+   "Use in case."
+  ],
+  [
+   "Grateful if you could.",
+   "Use grateful if."
+  ],
+  [
+   "Unless = if not.",
+   "Continue with go unless."
+  ]
+ ],
+ "reading": [
+  "They said they were perfectionists: for her, “liars”.",
+  "“No shops, no phone signal and one shower.”",
+  "“Someone who can't wake up with someone who can't sleep.”",
+  [
+   "Rejected: “were rejected for the same reason”.",
+   "It ends in -ed."
+  ],
+  "After the question there is “a long silence”: they don't know."
+ ],
+ "listening": [
+  "“Nine fifteen, their time.”",
+  "“With a yellow flag.”",
+  [
+   "“Fine. Two jumpers.”",
+   "They are warm clothes."
+  ],
+  "“I'll wait ten minutes, and I'll ring the number on the form.”",
+  "He says he's fine, but he checks everything and packs her a ham."
+ ],
+ "video": [
+  "In a fast-food restaurant.",
+  "Stacy was 18 and had just finished school.",
+  "Stacy came home smelling like french fries.",
+  "A year and a half, while at university.",
+  "A change of pace = something different that makes a nice change."
+ ],
+ "vocab": [
+  "write your details to ask for a place",
+  "make contact with strangers",
+  "a contract that pays if something goes wrong on a trip",
+  "if something serious happens",
+  "have the duty of looking after",
+  "feel more sure about yourself",
+  "speak enough to manage",
+  "where you leave your bags at the airport",
+  "want to take part in something",
+  "do something new that scares you a little",
+  "what you need to put in your bag",
+  "if something bad happens, it's your fault"
+ ]
+}

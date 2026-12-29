@@ -1,0 +1,607 @@
+{
+ "id": "u95",
+ "title": "Against the clock",
+ "topic": "Reto: práctica mixta con tiempo",
+ "theory": [
+  {
+   "t": "Elegir el tiempo verbal en 5 segundos",
+   "p": "Busca la pista: ago, yesterday, in 2019 → past simple. Since, for, yet, already, ever → present perfect. While → past continuous. Every, usually → present simple. Tomorrow con cita → present continuous.",
+   "x": [
+    "I've already finished.",
+    "I finished an hour ago.",
+    "I'm meeting Bea tomorrow."
+   ],
+   "w": "I have finished an hour ago ✗. Con ago: I finished."
+  },
+  {
+   "t": "To, -ing o nada",
+   "p": "To: want, need, decide, hope. -ing: enjoy, finish, avoid, y detrás de preposición. Nada: can, must, should, let, make.",
+   "x": [
+    "I hope to win.",
+    "I finished reading.",
+    "Let me see."
+   ],
+   "w": "Let me to see ✗. Sin to: Let me see."
+  },
+  {
+   "t": "Condicionales en un vistazo",
+   "p": "Present + will: puede pasar. Past + would: imaginario. Nunca will ni would detrás de if en estas frases.",
+   "x": [
+    "If I have time, I'll call.",
+    "If I had time, I'd call."
+   ],
+   "w": "If I would have time ✗. Se dice: If I had time."
+  },
+  {
+   "t": "Parejas que se confunden",
+   "p": "Say algo, tell a alguien. Make (crear) y do (actividad). Too (demasiado) y enough (bastante). Fewer con plurales, less con incontables. Bring aquí, take allí.",
+   "x": [
+    "She told me a secret.",
+    "There are fewer cars and less noise."
+   ],
+   "w": "She said me a secret ✗. Con persona: She told me."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ my homework two hours ago.",
+   "o": [
+    "finished",
+    "have finished",
+    "finish",
+    "was finishing"
+   ],
+   "w": "Ago + past simple.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My parents never let me ___ late on weekdays.",
+   "o": [
+    "stay up",
+    "to stay up",
+    "staying up",
+    "stayed up"
+   ],
+   "w": "Let + persona + verbo.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ your number, I'd call you.",
+   "o": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ],
+   "w": "Imaginario: if + pasado.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Can you ___ me the time, please?",
+   "o": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "w": "Tell somebody something.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She ___ (work) here since 2018.",
+   "a": [
+    "has worked",
+    "'s worked",
+    "has been working",
+    "'s been working"
+   ],
+   "w": "Since + present perfect.",
+   "h": "Usa has.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We avoided ___ (talk) about money.",
+   "a": [
+    "talking"
+   ],
+   "w": "Avoid + -ing.",
+   "h": "Lleva -ing.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If it ___ (rain) tomorrow, we'll stay at home.",
+   "a": [
+    "rains"
+   ],
+   "w": "If + presente.",
+   "h": "Con it, -s.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "There are ___ people here than yesterday.",
+   "o": [
+    "fewer",
+    "less",
+    "few",
+    "little"
+   ],
+   "w": "People es plural: fewer.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I started learning Greek a year ago. (for)",
+   "st": "I've been",
+   "a": [
+    "learning greek for a year",
+    "learning greek for one year"
+   ],
+   "w": "Present perfect continuous + for.",
+   "h": "Usa learning y for.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This coffee is too hot to drink. (enough)",
+   "st": "This coffee isn't",
+   "a": [
+    "cool enough to drink",
+    "cold enough to drink"
+   ],
+   "w": "Not + adjetivo contrario + enough.",
+   "h": "Usa el contrario de hot.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't have a garden, so I don't grow tomatoes.",
+   "st": "If I had a garden,",
+   "a": [
+    "i'd grow tomatoes",
+    "i would grow tomatoes"
+   ],
+   "w": "Segundo condicional.",
+   "h": "Usa I'd.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Close the window,” Dad said to me.",
+   "st": "Dad told me",
+   "a": [
+    "to close the window"
+   ],
+   "w": "Told + persona + to.",
+   "h": "Usa to.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Fifty-nine seconds",
+  "text": [
+   "Every Thursday at noon, a crowd gathers in the market square of Lowbridge to watch Agnes Pottle do nothing special. She is a cook, and she makes an omelette. The special thing is the clock. Nobody has ever made one faster in the town, and Agnes has been doing it in fifty-nine seconds since 1998.",
+   "Last year a young chef called Dario decided to beat her. He had trained in Paris, and he had bought a pan that cost more than Agnes's cooker. He practised for months. On the day, he finished in forty-eight seconds, and people cheered. Then a judge tasted the omelette. She stopped chewing, smiled politely and asked for a glass of water.",
+   "“If you hurry the pan, the eggs get angry,” said Agnes, and she started her own. She didn't seem to move quickly. She was even talking to a child in the front row while she was cooking. At fifty-nine seconds exactly, she put the plate on the table. It was so good that the judge forgot to write down the score.",
+   "Afterwards, Dario asked her what the secret was. “Don't try to be fast,” she told him. “Try not to waste anything. No extra steps, no extra salt, no extra words.” He works in her kitchen now. His record is one minute and twelve seconds, and he has never been happier with it."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long does Agnes take to make an omelette?",
+    "o": [
+     "59 seconds",
+     "48 seconds",
+     "72 seconds",
+     "19 minutes"
+    ],
+    "w": "“In fifty-nine seconds since 1998.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was wrong with Dario's omelette?",
+    "o": [
+     "It didn't taste good.",
+     "It took too long.",
+     "It was too small.",
+     "It fell on the floor."
+    ],
+    "w": "La jueza dejó de masticar y pidió “a glass of water”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was Agnes doing while she cooked?",
+    "o": [
+     "Chatting to a child",
+     "Looking at the clock",
+     "Drinking water",
+     "Shouting at Dario"
+    ],
+    "w": "“She was even talking to a child in the front row.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “use something badly or for nothing”.",
+    "a": [
+     "waste"
+    ],
+    "w": "Waste = desperdiciar: “Try not to waste anything”.",
+    "h": "Va detrás de not to."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What has Dario learned?",
+    "o": [
+     "Doing things well matters more than being the fastest.",
+     "Expensive pans always make better food.",
+     "It's impossible to cook in less than a minute.",
+     "Judges never tell the truth about food."
+    ],
+    "w": "Ahora tarda más y “he has never been happier with it”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The quiz show",
+  "lines": [
+   [
+    "f",
+    "Welcome back to Sixty Seconds! Our next player is Ravi, from Leeds. Ravi, are you ready?"
+   ],
+   [
+    "m",
+    "No, but let's start."
+   ],
+   [
+    "f",
+    "Ha! Your minute begins… now. What's the largest ocean in the world?"
+   ],
+   [
+    "m",
+    "The Pacific."
+   ],
+   [
+    "f",
+    "Correct. How many sides has a hexagon got?"
+   ],
+   [
+    "m",
+    "Six."
+   ],
+   [
+    "f",
+    "Correct! What's the past of “teach”?"
+   ],
+   [
+    "m",
+    "Teached. No! Taught."
+   ],
+   [
+    "f",
+    "I can accept your second answer. Which animal sleeps standing up?"
+   ],
+   [
+    "m",
+    "My brother. Sorry, a horse!"
+   ],
+   [
+    "f",
+    "Correct. Who's waiting for you at home tonight?"
+   ],
+   [
+    "m",
+    "Is that a question?"
+   ],
+   [
+    "f",
+    "It is. You've got ten seconds."
+   ],
+   [
+    "m",
+    "Er… my wife. No, she's in the audience. The cat!"
+   ],
+   [
+    "f",
+    "That's the bell! Four correct answers and one cat. You've won the coffee machine!"
+   ],
+   [
+    "m",
+    "Fantastic! I've never won anything in my life."
+   ],
+   [
+    "f",
+    "How do you feel?"
+   ],
+   [
+    "m",
+    "Awake. And I haven't even plugged it in yet."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long does each player have?",
+    "o": [
+     "60 seconds",
+     "10 seconds",
+     "6 minutes",
+     "Half an hour"
+    ],
+    "w": "“Sixty Seconds.” “Your minute begins… now.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which word did Ravi say wrong first?",
+    "o": [
+     "The past of teach",
+     "The name of an ocean",
+     "The name of an animal",
+     "The number of sides"
+    ],
+    "w": "“Teached. No! Taught.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Ravi's ___ is in the audience.",
+    "a": [
+     "wife"
+    ],
+    "w": "“My wife. No, she's in the audience.”",
+    "h": "Está casado con ella."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What has Ravi won?",
+    "o": [
+     "A coffee machine",
+     "A cat",
+     "A holiday",
+     "Some money"
+    ],
+    "w": "“You've won the coffee machine!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Ravi's last joke mean?",
+    "o": [
+     "Excitement wakes him up more than coffee.",
+     "The machine he has won doesn't work.",
+     "He never drinks coffee in the evening.",
+     "He wants to go home and sleep."
+    ],
+    "w": "Está despierto sin haber hecho café todavía."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "against the clock",
+   "p": "əˌɡenst ðə ˈklɒk",
+   "m": "contrarreloj",
+   "x": "We're working [against the clock].",
+   "i": "very fast, because time is short",
+   "c": [
+    0.2,
+    3.5
+   ]
+  },
+  {
+   "e": "in no time",
+   "p": "ɪn ˈnəʊ ˌtaɪm",
+   "m": "en un santiamén",
+   "x": "Don't worry, I'll fix it [in no time].",
+   "i": "very quickly",
+   "c": [
+    3.95,
+    8.19
+   ]
+  },
+  {
+   "e": "take your time",
+   "p": "ˌteɪk jɔː ˈtaɪm",
+   "m": "tómate tu tiempo",
+   "x": "[Take your time]: there's no rush.",
+   "i": "You can go slowly",
+   "c": [
+    8.64,
+    12.62
+   ]
+  },
+  {
+   "e": "at the last second",
+   "p": "ət ðə ˌlɑːst ˈsekənd",
+   "m": "en el último segundo",
+   "x": "They scored [at the last second].",
+   "i": "just before the game finished",
+   "c": [
+    13.07,
+    16.88
+   ]
+  },
+  {
+   "e": "beat a record",
+   "p": "ˌbiːt ə ˈrekɔːd",
+   "m": "batir un récord",
+   "x": "She wants to [beat a record].",
+   "i": "be faster than everybody before her",
+   "c": [
+    17.33,
+    21.04
+   ]
+  },
+  {
+   "e": "be good under pressure",
+   "p": "bi ˌɡʊd ˌʌndə ˈpreʃə",
+   "m": "trabajar bien bajo presión",
+   "x": "Surgeons need to [be good under pressure].",
+   "i": "stay calm in difficult moments",
+   "c": [
+    21.49,
+    25.83
+   ]
+  },
+  {
+   "e": "hurry somebody up",
+   "p": "ˌhʌri ˌsʌmbədi ˈʌp",
+   "m": "meter prisa a alguien",
+   "x": "It's no use trying to [hurry somebody up] when they're tired.",
+   "i": "make a person go faster",
+   "c": [
+    26.28,
+    30.95
+   ]
+  },
+  {
+   "e": "slow down",
+   "p": "ˌsləʊ ˈdaʊn",
+   "m": "ir más despacio",
+   "x": "[Slow down]! I can't follow you.",
+   "i": "Don't go so fast",
+   "c": [
+    31.4,
+    36.13
+   ]
+  },
+  {
+   "e": "straight away",
+   "p": "ˌstreɪt əˈweɪ",
+   "m": "enseguida",
+   "x": "I'll do it [straight away].",
+   "i": "this very minute",
+   "c": [
+    36.58,
+    39.36
+   ]
+  },
+  {
+   "e": "waste time",
+   "p": "ˌweɪst ˈtaɪm",
+   "m": "perder el tiempo",
+   "x": "Don't [waste time] on that question.",
+   "i": "spend too many minutes",
+   "c": [
+    39.81,
+    43.73
+   ]
+  },
+  {
+   "e": "give me a hint",
+   "p": "ˌɡɪv mi ə ˈhɪnt",
+   "m": "dame una pista",
+   "x": "I don't know. [Give me a hint]!",
+   "i": "Help me with a small clue",
+   "c": [
+    44.18,
+    47.91
+   ]
+  },
+  {
+   "e": "be a piece of cake",
+   "p": "bi ə ˌpiːs əv ˈkeɪk",
+   "m": "ser pan comido",
+   "x": "Relax, the test will [be a piece of cake].",
+   "i": "be really easy",
+   "c": [
+    48.36,
+    52.97
+   ]
+  }
+ ],
+ "video": {
+  "title": "What languages are you learning?",
+  "who": "Manel, de Argelia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-020-MANEL-NEW-LANGUAGE.htm",
+  "embed": "https://player.vimeo.com/video/1057779767?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which language does Manel want to improve?",
+    "o": [
+     "Italian",
+     "French",
+     "Arabic",
+     "English"
+    ],
+    "w": "El italiano."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which skill is the most difficult?",
+    "o": [
+     "Speaking",
+     "Reading",
+     "Writing",
+     "Translating"
+    ],
+    "w": "Hablar: escribe y lee bien, pero hablar le cuesta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is it necessary to improve?",
+    "o": [
+     "For work",
+     "For a holiday",
+     "To live with family",
+     "To pass a school exam"
+    ],
+    "w": "Lo necesita para su trabajo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Manel's job?",
+    "o": [
+     "Translator",
+     "Teacher",
+     "Tour guide",
+     "Journalist"
+    ],
+    "w": "Traducción."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What's the difference between “translating” and “interpreting”?",
+    "o": [
+     "You write a translation, but you speak when you interpret.",
+     "You translate books, but you interpret only songs.",
+     "Interpreting is slower than translating.",
+     "There is no difference: they mean the same."
+    ],
+    "w": "Traducir se hace por escrito e interpretar, de palabra."
+   }
+  ]
+ }
+}

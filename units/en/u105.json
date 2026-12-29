@@ -1,0 +1,100 @@
+{
+ "id": "u105",
+ "topic": "Challenge: mixed conditionals and hard transformations",
+ "who": "Stacy, from Australia, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Mixed conditional: past with a present result",
+   "p": "If + past perfect, would + verb. If I had slept (last night), I wouldn't be tired (now). Each part takes the tense of its own moment.",
+   "w": "If I had slept, I wouldn't have been tired now ✗. The result is now: I wouldn't be."
+  },
+  {
+   "t": "Mixed conditional: permanent present with a past result",
+   "p": "If + past simple, would have + participle. If I weren't shy (I am like that), I would have spoken (yesterday).",
+   "w": "If he spoke French, he would get the job last month ✗. Past: would have got."
+  },
+  {
+   "t": "Transforming with wish, should have and regret",
+   "p": "The three say almost the same: I wish I hadn't lied = I shouldn't have lied = I regret lying. With would, wish criticises somebody else's habit: I wish you wouldn't shout.",
+   "w": "I wish I would be taller ✗. About yourself, use the past: I wish I were taller."
+  },
+  {
+   "t": "Hard transformations",
+   "p": "It's time + past: It's time we left. I'd rather you + past: I'd rather you didn't smoke. It's no good + -ing. Without your help = If it hadn't been for your help.",
+   "w": "It's time we leave ✗. With a subject, use the past: It's time we left."
+  }
+ ],
+ "grammar": [
+  "Result now: would + verb.",
+  "Result in the past: would have + participle.",
+  "It's time + subject + past.",
+  "Wish + would to criticise a habit.",
+  [
+   "Would rather + another person + past.",
+   "Use didn't."
+  ],
+  [
+   "Cause in the past: had + participle.",
+   "The participle of take is taken."
+  ],
+  "If it hadn't been for = without.",
+  "A permanent quality: if + past.",
+  [
+   "Result now: wouldn't be.",
+   "Don't use have."
+  ],
+  [
+   "Past result: would have come.",
+   "Use would have."
+  ],
+  [
+   "It's time + subject + past.",
+   "Go, went."
+  ],
+  [
+   "I'd rather you + past.",
+   "Continue with rather you."
+  ]
+ ],
+ "reading": [
+  "It was 993 metres high “instead of exactly 1,000”.",
+  "“Some neighbours carried stones up to the top.”",
+  [
+   "Sheltered: “sheltered from the wind”.",
+   "It is followed by from."
+  ],
+  "“She felt guilty.”",
+  "Being second brought them more people: “Visitors have doubled”."
+ ],
+ "listening": [
+  "“A drawing of a bicycle.”",
+  "“It's burnt my curtains.”",
+  [
+   "“I should have put a door on the oven.”",
+   "You open and close it."
+  ],
+  "“The committee argued about it for an hour.”",
+  "He didn't only apologise: he looked for the solution."
+ ],
+ "video": [
+  "Sometimes, if it feels right.",
+  "With family.",
+  "Stacy prefers to be in the moment.",
+  "Stacy feels self-conscious with lots of people around.",
+  "Capture the moment = record it so that you can remember it."
+ ],
+ "vocab": [
+  "try to do something very difficult",
+  "make the standard higher",
+  "decide what you want to achieve",
+  "ask for money to study",
+  "work harder than is comfortable",
+  "not reach a level",
+  "have the ability to do",
+  "something that helps you to go further",
+  "manage to solve a difficulty",
+  "avoid risks",
+  "not quite as good as the first",
+  "although it seemed impossible"
+ ]
+}

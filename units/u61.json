@@ -1,0 +1,598 @@
+{
+ "id": "u61",
+ "title": "The person who helped me",
+ "topic": "Relativas con who, which y that",
+ "theory": [
+  {
+   "t": "Who, which y that",
+   "p": "Who, para personas; which, para cosas y animales; that, para todos en estas frases. Dan la información que identifica: The nurse who helped me.",
+   "x": [
+    "I know a man who makes violins.",
+    "It's a job that pays well."
+   ],
+   "w": "The nurse which helped me ✗. Una persona: who o that."
+  },
+  {
+   "t": "Sin sujeto ni objeto repetidos",
+   "p": "El relativo ya ocupa ese lugar. Se dice the bus which goes to the beach, no which it goes.",
+   "x": [
+    "That's the teacher who taught me to read.",
+    "Here's the bag that I lost."
+   ],
+   "w": "The bag that I lost it ✗. Sin it: The bag that I lost."
+  },
+  {
+   "t": "Cuándo se puede quitar el relativo",
+   "p": "Si detrás va otro sujeto, se puede quitar: the woman (who) I met. Si detrás va el verbo, no: the woman who lives here.",
+   "x": [
+    "The advice you gave me was great.",
+    "The man who called didn't leave his name."
+   ],
+   "w": "The woman lives here is a doctor ✗. Detrás va el verbo: who lives here."
+  },
+  {
+   "t": "Where y whose",
+   "p": "Where, para lugares: the café where I work. Whose + nombre, para indicar de quién es algo: a friend whose mum is a pilot.",
+   "x": [
+    "That's the hospital where I was born.",
+    "She's the girl whose dog bit me."
+   ],
+   "w": "The girl who her dog bit me ✗. Se dice: whose dog bit me."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "A vet is a person ___ looks after animals.",
+   "o": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "w": "Una persona: who.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I need a bag ___ is easy to carry.",
+   "o": [
+    "which",
+    "who",
+    "where",
+    "it"
+   ],
+   "w": "Una cosa: which o that.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This is the office ___ my mum works.",
+   "o": [
+    "where",
+    "which",
+    "who",
+    "that"
+   ],
+   "w": "Un lugar: where.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The keys that ___ were in the fridge!",
+   "o": [
+    "I lost",
+    "I lost them",
+    "lost",
+    "I them lost"
+   ],
+   "w": "No se repite el objeto.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I met a boy ___ father is a famous chef.",
+   "a": [
+    "whose"
+   ],
+   "w": "El padre del chico: whose.",
+   "h": "Indica posesión.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "In which sentence can you leave out “that”? ___",
+   "o": [
+    "The film that we saw was sad.",
+    "The bus that goes to Bath is late.",
+    "The dog that bit me is small.",
+    "The girl that won is my cousin."
+   ],
+   "w": "Detrás de that va otro sujeto: we.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "That's the man ___ me the way.",
+   "o": [
+    "who showed",
+    "who he showed",
+    "showed",
+    "which showed"
+   ],
+   "w": "Who + verbo, sin he.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "People ___ work at night often sleep badly.",
+   "a": [
+    "who",
+    "that"
+   ],
+   "w": "Personas: who o that.",
+   "h": "Habla de personas.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I have a friend. He speaks five languages.",
+   "st": "I have a friend",
+   "a": [
+    "who speaks five languages",
+    "that speaks five languages"
+   ],
+   "w": "Who sustituye a he.",
+   "h": "Quita he.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You recommended a book. I'm reading it.",
+   "st": "I'm reading the book",
+   "a": [
+    "you recommended",
+    "that you recommended",
+    "which you recommended"
+   ],
+   "w": "El objeto it desaparece.",
+   "h": "No repitas it.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My grandparents got married in this church.",
+   "st": "This is the church",
+   "a": [
+    "where my grandparents got married"
+   ],
+   "w": "Un lugar: where.",
+   "h": "Usa where.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "That woman's car is blocking the road.",
+   "st": "That's the woman",
+   "a": [
+    "whose car is blocking the road"
+   ],
+   "w": "El coche de la mujer: whose car.",
+   "h": "Usa whose.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The stranger on platform 4",
+  "text": [
+   "Last month we asked readers about a stranger who changed their day, or their life. More than three hundred people wrote to us. Some described doctors and firefighters, but most of the stories were about people whose names they never learned.",
+   "Kemal, 29, was on his way to the exam that he needed to become a nurse. His train was cancelled. “I sat down on platform 4 and I cried,” he writes. A woman who was carrying a violin asked him what was wrong. She didn't say much. She simply phoned her husband, who drove Kemal forty miles in a van full of vegetables. He arrived with two minutes left, smelling of onions. He passed.",
+   "For Brenda, 67, it was a boy she saw every day on the bus. After her husband died, she stopped talking to people. “This boy, who was about ten, used to save me a seat,” she remembers. “He never explained why. One day he said: you look like someone who needs a window.” She still takes the same bus, and now she saves seats for others.",
+   "And then there is the letter which made us all laugh. Ian from Leeds wants to thank the person who stole his bicycle in 2009. “I had to walk to work,” he writes. “On the third day I met a woman who was walking too. We've got two children. If you're reading this, please keep the bike.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Kemal need to do that day?",
+    "o": [
+     "Take an exam",
+     "Catch a plane",
+     "Visit his wife",
+     "Sell vegetables"
+    ],
+    "w": "“The exam that he needed to become a nurse.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The woman with the violin drove Kemal to the exam.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Lo llevó su marido: “her husband, who drove Kemal”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did the boy save Brenda a seat?",
+    "o": [
+     "He noticed that she was sad.",
+     "She asked him every morning.",
+     "His mother told him to do it.",
+     "She was his grandmother."
+    ],
+    "w": "Se dio cuenta: “you look like someone who needs a window”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “it was not going to happen”, about a train.",
+    "a": [
+     "cancelled"
+    ],
+    "w": "Cancelled: “His train was cancelled”.",
+    "h": "Es lo que le pasó al tren."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Ian want to thank a thief?",
+    "o": [
+     "He met his partner because of the theft.",
+     "The thief gave him a better bike.",
+     "He started a business with the insurance money.",
+     "He became healthier by walking."
+    ],
+    "w": "Sin bici, fue andando y conoció a la madre de sus hijos."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The school caretaker",
+  "lines": [
+   [
+    "f",
+    "This week on Local Heroes we're talking about Mr Pryce, the caretaker who is leaving Hill Road School after thirty-one years. Tom, you were a student there."
+   ],
+   [
+    "m",
+    "Yes, I was. He's the person I remember best."
+   ],
+   [
+    "f",
+    "Better than your teachers?"
+   ],
+   [
+    "m",
+    "Yes! He was the man who knew everybody's name. Six hundred names!"
+   ],
+   [
+    "f",
+    "How did he help you?"
+   ],
+   [
+    "m",
+    "I was a boy who got angry very quickly. One day I broke a window. I thought he would tell the head teacher."
+   ],
+   [
+    "f",
+    "And did he?"
+   ],
+   [
+    "m",
+    "No. He gave me the tools and showed me how to repair it. It took us three hours."
+   ],
+   [
+    "f",
+    "What do you do now?"
+   ],
+   [
+    "m",
+    "I'm a carpenter. I make windows."
+   ],
+   [
+    "f",
+    "That's wonderful! Does he know?"
+   ],
+   [
+    "m",
+    "He's got one in his kitchen that I made last year."
+   ],
+   [
+    "f",
+    "And what is he going to do now?"
+   ],
+   [
+    "m",
+    "He told me about the place where he wants to live. It's a small island which has no school at all. He gave it two weeks!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Mr Pryce's job?",
+    "o": [
+     "Caretaker",
+     "Head teacher",
+     "Carpenter",
+     "Journalist"
+    ],
+    "w": "“Mr Pryce, the caretaker who is leaving Hill Road School.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Tom break?",
+    "o": [
+     "A window",
+     "A chair",
+     "A door",
+     "A table"
+    ],
+    "w": "“One day I broke a window.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The repair took ___ hours.",
+    "a": [
+     "three",
+     "3"
+    ],
+    "w": "“It took us three hours.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did Mr Pryce change Tom's life?",
+    "o": [
+     "He taught him something that became his job.",
+     "He paid for his studies at university.",
+     "He spoke to the head teacher about him.",
+     "He gave him a house on an island."
+    ],
+    "w": "Aprendió a arreglar ventanas y hoy es carpintero."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does “He gave it two weeks!” suggest?",
+    "o": [
+     "He'll soon miss the school.",
+     "The island is very far away.",
+     "He's going there on holiday.",
+     "He has already come back."
+    ],
+    "w": "Bromea: el propio señor Pryce cree que se cansará pronto."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "do somebody a favour",
+   "p": "ˌduː ˌsʌmbədi ə ˈfeɪvə",
+   "m": "hacer un favor a alguien",
+   "x": "Could you [do me a favour]?",
+   "i": "help me with something",
+   "a": [
+    "do somebody a favour",
+    "do someone a favour"
+   ],
+   "c": [
+    0.2,
+    3.42
+   ]
+  },
+  {
+   "e": "give a hand",
+   "p": "ˌɡɪv ə ˈhænd",
+   "m": "echar una mano",
+   "x": "Can you [give me a hand] with these boxes?",
+   "i": "help me carry these things",
+   "a": [
+    "give a hand"
+   ],
+   "c": [
+    3.87,
+    8.02
+   ]
+  },
+  {
+   "e": "take after",
+   "p": "ˌteɪk ˈɑːftə",
+   "m": "parecerse a (un familiar)",
+   "x": "I [take after] my grandmother: we're both stubborn.",
+   "i": "be similar to someone older in my family",
+   "c": [
+    8.47,
+    13.21
+   ]
+  },
+  {
+   "e": "be grateful for",
+   "p": "bi ˈɡreɪtfl fə",
+   "m": "estar agradecido por",
+   "x": "We [are grateful for] your help.",
+   "i": "want to say thank you for",
+   "a": [
+    "'re grateful for"
+   ],
+   "c": [
+    13.66,
+    17.51
+   ]
+  },
+  {
+   "e": "apply for a job",
+   "p": "əˌplaɪ fər ə ˈdʒɒb",
+   "m": "solicitar un trabajo",
+   "x": "She wants to [apply for a job] at the airport.",
+   "i": "send a letter to ask for work",
+   "c": [
+    17.96,
+    22.36
+   ]
+  },
+  {
+   "e": "work as",
+   "p": "ˈwɜːk əz",
+   "m": "trabajar de",
+   "x": "In summer I [work as] a lifeguard.",
+   "i": "have a job, for example",
+   "c": [
+    22.81,
+    26.97
+   ]
+  },
+  {
+   "e": "have a lot in common",
+   "p": "hæv ə ˌlɒt ɪn ˈkɒmən",
+   "m": "tener mucho en común",
+   "x": "We both love chess: we [have a lot in common].",
+   "i": "like many of the same things",
+   "c": [
+    27.42,
+    32.96
+   ]
+  },
+  {
+   "e": "cheer up",
+   "p": "ˌtʃɪər ˈʌp",
+   "m": "animar(se)",
+   "x": "[Cheer up]! It's only a game.",
+   "i": "stop being sad",
+   "c": [
+    33.41,
+    37.65
+   ]
+  },
+  {
+   "e": "earn money",
+   "p": "ˌɜːn ˈmʌni",
+   "m": "ganar dinero",
+   "x": "I [earn money] by walking dogs.",
+   "i": "get paid for my work",
+   "c": [
+    38.1,
+    41.51
+   ]
+  },
+  {
+   "e": "full-time job",
+   "p": "ˌfʊl taɪm ˈdʒɒb",
+   "m": "trabajo a jornada completa",
+   "x": "He studies and has a [full-time job].",
+   "i": "work that takes eight hours every day",
+   "c": [
+    41.96,
+    46.58
+   ]
+  },
+  {
+   "e": "well-known",
+   "p": "ˌwel ˈnəʊn",
+   "m": "conocido, famoso",
+   "x": "He's a [well-known] singer in Turkey.",
+   "i": "famous",
+   "c": [
+    47.03,
+    50.49
+   ]
+  },
+  {
+   "e": "rely on",
+   "p": "rɪˈlaɪ ɒn",
+   "m": "contar con, fiarse de",
+   "x": "You can always [rely on] Marta.",
+   "i": "be sure of the help of",
+   "c": [
+    50.94,
+    54.78
+   ]
+  }
+ ],
+ "video": {
+  "title": "What celebrity do you admire?",
+  "who": "Rocio, de Colombia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-036-Rocio-Admire.htm",
+  "embed": "https://player.vimeo.com/video/744900943?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the job of the person Rocio admires?",
+    "o": [
+     "Singer",
+     "Actress",
+     "Athlete",
+     "Writer"
+    ],
+    "w": "Admira a la cantante Taylor Swift."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Rocio like most about her?",
+    "o": [
+     "The songs she writes",
+     "The clothes she wears",
+     "The films she makes",
+     "The house she lives in"
+    ],
+    "w": "Le encanta cómo compone."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What else does Rocio admire?",
+    "o": [
+     "She has done a lot, coming from a small town.",
+     "She speaks many languages.",
+     "She has many friends who are famous.",
+     "She started singing very late."
+    ],
+    "w": "Viene de una ciudad pequeña y ha logrado mucho."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Rocio know by heart?",
+    "o": [
+     "The words of all the songs",
+     "The dates of all the concerts",
+     "The names of the dancers",
+     "The colours of the albums"
+    ],
+    "w": "Se sabe la letra de todas las canciones."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "The singer is “close to” her family. What does it mean?",
+    "o": [
+     "They have a very good relationship.",
+     "They live in the same street.",
+     "They work together.",
+     "They never see each other."
+    ],
+    "w": "Be close to = estar muy unido a."
+   }
+  ]
+ }
+}

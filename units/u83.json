@@ -1,0 +1,610 @@
+{
+ "id": "u83",
+ "title": "What the numbers say",
+ "topic": "Datos e informes",
+ "theory": [
+  {
+   "t": "Subidas y bajadas: verbo y nombre",
+   "p": "Subir: rise, increase, grow, soar (mucho). Bajar: fall, drop, decrease, plummet (mucho). Rise–rose–risen no lleva objeto; raise–raised–raised sí: We raised prices. Con nombre: a rise in, a drop in.",
+   "x": [
+    "Sales have risen.",
+    "There was a drop in demand.",
+    "They raised salaries."
+   ],
+   "w": "Sales raised last year ✗. Sin objeto: Sales rose last year."
+  },
+  {
+   "t": "Preposiciones con cifras",
+   "p": "By = la diferencia: rose by 5%. To = el resultado: rose to 200. From… to…; at para un punto: stands at 12%, peaked at 300. Con nombre, of: a rise of 5%.",
+   "x": [
+    "Costs fell by 10%, from 200 to 180.",
+    "Unemployment stands at 8%."
+   ],
+   "w": "Costs fell a 10% ✗. Se dice: fell by 10%."
+  },
+  {
+   "t": "Cómo de rápido o de grande",
+   "p": "Adverbio con verbo: rose slightly, steadily, sharply, dramatically. Adjetivo con nombre: a slight, steady, sharp, dramatic rise.",
+   "x": [
+    "Profits fell sharply. = There was a sharp fall in profits."
+   ],
+   "w": "Profits fell sharp ✗. Con verbo, adverbio: fell sharply."
+  },
+  {
+   "t": "Interpretar con prudencia",
+   "p": "Para no afirmar de más: appear to, tend to, may, suggest that. This suggests that… es más prudente que This proves that… Fracciones: two thirds of customers; one in five people.",
+   "x": [
+    "The figures suggest that younger clients prefer the app."
+   ],
+   "w": "The datas show ✗. Data no lleva -s: The data show, o shows."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Exports ___ sharply in the second quarter.",
+   "o": [
+    "rose",
+    "raised",
+    "were risen",
+    "have raise"
+   ],
+   "w": "Sin objeto: rise, rose.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Costs went up ___ 3%, from 100 to 103 euros.",
+   "o": [
+    "by",
+    "to",
+    "at",
+    "of"
+   ],
+   "w": "La diferencia: by.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There has been a ___ fall in complaints.",
+   "o": [
+    "steady",
+    "steadily",
+    "stead",
+    "steadiness"
+   ],
+   "w": "Adjetivo con nombre: steady.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Visits ___ at 40,000 in July and then began to fall.",
+   "o": [
+    "peaked",
+    "raised",
+    "grew",
+    "climbed"
+   ],
+   "w": "Peak at = alcanzar el máximo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We saw an increase ___ 12% in online orders.",
+   "a": [
+    "of"
+   ],
+   "w": "Nombre + of + cifra.",
+   "h": "Con el verbo sería by.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Sales dropped ___ (slight) after the holidays.",
+   "a": [
+    "slightly"
+   ],
+   "w": "Con verbo, adverbio: slightly.",
+   "h": "Acaba en -ly.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which is the most careful conclusion? “The results ___ that the campaign worked.”",
+   "o": [
+    "suggest",
+    "prove",
+    "guarantee",
+    "confirm"
+   ],
+   "w": "Suggest no afirma de más.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "One ___ five customers never opens our emails.",
+   "o": [
+    "in",
+    "of",
+    "from",
+    "to"
+   ],
+   "w": "One in five = 1 de cada 5.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Profits fell dramatically.",
+   "st": "There was a",
+   "a": [
+    "dramatic fall in profits"
+   ],
+   "w": "Adverbio + verbo = adjetivo + nombre + in.",
+   "h": "Usa fall in.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The price was 50 euros and now it's 60. (by)",
+   "st": "The price has risen",
+   "a": [
+    "by 10 euros",
+    "by ten euros",
+    "by 20%",
+    "by 20 %"
+   ],
+   "w": "By + diferencia.",
+   "h": "Calcula la diferencia.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There was a slight increase in demand.",
+   "st": "Demand",
+   "a": [
+    "increased slightly",
+    "rose slightly"
+   ],
+   "w": "Adjetivo + nombre = verbo + adverbio.",
+   "h": "Usa slightly.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The survey proves that people prefer paper. (más prudente)",
+   "st": "The survey appears",
+   "a": [
+    "to show that people prefer paper",
+    "to suggest that people prefer paper",
+    "to indicate that people prefer paper"
+   ],
+   "w": "Appear to + verbo suaviza la afirmación.",
+   "h": "Sigue con to show.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The month nobody bought umbrellas",
+  "text": [
+   "In March, sales at the umbrella company Drayton's fell by 38 per cent. The report that landed on the managing director's desk ran to fourteen pages, included nine charts, and concluded that customers were losing interest in umbrellas. It recommended closing two shops. Fortunately for the staff of those shops, somebody asked the new trainee to check the page numbers.",
+   "Wen Harcourt, twenty-three, had been with the firm for eleven days. She noticed that the figures compared March with February, when it had rained on twenty-four days out of twenty-eight. She also noticed that the vertical axis on the most alarming chart didn't start at zero, so that a modest dip looked like the edge of a cliff. When she set March against the same month in the previous five years, the picture changed completely. Sales were up by 4 per cent.",
+   "“Nobody had lied,” says the director, Fergus Drayton. “That's what frightened me. Every number in the report was accurate.” Since then, no chart may be shown in the company unless the person presenting it can answer three questions: compared with what, over what period, and who did we forget to ask? The last one has proved the most awkward. It emerged, for instance, that the customer survey had only been sent to people who had already bought an umbrella.",
+   "Harcourt now runs a small team of analysts, although she is wary of the title. She keeps the original chart, cliff and all, framed above her desk. The two shops are still open, and one of them has become the most profitable in the country. Visitors sometimes ask her what the numbers say. “Nothing,” she answers. “They're waiting to be asked properly.” In April, for the record, sales fell again, by 6 per cent. It had been a beautiful spring, and this time nobody wrote a report."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had the original report recommended?",
+    "o": [
+     "Shutting two of the shops",
+     "Sending out a new survey",
+     "Hiring more trainees",
+     "Lowering the price of umbrellas"
+    ],
+    "w": "“It recommended closing two shops.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was the comparison with February misleading?",
+    "o": [
+     "February had been unusually wet.",
+     "February is a shorter month.",
+     "February's figures were false.",
+     "February's sales were very low."
+    ],
+    "w": "Llovió “twenty-four days out of twenty-eight”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What frightened the director?",
+    "o": [
+     "Correct data had led to a wrong conclusion.",
+     "An employee had falsified some of the figures.",
+     "The company was losing more money than he thought.",
+     "A trainee knew more about sales than he did."
+    ],
+    "w": "“Every number in the report was accurate.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “careful because you don't completely trust something”.",
+    "a": [
+     "wary"
+    ],
+    "w": "Wary = receloso: “wary of the title”.",
+    "h": "Va seguido de of."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did nobody write a report in April?",
+    "o": [
+     "They understood that the weather explained the fall.",
+     "They were too busy opening a third shop in spring.",
+     "They had decided not to look at figures any longer.",
+     "They didn't want the director to discover the problem."
+    ],
+    "w": "“It had been a beautiful spring”: es normal vender menos."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Read me the slide",
+  "lines": [
+   [
+    "f",
+    "Before you present this to the board, Marcus, let me ask what they'll ask. What does the blue line show?"
+   ],
+   [
+    "m",
+    "Customer satisfaction. It's risen steadily, from seventy-one to eighty-four per cent."
+   ],
+   [
+    "f",
+    "Over what period?"
+   ],
+   [
+    "m",
+    "Eighteen months."
+   ],
+   [
+    "f",
+    "And the red one, which has fallen off a cliff?"
+   ],
+   [
+    "m",
+    "The number of people who answer the survey. It's dropped from nine thousand to… eleven hundred."
+   ],
+   [
+    "f",
+    "So the satisfied customers might simply be the ones who are still answering."
+   ],
+   [
+    "m",
+    "Oh. I hadn't thought of that."
+   ],
+   [
+    "f",
+    "They will. Have you got any other evidence?"
+   ],
+   [
+    "m",
+    "Complaints are down by roughly a third."
+   ],
+   [
+    "f",
+    "That's better. Lead with that. And be careful with “proves” on slide four."
+   ],
+   [
+    "m",
+    "“Suggests”?"
+   ],
+   [
+    "f",
+    "“Suggests” is good. And what's this figure here, two hundred per cent?"
+   ],
+   [
+    "m",
+    "That's the growth in Portugal."
+   ],
+   [
+    "f",
+    "From what to what?"
+   ],
+   [
+    "m",
+    "From one client to three."
+   ],
+   [
+    "f",
+    "Marcus."
+   ],
+   [
+    "m",
+    "I'll take it out."
+   ],
+   [
+    "f",
+    "No, leave it in, and say it with a smile. They'll trust the rest."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has happened to customer satisfaction?",
+    "o": [
+     "It has gone up gradually.",
+     "It has gone down sharply.",
+     "It has stayed the same.",
+     "It has gone up suddenly."
+    ],
+    "w": "“It's risen steadily.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the red line a problem?",
+    "o": [
+     "Far fewer people are answering the survey.",
+     "Far fewer people are buying the product.",
+     "It shows that complaints are increasing.",
+     "It was drawn with the wrong figures."
+    ],
+    "w": "De nueve mil a mil cien respuestas: “the number of people who answer the survey”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The woman prefers the word “___” to “proves”.",
+    "a": [
+     "suggests"
+    ],
+    "w": "“Suggests” is good.",
+    "h": "Es más prudente."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which data does she want him to present first?",
+    "o": [
+     "The fall in complaints",
+     "The growth in Portugal",
+     "The results of the survey",
+     "The number of employees"
+    ],
+    "w": "“Complaints are down by roughly a third.” “Lead with that.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she tell him to keep the figure for Portugal?",
+    "o": [
+     "Being honest about it will make him credible.",
+     "It's the most impressive result of the year.",
+     "The board has asked for that information.",
+     "There's no time to change the presentation."
+    ],
+    "w": "Si lo cuenta con humor, “They'll trust the rest”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "a sharp rise",
+   "p": "ə ˌʃɑːp ˈraɪz",
+   "m": "una subida brusca",
+   "x": "We've seen [a sharp rise] in orders.",
+   "i": "a sudden, large increase",
+   "c": [
+    0.2,
+    3.95
+   ]
+  },
+  {
+   "e": "level off",
+   "p": "ˌlevl ˈɒf",
+   "m": "estabilizarse",
+   "x": "We expect demand to [level off] in May.",
+   "i": "stop rising",
+   "c": [
+    4.4,
+    8.35
+   ]
+  },
+  {
+   "e": "a rough estimate",
+   "p": "ə ˌrʌf ˈestɪmət",
+   "m": "un cálculo aproximado",
+   "x": "It's only [a rough estimate], but it'll cost about two thousand.",
+   "i": "a number that may not be exact",
+   "c": [
+    8.8,
+    14.31
+   ]
+  },
+  {
+   "e": "year on year",
+   "p": "ˌjɪər ɒn ˈjɪə",
+   "m": "interanual, respecto al año anterior",
+   "x": "Sales are up 4% [year on year].",
+   "i": "compared with last year",
+   "c": [
+    14.76,
+    18.81
+   ]
+  },
+  {
+   "e": "break even",
+   "p": "ˌbreɪk ˈiːvn",
+   "m": "cubrir gastos",
+   "x": "We hope to [break even] in the second year.",
+   "i": "cover our costs",
+   "c": [
+    19.26,
+    23.19
+   ]
+  },
+  {
+   "e": "in the red",
+   "p": "ɪn ðə ˈred",
+   "m": "en números rojos",
+   "x": "The company was [in the red] for years.",
+   "i": "losing money",
+   "c": [
+    23.64,
+    27.48
+   ]
+  },
+  {
+   "e": "skew the results",
+   "p": "ˌskjuː ðə rɪˈzʌlts",
+   "m": "sesgar los resultados",
+   "x": "A small sample can [skew the results].",
+   "i": "make the data unreliable",
+   "c": [
+    27.93,
+    31.72
+   ]
+  },
+  {
+   "e": "crunch the numbers",
+   "p": "ˌkrʌntʃ ðə ˈnʌmbəz",
+   "m": "hacer números",
+   "x": "Let me [crunch the numbers] and call you back.",
+   "i": "do the calculations",
+   "c": [
+    32.17,
+    36.4
+   ]
+  },
+  {
+   "e": "exceed expectations",
+   "p": "ɪkˌsiːd ˌekspekˈteɪʃnz",
+   "m": "superar las expectativas",
+   "x": "The launch managed to [exceed expectations].",
+   "i": "go better than anybody thought",
+   "c": [
+    36.85,
+    41.7
+   ]
+  },
+  {
+   "e": "quarterly report",
+   "p": "ˌkwɔːtəli rɪˈpɔːt",
+   "m": "informe trimestral",
+   "x": "The [quarterly report] is due on Monday.",
+   "i": "document we produce every three months",
+   "c": [
+    42.15,
+    46.38
+   ]
+  },
+  {
+   "e": "the bottom line",
+   "p": "ðə ˌbɒtəm ˈlaɪn",
+   "m": "lo esencial; el resultado final",
+   "x": "[The bottom line] is that we need more staff.",
+   "i": "The most important thing",
+   "c": [
+    46.83,
+    50.59
+   ]
+  },
+  {
+   "e": "a drop in demand",
+   "p": "ə ˌdrɒp ɪn dɪˈmɑːnd",
+   "m": "un descenso de la demanda",
+   "x": "There's been [a drop in demand] since summer.",
+   "i": "less interest from buyers",
+   "c": [
+    51.04,
+    55.17
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a business you would like to start?",
+  "who": "Tony, del Reino Unido, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-022-Tony-UK-What-Business.htm",
+  "embed": "https://player.vimeo.com/video/1119042782?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What business would Tony like to open?",
+    "o": [
+     "A live music venue",
+     "A record shop",
+     "A music school",
+     "A recording studio"
+    ],
+    "w": "Un local de música en directo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How big would it be?",
+    "o": [
+     "Quite small: 200 or 300 people",
+     "Very large: thousands of people",
+     "Tiny: fewer than 50 people",
+     "He hasn't thought about it"
+    ],
+    "w": "Pequeño, para 200 o 300 personas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does he think places like that matter?",
+    "o": [
+     "They keep the local music scene alive.",
+     "They make a lot of money for their owners.",
+     "They bring tourists to the big cities.",
+     "They give work to famous musicians."
+    ],
+    "w": "Cada ciudad necesita una escena musical viva."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often would there be concerts?",
+    "o": [
+     "Four or five nights a week",
+     "Every single night",
+     "Only at weekends",
+     "Once or twice a month"
+    ],
+    "w": "4 o 5 noches por semana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "He would invite bands from “further afield”. That means…",
+    "o": [
+     "from more distant places",
+     "from farms nearby",
+     "from open-air festivals",
+     "from later in the year"
+    ],
+    "w": "Further afield = de más lejos."
+   }
+  ]
+ }
+}

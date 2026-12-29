@@ -1,0 +1,593 @@
+{
+ "id": "u54",
+ "title": "Look after yourself",
+ "topic": "Should, must y have to",
+ "theory": [
+  {
+   "t": "Should y shouldn't: consejos",
+   "p": "Should + verbo sin to: es una buena idea. Shouldn't: no es una buena idea. Es igual con todas las personas.",
+   "x": [
+    "You should drink water.",
+    "You shouldn't smoke."
+   ],
+   "w": "You should to sleep ✗. Sin to: You should sleep."
+  },
+  {
+   "t": "Have to: es necesario",
+   "p": "Have to + verbo. Con he, she e it: has to. Para preguntar: Do you have to…?",
+   "x": [
+    "I have to work today.",
+    "She has to take a pill.",
+    "Do you have to go?"
+   ],
+   "w": "He have to study ✗. Con he: He has to study."
+  },
+  {
+   "t": "Don't have to: no hace falta",
+   "p": "Significa que no es necesario, pero puedes hacerlo si quieres. Con he, she e it: doesn't have to.",
+   "x": [
+    "You don't have to pay. It's free.",
+    "He doesn't have to work on Sundays."
+   ],
+   "w": "You haven't to pay ✗. Se dice: You don't have to pay."
+  },
+  {
+   "t": "Must y mustn't: normas",
+   "p": "Must: es obligatorio. Mustn't: está prohibido. Se ven mucho en carteles. Van sin to.",
+   "x": [
+    "You must stop at a red light.",
+    "You mustn't use your phone here."
+   ],
+   "w": "You mustn't to eat here ✗. Sin to: You mustn't eat here."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You look tired. You ___ go to bed.",
+   "o": [
+    "should",
+    "should to",
+    "shouldn't",
+    "has to"
+   ],
+   "w": "Un consejo: should + verbo.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My brother ___ to wear glasses.",
+   "o": [
+    "has",
+    "have",
+    "must",
+    "should"
+   ],
+   "w": "Con he: has to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ swim here. It's dangerous!",
+   "o": [
+    "mustn't",
+    "must",
+    "have to",
+    "don't have"
+   ],
+   "w": "Está prohibido: mustn't.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's Sunday. I ___ get up early!",
+   "o": [
+    "don't have to",
+    "have to",
+    "must",
+    "should"
+   ],
+   "w": "No hace falta: don't have to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You ___ (should, negative) eat so many sweets.",
+   "a": [
+    "shouldn't",
+    "should not"
+   ],
+   "w": "No es buena idea: shouldn't.",
+   "h": "Es la negación de should.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "___ (you, have to) work tomorrow? “Yes, I do.”",
+   "a": [
+    "do you have to"
+   ],
+   "w": "La respuesta con do indica la pregunta: Do you have to…?",
+   "h": "Empieza con do.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Emma ___ have to cook. We've got pizza.",
+   "o": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "hasn't"
+   ],
+   "w": "Con she: doesn't have to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“No food in the library.” You ___ here.",
+   "o": [
+    "mustn't eat",
+    "don't have to eat",
+    "mustn't to eat",
+    "must eat"
+   ],
+   "w": "Está prohibido: mustn't.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's a good idea to see a doctor.",
+   "st": "You",
+   "a": [
+    "should see a doctor"
+   ],
+   "w": "Un consejo: should.",
+   "h": "Usa should.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's necessary for Ana to take the bus.",
+   "st": "Ana",
+   "a": [
+    "has to take the bus",
+    "must take the bus"
+   ],
+   "w": "Es necesario: has to.",
+   "h": "Usa has to.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't necessary to bring a towel.",
+   "st": "You",
+   "a": [
+    "don't have to bring a towel",
+    "do not have to bring a towel"
+   ],
+   "w": "No es necesario: don't have to.",
+   "h": "Usa don't have to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Running is not allowed near the pool.",
+   "st": "You",
+   "a": [
+    "mustn't run near the pool",
+    "must not run near the pool",
+    "can't run near the pool"
+   ],
+   "w": "Está prohibido: mustn't.",
+   "h": "Usa mustn't.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Doctor Lola's advice",
+  "text": [
+   "Every Thursday, Doctor Lola answers questions on local radio. She has only three rules. “You have to be honest, you have to be quick, and you mustn't ask me about cats. I'm not that type of doctor!”",
+   "This week, a taxi driver called. “My back hurts every evening,” he said. “Do I have to stop working?” Doctor Lola laughed. “No, you don't have to stop working. But you should stop your car every hour and walk for five minutes. And you shouldn't carry your phone in your back pocket!”",
+   "Then a student said, “I can't sleep before exams.” “You shouldn't study in bed,” the doctor answered. “Your bed is for sleeping. And if you can't sleep, get up. Have a glass of milk and read something boring.”",
+   "The last call was from a small boy. “My grandad has to take a pill at eight, but he always forgets,” he said. “What should I do?” Doctor Lola was quiet for a second. “You should call him every day at eight,” she said. “It's the best medicine for both of you.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When is Doctor Lola on the radio?",
+    "o": [
+     "On Thursdays",
+     "Every day",
+     "On Tuesdays",
+     "At the weekend"
+    ],
+    "w": "“Every Thursday, Doctor Lola answers questions.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the taxi driver's problem?",
+    "o": [
+     "His back hurts.",
+     "He can't sleep.",
+     "He forgets his pills.",
+     "His cat is ill."
+    ],
+    "w": "“My back hurts every evening.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What shouldn't the student do?",
+    "o": [
+     "Study in bed",
+     "Drink milk",
+     "Read a book",
+     "Get up at night"
+    ],
+    "w": "“You shouldn't study in bed.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a small place in your trousers for keys or money”.",
+    "a": [
+     "pocket"
+    ],
+    "w": "Pocket = bolsillo: “in your back pocket”.",
+    "h": "El taxista lleva ahí el móvil."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is the phone call good for both of them?",
+    "o": [
+     "They can talk every day.",
+     "The boy has to take a pill too.",
+     "The grandad is a doctor.",
+     "The boy can't sleep."
+    ],
+    "w": "El abuelo se acuerda de la pastilla y los dos hablan a diario."
+   }
+  ]
+ },
+ "listening": {
+  "title": "At the chemist's",
+  "lines": [
+   [
+    "m",
+    "Good evening. Can I help you?"
+   ],
+   [
+    "f",
+    "Yes, please. I've got a terrible headache, and my throat hurts."
+   ],
+   [
+    "m",
+    "Have you got a temperature?"
+   ],
+   [
+    "f",
+    "No, I haven't. I think it's only a cold."
+   ],
+   [
+    "m",
+    "OK. You should take these. One after every meal."
+   ],
+   [
+    "f",
+    "Do I have to take them for a long time?"
+   ],
+   [
+    "m",
+    "Three days. You mustn't take more than three a day. That's very important."
+   ],
+   [
+    "f",
+    "Can I go to work?"
+   ],
+   [
+    "m",
+    "You should stay at home tomorrow and rest."
+   ],
+   [
+    "f",
+    "I can't! I have to sing on Saturday."
+   ],
+   [
+    "m",
+    "Then you shouldn't speak much. And drink hot tea with honey."
+   ],
+   [
+    "f",
+    "Not speak? I've got three children!"
+   ],
+   [
+    "m",
+    "Then you should write very big letters!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What hurts?",
+    "o": [
+     "Her head and her throat",
+     "Her back",
+     "Her leg",
+     "Her stomach"
+    ],
+    "w": "“I've got a terrible headache, and my throat hurts.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many can she take a day?",
+    "o": [
+     "Three",
+     "One",
+     "Five",
+     "Ten"
+    ],
+    "w": "“You mustn't take more than three a day.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "She should drink hot tea with ___.",
+    "a": [
+     "honey"
+    ],
+    "w": "“Drink hot tea with honey.”",
+    "h": "Es dulce y lo hacen las abejas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does she have to do on Saturday?",
+    "o": [
+     "Sing",
+     "Work in a shop",
+     "Visit a doctor",
+     "Travel"
+    ],
+    "w": "“I have to sing on Saturday.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is it difficult for her not to speak?",
+    "o": [
+     "She has three children.",
+     "She likes speaking.",
+     "She can't write.",
+     "She lives alone."
+    ],
+    "w": "“I've got three children!”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "have a headache",
+   "p": "ˌhæv ə ˈhedeɪk",
+   "m": "tener dolor de cabeza",
+   "x": "I [have a headache]. Can you turn off the music?",
+   "i": "feel pain in my head",
+   "c": [
+    0.2,
+    4.49
+   ]
+  },
+  {
+   "e": "feel better",
+   "p": "ˌfiːl ˈbetə",
+   "m": "sentirse mejor",
+   "x": "Do you [feel better] today?",
+   "i": "not be as ill as before",
+   "c": [
+    4.94,
+    8.83
+   ]
+  },
+  {
+   "e": "go to the doctor",
+   "p": "ˌɡəʊ tə ðə ˈdɒktə",
+   "m": "ir al médico",
+   "x": "You should [go to the doctor].",
+   "i": "visit a person who helps when I'm ill",
+   "c": [
+    9.28,
+    12.23
+   ]
+  },
+  {
+   "e": "take a pill",
+   "p": "ˌteɪk ə ˈpɪl",
+   "m": "tomar una pastilla",
+   "x": "I have to [take a pill] every morning.",
+   "i": "have a small medicine with water",
+   "c": [
+    12.68,
+    17.44
+   ]
+  },
+  {
+   "e": "drink water",
+   "p": "ˌdrɪŋk ˈwɔːtə",
+   "m": "beber agua",
+   "x": "It's hot, so [drink water].",
+   "i": "have a glass of something from the tap",
+   "c": [
+    17.89,
+    22.03
+   ]
+  },
+  {
+   "e": "what's wrong?",
+   "p": "ˌwɒts ˈrɒŋ",
+   "m": "¿qué te pasa?, ¿qué va mal?",
+   "x": "You look ill. [What's wrong]?",
+   "i": "Have you got a problem?",
+   "a": [
+    "what is wrong"
+   ],
+   "c": [
+    22.48,
+    27.12
+   ]
+  },
+  {
+   "e": "I'm sorry",
+   "p": "aɪm ˈsɒri",
+   "m": "lo siento",
+   "x": "[I'm sorry]. I broke your cup.",
+   "i": "I feel bad about that",
+   "a": [
+    "I am sorry"
+   ],
+   "c": [
+    27.57,
+    31.45
+   ]
+  },
+  {
+   "e": "my back hurts",
+   "p": "maɪ ˈbæk hɜːts",
+   "m": "me duele la espalda",
+   "x": "I can't carry this. [My back hurts].",
+   "i": "I feel pain between my neck and my legs",
+   "c": [
+    31.9,
+    37.41
+   ]
+  },
+  {
+   "e": "do exercise",
+   "p": "ˌduː ˈeksəsaɪz",
+   "m": "hacer ejercicio",
+   "x": "You should [do exercise] three times a week.",
+   "i": "move my body to be healthy",
+   "c": [
+    37.86,
+    42.59
+   ]
+  },
+  {
+   "e": "no smoking",
+   "p": "ˌnəʊ ˈsməʊkɪŋ",
+   "m": "prohibido fumar",
+   "x": "The sign says “[No smoking]”.",
+   "i": "cigarettes aren't allowed here",
+   "c": [
+    43.04,
+    47.46
+   ]
+  },
+  {
+   "e": "every four hours",
+   "p": "ˌevri fɔːr ˈaʊəz",
+   "m": "cada cuatro horas",
+   "x": "Take this [every four hours].",
+   "i": "at eight, at twelve, at four…",
+   "c": [
+    47.91,
+    52.32
+   ]
+  },
+  {
+   "e": "healthy food",
+   "p": "ˌhelθi ˈfuːd",
+   "m": "comida sana",
+   "x": "Fruit and fish are [healthy food].",
+   "i": "things to eat that are good for me",
+   "c": [
+    52.77,
+    57.4
+   ]
+  }
+ ],
+ "video": {
+  "title": "What food is not healthy?",
+  "who": "Nerry, de Belice, menos de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-017-NERRY-WHAT-FOOD-NOT-HEALTHY.htm",
+  "embed": "https://player.vimeo.com/video/1057720576?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What food does Nerry talk about?",
+    "o": [
+     "Chicken wings",
+     "Chocolate",
+     "Ice cream",
+     "Hamburgers"
+    ],
+    "w": "Habla de las alitas de pollo fritas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why aren't they healthy?",
+    "o": [
+     "They have a lot of oil.",
+     "They are very cold.",
+     "They have a lot of sugar.",
+     "They are very small."
+    ],
+    "w": "Se fríen en aceite y quedan grasientas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Nerry make them healthier?",
+    "o": [
+     "She uses an air fryer.",
+     "She eats them with rice.",
+     "She buys them in a restaurant.",
+     "She cooks them in water."
+    ],
+    "w": "Las hace en la freidora de aire, sin aceite."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Nerry think about her chicken wings?",
+    "o": [
+     "They are delicious.",
+     "They are expensive.",
+     "They are too hot.",
+     "They are difficult to make."
+    ],
+    "w": "Dice que quedan muy ricas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Greasy” food has a lot of…",
+    "o": [
+     "oil or fat",
+     "salt",
+     "water",
+     "colour"
+    ],
+    "w": "Greasy = grasiento."
+   }
+  ]
+ }
+}

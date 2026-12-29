@@ -1,0 +1,100 @@
+{
+ "id": "u88",
+ "topic": "Participles and nominalisation",
+ "who": "Billy, from South Africa, about 2 minutes",
+ "theory": [
+  {
+   "t": "Participles that shorten a clause",
+   "p": "Active: Walking home, I saw it (= while I was walking). Passive: Seen from afar, it looks small (= if it is seen). Earlier: Having finished, she left. Negative: Not knowing what to say, I smiled.",
+   "w": "Having not eaten ✗ (unnatural). Better: Not having eaten."
+  },
+  {
+   "t": "The dangling participle",
+   "p": "The subject of the participle must be the subject of the main clause. If not, the meaning is absurd. Solution: change the subject or use a full clause.",
+   "w": "Walking home, a branch hit me ✗ (was the branch walking?)."
+  },
+  {
+   "t": "Its own subject, and with + participle",
+   "p": "In formal or literary texts, the participle can have its own subject: The meeting over, they left. Weather permitting, we'll sail. More common: with + noun + participle.",
+   "w": "With the lights were off ✗. No finite verb: With the lights off."
+  },
+  {
+   "t": "Nominalisation: from verb to noun",
+   "p": "It condenses and sounds academic: They decided to close it, which surprised us = The decision to close it surprised us. Watch the prepositions: a rise in, demand for, reliance on, failure to. Too much of it makes a text heavy.",
+   "w": "His refuse to answer ✗. The noun is refusal."
+  }
+ ],
+ "grammar": [
+  "Passive: the fields are seen.",
+  "An earlier action: having read.",
+  "The person who opens is she: the same subject.",
+  "Noun from insist: insistence on.",
+  [
+   "Not + -ing for the reason.",
+   "Not goes first."
+  ],
+  "With + noun + -ing.",
+  [
+   "A rise in + what goes up.",
+   "It is a two-letter preposition."
+  ],
+  "Fixed expression: weather permitting.",
+  [
+   "Earlier passive: having been + participle.",
+   "Use been warned."
+  ],
+  [
+   "Fail to → failure to.",
+   "Continue with to."
+  ],
+  [
+   "Refuse to → refusal to.",
+   "Continue with to."
+  ],
+  [
+   "With + noun + -ing.",
+   "Use running."
+  ]
+ ],
+ "reading": [
+  "“The streets are too wide for the houses.”",
+  "They did not think of the wind: doors, hedges and conversations.",
+  [
+   "Weary: “rather weary of them”.",
+   "It is followed by of."
+  ],
+  "It came later, and the reservoir “was good for tourism”.",
+  "She moves without protest: “Nobody lives there”."
+ ],
+ "listening": [
+  "“People are hats with feet.”",
+  "He thought something had happened, but she was on holiday: “She came back with a tan”.",
+  [
+   "“Windy days are for Russian novels.”",
+   "It is an adjective about the weather."
+  ],
+  "“They all get to the traffic lights at the same time.”",
+  "For him the ninth floor is too low: “You can see their faces”."
+ ],
+ "video": [
+  "Rich people move into a poor area, which becomes more modern.",
+  "Families who have lived there for years have to move as rents go up.",
+  "It benefits the economy and housing, but not always the citizens.",
+  "Be considerate of the people who have lived there.",
+  "Displaced = forced to move away."
+ ],
+ "vocab": [
+  "show how important something really is",
+  "from a place that isn't near",
+  "a view from high above",
+  "when you consider everything",
+  "forget what is important",
+  "be too worried about details to understand the whole",
+  "be very close to",
+  "measured in a straight line",
+  "be easy to notice",
+  "if it doesn't rain or snow too much",
+  "seem important and worrying",
+  "completely unlike"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "u64",
+ "topic": "Basic reported speech and phrasal verbs",
+ "who": "Lilit, from Armenia, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Reporting: the tense moves back",
+   "p": "Is becomes was; have becomes had; will becomes would; can becomes could. Pronouns change too: “I'm tired” → He said he was tired.",
+   "w": "He said that he is tired yesterday ✗. Move back: he was tired."
+  },
+  {
+   "t": "Say and tell",
+   "p": "Tell needs the person: She told me. Say has no person after it: She said that… If you name the person, say to me.",
+   "w": "She said me ✗. With a person: She told me."
+  },
+  {
+   "t": "Requests and orders: ask, tell + to",
+   "p": "Tell or ask + person + to + verb. Negative: not to. She told me not to worry.",
+   "w": "He told me don't go ✗. Say: He told me not to go."
+  },
+  {
+   "t": "Phrasal verbs about friends",
+   "p": "A phrasal verb is a verb + particle, and the meaning changes. A pronoun goes in the middle: call me back, not call back me.",
+   "w": "Call back me ✗. The pronoun goes in the middle: Call me back."
+  }
+ ],
+ "grammar": [
+  "Am becomes was.",
+  "There is a person (me): told.",
+  "Told me + to + verb.",
+  "The pronoun goes in the middle.",
+  [
+   "Will becomes would.",
+   "Will changes."
+  ],
+  [
+   "Negative: not to + verb.",
+   "Three words."
+  ],
+  "No person: said.",
+  "Make up = become friends again.",
+  [
+   "Have becomes had.",
+   "Change have."
+  ],
+  [
+   "Can't becomes couldn't.",
+   "Change can't."
+  ],
+  [
+   "A negative order: told me not to.",
+   "Use not to."
+  ],
+  [
+   "With a person: told me.",
+   "Use told me."
+  ]
+ ],
+ "reading": [
+  "“We only want to plant some grass.”",
+  "Sell and seed sounded similar: “the bus was noisy”.",
+  "“He had seen a helicopter.”",
+  [
+   "Slippers: “came out in his slippers”.",
+   "The mayor was wearing them."
+  ],
+  "They came to complain, and in the end they built a playground."
+ ],
+ "listening": [
+  "“He didn't want to come on the trip.”",
+  "“The trip costs eighty pounds.”",
+  [
+   "“A dentist's appointment.”",
+   "This person looks after your teeth."
+  ],
+  "It is forty pounds a day: “Two Saturdays, and it's done!”",
+  "Her uncle hasn't asked yet: “He will in five minutes”."
+ ],
+ "video": [
+  "A friend was 25 years old.",
+  "They rented a house in the countryside.",
+  "There were no neighbours around to complain.",
+  "They played card games and board games.",
+  "Stay the night = sleep there."
+ ],
+ "vocab": [
+  "stop being friends with",
+  "become friends again",
+  "see how two things aren't the same",
+  "get information",
+  "give a message to another person",
+  "wait a moment",
+  "words before a true opinion",
+  "without telling me",
+  "learn more about a person",
+  "have a friendly relationship",
+  "talk louder",
+  "what is happening"
+ ]
+}

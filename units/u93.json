@@ -1,0 +1,579 @@
+{
+ "id": "u93",
+ "title": "My story so far",
+ "topic": "Reto: mezclar presente, pasado y futuro",
+ "theory": [
+  {
+   "t": "Presente: lo que haces y lo que estás haciendo",
+   "p": "Present simple para costumbres: I live in Madrid. Present continuous para ahora: I'm cooking. Con he, she e it, el simple lleva -s.",
+   "x": [
+    "She works in a bank. Today she's working at home."
+   ],
+   "w": "She is work today ✗. Falta -ing: She is working today."
+  },
+  {
+   "t": "Pasado: lo que terminó",
+   "p": "Verbo con -ed o irregular: worked, went. En preguntas y negaciones, did y verbo normal: Did you go? I didn't go.",
+   "x": [
+    "I went to Rome in 2020.",
+    "Where did you stay?"
+   ],
+   "w": "I didn't went ✗. Con didn't, verbo normal: I didn't go."
+  },
+  {
+   "t": "Futuro: planes y promesas",
+   "p": "Be going to para planes: I'm going to study. Will para decidir ahora, prometer o predecir: I'll help you.",
+   "x": [
+    "We're going to move in May.",
+    "It will be great!"
+   ],
+   "w": "I will to help you ✗. Will sin to: I will help you."
+  },
+  {
+   "t": "La palabra que te da la pista",
+   "p": "Every day, usually: presente. Now, at the moment: continuous. Yesterday, last, ago: pasado. Tomorrow, next: futuro.",
+   "x": [
+    "I usually walk, but yesterday I took a taxi. Tomorrow I'm going to cycle."
+   ],
+   "w": "Yesterday I go to the cinema ✗. Con yesterday, pasado: I went."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Look! Your sister ___ on the table!",
+   "o": [
+    "is dancing",
+    "dances",
+    "danced",
+    "dance"
+   ],
+   "w": "Look!: ocurre ahora.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ this house ten years ago.",
+   "o": [
+    "bought",
+    "buy",
+    "are buying",
+    "will buy"
+   ],
+   "w": "Ago = pasado: bought.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Next year I ___ Italian. I've got the book already!",
+   "o": [
+    "am going to learn",
+    "learned",
+    "learn",
+    "was learning"
+   ],
+   "w": "Un plan: be going to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He ___ his mother every Sunday.",
+   "o": [
+    "calls",
+    "is calling",
+    "calling",
+    "call"
+   ],
+   "w": "Every Sunday = costumbre, con -s.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Where ___ (you, be) last night?",
+   "a": [
+    "were you"
+   ],
+   "w": "Be en pasado, y el verbo va delante.",
+   "h": "No uses did con be.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My brother ___ (not, like) fish.",
+   "a": [
+    "doesn't like",
+    "does not like"
+   ],
+   "w": "He + doesn't + verbo normal.",
+   "h": "Usa doesn't.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“The bag is heavy!” “Wait, I ___ (carry) it for you.”",
+   "a": [
+    "will carry",
+    "'ll carry"
+   ],
+   "w": "Decides ahora: will.",
+   "h": "Usa will.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "What ___ at the moment?",
+   "o": [
+    "are you doing",
+    "do you do",
+    "did you do",
+    "you are doing"
+   ],
+   "w": "At the moment = continuous, con are delante.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I see my aunt every day. (yesterday)",
+   "st": "Yesterday I",
+   "a": [
+    "saw my aunt"
+   ],
+   "w": "Pasado de see: saw.",
+   "h": "See es irregular.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They went by train. (pregunta)",
+   "st": "How",
+   "a": [
+    "did they go"
+   ],
+   "w": "How did + they + go?",
+   "h": "Usa did y el verbo normal.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I play tennis. (My daughter)",
+   "st": "My daughter",
+   "a": [
+    "plays tennis"
+   ],
+   "w": "She + -s.",
+   "h": "No olvides la -s.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Our plan is to visit Lisbon. (going)",
+   "st": "We're",
+   "a": [
+    "going to visit lisbon"
+   ],
+   "w": "Be going to + verbo.",
+   "h": "Usa going to.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The blue suitcase",
+  "text": [
+   "Mina is seventy and she is writing the story of her life. She isn't writing it on paper. She is painting it on an old blue suitcase, with one small picture for every important day.",
+   "The first picture is a boat. When she was nine, Mina's family left their island and went to live in Glasgow. She didn't speak English. The second picture is a red coat. A girl in her class gave it to her on a cold morning, and they are still best friends.",
+   "There is a guitar, because she played in a band. There are three babies and one very big fish. “I didn't catch it,” she says. “It jumped into my boat. Nobody believed me!” There is also a black square. “That was a bad year,” she says. She doesn't talk about it.",
+   "There is some space on one side of the suitcase. Next month she is going to visit her island for the first time in sixty years. She will take the suitcase with her, and a small box of paint. “I'm not going to put many clothes in it,” she says. “I need the space for the story.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Mina painting her story?",
+    "o": [
+     "On a suitcase",
+     "In a book",
+     "On a wall",
+     "On a boat"
+    ],
+    "w": "“On an old blue suitcase.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Mina when she went to Glasgow?",
+    "o": [
+     "Nine",
+     "Seventy",
+     "Sixty",
+     "Three"
+    ],
+    "w": "“When she was nine.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who gave her the red coat?",
+    "o": [
+     "A girl from school",
+     "Her mother",
+     "Her daughter",
+     "A teacher"
+    ],
+    "w": "“A girl in her class gave it to her.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “land with water all around it”.",
+    "a": [
+     "island"
+    ],
+    "w": "Island = isla: “left their island”.",
+    "h": "La s no se pronuncia."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she need the space?",
+    "o": [
+     "She's going to paint more pictures.",
+     "She's going to buy new clothes.",
+     "She wants to carry a guitar.",
+     "She wants to bring back a fish."
+    ],
+    "w": "Su historia continúa: “I need the space for the story”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "A message from the past",
+  "lines": [
+   [
+    "f",
+    "Dad, I found this letter in a box. Who wrote it?"
+   ],
+   [
+    "m",
+    "Let me see. I did! I was eleven."
+   ],
+   [
+    "f",
+    "“Dear old me.” Did you write a letter to yourself?"
+   ],
+   [
+    "m",
+    "Yes. Our teacher asked us to do it. What does it say?"
+   ],
+   [
+    "f",
+    "“I'm going to be a pilot. I will have a dog and a swimming pool.”"
+   ],
+   [
+    "m",
+    "Well, I've got a dog."
+   ],
+   [
+    "f",
+    "But you don't fly planes. You drive a bus!"
+   ],
+   [
+    "m",
+    "True. But I wear a nice uniform and I drive to the airport every day."
+   ],
+   [
+    "f",
+    "“I will never eat onions.”"
+   ],
+   [
+    "m",
+    "Ha! I'm cooking onions right now."
+   ],
+   [
+    "f",
+    "Dad, I'm going to write one too. What can I say?"
+   ],
+   [
+    "m",
+    "Write what you want. And don't throw it away."
+   ],
+   [
+    "f",
+    "“Dear old me. I will have a swimming pool, and Dad is going to clean it.”"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did the father write the letter?",
+    "o": [
+     "When he was a child",
+     "Last week",
+     "When he was a pilot",
+     "Yesterday"
+    ],
+    "w": "“I was eleven.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is his job?",
+    "o": [
+     "He's a bus driver.",
+     "He's a pilot.",
+     "He's a cook.",
+     "He's a teacher."
+    ],
+    "w": "“You drive a bus!”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "He's cooking ___ now.",
+    "a": [
+     "onions"
+    ],
+    "w": "“I'm cooking onions right now.”",
+    "h": "De niño no le gustaban."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which part of the letter is true now?",
+    "o": [
+     "He's got a dog.",
+     "He's got a pool.",
+     "He flies planes.",
+     "He never eats onions."
+    ],
+    "w": "“Well, I've got a dog.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the girl want?",
+    "o": [
+     "Her father to clean her pool",
+     "Her father to be a pilot",
+     "A letter from her teacher",
+     "A new uniform"
+    ],
+    "w": "En broma: “Dad is going to clean it”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "so many years",
+   "p": "ˌsəʊ ˌmeni ˈjɪəz",
+   "m": "tantos años",
+   "x": "I lived there for [so many years]!",
+   "i": "a very long time",
+   "c": [
+    0.2,
+    4.6
+   ]
+  },
+  {
+   "e": "be from",
+   "p": "bi ˈfrɒm",
+   "m": "ser de",
+   "x": "You sound Scottish. You must [be from] Glasgow!",
+   "i": "have your home in",
+   "c": [
+    5.05,
+    10.88
+   ]
+  },
+  {
+   "e": "be a child",
+   "p": "bi ə ˈtʃaɪld",
+   "m": "ser niño",
+   "x": "It's nice to [be a child] in summer.",
+   "i": "be young",
+   "c": [
+    11.33,
+    15.83
+   ]
+  },
+  {
+   "e": "make plans",
+   "p": "ˌmeɪk ˈplænz",
+   "m": "hacer planes",
+   "x": "Let's [make plans] for the weekend.",
+   "i": "decide what to do",
+   "c": [
+    16.28,
+    21.42
+   ]
+  },
+  {
+   "e": "for the first time",
+   "p": "fə ðə ˌfɜːst ˈtaɪm",
+   "m": "por primera vez",
+   "x": "I saw snow [for the first time] in 2019.",
+   "i": "and it was new for me",
+   "c": [
+    21.87,
+    28.1
+   ]
+  },
+  {
+   "e": "write a letter",
+   "p": "ˌraɪt ə ˈletə",
+   "m": "escribir una carta",
+   "x": "I want to [write a letter] to my aunt.",
+   "i": "send some words on paper",
+   "c": [
+    28.55,
+    33.32
+   ]
+  },
+  {
+   "e": "at that time",
+   "p": "ət ˈðæt taɪm",
+   "m": "en aquella época",
+   "x": "[At that time], we didn't have a car.",
+   "i": "In those years",
+   "c": [
+    33.77,
+    38.21
+   ]
+  },
+  {
+   "e": "be happy with",
+   "p": "bi ˈhæpi wɪð",
+   "m": "estar contento con",
+   "x": "I want you to [be happy with] your room.",
+   "i": "like",
+   "c": [
+    38.66,
+    42.92
+   ]
+  },
+  {
+   "e": "remember when",
+   "p": "rɪˈmembə wen",
+   "m": "acordarse de cuando",
+   "x": "Do you [remember when] we met?",
+   "i": "think about the day",
+   "c": [
+    43.37,
+    46.46
+   ]
+  },
+  {
+   "e": "from now until",
+   "p": "frəm ˈnaʊ ənˌtɪl",
+   "m": "desde ahora hasta",
+   "x": "I'm free [from now until] Friday.",
+   "i": "today and every day before",
+   "c": [
+    46.91,
+    51.98
+   ]
+  },
+  {
+   "e": "one day",
+   "p": "ˌwʌn ˈdeɪ",
+   "m": "algún día",
+   "x": "[One day] I'm going to visit Japan.",
+   "i": "In the future",
+   "c": [
+    52.43,
+    56.29
+   ]
+  },
+  {
+   "e": "life story",
+   "p": "ˈlaɪf ˌstɔːri",
+   "m": "historia de una vida",
+   "x": "He told me his [life story] on the bus.",
+   "i": "story from birth to today",
+   "c": [
+    56.74,
+    61.73
+   ]
+  }
+ ],
+ "video": {
+  "title": "Where does your family live?",
+  "who": "Nerissa, de Filipinas, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-044-NERISSA-WHERE-FAMILY-LIVE.htm",
+  "embed": "https://player.vimeo.com/video/1057708031?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Nerissa's family live?",
+    "o": [
+     "In Cavite",
+     "In Manila",
+     "In Cebu",
+     "In London"
+    ],
+    "w": "Viven en Cavite."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How far is it from Manila?",
+    "o": [
+     "1 hour",
+     "10 minutes",
+     "5 hours",
+     "1 day"
+    ],
+    "w": "Está a 1 hora."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is different now in Cavite?",
+    "o": [
+     "There are more buildings and shops.",
+     "There are more farms and fields.",
+     "There are fewer people than before.",
+     "There isn't a park now."
+    ],
+    "w": "Antes había campos; ahora hay edificios y centros comerciales."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can you see from the park?",
+    "o": [
+     "A volcano",
+     "A river",
+     "The sea",
+     "An airport"
+    ],
+    "w": "Un volcán."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When does the family go to the park?",
+    "o": [
+     "On special days",
+     "Every morning",
+     "Only in winter",
+     "Never"
+    ],
+    "w": "En ocasiones especiales, como cumpleaños."
+   }
+  ]
+ }
+}

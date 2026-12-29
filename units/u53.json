@@ -1,0 +1,600 @@
+{
+ "id": "u53",
+ "title": "See you on Saturday?",
+ "topic": "Going to y will",
+ "theory": [
+  {
+   "t": "Going to: planes",
+   "p": "Am, is o are + going to + verbo. Para lo que ya has decidido hacer.",
+   "x": [
+    "I'm going to visit my aunt.",
+    "They're going to get married."
+   ],
+   "w": "I going to study ✗. Falta am: I'm going to study."
+  },
+  {
+   "t": "Preguntas y negativas con going to",
+   "p": "En las preguntas, am, is o are va delante. En las negativas, not detrás. Going to no cambia.",
+   "x": [
+    "Are you going to come?",
+    "He isn't going to cook.",
+    "What are you going to do?"
+   ],
+   "w": "Do you going to come? ✗. Con are: Are you going to come?"
+  },
+  {
+   "t": "Will: decidir y ofrecer en el momento",
+   "p": "Will + verbo, igual con todas las personas. Se usa para lo que decides mientras hablas, para ofrecer y para prometer. Negación: won't.",
+   "x": [
+    "I'll help you!",
+    "I'll have the soup, please.",
+    "I won't tell anyone."
+   ],
+   "w": "I will to call you ✗. Sin to: I will call you."
+  },
+  {
+   "t": "Invitar: would you like to…",
+   "p": "Would you like to + verbo? es una invitación educada. Para aceptar: I'd love to. Para decir que no: I'd love to, but I can't.",
+   "x": [
+    "Would you like to come to dinner?",
+    "Yes, I'd love to!"
+   ],
+   "w": "Do you like to come tonight? ✗. Es una invitación: Would you like to come tonight?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ going to buy a new car.",
+   "o": [
+    "are",
+    "will",
+    "do",
+    "is"
+   ],
+   "w": "We + are going to.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“The phone is ringing!” “I ___ get it.”",
+   "o": [
+    "'ll",
+    "'m",
+    "going to",
+    "do"
+   ],
+   "w": "Lo decide en ese momento: I'll.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you like ___ to the cinema?",
+   "o": [
+    "to come",
+    "come",
+    "coming",
+    "comes"
+   ],
+   "w": "Would you like + to + verbo.",
+   "n": 3
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ she going to work tomorrow?",
+   "o": [
+    "Is",
+    "Does",
+    "Will",
+    "Are"
+   ],
+   "w": "Con she: Is.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Next year I ___ (study) Italian. It's my plan.",
+   "a": [
+    "am going to study",
+    "'m going to study"
+   ],
+   "w": "Es un plan: going to.",
+   "h": "Usa going to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Don't worry. I ___ (not forget) your birthday.",
+   "a": [
+    "won't forget",
+    "will not forget"
+   ],
+   "w": "Es una promesa: won't.",
+   "h": "Es una promesa.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "What ___ wear to the party?",
+   "o": [
+    "are you going to",
+    "you are going to",
+    "do you going to",
+    "are you going"
+   ],
+   "w": "What + are + you + going to + verbo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Would you like to have dinner with us?” “___”",
+   "o": [
+    "I'd love to!",
+    "Yes, I like.",
+    "I love it to.",
+    "Yes, I do like to."
+   ],
+   "w": "Para aceptar: I'd love to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My plan is to visit Berlin.",
+   "st": "I'm",
+   "a": [
+    "going to visit berlin"
+   ],
+   "w": "Un plan: going to.",
+   "h": "Usa going to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They are going to move house. (negativa)",
+   "st": "They",
+   "a": [
+    "aren't going to move house",
+    "are not going to move house",
+    "'re not going to move house"
+   ],
+   "w": "Not detrás de are.",
+   "h": "Añade not.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Do you want help with your bag? (yo, ahora)",
+   "st": "I",
+   "a": [
+    "'ll help you with your bag",
+    "will help you with your bag",
+    "'ll help you",
+    "'ll help you with that",
+    "'ll help you with it",
+    "will help you"
+   ],
+   "w": "Ofrecer algo: I'll.",
+   "h": "Usa 'll help.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Do you want to play tennis on Sunday? (like)",
+   "st": "Would you",
+   "a": [
+    "like to play tennis on Sunday"
+   ],
+   "w": "Would you like to… es más educado.",
+   "h": "Sigue con like to.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Forty invitations",
+  "text": [
+   "Dan is going to be forty next Saturday. He doesn't want a present, and he isn't going to have a big party. He's going to do something different: he's going to have forty breakfasts.",
+   "“I've got a lot of friends, but I never have time for them,” he says. “So I sent forty invitations. Every Saturday I'm going to have breakfast with one person. It's going to take almost a year!”",
+   "The first breakfast is with his old teacher, Mrs Bell. They're going to meet at the station café at nine. The second is with a man he met on a train. “I'm not going to choose the place,” says Dan. “They will. One friend wants to have breakfast on a boat!”",
+   "Only one person said no. It was his brother, Mark. “I'm not going to wait until October,” he wrote. “I'll come this Sunday. And I'll bring the bread.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Dan going to do for his birthday?",
+    "o": [
+     "Have forty breakfasts",
+     "Have a big party",
+     "Travel for a year",
+     "Buy a boat"
+    ],
+    "w": "“He's going to have forty breakfasts.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is the first breakfast with?",
+    "o": [
+     "His teacher",
+     "His brother",
+     "A man from a train",
+     "Nobody"
+    ],
+    "w": "“With his old teacher, Mrs Bell.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who chooses the place?",
+    "o": [
+     "The friends",
+     "Dan",
+     "Mark",
+     "Mrs Bell"
+    ],
+    "w": "“I'm not going to choose the place.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “cards or messages that ask people to come”.",
+    "a": [
+     "invitations"
+    ],
+    "w": "Invitations = invitaciones: “I sent forty invitations”.",
+    "h": "Dan mandó cuarenta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did Mark say no?",
+    "o": [
+     "He wants to see Dan sooner.",
+     "He doesn't like breakfast.",
+     "He is angry with Dan.",
+     "He can't come on Sundays."
+    ],
+    "w": "No quiere esperar: “I'll come this Sunday”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Are you free on Friday?",
+  "lines": [
+   [
+    "f",
+    "Hi, Leo. Are you going to do anything on Friday?"
+   ],
+   [
+    "m",
+    "On Friday I'm going to have dinner with my parents. Why?"
+   ],
+   [
+    "f",
+    "There's a new film at the Odeon. Would you like to come?"
+   ],
+   [
+    "m",
+    "I'd love to, but I can't on Friday. What about Saturday?"
+   ],
+   [
+    "f",
+    "On Saturday I'm going to work until five."
+   ],
+   [
+    "m",
+    "That's OK. The film starts at seven, I think. I'll look on my phone. Yes, seven."
+   ],
+   [
+    "f",
+    "Great! I'll buy the tickets."
+   ],
+   [
+    "m",
+    "Then I'll pay for the popcorn. Is your sister going to come too?"
+   ],
+   [
+    "f",
+    "No, she isn't. She's seen it, and she cried for an hour."
+   ],
+   [
+    "m",
+    "Really? Is it a sad film?"
+   ],
+   [
+    "f",
+    "No, it's a comedy. She cried because it was so bad!"
+   ],
+   [
+    "m",
+    "Oh. Well, see you on Saturday!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why can't Leo go on Friday?",
+    "o": [
+     "He's going to see his parents.",
+     "He's going to work.",
+     "He doesn't like the film.",
+     "He's ill."
+    ],
+    "w": "“I'm going to have dinner with my parents.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does the film start?",
+    "o": [
+     "At seven",
+     "At five",
+     "At six",
+     "At nine"
+    ],
+    "w": "“The film starts at seven.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Leo is going to pay for the ___.",
+    "a": [
+     "popcorn"
+    ],
+    "w": "“I'll pay for the popcorn.”",
+    "h": "Se come en el cine."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who is going to buy the tickets?",
+    "o": [
+     "The woman",
+     "Leo",
+     "Her sister",
+     "Leo's parents"
+    ],
+    "w": "“I'll buy the tickets.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did her sister cry?",
+    "o": [
+     "The film was very bad.",
+     "The film was sad.",
+     "She lost her ticket.",
+     "She was alone."
+    ],
+    "w": "Bromea: “because it was so bad”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "see you soon",
+   "p": "ˌsiː ju ˈsuːn",
+   "m": "hasta pronto",
+   "x": "I have to go. [See you soon]!",
+   "i": "Goodbye, we'll meet again in a few days",
+   "c": [
+    0.2,
+    5.22
+   ]
+  },
+  {
+   "e": "I'd love to",
+   "p": "aɪd ˈlʌv tə",
+   "m": "me encantaría",
+   "x": "“Would you like to come?” “[I'd love to]!”",
+   "i": "Yes, I want to very much",
+   "a": [
+    "I would love to"
+   ],
+   "c": [
+    5.67,
+    11.18
+   ]
+  },
+  {
+   "e": "what about",
+   "p": "ˈwɒt əˌbaʊt",
+   "m": "¿qué tal…?",
+   "x": "I can't on Monday. [What about] Tuesday?",
+   "i": "is it a good idea to do it on",
+   "a": [
+    "how about"
+   ],
+   "c": [
+    11.63,
+    16.61
+   ]
+  },
+  {
+   "e": "be free",
+   "p": "bi ˈfriː",
+   "m": "estar libre",
+   "x": "I [am free] after six.",
+   "i": "have nothing to do",
+   "a": [
+    "'m free"
+   ],
+   "c": [
+    17.06,
+    21.26
+   ]
+  },
+  {
+   "e": "tomorrow morning",
+   "p": "təˌmɒrəʊ ˈmɔːnɪŋ",
+   "m": "mañana por la mañana",
+   "x": "I'm going to run [tomorrow morning].",
+   "i": "in the first part of the next day",
+   "c": [
+    21.71,
+    25.59
+   ]
+  },
+  {
+   "e": "have a party",
+   "p": "ˌhæv ə ˈpɑːti",
+   "m": "hacer una fiesta",
+   "x": "We're going to [have a party] on Friday.",
+   "i": "invite people to eat, dance and laugh",
+   "c": [
+    26.04,
+    30.54
+   ]
+  },
+  {
+   "e": "don't worry",
+   "p": "ˌdəʊnt ˈwʌri",
+   "m": "no te preocupes",
+   "x": "[Don't worry], I'll help you.",
+   "i": "Be calm, it isn't a problem",
+   "a": [
+    "do not worry"
+   ],
+   "c": [
+    30.99,
+    34.15
+   ]
+  },
+  {
+   "e": "next month",
+   "p": "ˌnekst ˈmʌnθ",
+   "m": "el mes que viene",
+   "x": "They're going to get married [next month].",
+   "i": "in about thirty days",
+   "c": [
+    34.6,
+    39.19
+   ]
+  },
+  {
+   "e": "pay for",
+   "p": "ˈpeɪ fə",
+   "m": "pagar (algo)",
+   "x": "I'll [pay for] the drinks.",
+   "i": "give the money for",
+   "c": [
+    39.64,
+    42.65
+   ]
+  },
+  {
+   "e": "meet a friend",
+   "p": "ˌmiːt ə ˈfrend",
+   "m": "quedar con un amigo",
+   "x": "I'm going to [meet a friend] at five.",
+   "i": "see somebody I like at a café",
+   "c": [
+    43.1,
+    47.93
+   ]
+  },
+  {
+   "e": "happy birthday",
+   "p": "ˌhæpi ˈbɜːθdeɪ",
+   "m": "feliz cumpleaños",
+   "x": "[Happy birthday], Lea! You're ten today!",
+   "i": "Congratulations, you're one year older today!",
+   "c": [
+    48.38,
+    54.4
+   ]
+  },
+  {
+   "e": "good luck",
+   "p": "ˌɡʊd ˈlʌk",
+   "m": "buena suerte",
+   "x": "[Good luck] with your exam!",
+   "i": "I hope that everything goes well",
+   "c": [
+    54.85,
+    58.7
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are your plans for tonight?",
+  "who": "Todd, de Estados Unidos, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/A2BEG/A2-010-TODD-GOING-TO-PLANS.htm",
+  "embed": "https://player.vimeo.com/video/1057737748?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Todd going to do in the park first?",
+    "o": [
+     "Run",
+     "Take photos",
+     "Have dinner",
+     "Sleep"
+    ],
+    "w": "Va a correr unos cuarenta minutos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is he going to share with his friends?",
+    "o": [
+     "Photos of the park",
+     "A pizza",
+     "His car",
+     "A song"
+    ],
+    "w": "Va a publicar las fotos del parque."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is Todd going to go to bed early?",
+    "o": [
+     "He has to get up early.",
+     "He's ill.",
+     "He doesn't like the night.",
+     "There's nothing on TV."
+    ],
+    "w": "Al día siguiente conduce hasta otra ciudad."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who is he going to have dinner with?",
+    "o": [
+     "His family",
+     "His friends",
+     "His teacher",
+     "Nobody"
+    ],
+    "w": "Va a cenar con su familia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Todd doesn't want to “stay up late”. What does “stay up” mean?",
+    "o": [
+     "not go to bed",
+     "not eat",
+     "not talk",
+     "not go home"
+    ],
+    "w": "Stay up = quedarse despierto, no acostarse."
+   }
+  ]
+ }
+}
