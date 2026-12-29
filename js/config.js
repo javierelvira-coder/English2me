@@ -7,6 +7,11 @@ const produccion = {
   projectId: 'english2me-67d3e',
   appId: '1:417090421546:web:c074b8505e92f28dc25453'
 };
-// Preproducción (/dev/): nunca debe usar el proyecto real. Con null funciona sin usuarios.
-const pruebas = null;
+// Preproducción (/dev/): proyecto aparte, con sus propios usuarios. Nunca debe usar el real.
+const pruebas = {
+  apiKey: 'AIzaSyAYspWPKI8Vc_qsT8wGYTs4fPIugwhwyCc',
+  authDomain: 'english2me-dev.firebaseapp.com',
+  projectId: 'english2me-dev',
+  appId: '1:310486097422:web:b8d74b70aab924fcb0e65f'
+};
 export default E2.dev ? pruebas : produccion;
