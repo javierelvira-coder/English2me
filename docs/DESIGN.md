@@ -17,6 +17,10 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
 - **El saludo de Hoy va siempre en inglés**, con el nickname y un solo dato. Los textos y sus condiciones están en `js/greetings.js`; en pruebas se ven todos en `#saludos`.
 - **Pocas lecturas y escrituras.** Se envía cada 15 minutos (10 con un reto) y al salir; se consulta al abrir Retos o Ranking y cada 10 minutos. Ahí se ve la antigüedad del dato y «Actualizar». Los tiempos están al principio de «sincronización», en `app.js`.
+- **En ordenador la cabecera queda fija** y toma fondo al bajar (`scrolled` en `<html>`). La ruta, las pestañas y la barra de pruebas se desplazan.
+- **Los textos largos (`.text`) van justificados** desde 760 px; en móvil, no.
+- **En Admin, cada estado tiene su color** (`--st-*`), siempre con número y texto.
+- **El vídeo empieza sin subtítulos.** El botón para activarlos sale solo si el reproductor de Vimeo dice que los tiene en inglés.
 - **Durante una sesión desaparece el menú.**
 
 Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).

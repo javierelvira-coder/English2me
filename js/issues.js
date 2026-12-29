@@ -43,13 +43,15 @@ export const mine=(list,muted)=>`<a class="back" href="#perfil">${L('Perfil','Pr
 // ---------- administrador
 export const fresh=list=>(list||[]).filter(i=>i.st=='new').length;
 const failed=()=>`<p class="notice">${L('No se han podido cargar los issues. Comprueba la conexión y que las reglas nuevas estén publicadas en Firebase.','The issues could not be loaded. Check your connection and that the new rules are published in Firebase.')}</p>`;
-const bars=a=>{const top=Math.max(1,...a.map(x=>x[1]));return`<ul class="bars">${a.map(([t,n,h])=>`<li>${h?`<a href="${h}">${t}</a>`:`<span>${t}</span>`}<b>${n}</b><progress max="${top}" value="${n}" aria-hidden="true"></progress></li>`).join('')}</ul>`};
-export function dashboard(list){if(!list)return failed();if(!list.length)return`<h2>Issues</h2><p class="muted">${L('Nadie ha reportado ningún problema.','Nobody has reported any problems.')}</p>`;
- const op=list.filter(isOpen),n=f=>op.filter(f).length,ex={};for(const i of list)if(i.ex)ex[i.ex]=(ex[i.ex]||0)+1;const worst=Object.entries(ex).sort((a,b)=>b[1]-a[1]).slice(0,5);
- return`<h2>Issues</h2><div class="stats">${STATES.map(k=>`<div><b>${list.filter(i=>i.st==k).length}</b>${states(k)}</div>`).join('')}</div>
- <div class="trio"><section><h3>${L('Antigüedad de los abiertos','Age of open issues')}</h3>${bars([[L('0 a 2 días','0 to 2 days'),n(i=>days(i)<3)],[L('3 a 7 días','3 to 7 days'),n(i=>days(i)>2&&days(i)<8)],[L('Más de 7 días','Over 7 days'),n(i=>days(i)>7)]])}</section>
- <section><h3>${L('Tipo de los abiertos','Type of open issues')}</h3>${bars([[L('Contenido','Content'),n(i=>CONTENT.includes(i.why))],['App',n(i=>APP.includes(i.why))]])}</section>
- ${worst.length?`<section><h3>${L('Ejercicios más reportados','Most reported exercises')}</h3>${bars(worst.map(([k,v])=>[esc(place(k)),v]))}</section>`:''}</div>`}
+const range=a=>{const top=Math.max(1,...a.map(x=>x[1]));return`<ul class="bars">${a.map(([t,n,c,type])=>`<li><${type?`button data-only="open" data-type="${type}"`:'span'}>${t}</${type?'button':'span'}><b>${n}</b><progress class="${c}" max="${top}" value="${n}" aria-hidden="true"></progress></li>`).join('')}</ul>`};
+// total es el último número asignado; con él se sabe cuántos se han borrado.
+export function dashboard(list,total){if(!list)return failed();const all=Math.max(total||0,list.length),gone=all-list.length;if(!all)return`<h2>Issues</h2><p class="muted">${L('Nadie ha reportado ningún problema.','Nobody has reported any problems.')}</p>`;
+ const op=list.filter(isOpen),n=f=>op.filter(f).length,ex={};for(const i of list)if(i.ex)ex[i.ex]=(ex[i.ex]||0)+1;const worst=Object.entries(ex).sort((a,b)=>b[1]-a[1]).slice(0,5),q=[...STATES.map(k=>[k,list.filter(i=>i.st==k).length,states(k)]),['del',gone,L('Borrados','Deleted')]];
+ return`<h2>Issues</h2><div class="panel1"><h3>${L(all==1?'1 recibido':`${all} recibidos`,`${all} received`)}</h3><div class="stack" aria-hidden="true">${q.filter(x=>x[1]).map(([k,v])=>`<i class="st-${k}" style="flex-grow:${v}"></i>`).join('')}</div>
+ <div class="legend">${q.map(([k,v,t])=>k=='del'?`<div><b>${v}</b><span><i class="st-${k}" aria-hidden="true"></i>${t}</span></div>`:`<button data-only="${k}"><b>${v}</b><span><i class="st-${k}" aria-hidden="true"></i>${t}</span></button>`).join('')}</div></div>
+ <div class="trio"><section class="panel1"><h3>${L('Antigüedad de los abiertos','Age of open issues')}</h3>${range([[L('0 a 2 días','0 to 2 days'),n(i=>days(i)<3),'ok'],[L('3 a 7 días','3 to 7 days'),n(i=>days(i)>2&&days(i)<8),'dev'],[L('Más de 7 días','Over 7 days'),n(i=>days(i)>7),'late']])}</section>
+ <section class="panel1"><h3>${L('Tipo de los abiertos','Type of open issues')}</h3>${range([[L('Contenido','Content'),n(i=>CONTENT.includes(i.why)),'new','content'],['App',n(i=>APP.includes(i.why)),'new','app']])}</section>
+ ${worst.length?`<section class="panel1"><h3>${L('Ejercicios más reportados','Most reported exercises')}</h3>${range(worst.map(([k,v])=>[esc(place(k)),v,'']))}</section>`:''}</div>`}
 export const filter={st:'',type:''};
 const kept=i=>(!filter.st||(filter.st=='open'?isOpen(i):i.st==filter.st))&&(!filter.type||(filter.type=='app'?APP:CONTENT).includes(i.why));
 export function table(list,name){if(!list)return failed();const a=list.filter(kept),sel=(id,t,o)=>`<label>${t}<select id="${id}" data-filter="${id.slice(2)}">${o.map(([v,x])=>`<option value="${v}" ${v==filter[id.slice(2)]?'selected':''}>${x}</option>`).join('')}</select></label>`;

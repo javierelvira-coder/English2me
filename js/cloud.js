@@ -73,6 +73,10 @@ export const admin={
  async resetPin(s){try{const n=(await F.getDoc(ref('nicks',s))).data();await F.updateDoc(ref('nicks',s),{v:n.v+1,open:true})}catch(e){throw say(e)}},
  async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}},
  async issues(){return newest((await F.getDocs(F.collection(db,'issues'))).docs.map(asIssue))},
+ // Los issues se numeran sin huecos: los borrados son los números que ya no existen.
+ async total(){try{return(await F.getDoc(ref('counters','issues'))).data()?.n||0}catch{return null}},
+ // Cuándo se cambió el máximo: null si nunca, undefined si no se puede leer.
+ async limitDate(){try{const r=await fetch(`${cfg.emulator?'http://127.0.0.1:8080':'https://firestore.googleapis.com'}/v1/projects/${cfg.projectId}/databases/(default)/documents/config/limits?key=${cfg.apiKey}`,{cache:'no-store'});if(r.status==404)return null;return r.ok?new Date((await r.json()).updateTime):undefined}catch{return undefined}},
  async blocks(){return(await F.getDocs(F.collection(db,'blocks'))).docs.map(d=>({s:d.id,...d.data()}))},
  state:(id,st)=>F.updateDoc(ref('issues',id),{st}).catch(e=>{throw say(e)}),
  drop:async id=>{try{const b=F.writeBatch(db);b.delete(ref('issues',id));await b.commit()}catch(e){throw say(e)}},
