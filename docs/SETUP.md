@@ -37,7 +37,22 @@ Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija
 - Al registrarse, cada usuario declara que tiene 14 años o más y acepta el texto de privacidad. En `consents/{nickname}` quedan la versión y la fecha. Los usuarios anteriores lo aceptan al volver a entrar.
 - Hasta que publiques las reglas nuevas, la aceptación no se guarda ni se pide a los usuarios anteriores, y eliminar un usuario puede fallar.
 - Al eliminar un usuario se borran también sus retos, reportes y aceptación. Los retos se borran solos a los 30 días.
-- Si el usuario lo eliminas tú, o tras restablecer un PIN, queda su cuenta interna antigua. Bórrala en Firebase → Authentication: empieza por su nickname y un punto. Tras un cambio de PIN, borra la del número menor.
+- Si el usuario lo eliminas tú, o tras restablecer un PIN, queda su cuenta interna antigua. La borra la limpieza automática.
+
+## Limpieza automática de cuentas
+
+`.github/workflows/limpieza.yml` borra cada día las cuentas internas que sobran en Firebase Authentication. De momento solo actúa en el proyecto de pruebas. Necesita una clave, que se crea una vez:
+
+1. En Google Cloud, proyecto `english2me-dev` → IAM y administración → Cuentas de servicio → Crear cuenta de servicio, con el nombre `limpieza`.
+2. Dale solo dos roles: **Firebase Authentication Admin** y **Cloud Datastore Viewer**.
+3. Ábrela → Claves → Agregar clave → Crear clave nueva → JSON. Se descarga un fichero.
+4. En GitHub → Settings → Secrets and variables → Actions → New repository secret: nombre `FIREBASE_DEV` y, como valor, el contenido entero del fichero. Después bórralo del ordenador.
+
+La clave no se escribe nunca en el repositorio. El registro de Actions es público, así que el proceso solo muestra cantidades.
+
+- La programación diaria solo funciona cuando el fichero está en `main`. En `dev` se lanza al cambiarlo, o con «Re-run jobs» en la pestaña Actions.
+- GitHub la pausa si el repositorio pasa 60 días sin cambios, y avisa por correo. Se reactiva en Actions → Limpieza.
+- No toca cuentas de menos de una hora ni las que no haya creado la app. Mientras no pase, el nickname de un usuario eliminado puede no estar disponible.
 
 ## Reportes de problemas
 

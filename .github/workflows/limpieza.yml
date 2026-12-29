@@ -1,0 +1,26 @@
+# Borra cada día las cuentas internas sobrantes de Firebase. Ver .github/scripts/limpieza.mjs.
+# GitHub solo ejecuta la programación diaria desde main. En dev se lanza al cambiar estos ficheros.
+name: Limpieza
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/limpieza.yml', '.github/scripts/limpieza.mjs']
+permissions:
+  contents: read
+concurrency:
+  group: limpieza
+  cancel-in-progress: false
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: node .github/scripts/limpieza.mjs
+        env:
+          PROYECTO: english2me-dev
+          CLAVE: ${{ secrets.FIREBASE_DEV }}
