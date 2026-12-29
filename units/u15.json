@@ -4,34 +4,34 @@
  "topic": "Oraciones escindidas y énfasis",
  "theory": [
   {
-   "t": "What… is y all… is",
-   "p": "Ponen lo importante al final. What = lo que. All = lo único que. El verbo to be une las dos partes y no se repite el sujeto con it.",
+   "t": "<i lang=\"en\">What… is</i> y <i lang=\"en\">all… is</i>",
+   "p": "Ponen lo importante al final. <i lang=\"en\">What</i> = lo que. <i lang=\"en\">All</i> = lo único que. El verbo <i lang=\"en\">to be</i> une las dos partes y no se repite el sujeto con <i lang=\"en\">it</i>.",
    "x": [
     "What I need is more time.",
     "All he did was smile.",
     "What happened was that we got lost."
    ],
-   "w": "What I need it is more time ✗. Sobra it: What I need is more time."
+   "w": "<i lang=\"en\">What I need it is more time</i> ✗. Sobra <i lang=\"en\">it</i>: <i lang=\"en\">What I need is more time</i>."
   },
   {
-   "t": "It is… that",
-   "p": "Destaca un elemento concreto: quién, cuándo, dónde o por qué. Con personas puedes usar who. El tiempo de be suele seguir al de la frase.",
+   "t": "<i lang=\"en\">It is… that</i>",
+   "p": "Destaca un elemento concreto: quién, cuándo, dónde o por qué. Con personas puedes usar <i lang=\"en\">who</i>. El tiempo de <i lang=\"en\">be</i> suele seguir al de la frase.",
    "x": [
     "It was Ana who called.",
     "It was in 2019 that they met.",
     "It's the price that worries me."
    ],
-   "w": "It was in Paris where we met ✗. En inglés cuidado: It was in Paris that we met."
+   "w": "<i lang=\"en\">It was in Paris where we met</i> ✗. En inglés cuidado: <i lang=\"en\">It was in Paris that we met</i>."
   },
   {
-   "t": "Do, does y did para insistir",
-   "p": "En afirmativas, do + infinitivo refuerza o corrige lo que otro ha dicho. En la lengua hablada se pronuncia con más fuerza.",
+   "t": "<i lang=\"en\">Do, does</i> y <i lang=\"en\">did</i> para insistir",
+   "p": "En afirmativas, <i lang=\"en\">do</i> + infinitivo refuerza o corrige lo que otro ha dicho. En la lengua hablada se pronuncia con más fuerza.",
    "x": [
     "I do like it, honestly.",
     "She did warn us.",
     "Do sit down."
    ],
-   "w": "She did warned us ✗. Tras did, forma base: She did warn us."
+   "w": "<i lang=\"en\">She did warned us</i> ✗. Tras <i lang=\"en\">did</i>, forma base: <i lang=\"en\">She did warn us</i>."
   },
   {
    "t": "Adelantar información",
@@ -40,7 +40,7 @@
     "The first advert I loved; the second I couldn't finish.",
     "On the wall hung an enormous poster."
    ],
-   "w": "On the wall did hang a poster ✗. Con lugar y verbos como hang, stand o come no hace falta do."
+   "w": "<i lang=\"en\">On the wall did hang a poster</i> ✗. Con lugar y verbos como <i lang=\"en\">hang, stand</i> o <i lang=\"en\">come</i> no hace falta <i lang=\"en\">do</i>."
   }
  ],
  "grammar": [
@@ -54,7 +54,7 @@
     "It",
     "Which"
    ],
-   "w": "What = lo que: What surprised me was…",
+   "w": "<i lang=\"en\">What</i> = lo que: <i lang=\"en\">What surprised me was</i>…",
    "n": 0
   },
   {
@@ -67,7 +67,7 @@
     "had",
     "have"
    ],
-   "w": "Did + infinitivo para insistir en algo que se pone en duda.",
+   "w": "<i lang=\"en\">Did</i> + infinitivo para insistir en algo que se pone en duda.",
    "n": 2
   },
   {
@@ -80,7 +80,7 @@
     "who",
     "it"
    ],
-   "w": "It was + elemento destacado + that.",
+   "w": "<i lang=\"en\">It was</i> + elemento destacado + <i lang=\"en\">that</i>.",
    "n": 1
   },
   {
@@ -93,7 +93,7 @@
     "it stood",
     "was stood"
    ],
-   "w": "Lugar al principio + verbo de posición + sujeto, sin do.",
+   "w": "Lugar al principio + verbo de posición + sujeto, sin <i lang=\"en\">do</i>.",
    "n": 3
   },
   {
@@ -103,7 +103,7 @@
    "a": [
     "All"
    ],
-   "w": "All = lo único que. Nothing else lo confirma.",
+   "w": "<i lang=\"en\">All</i> = lo único que. <i lang=\"en\">Nothing else</i> lo confirma.",
    "h": "Significa «lo único que». Tres letras.",
    "n": 0
   },
@@ -117,7 +117,7 @@
     "hadn't",
     "isn't"
    ],
-   "w": "It wasn't until… that: no fue hasta que.",
+   "w": "<i lang=\"en\">It wasn't until… that</i>: no fue hasta que.",
    "n": 1
   },
   {
@@ -127,7 +127,7 @@
    "a": [
     "does care"
    ],
-   "w": "Presente con he: does + care para insistir.",
+   "w": "Presente con <i lang=\"en\">he</i>: <i lang=\"en\">does</i> + <i lang=\"en\">care</i> para insistir.",
    "h": "Insiste con un auxiliar en presente.",
    "n": 2
   },
@@ -154,8 +154,8 @@
     "did was to ask a question",
     "asked was a question"
    ],
-   "w": "All I did was + infinitivo, con o sin to.",
-   "h": "Usa did was y después el verbo.",
+   "w": "<i lang=\"en\">All I did was</i> + infinitivo, con o sin <i lang=\"en\">to</i>.",
+   "h": "Usa <i lang=\"en\">did was</i> y después el verbo.",
    "n": 0
   },
   {
@@ -170,8 +170,8 @@
     "the slogan and not the photo that annoyed people",
     "the slogan which annoyed people, not the photo"
    ],
-   "w": "It was + the slogan + that…",
-   "h": "Destaca the slogan y une con that.",
+   "w": "<i lang=\"en\">It was</i> + <i lang=\"en\">the slogan</i> + <i lang=\"en\">that</i>…",
+   "h": "Destaca <i lang=\"en\">the slogan</i> y une con <i lang=\"en\">that</i>.",
    "n": 1
   },
   {
@@ -182,8 +182,8 @@
    "a": [
     "did tell us about the fee"
    ],
-   "w": "Did + forma base para corregir a alguien.",
-   "h": "Añade did. ¿Qué le pasa entonces a told?",
+   "w": "<i lang=\"en\">Did</i> + forma base para corregir a alguien.",
+   "h": "Añade <i lang=\"en\">did</i>. ¿Qué le pasa entonces a <i lang=\"en\">told</i>?",
    "n": 2
   },
   {
@@ -195,8 +195,8 @@
     "worries me is the lack of imagination",
     "worries me is lack of imagination"
    ],
-   "w": "What + verbo + is + lo importante, al final.",
-   "h": "Empieza por worries me is.",
+   "w": "<i lang=\"en\">What</i> + verbo + <i lang=\"en\">is</i> + lo importante, al final.",
+   "h": "Empieza por <i lang=\"en\">worries me is</i>.",
    "n": 0
   }
  ],
@@ -219,7 +219,7 @@
      "It offers a discount.",
      "It explains how to repair the lid."
     ],
-    "w": "Presenta “a list of other shortcomings”, además de que es lento."
+    "w": "Presenta <i lang=\"en\">“a list of other shortcomings”</i>, además de que es lento."
    },
    {
     "s": 2,
@@ -231,7 +231,7 @@
      "She was copying a larger brand.",
      "She wanted to stop selling the kettle."
     ],
-    "w": "“It was out of exhaustion rather than strategy”, y sin presupuesto."
+    "w": "<i lang=\"en\">“It was out of exhaustion rather than strategy”</i>, y sin presupuesto."
    },
    {
     "s": 2,
@@ -240,7 +240,7 @@
     "a": [
      "endearing"
     ],
-    "w": "Endearing = entrañable: “A slow kettle is endearing”.",
+    "w": "<i lang=\"en\">Endearing</i> = entrañable: <i lang=\"en\">“A slow kettle is endearing”</i>.",
     "h": "Describe un hervidor lento."
    },
    {
@@ -253,7 +253,7 @@
      "Slow products are always cheaper.",
      "Every product should admit its faults."
     ],
-    "w": "La debilidad “must not be the one that matters”."
+    "w": "La debilidad <i lang=\"en\">“must not be the one that matters”</i>."
    },
    {
     "s": 3,
@@ -265,7 +265,7 @@
      "They are too expensive.",
      "They explain the formula clearly."
     ],
-    "w": "Confiesan cosas de las que “they are secretly proud”: no son defectos de verdad."
+    "w": "Confiesan cosas de las que <i lang=\"en\">“they are secretly proud”</i>: no son defectos de verdad."
    }
   ]
  },
@@ -273,59 +273,59 @@
   "title": "Behind the slogan",
   "lines": [
    [
-    "m",
-    "You've won just about every prize in advertising, Joanna, and yet what you always talk about is the yoghurt."
+    "f",
+    "You've won just about every prize in advertising, Julian, and yet what you always talk about is the yoghurt."
    ],
    [
-    "f",
+    "m",
     "It's the yoghurt that taught me my job! I was twenty-six, and I'd written what I honestly believed was the best line of my life: “Nothing tastes like Alba.”"
    ],
    [
-    "m",
+    "f",
     "It sounds perfectly good to me."
    ],
    [
-    "f",
+    "m",
     "It did to us as well. We'd tested it, we'd printed it on eight hundred buses. What we hadn't done was read it aloud slowly. “Nothing tastes like Alba.” So what does Alba taste like?"
    ],
    [
-    "m",
+    "f",
     "Oh dear. Nothing."
    ],
    [
-    "f",
+    "m",
     "Nothing! It took a nine-year-old on the number twelve bus about four seconds. Her mother posted it, and by lunchtime people were sending us photographs of water."
    ],
    [
-    "m",
+    "f",
     "Did you try to explain?"
    ],
    [
-    "f",
+    "m",
     "That was the second mistake. We put out a statement. All a statement does is tell people there's a joke they've missed."
    ],
    [
-    "m",
+    "f",
     "So what should you have done?"
    ],
    [
-    "f",
+    "m",
     "Laughed, and laughed first. In the end it was the client who saved us. He was a farmer, not a man of many words. He rang and said, “Send the little girl some yoghurt and ask her what it tastes like.”"
    ],
    [
-    "m",
+    "f",
     "And?"
    ],
    [
-    "f",
+    "m",
     "She said it tasted like the inside of a cloud. We used it for six years."
    ],
    [
-    "m",
+    "f",
     "So a disaster turned into a success."
    ],
    [
-    "f",
+    "m",
     "People love telling it that way. I do think that's too neat, though. We lost two other clients that month, and somebody lost their job. What I took from it was quite modest: before you publish anything, find the person in the building who isn't afraid of you, and read it to them."
    ]
   ],
@@ -340,19 +340,19 @@
      "Another brand had used it.",
      "It had a spelling mistake."
     ],
-    "w": "“So what does Alba taste like?” Nothing: se podía entender que no sabe a nada."
+    "w": "<i lang=\"en\">“So what does Alba taste like?”</i> <i lang=\"en\">Nothing</i>: se podía entender que no sabe a nada."
    },
    {
     "s": 2,
     "t": "mc",
-    "q": "What does Joanna think about the statement they published?",
+    "q": "What does Julian think about the statement they published?",
     "o": [
      "It only drew attention to the joke.",
      "It should have been longer.",
      "It helped people understand the slogan.",
      "It was the client's idea."
     ],
-    "w": "“All a statement does is tell people there's a joke they've missed.”"
+    "w": "<i lang=\"en\">“All a statement does is tell people there's a joke they've missed.”</i>"
    },
    {
     "s": 2,
@@ -361,20 +361,20 @@
     "a": [
      "cloud"
     ],
-    "w": "“It tasted like the inside of a cloud”: la frase que usaron seis años.",
+    "w": "<i lang=\"en\">“It tasted like the inside of a cloud”</i>: la frase que usaron seis años.",
     "h": "Está en el cielo."
    },
    {
     "s": 3,
     "t": "mc",
-    "q": "How does Joanna react when the story is called a success?",
+    "q": "How does Julian react when the story is called a success?",
     "o": [
-     "She thinks that leaves out the damage it did.",
-     "She agrees completely.",
-     "She is offended.",
-     "She says it was all planned."
+     "He thinks that leaves out the damage it did.",
+     "He agrees completely.",
+     "He is offended.",
+     "He says it was all planned."
     ],
-    "w": "“I do think that's too neat, though”: perdieron clientes y alguien, su trabajo."
+    "w": "<i lang=\"en\">“I do think that's too neat, though”</i>: perdieron clientes y alguien, su trabajo."
    },
    {
     "s": 3,
@@ -402,7 +402,7 @@
    ],
    "c": [
     0.2,
-    5.05
+    4.78
    ]
   },
   {
@@ -412,8 +412,8 @@
    "x": "Most of our customers come through [word of mouth].",
    "i": "people telling other people",
    "c": [
-    5.5,
-    9.25
+    5.23,
+    9.52
    ]
   },
   {
@@ -423,8 +423,8 @@
    "x": "Nobody can predict which video will [go viral].",
    "i": "spread quickly online",
    "c": [
-    9.7,
-    13.53
+    9.97,
+    13.99
    ]
   },
   {
@@ -434,8 +434,8 @@
    "x": "Every brand wants to [jump on the bandwagon].",
    "i": "join in because it is fashionable",
    "c": [
-    13.98,
-    17.91
+    14.44,
+    18.92
    ]
   },
   {
@@ -445,8 +445,8 @@
    "x": "Her speech seemed to [strike a chord] with young voters.",
    "i": "cause an emotional reaction",
    "c": [
-    18.36,
-    22.46
+    19.37,
+    23.63
    ]
   },
   {
@@ -456,8 +456,8 @@
    "x": "Within five years, the shop was [a household name].",
    "i": "known by everybody",
    "c": [
-    22.91,
-    27.2
+    24.08,
+    28.52
    ]
   },
   {
@@ -467,8 +467,8 @@
    "x": "It was a tiny mistake, so don't [blow it out of proportion].",
    "i": "exaggerate it",
    "c": [
-    27.65,
-    32.52
+    28.97,
+    34.06
    ]
   },
   {
@@ -478,8 +478,8 @@
    "x": "The free balloon is just [a gimmick].",
    "i": "a trick to attract customers",
    "c": [
-    32.97,
-    35.89
+    34.51,
+    38.01
    ]
   },
   {
@@ -489,8 +489,8 @@
    "x": "Before you sign, [read the small print].",
    "i": "check the details of the contract",
    "c": [
-    36.34,
-    40.32
+    38.46,
+    42.27
    ]
   },
   {
@@ -500,8 +500,8 @@
    "x": "Don't [be taken in by] the pretty packaging.",
    "i": "be deceived by",
    "c": [
-    40.77,
-    44.37
+    42.72,
+    46.85
    ]
   },
   {
@@ -511,8 +511,8 @@
    "x": "She has been [in the public eye] since she was twelve.",
    "i": "famous and often in the news",
    "c": [
-    44.82,
-    49.06
+    47.3,
+    51.87
    ]
   },
   {
@@ -522,8 +522,8 @@
    "x": "He said nothing, but his face [spoke volumes].",
    "i": "show a lot without words",
    "c": [
-    49.51,
-    53.58
+    52.32,
+    57.04
    ]
   }
  ],
@@ -567,7 +567,32 @@
      "It was never shown in cinemas."
     ],
     "w": "Acertó en cosas como las videollamadas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which film is Grace talking about?",
+    "o": [
+     "2001: A Space Odyssey",
+     "Star Wars",
+     "Blade Runner",
+     "Alien"
+    ],
+    "w": "Habla de 2001: <i lang=\"en\">A Space Odyssey</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "She says that some things in the film “haven't come to pass”. What does she mean?",
+    "o": [
+     "They haven't happened.",
+     "They haven't been forgotten.",
+     "They were cut from the film.",
+     "They are hard to understand."
+    ],
+    "w": "<i lang=\"en\">Come to pass</i> = ocurrir, hacerse realidad."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1052708312?dnt=1"
  }
 }

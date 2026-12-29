@@ -15,7 +15,7 @@ const date=t=>new Date(t).toLocaleDateString(L('es','en-GB'),{day:'numeric',mont
 const isOpen=i=>i.st=='new'||i.st=='dev',days=i=>Math.max(0,Math.floor((Date.now()-i.at)/DAY));
 const age=i=>isOpen(i)?days(i)<1?L('Hoy','Today'):days(i)==1?L('1 día','1 day'):L(`${days(i)} días`,`${days(i)} days`):'–';
 const plain=h=>{const t=document.createElement('template');t.innerHTML=h;return t.content.textContent.replace(/\s+/g,' ').trim()};
-const place=id=>{const u=id.split('-')[0];if(!U[u])return id;const{p,n}=where(u);return L(`${p.name}, unidad ${n}, ejercicio ${id}`,`${p.name}, unit ${n}, exercise ${id}`)};
+const place=id=>{const u=id.split('-')[0];if(!U[u])return id;const{p,n}=where(u);return L(`${p.name} / Unidad ${n} / Ejercicio ${id}`,`${p.name} / Unit ${n} / Exercise ${id}`)};
 const device=()=>{const a=navigator.userAgent,s=/Android/.test(a)?'Android':/iPhone|iPad/.test(a)?'iOS':/Windows/.test(a)?'Windows':/Mac/.test(a)?'Mac':/Linux|CrOS/.test(a)?'Linux':'Otro',b=/Edg\//.test(a)?'Edge':/Firefox/.test(a)?'Firefox':/Chrome|CriOS/.test(a)?'Chrome':/Safari/.test(a)?'Safari':'';return`${s} ${b} ${innerWidth}×${innerHeight}`.slice(0,40)};
 // ---------- formulario, en una ventana sobre la pantalla para no perder el ejercicio
 let box,ctx,user,sent=()=>{};

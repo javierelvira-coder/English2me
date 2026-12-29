@@ -2,7 +2,10 @@
 import cfg from './config.js';
 import {L} from './i18n.js';
 export const on=!!cfg;
-export const MAX=15;
+// Plazas: 15 si el administrador no ha fijado otro número en config/limits. TOP es el máximo que admiten las reglas.
+export const DEFAULT=15,TOP=40;
+export let MAX=DEFAULT,DAILY=5;
+async function limits(){try{const d=(await F.getDoc(ref('config','limits'))).data()||{};MAX=d.max||DEFAULT;DAILY=d.rep||5}catch{}}
 let F,auth,db;
 const HOST='@english2me.example.com'; // dominio reservado: no existe ni recibe correo
 const mail=(s,v)=>`${s}.${v}${HOST}`,pass=(s,p)=>`e2-${s}-${p}`;
@@ -14,9 +17,9 @@ export const denied=e=>/permission-denied/.test(code(e));
 const say=e=>{if(e.user)return e;const c=code(e);return fail(/network|unavailable|deadline/.test(c)?L('No hay conexión. Inténtalo de nuevo.','You are offline. Try again.'):/too-many/.test(c)?L('Demasiados intentos. Espera unos minutos.','Too many attempts. Wait a few minutes.'):/invalid-credential|wrong-password|user-not-found/.test(c)?L('El PIN no es correcto.','The PIN is not correct.'):L('No se ha podido completar. Inténtalo de nuevo.','It could not be completed. Try again.'))};
 export async function start(){if(!on)return null;F=await import('../vendor/firebase.js');const app=F.initializeApp(cfg);auth=F.initializeAuth(app,{persistence:[F.indexedDBLocalPersistence,F.browserLocalPersistence]});db=F.getFirestore(app);
  if(cfg.emulator){F.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});F.connectFirestoreEmulator(db,'127.0.0.1',8080)}
- await auth.authStateReady();return me()}
+ await Promise.all([auth.authStateReady(),limits()]);return me()}
 export const me=()=>auth?.currentUser?.email?.split('.')[0]||null;
-async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;while(used.has(String(n)))n++;if(n>MAX)throw fail(L('Ya hay 15 usuarios. Pide al administrador que libere una plaza.','There are already 15 users. Ask the administrator to free a place.'));
+async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;await limits();while(used.has(String(n)))n++;if(n>MAX||used.size>=MAX)throw fail(L(`No quedan plazas (máximo de usuarios: ${MAX}). Pide al administrador que libere una.`,`There are no places left (maximum number of users: ${MAX}). Ask the administrator to free one.`));
  const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
 export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s+/g,' ');const slug=slugOf(nick);
  if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
@@ -51,7 +54,6 @@ export const finish=async id=>{const d=(await F.getDoc(ref('duels',id))).data();
 const asIssue=d=>({id:d.id,...d.data(),at:ms(d.data().at)}),newest=a=>a.sort((x,y)=>y.n-x.n);
 const written=async s=>(await F.getDocs(F.query(F.collection(db,'issues'),F.where('s','==',s)))).docs;
 export const issues=async s=>newest((await written(s)).map(asIssue));
-export const DAILY=5;
 export async function report(s,x){const go=async()=>{const day=s+'-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-',used=new Set((await written(s)).map(d=>d.id));let k=1;while(used.has(day+k))k++;
   if(k>DAILY)throw fail(L(`Has llegado al límite de ${DAILY} reportes por día. Inténtalo mañana.`,`You have reached the limit of ${DAILY} reports a day. Try again tomorrow.`));
   const id=day+k,c=await F.getDoc(ref('counters','issues')),n=(c.data()?.n||0)+1,b=F.writeBatch(db);b.set(ref('counters','issues'),{n,id});b.set(ref('issues',id),{n,s,st:'new',at:F.serverTimestamp(),...x});await b.commit();return n};
@@ -61,8 +63,12 @@ export const MUTED=()=>L('El envío de reportes está desactivado para tu usuari
 async function wipe(s,slot){const b=F.writeBatch(db);let own=[];try{own=await written(s)}catch(e){if(!denied(e))throw e}for(const d of own)b.delete(ref('issues',d.id));
  if((await block(s)).r!=null)b.delete(ref('blocks',s));for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
 export async function removeMe(s,pin){try{const n=(await F.getDoc(ref('nicks',s))).data();const u=(await F.signInWithEmailAndPassword(auth,mail(s,n.v),pass(s,pin))).user;await wipe(s,n.slot);await F.deleteUser(u)}catch(e){throw say(e)}}
+const putLimits=x=>{const b=F.writeBatch(db);b.set(ref('config','limits'),x);return b.commit()};
 export const admin={
  async code(){try{return(await F.getDoc(ref('config','invite'))).data()?.code??null}catch{return null}},
+ async setMax(n){try{await putLimits({max:n,rep:DAILY});MAX=n}catch(e){throw denied(e)?fail(L('Firebase no lo permite todavía: hay que publicar las reglas nuevas.','Firebase does not allow it yet: the new rules must be published.')):say(e)}},
+ // En pruebas se admiten 50 reportes al día, para poder revisar contenido.
+ async testLimits(){if(DAILY>=50)return;try{await putLimits({max:MAX,rep:50});DAILY=50}catch{}},
  setCode:c=>F.updateDoc(ref('config','invite'),{code:c}).catch(e=>{throw say(e)}),
  async resetPin(s){try{const n=(await F.getDoc(ref('nicks',s))).data();await F.updateDoc(ref('nicks',s),{v:n.v+1,open:true})}catch(e){throw say(e)}},
  async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}},

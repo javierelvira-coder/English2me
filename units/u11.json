@@ -4,43 +4,43 @@
  "topic": "Futuros y primer condicional",
  "theory": [
   {
-   "t": "Will y be going to",
-   "p": "Will: decisiones en el momento, promesas y opiniones sobre el futuro. Be going to: planes que ya tenías o cosas que se ven venir.",
+   "t": "<i lang=\"en\">Will</i> y <i lang=\"en\">be going to</i>",
+   "p": "<i lang=\"en\">Will</i>: decisiones en el momento, promesas y opiniones sobre el futuro. <i lang=\"en\">Be going to</i>: planes que ya tenías o cosas que se ven venir.",
    "x": [
     "Wait, I'll help you.",
     "I'm going to learn to drive this year.",
     "Look at that cup! It's going to fall."
    ],
-   "w": "I going to study ✗. No olvides be: I'm going to study."
+   "w": "<i lang=\"en\">I going to study</i> ✗. No olvides <i lang=\"en\">be</i>: <i lang=\"en\">I'm going to study</i>."
   },
   {
-   "t": "Present continuous para planes",
-   "p": "Cuando ya está organizado, con día, hora o persona, usa am, is o are + -ing.",
+   "t": "<i lang=\"en\">Present continuous</i> para planes",
+   "p": "Cuando ya está organizado, con día, hora o persona, usa <i lang=\"en\">am, is</i> o <i lang=\"en\">are</i> + -ing.",
    "x": [
     "We're meeting at five.",
     "She's flying to Rome on Friday."
    ],
-   "w": "What do you do tonight? ✗. Si preguntas por planes: What are you doing tonight?"
+   "w": "<i lang=\"en\">What do you do tonight?</i> ✗. Si preguntas por planes: <i lang=\"en\">What are you doing tonight?</i>"
   },
   {
    "t": "Primer condicional",
-   "p": "If + presente, y will en la otra parte. Habla de algo posible y de su resultado. Con unless, a menos que, no hace falta otra negación.",
+   "p": "<i lang=\"en\">If</i> + presente, y <i lang=\"en\">will</i> en la otra parte. Habla de algo posible y de su resultado. Con <i lang=\"en\">unless</i>, a menos que, no hace falta otra negación.",
    "x": [
     "If it rains, we'll stay at home.",
     "You'll be tired if you don't sleep.",
     "I won't go unless you come."
    ],
-   "w": "If it will rain, we will stay at home ✗. Detrás de if, presente: If it rains."
+   "w": "<i lang=\"en\">If it will rain, we will stay at home</i> ✗. Detrás de <i lang=\"en\">if</i>, presente: <i lang=\"en\">If it rains</i>."
   },
   {
-   "t": "When, as soon as, until",
-   "p": "Hablan del futuro, pero el verbo que va detrás está en presente. As soon as significa «en cuanto» y until, «hasta que».",
+   "t": "<i lang=\"en\">When, as soon as, until</i>",
+   "p": "Hablan del futuro, pero el verbo que va detrás está en presente. <i lang=\"en\">As soon as</i> significa «en cuanto» y <i lang=\"en\">until</i>, «hasta que».",
    "x": [
     "I'll call you when I get home.",
     "As soon as the bell rings, we'll leave.",
     "Wait here until I come back."
    ],
-   "w": "I'll call you when I will arrive ✗. Se dice: when I arrive."
+   "w": "<i lang=\"en\">I'll call you when I will arrive</i> ✗. Se dice: <i lang=\"en\">when I arrive</i>."
   }
  ],
  "grammar": [
@@ -54,7 +54,7 @@
     "I'm helping",
     "I going to help"
    ],
-   "w": "Lo decide en ese momento: will.",
+   "w": "Lo decide en ese momento: <i lang=\"en\">will</i>.",
    "n": 0
   },
   {
@@ -67,7 +67,7 @@
     "were",
     "be"
    ],
-   "w": "Detrás de if, presente: are.",
+   "w": "Detrás de <i lang=\"en\">if</i>, presente: <i lang=\"en\">are</i>.",
    "n": 2
   },
   {
@@ -80,7 +80,7 @@
     "had",
     "having"
    ],
-   "w": "Un plan ya organizado: present continuous.",
+   "w": "Un plan ya organizado: <i lang=\"en\">present continuous</i>.",
    "n": 1
   },
   {
@@ -93,7 +93,7 @@
     "got",
     "am going to get"
    ],
-   "w": "Después de when, presente aunque hables del futuro.",
+   "w": "Después de <i lang=\"en\">when</i>, presente aunque hables del futuro.",
    "n": 3
   },
   {
@@ -104,8 +104,8 @@
     "is going to snow",
     "'s going to snow"
    ],
-   "w": "Se ve venir: be going to.",
-   "h": "Hay una señal clara: usa going to.",
+   "w": "Se ve venir: <i lang=\"en\">be going to</i>.",
+   "h": "Hay una señal clara: usa <i lang=\"en\">going to</i>.",
    "n": 0
   },
   {
@@ -116,8 +116,8 @@
     "will be",
     "'ll be"
    ],
-   "w": "El resultado de un primer condicional lleva will.",
-   "h": "Es el resultado: necesita will.",
+   "w": "El resultado de un primer condicional lleva <i lang=\"en\">will</i>.",
+   "h": "Es el resultado: necesita <i lang=\"en\">will</i>.",
    "n": 2
   },
   {
@@ -130,7 +130,7 @@
     "saw",
     "are going to see"
    ],
-   "w": "Después de until, presente.",
+   "w": "Después de <i lang=\"en\">until</i>, presente.",
    "n": 3
   },
   {
@@ -143,7 +143,7 @@
     "when",
     "because"
    ],
-   "w": "Unless = if… not: no iré si no vienes.",
+   "w": "<i lang=\"en\">Unless</i> = <i lang=\"en\">if… not</i>: no iré si no vienes.",
    "n": 2
   },
   {
@@ -158,8 +158,8 @@
     "the film has ended",
     "the film has finished"
    ],
-   "w": "Después de when, presente: ends.",
-   "h": "Quita will: detrás de when va el presente.",
+   "w": "Después de <i lang=\"en\">when</i>, presente: <i lang=\"en\">ends</i>.",
+   "h": "Quita <i lang=\"en\">will</i>: detrás de <i lang=\"en\">when</i> va el presente.",
    "n": 3
   },
   {
@@ -170,8 +170,8 @@
    "a": [
     "you study"
    ],
-   "w": "Unless ya lleva la negación: you study.",
-   "h": "Unless ya significa «si no»: quita don't.",
+   "w": "<i lang=\"en\">Unless</i> ya lleva la negación: <i lang=\"en\">you study</i>.",
+   "h": "<i lang=\"en\">Unless</i> ya significa «si no»: quita <i lang=\"en\">don't</i>.",
    "n": 2
   },
   {
@@ -187,8 +187,8 @@
     "am visiting the dentist at four",
     "'m visiting the dentist at four"
    ],
-   "w": "Una cita ya fijada: present continuous.",
-   "h": "Usa am y un verbo en -ing, como seeing o going to.",
+   "w": "Una cita ya fijada: <i lang=\"en\">present continuous</i>.",
+   "h": "Usa <i lang=\"en\">am</i> y un verbo en -ing, como <i lang=\"en\">seeing</i> o <i lang=\"en\">going to</i>.",
    "n": 1
   },
   {
@@ -199,8 +199,8 @@
    "a": [
     "going to save energy"
    ],
-   "w": "Una intención que ya tienes: be going to.",
-   "h": "Una intención: going to + verbo.",
+   "w": "Una intención que ya tienes: <i lang=\"en\">be going to</i>.",
+   "h": "Una intención: <i lang=\"en\">going to</i> + verbo.",
    "n": 0
   }
  ],
@@ -223,7 +223,7 @@
      "Buy new screens",
      "Change the timetable"
     ],
-    "w": "“They are going to use half the energy they used last year.”"
+    "w": "<i lang=\"en\">“They are going to use half the energy they used last year.”</i>"
    },
    {
     "s": 1,
@@ -233,7 +233,7 @@
      "False",
      "True"
     ],
-    "w": "“The heating now stops at two o'clock.”"
+    "w": "<i lang=\"en\">“The heating now stops at two o'clock.”</i>"
    },
    {
     "s": 2,
@@ -245,7 +245,7 @@
      "They pay the bills.",
      "They put panels on the roof."
     ],
-    "w": "“They turn off the lights and the screens” y lo apuntan todo."
+    "w": "<i lang=\"en\">“They turn off the lights and the screens”</i> y lo apuntan todo."
    },
    {
     "s": 2,
@@ -254,8 +254,8 @@
     "a": [
      "succeed"
     ],
-    "w": "Succeed = conseguirlo, tener éxito: “If they succeed”.",
-    "h": "Va detrás de if they."
+    "w": "<i lang=\"en\">Succeed</i> = conseguirlo, tener éxito: <i lang=\"en\">“If they succeed”</i>.",
+    "h": "Va detrás de <i lang=\"en\">if they</i>."
    },
    {
     "s": 3,
@@ -267,7 +267,7 @@
      "Angry",
      "Sure that it will fail"
     ],
-    "w": "Cree que lo lograrán: “we'll do it”, y ya piensa en la batería."
+    "w": "Cree que lo lograrán: <i lang=\"en\">“we'll do it”</i>, y ya piensa en la batería."
    }
   ]
  },
@@ -334,7 +334,7 @@
      "At seven",
      "At eleven"
     ],
-    "w": "“If we start at nine, we'll finish before the rain.”"
+    "w": "<i lang=\"en\">“If we start at nine, we'll finish before the rain.”</i>"
    },
    {
     "s": 1,
@@ -346,7 +346,7 @@
      "A van",
      "Three alarms"
     ],
-    "w": "“Gloves and water.” Las bolsas las pone el ayuntamiento."
+    "w": "<i lang=\"en\">“Gloves and water.”</i> Las bolsas las pone el ayuntamiento."
    },
    {
     "s": 2,
@@ -355,7 +355,7 @@
     "a": [
      "windy"
     ],
-    "w": "“What will we do if it's too windy?” Lo harán el domingo.",
+    "w": "<i lang=\"en\">“What will we do if it's too windy?”</i> Lo harán el domingo.",
     "h": "Habla del tiempo, pero no de lluvia."
    },
    {
@@ -368,7 +368,7 @@
      "On Sunday",
      "This afternoon"
     ],
-    "w": "“I'll send everybody a message on Friday night.”"
+    "w": "<i lang=\"en\">“I'll send everybody a message on Friday night.”</i>"
    },
    {
     "s": 3,
@@ -380,7 +380,7 @@
      "The van is small.",
      "There are fewer people this year."
     ],
-    "w": "“That's the idea, isn't it?” Menos basura significa que la playa está mejor."
+    "w": "<i lang=\"en\">“That's the idea, isn't it?”</i> Menos basura significa que la playa está mejor."
    }
   ]
  },
@@ -393,7 +393,7 @@
    "i": "very quickly",
    "c": [
     0.2,
-    3.93
+    4.69
    ]
   },
   {
@@ -403,8 +403,8 @@
    "x": "Don't [throw away] those bottles; we can use them.",
    "i": "put in the rubbish",
    "c": [
-    4.38,
-    8.24
+    5.14,
+    9.72
    ]
   },
   {
@@ -417,8 +417,8 @@
     "switch off"
    ],
    "c": [
-    8.69,
-    11.79
+    10.17,
+    13.63
    ]
   },
   {
@@ -428,8 +428,8 @@
    "x": "We need to [cut down on] plastic.",
    "i": "use less",
    "c": [
-    12.24,
-    15.23
+    14.08,
+    18.01
    ]
   },
   {
@@ -442,8 +442,8 @@
     "'s about to"
    ],
    "c": [
-    15.68,
-    19.47
+    18.46,
+    22.95
    ]
   },
   {
@@ -453,8 +453,8 @@
    "x": "Small changes can [make a difference].",
    "i": "have an important effect",
    "c": [
-    19.92,
-    23.5
+    23.4,
+    27.97
    ]
   },
   {
@@ -464,8 +464,8 @@
    "x": "[Sooner or later] you'll need a bigger bag.",
    "i": "at some time in the future",
    "c": [
-    23.95,
-    27.75
+    28.42,
+    32.92
    ]
   },
   {
@@ -475,8 +475,8 @@
    "x": "I'll [sort out] the tickets tomorrow.",
    "i": "organise",
    "c": [
-    28.2,
-    31.12
+    33.37,
+    37.42
    ]
   },
   {
@@ -489,8 +489,8 @@
     "stay in touch"
    ],
    "c": [
-    31.57,
-    35.14
+    37.87,
+    42.04
    ]
   },
   {
@@ -500,8 +500,8 @@
    "x": "The results come out tomorrow. [Fingers crossed]!",
    "i": "I hope it goes well",
    "c": [
-    35.59,
-    40.04
+    42.49,
+    47.92
    ]
   },
   {
@@ -511,8 +511,8 @@
    "x": "Closing the windows helps to [save energy].",
    "i": "use less electricity",
    "c": [
-    40.49,
-    44.46
+    48.37,
+    53.03
    ]
   },
   {
@@ -525,8 +525,8 @@
     "take care of"
    ],
    "c": [
-    44.91,
-    48.11
+    53.48,
+    57.67
    ]
   }
  ],
@@ -570,7 +570,32 @@
      "They write their own books."
     ],
     "w": "Con un profesor particular decides cuándo y cómo aprendes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Ozlem say that learners can find easily?",
+    "o": [
+     "Good apps",
+     "Old books",
+     "Free schools",
+     "Language exams"
+    ],
+    "w": "Hay muchas aplicaciones buenas para aprender idiomas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Teachers can “keep track of” their students online. What do they do?",
+    "o": [
+     "They follow their progress.",
+     "They give them lower marks.",
+     "They travel with them.",
+     "They forget their names."
+    ],
+    "w": "<i lang=\"en\">Keep track of</i> = seguir la evolución de alguien."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1057779789?dnt=1"
  }
 }

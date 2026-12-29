@@ -5,41 +5,41 @@
  "theory": [
   {
    "t": "Verbos y expresiones con -ing",
-   "p": "Llevan -ing: enjoy, avoid, finish, suggest, keep, mind; y también todo verbo que va detrás de una preposición, de can't help, be worth o it's no use.",
+   "p": "Llevan -ing: <i lang=\"en\">enjoy, avoid, finish, suggest, keep, mind</i>; y también todo verbo que va detrás de una preposición, de <i lang=\"en\">can't help, be worth</i> o <i lang=\"en\">it's no use</i>.",
    "x": [
     "She avoids talking about it.",
     "I'm interested in learning Japanese."
    ],
-   "w": "I enjoy to play ✗ → I enjoy playing."
+   "w": "<i lang=\"en\">I enjoy to play</i> ✗ → <i lang=\"en\">I enjoy playing</i>."
   },
   {
    "t": "Verbos con infinitivo",
-   "p": "Con to: decide, want, hope, promise, offer, refuse, agree. Con persona + to: ask, tell, encourage, want. Sin to: make, let y los modales.",
+   "p": "Con <i lang=\"en\">to</i>: <i lang=\"en\">decide, want, hope, promise, offer, refuse, agree</i>. Con persona + <i lang=\"en\">to</i>: <i lang=\"en\">ask, tell, encourage, want</i>. Sin <i lang=\"en\">to</i>: <i lang=\"en\">make, let</i> y los modales.",
    "x": [
     "He refused to answer.",
     "They want me to sing.",
     "My parents let me drive."
    ],
-   "w": "I want that you come ✗ → I want you to come."
+   "w": "<i lang=\"en\">I want that you come</i> ✗ → <i lang=\"en\">I want you to come</i>."
   },
   {
    "t": "Cambian de significado",
-   "p": "Stop doing: dejar de hacerlo. Stop to do: parar para hacerlo. Remember y forget + -ing: recuerdos; + to: tareas pendientes.",
+   "p": "<i lang=\"en\">Stop doing</i>: dejar de hacerlo. <i lang=\"en\">Stop to do</i>: parar para hacerlo. <i lang=\"en\">Remember</i> y <i lang=\"en\">forget</i> + -ing: recuerdos; + <i lang=\"en\">to</i>: tareas pendientes.",
    "x": [
     "He stopped smoking. (lo dejó)",
     "He stopped to phone me. (paró para llamar)",
     "Remember to lock the door."
    ],
-   "w": "I remember to meet her ✗ si es un recuerdo → I remember meeting her."
+   "w": "<i lang=\"en\">I remember to meet her</i> ✗ si es un recuerdo → <i lang=\"en\">I remember meeting her</i>."
   },
   {
-   "t": "Phrasal verbs: dónde va el objeto",
-   "p": "Muchos se separan: turn off the light o turn the light off. Si el objeto es un pronombre, va siempre en medio. Otros no se separan nunca: look after, run out of, get on with.",
+   "t": "<i lang=\"en\">Phrasal verbs</i>: dónde va el objeto",
+   "p": "Muchos se separan: <i lang=\"en\">turn off the light</i> o <i lang=\"en\">turn the light off</i>. Si el objeto es un pronombre, va siempre en medio. Otros no se separan nunca: <i lang=\"en\">look after, run out of, get on with</i>.",
    "x": [
     "Turn it off, please.",
     "Can you look after him?"
    ],
-   "w": "Turn off it ✗ → Turn it off."
+   "w": "<i lang=\"en\">Turn off it</i> ✗ → <i lang=\"en\">Turn it off</i>."
   }
  ],
  "grammar": [
@@ -53,7 +53,7 @@
     "repair",
     "to repairing"
    ],
-   "w": "Enjoy siempre lleva -ing.",
+   "w": "<i lang=\"en\">Enjoy</i> siempre lleva -ing.",
    "n": 0
   },
   {
@@ -66,7 +66,7 @@
     "take",
     "to taking"
    ],
-   "w": "Decide lleva to + infinitivo.",
+   "w": "<i lang=\"en\">Decide</i> lleva <i lang=\"en\">to</i> + infinitivo.",
    "n": 1
   },
   {
@@ -79,7 +79,7 @@
     "staying",
     "stayed"
    ],
-   "w": "Let + persona + infinitivo sin to.",
+   "w": "<i lang=\"en\">Let</i> + persona + infinitivo sin <i lang=\"en\">to</i>.",
    "n": 1
   },
   {
@@ -89,7 +89,7 @@
    "a": [
     "solving"
    ],
-   "w": "Detrás de una preposición (at), -ing.",
+   "w": "Detrás de una preposición (<i lang=\"en\">at</i>), -ing.",
    "h": "Hay una preposición justo antes.",
    "n": 0
   },
@@ -103,7 +103,7 @@
     "buy",
     "for buying"
    ],
-   "w": "Pararon con ese propósito: stop to + infinitivo. Stop buying sería dejar de comprar.",
+   "w": "Pararon con ese propósito: <i lang=\"en\">stop to</i> + infinitivo. <i lang=\"en\">Stop buying</i> sería dejar de comprar.",
    "n": 2
   },
   {
@@ -113,7 +113,7 @@
    "a": [
     "seeing"
    ],
-   "w": "Es un recuerdo: forget + -ing.",
+   "w": "Es un recuerdo: <i lang=\"en\">forget</i> + -ing.",
    "h": "No es una tarea pendiente, sino un recuerdo.",
    "n": 2
   },
@@ -127,7 +127,7 @@
     "putting it off",
     "put off to it"
    ],
-   "w": "El pronombre va en medio: put it off.",
+   "w": "El pronombre va en medio: <i lang=\"en\">put it off</i>.",
    "n": 3
   },
   {
@@ -137,8 +137,8 @@
    "a": [
     "worrying"
    ],
-   "w": "It's no use + -ing: no sirve de nada.",
-   "h": "Funciona igual que be worth.",
+   "w": "<i lang=\"en\">It's no use</i> + -ing: no sirve de nada.",
+   "h": "Funciona igual que <i lang=\"en\">be worth</i>.",
    "n": 0
   },
   {
@@ -151,7 +151,7 @@
     "not having listened to you",
     "that I didn't listen to you"
    ],
-   "w": "Regret + -ing para algo pasado; la negación va delante: not listening.",
+   "w": "<i lang=\"en\">Regret</i> + -ing para algo pasado; la negación va delante: <i lang=\"en\">not listening</i>.",
    "h": "La negación va delante del verbo en -ing.",
    "n": 0
   },
@@ -163,8 +163,8 @@
    "a": [
     "to join the team"
    ],
-   "w": "Encourage + persona + to + infinitivo.",
-   "h": "Mismo patrón que ask o tell.",
+   "w": "<i lang=\"en\">Encourage</i> + persona + <i lang=\"en\">to</i> + infinitivo.",
+   "h": "Mismo patrón que <i lang=\"en\">ask</i> o <i lang=\"en\">tell</i>.",
    "n": 1
   },
   {
@@ -176,8 +176,8 @@
     "to waking up early",
     "to waking up early now"
    ],
-   "w": "Be used to + -ing: estar acostumbrado. Aquí to es preposición.",
-   "h": "Ese to es una preposición: ¿qué forma va detrás?",
+   "w": "<i lang=\"en\">Be used to</i> + -ing: estar acostumbrado. Aquí <i lang=\"en\">to</i> es preposición.",
+   "h": "Ese <i lang=\"en\">to</i> es una preposición: ¿qué forma va detrás?",
    "n": 0
   },
   {
@@ -189,8 +189,8 @@
     "off the concert because of the storm",
     "the concert off because of the storm"
    ],
-   "w": "Call off = cancelar. Con un nombre, el objeto va en medio o al final.",
-   "h": "Call y una partícula que significa «fuera».",
+   "w": "<i lang=\"en\">Call off</i> = cancelar. Con un nombre, el objeto va en medio o al final.",
+   "h": "<i lang=\"en\">Call</i> y una partícula que significa «fuera».",
    "n": 3
   }
  ],
@@ -213,7 +213,7 @@
      "To meet the volunteers",
      "To have a coffee"
     ],
-    "w": "“I only went in to return a book.” Return = devolver."
+    "w": "<i lang=\"en\">“I only went in to return a book.”</i> <i lang=\"en\">Return</i> = devolver."
    },
    {
     "s": 1,
@@ -223,7 +223,7 @@
      "False",
      "True"
     ],
-    "w": "“Not everything can be saved.” Un tercio vuelve a casa igual."
+    "w": "<i lang=\"en\">“Not everything can be saved.”</i> Un tercio vuelve a casa igual."
    },
    {
     "s": 2,
@@ -235,7 +235,7 @@
      "Come back in a month",
      "Bring their own tools"
     ],
-    "w": "Lo importante es que “the owners sit down and take part”."
+    "w": "Lo importante es que <i lang=\"en\">“the owners sit down and take part”</i>."
    },
    {
     "s": 2,
@@ -244,7 +244,7 @@
     "a": [
      "mending"
     ],
-    "w": "Mend = repair, fix.",
+    "w": "<i lang=\"en\">Mend</i> = <i lang=\"en\">repair, fix</i>.",
     "h": "Es lo que un hombre hacía con una radio."
    },
    {
@@ -257,7 +257,7 @@
      "She no longer worries about her studies.",
      "She has lost interest in repairing dolls and toys."
     ],
-    "w": "Antes tiraba las cosas sin pensar; ahora “she can't help opening them first”."
+    "w": "Antes tiraba las cosas sin pensar; ahora <i lang=\"en\">“she can't help opening them first”</i>."
    }
   ]
  },
@@ -316,7 +316,7 @@
      "the guitar",
      "the piano"
     ],
-    "w": "“I wanted to learn the drums.”"
+    "w": "<i lang=\"en\">“I wanted to learn the drums.”</i>"
    },
    {
     "s": 1,
@@ -328,7 +328,7 @@
      "To join the orchestra",
      "To play in one concert"
     ],
-    "w": "Las clases eran gratis “if I promised to practise every day”."
+    "w": "Las clases eran gratis <i lang=\"en\">“if I promised to practise every day”</i>."
    },
    {
     "s": 2,
@@ -338,8 +338,8 @@
      "two",
      "2"
     ],
-    "w": "“After two months I was about to give up.”",
-    "h": "Escucha lo que dice después de “making excuses”."
+    "w": "<i lang=\"en\">“After two months I was about to give up.”</i>",
+    "h": "Escucha lo que dice después de <i lang=\"en\">“making excuses”</i>."
    },
    {
     "s": 2,
@@ -351,7 +351,7 @@
      "He broke his instrument.",
      "He fell off the stage."
     ],
-    "w": "“I forgot to turn a page and got completely lost.”"
+    "w": "<i lang=\"en\">“I forgot to turn a page and got completely lost.”</i>"
    },
    {
     "s": 3,
@@ -363,7 +363,7 @@
      "The teacher offered him money.",
      "He wanted to prove his neighbours wrong."
     ],
-    "w": "Lo que recuerda es sentir temblar el suelo “when we all played together”."
+    "w": "Lo que recuerda es sentir temblar el suelo <i lang=\"en\">“when we all played together”</i>."
    }
   ]
  },
@@ -376,7 +376,7 @@
    "i": "think of",
    "c": [
     0.2,
-    3.86
+    3.63
    ]
   },
   {
@@ -386,8 +386,8 @@
    "x": "Don't [put off] your homework until Sunday night.",
    "i": "postpone",
    "c": [
-    4.31,
-    7.6
+    4.08,
+    8.12
    ]
   },
   {
@@ -397,8 +397,8 @@
    "x": "It's difficult, but don't [give up] now.",
    "i": "stop trying",
    "c": [
-    8.05,
-    11.09
+    8.57,
+    11.89
    ]
   },
   {
@@ -408,8 +408,8 @@
    "x": "I [look forward to] hearing from you.",
    "i": "be excited about",
    "c": [
-    11.54,
-    14.4
+    12.34,
+    15.9
    ]
   },
   {
@@ -419,8 +419,8 @@
    "x": "I can't [figure out] how this app works.",
    "i": "understand",
    "c": [
-    14.85,
-    17.92
+    16.35,
+    19.76
    ]
   },
   {
@@ -430,8 +430,8 @@
    "x": "If you don't book, you'll [end up] sitting on the floor.",
    "i": "finally be",
    "c": [
-    18.37,
-    22.32
+    20.21,
+    24.39
    ]
   },
   {
@@ -441,8 +441,8 @@
    "x": "Hurry up or we'll [run out of] time.",
    "i": "have no more",
    "c": [
-    22.77,
-    25.95
+    24.84,
+    28.49
    ]
   },
   {
@@ -452,8 +452,8 @@
    "x": "I [get on with] everyone in my class.",
    "i": "have a good relationship with",
    "c": [
-    26.4,
-    29.49
+    28.94,
+    32.64
    ]
   },
   {
@@ -463,8 +463,8 @@
    "x": "You can't [turn down] an offer like that.",
    "i": "reject",
    "c": [
-    29.94,
-    33.07
+    33.09,
+    36.56
    ]
   },
   {
@@ -474,8 +474,8 @@
    "x": "If you miss a week, you'll [fall behind].",
    "i": "progress too slowly",
    "c": [
-    33.52,
-    37.31
+    37.01,
+    40.99
    ]
   },
   {
@@ -485,8 +485,8 @@
    "x": "I was ill last week, so I have to [catch up].",
    "i": "do the work I missed",
    "c": [
-    37.76,
-    41.23
+    41.44,
+    45.29
    ]
   },
   {
@@ -496,8 +496,8 @@
    "x": "Sorry I interrupted you. Please [carry on].",
    "i": "continue",
    "c": [
-    41.68,
-    46.14
+    45.74,
+    49.9
    ]
   }
  ],
@@ -516,7 +516,7 @@
      "Teaching English to children",
      "Answering phone calls"
     ],
-    "w": "Grababa frases con el móvil leyéndolas en voz alta: reading aloud."
+    "w": "Grababa frases con el móvil leyéndolas en voz alta: <i lang=\"en\">reading aloud</i>."
    },
    {
     "s": 2,
@@ -528,7 +528,7 @@
      "There were no colleagues.",
      "It was too well paid."
     ],
-    "w": "Muchas frases estaban en broken English: inglés mal construido."
+    "w": "Muchas frases estaban en <i lang=\"en\">broken English</i>: inglés mal construido."
    },
    {
     "s": 3,
@@ -540,8 +540,33 @@
      "badly paid",
      "dangerous"
     ],
-    "w": "Odd = raro. En general, odd jobs también son trabajillos sueltos. Recuerda the odd one out, de la unidad 4."
+    "w": "<i lang=\"en\">Odd</i> = raro. En general, <i lang=\"en\">odd jobs</i> también son trabajillos sueltos. Recuerda <i lang=\"en\">the odd one out</i>, de la unidad 4."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Nev use to record the sentences?",
+    "o": [
+     "A phone",
+     "A computer",
+     "A studio microphone",
+     "A video camera"
+    ],
+    "w": "El trabajo consistía en leer frases y grabarlas con el móvil."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "According to Nev, what makes a job odd?",
+    "o": [
+     "It depends on what each person finds odd.",
+     "It has to be in another country.",
+     "It has to be badly paid.",
+     "It has to be done at night."
+    ],
+    "w": "Empieza diciendo que depende de lo que cada uno considere raro."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/744883122?dnt=1"
  }
 }

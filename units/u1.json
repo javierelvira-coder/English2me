@@ -4,40 +4,40 @@
  "topic": "Pasados y present perfect",
  "theory": [
   {
-   "t": "Past simple o present perfect",
-   "p": "Past simple: acción terminada en un momento cerrado (yesterday, in 2024, last week). Present perfect: algo que conecta con el presente (ever, never, already, yet, since, for).",
+   "t": "<i lang=\"en\">Past simple</i> o <i lang=\"en\">present perfect</i>",
+   "p": "<i lang=\"en\">Past simple</i>: acción terminada en un momento cerrado (<i lang=\"en\">yesterday, in</i> 2024, <i lang=\"en\">last week</i>). <i lang=\"en\">Present perfect</i>: algo que conecta con el presente (<i lang=\"en\">ever, never, already, yet, since, for</i>).",
    "x": [
     "I finished the project yesterday.",
     "I have already finished the project."
    ],
-   "w": "I have finished it yesterday ✗. Con yesterday, siempre past simple."
+   "w": "<i lang=\"en\">I have finished it yesterday</i> ✗. Con <i lang=\"en\">yesterday</i>, siempre <i lang=\"en\">past simple</i>."
   },
   {
-   "t": "Past continuous y past perfect",
-   "p": "Past continuous: lo que estaba en marcha cuando pasó otra cosa. Past perfect: lo que ocurrió antes que otra acción pasada.",
+   "t": "<i lang=\"en\">Past continuous</i> y <i lang=\"en\">past perfect</i>",
+   "p": "<i lang=\"en\">Past continuous</i>: lo que estaba en marcha cuando pasó otra cosa. <i lang=\"en\">Past perfect</i>: lo que ocurrió antes que otra acción pasada.",
    "x": [
     "We were having dinner when the lights went out.",
     "When I arrived, the film had already started."
    ],
-   "w": "No uses past perfect para todo: solo si necesitas marcar cuál pasó antes."
+   "w": "No uses <i lang=\"en\">past perfect</i> para todo: solo si necesitas marcar cuál pasó antes."
   },
   {
-   "t": "Present perfect continuous",
-   "p": "have/has been + -ing. Pone el foco en la duración o en la actividad, a menudo con un resultado visible ahora. Con verbos de estado (know, be, like) usa la forma simple.",
+   "t": "<i lang=\"en\">Present perfect continuous</i>",
+   "p": "<i lang=\"en\">have</i>/<i lang=\"en\">has been</i> + -ing. Pone el foco en la duración o en la actividad, a menudo con un resultado visible ahora. Con verbos de estado (<i lang=\"en\">know, be, like</i>) usa la forma simple.",
    "x": [
     "I have been studying for three hours.",
     "I have known him since 2020."
    ],
-   "w": "I study here since three years ✗ → I have been studying here for three years."
+   "w": "<i lang=\"en\">I study here since three years</i> ✗ → <i lang=\"en\">I have been studying here for three years</i>."
   },
   {
-   "t": "Used to y would",
-   "p": "Used to + infinitivo: hábitos o estados pasados que ya no son. Would + infinitivo: solo hábitos repetidos, nunca estados.",
+   "t": "<i lang=\"en\">Used to</i> y <i lang=\"en\">would</i>",
+   "p": "<i lang=\"en\">Used to</i> + infinitivo: hábitos o estados pasados que ya no son. <i lang=\"en\">Would</i> + infinitivo: solo hábitos repetidos, nunca estados.",
    "x": [
     "I used to live in Cádiz. (estado)",
     "Every summer we would go fishing. (hábito)"
    ],
-   "w": "En negativa y pregunta se pierde la -d: I didn't use to like it."
+   "w": "En negativa y pregunta se pierde la -d: <i lang=\"en\">I didn't use to like it</i>."
   }
  ],
  "grammar": [
@@ -51,7 +51,7 @@
     "was losing",
     "had been losing"
    ],
-   "w": "Yesterday es un momento cerrado: past simple.",
+   "w": "<i lang=\"en\">Yesterday</i> es un momento cerrado: <i lang=\"en\">past simple</i>.",
    "n": 0
   },
   {
@@ -64,7 +64,7 @@
     "are knowing",
     "knew"
    ],
-   "w": "Since une el pasado con ahora: present perfect. Know es verbo de estado, sin -ing.",
+   "w": "<i lang=\"en\">Since</i> une el pasado con ahora: <i lang=\"en\">present perfect</i>. <i lang=\"en\">Know</i> es verbo de estado, sin -ing.",
    "n": 0
   },
   {
@@ -77,7 +77,7 @@
     "since",
     "ever"
    ],
-   "w": "Yet va al final en preguntas y negativas.",
+   "w": "<i lang=\"en\">Yet</i> va al final en preguntas y negativas.",
    "n": 0
   },
   {
@@ -87,8 +87,8 @@
    "a": [
     "saw"
    ],
-   "h": "Last weekend: momento cerrado. Y el verbo es irregular.",
-   "w": "Past simple de see: saw.",
+   "h": "<i lang=\"en\">Last weekend</i>: momento cerrado. Y el verbo es irregular.",
+   "w": "<i lang=\"en\">Past simple</i> de <i lang=\"en\">see</i>: <i lang=\"en\">saw</i>.",
    "n": 0
   },
   {
@@ -99,7 +99,7 @@
     "were arguing"
    ],
    "h": "La discusión estaba en marcha cuando entró.",
-   "w": "Acción en curso interrumpida por otra: past continuous.",
+   "w": "Acción en curso interrumpida por otra: <i lang=\"en\">past continuous</i>.",
    "n": 1
   },
   {
@@ -111,7 +111,7 @@
     "had already left"
    ],
    "h": "¿Qué pasó antes: llegar o irse el tren?",
-   "w": "By the time + pasado: lo anterior va en past perfect.",
+   "w": "<i lang=\"en\">By the time</i> + pasado: lo anterior va en <i lang=\"en\">past perfect</i>.",
    "n": 1
   },
   {
@@ -124,7 +124,7 @@
     "studied since",
     "had studied"
    ],
-   "w": "Actividad reciente con resultado visible ahora: present perfect continuous.",
+   "w": "Actividad reciente con resultado visible ahora: <i lang=\"en\">present perfect continuous</i>.",
    "n": 2
   },
   {
@@ -137,7 +137,7 @@
     "was used to",
     "use to"
    ],
-   "w": "Tener una moto es un estado: would no sirve. Be used to significa estar acostumbrado a.",
+   "w": "Tener una moto es un estado: <i lang=\"en\">would</i> no sirve. <i lang=\"en\">Be used to</i> significa estar acostumbrado a.",
    "n": 3
   },
   {
@@ -150,7 +150,7 @@
     "been learning to play the guitar for two years"
    ],
    "h": "Sigue aprendiendo ahora, y tienes que decir cuánto tiempo lleva.",
-   "w": "start + ago → have been + -ing + for.",
+   "w": "<i lang=\"en\">start</i> + <i lang=\"en\">ago</i> → <i lang=\"en\">have been</i> + -ing + <i lang=\"en\">for</i>.",
    "n": 2
   },
   {
@@ -161,8 +161,8 @@
    "a": [
     "seen laura since june"
    ],
-   "h": "Desde un punto concreto: ¿for o since?",
-   "w": "The last time… was in → haven't + participio + since.",
+   "h": "Desde un punto concreto: ¿<i lang=\"en\">for</i> o <i lang=\"en\">since</i>?",
+   "w": "<i lang=\"en\">The last time… was in</i> → <i lang=\"en\">haven't</i> + participio + <i lang=\"en\">since</i>.",
    "n": 0
   },
   {
@@ -174,7 +174,7 @@
     "flown before"
    ],
    "h": "Te falta el participio y una palabra más al final.",
-   "w": "It's the first time I have… = I have never… before.",
+   "w": "<i lang=\"en\">It's the first time I have</i>… = <i lang=\"en\">I have never… before</i>.",
    "n": 0
   },
   {
@@ -187,7 +187,7 @@
     "had already eaten"
    ],
    "h": "Comer fue lo primero de las dos acciones.",
-   "w": "La acción anterior va en past perfect: had eaten.",
+   "w": "La acción anterior va en <i lang=\"en\">past perfect</i>: <i lang=\"en\">had eaten</i>.",
    "n": 1
   }
  ],
@@ -220,7 +220,7 @@
      "True",
      "False"
     ],
-    "w": "“He missed two football practices because the team only used a group chat to announce changes.”"
+    "w": "<i lang=\"en\">“He missed two football practices because the team only used a group chat to announce changes.”</i>"
    },
    {
     "s": 2,
@@ -232,7 +232,7 @@
      "He was tired of his friends.",
      "He preferred going out."
     ],
-    "w": "Todos comparten algo de lo que él no se entera: se siente excluido, left out."
+    "w": "Todos comparten algo de lo que él no se entera: se siente excluido, <i lang=\"en\">left out</i>."
    },
    {
     "s": 2,
@@ -242,7 +242,7 @@
      "repaired"
     ],
     "h": "Es algo que hizo con la bicicleta de su hermana.",
-    "w": "Repaired = fixed."
+    "w": "<i lang=\"en\">Repaired</i> = <i lang=\"en\">fixed</i>."
    },
    {
     "s": 3,
@@ -305,7 +305,7 @@
      "third",
      "last"
     ],
-    "w": "“…has just come second in a national robotics competition.”"
+    "w": "<i lang=\"en\">“…has just come second in a national robotics competition.”</i>"
    },
    {
     "s": 1,
@@ -317,7 +317,7 @@
      "Sara persuaded him.",
      "He wanted to win a competition."
     ],
-    "w": "El club de fotografía estaba lleno: “it was full, so I ended up in robotics”."
+    "w": "El club de fotografía estaba lleno: <i lang=\"en\">“it was full, so I ended up in robotics”</i>."
    },
    {
     "s": 2,
@@ -327,8 +327,8 @@
      "five",
      "5"
     ],
-    "h": "Escucha la respuesta a “how long”.",
-    "w": "“We'd been building it for about five months.”"
+    "h": "Escucha la respuesta a <i lang=\"en\">“how long”</i>.",
+    "w": "<i lang=\"en\">“We'd been building it for about five months.”</i>"
    },
    {
     "s": 2,
@@ -340,7 +340,7 @@
      "an empty battery",
      "a broken wheel"
     ],
-    "w": "Creían que era el software, pero era “a tiny loose cable”."
+    "w": "Creían que era el software, pero era <i lang=\"en\">“a tiny loose cable”</i>."
    },
    {
     "s": 3,
@@ -352,7 +352,7 @@
      "Always test the software first.",
      "Winning matters more than learning."
     ],
-    "w": "“When something fails, you should check the simple things first.” Obvious parafrasea simple."
+    "w": "<i lang=\"en\">“When something fails, you should check the simple things first.”</i> <i lang=\"en\">Obvious</i> parafrasea simple."
    }
   ]
  },
@@ -365,7 +365,7 @@
    "i": "study a lot",
    "c": [
     0.2,
-    5.0
+    5.05
    ]
   },
   {
@@ -375,8 +375,8 @@
    "x": "I had to [pull an all-nighter] to finish the essay.",
    "i": "not sleep",
    "c": [
-    5.45,
-    10.69
+    5.5,
+    9.92
    ]
   },
   {
@@ -386,8 +386,8 @@
    "x": "It took me a month to [learn the ropes] at my new job.",
    "i": "learn how to do it",
    "c": [
-    11.14,
-    15.73
+    10.37,
+    14.31
    ]
   },
   {
@@ -397,8 +397,8 @@
    "x": "We built the robot [from scratch].",
    "i": "from the beginning",
    "c": [
-    16.18,
-    20.43
+    14.76,
+    18.47
    ]
   },
   {
@@ -408,8 +408,8 @@
    "x": "Coding was [a steep learning curve], but I enjoyed it.",
    "i": "very difficult to learn",
    "c": [
-    20.88,
-    25.65
+    18.92,
+    24.4
    ]
   },
   {
@@ -419,8 +419,8 @@
    "x": "Reading every day will help you [in the long run].",
    "i": "in the future",
    "c": [
-    26.1,
-    31.02
+    24.85,
+    29.31
    ]
   },
   {
@@ -433,8 +433,8 @@
    ],
    "i": "not understand anything",
    "c": [
-    31.47,
-    36.44
+    29.76,
+    34.3
    ]
   },
   {
@@ -444,8 +444,8 @@
    "x": "Driving is hard at first, but you'll soon [get the hang of it].",
    "i": "learn it",
    "c": [
-    36.89,
-    42.82
+    34.75,
+    40.09
    ]
   },
   {
@@ -455,8 +455,8 @@
    "x": "Mobile phones have [come a long way] since the 1990s.",
    "i": "improve a lot",
    "c": [
-    43.27,
-    48.77
+    40.54,
+    46.03
    ]
   },
   {
@@ -466,8 +466,8 @@
    "x": "We are finally starting to [make headway] with the project.",
    "i": "advance",
    "c": [
-    49.22,
-    54.22
+    46.48,
+    51.25
    ]
   },
   {
@@ -477,8 +477,8 @@
    "x": "I hate shopping, so I only go [once in a blue moon].",
    "i": "almost never",
    "c": [
-    54.67,
-    59.7
+    51.7,
+    56.5
    ]
   },
   {
@@ -488,8 +488,8 @@
    "x": "When I play chess, I always [lose track of time].",
    "i": "forget what time it is",
    "c": [
-    60.15,
-    65.92
+    56.95,
+    61.98
    ]
   }
  ],
@@ -508,7 +508,7 @@
      "It has always been excellent",
      "She doesn't say"
     ],
-    "w": "Insiste varias veces en que ha mejorado. Fíjate en used to para comparar con el pasado."
+    "w": "Insiste varias veces en que ha mejorado. Fíjate en <i lang=\"en\">used to</i> para comparar con el pasado."
    },
    {
     "s": 2,
@@ -520,7 +520,7 @@
      "She books a hotel nearby.",
      "She cancels her other plans."
     ],
-    "w": "Hace un ensayo del trayecto: a dry run."
+    "w": "Hace un ensayo del trayecto: <i lang=\"en\">a dry run</i>."
    },
    {
     "s": 3,
@@ -532,8 +532,33 @@
      "It is against the law.",
      "Nobody pays attention to it."
     ],
-    "w": "Be frowned upon = estar mal visto. Es una pasiva muy útil para nota."
+    "w": "<i lang=\"en\">Be frowned upon</i> = estar mal visto. Es una pasiva muy útil para nota."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Bianca use to do on the metro?",
+    "o": [
+     "She travelled in the wrong direction.",
+     "She fell asleep.",
+     "She lost her ticket.",
+     "She missed the last train."
+    ],
+    "w": "Se subía al metro en la dirección equivocada: <i lang=\"en\">going in the wrong direction</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "She gives herself a “buffer of time”. What is that?",
+    "o": [
+     "Extra time in case something goes wrong",
+     "The time the journey takes",
+     "A timetable on her phone",
+     "A break during the journey"
+    ],
+    "w": "<i lang=\"en\">Buffer</i> es un margen de seguridad: tiempo de más por si se pierde."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/700615171?dnt=1"
  }
 }

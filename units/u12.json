@@ -4,43 +4,43 @@
  "topic": "Tiempos narrativos y perfectos avanzados",
  "theory": [
   {
-   "t": "Past perfect simple y continuous",
+   "t": "<i lang=\"en\">Past perfect simple</i> y continuous",
    "p": "El simple mira el resultado o la cantidad; el continuous, la duración o la actividad que explica algo del pasado. Con verbos de estado, solo el simple.",
    "x": [
     "She had written three chapters by May.",
     "She had been writing for hours, so her eyes hurt."
    ],
-   "w": "He had been knowing her for years ✗. Know es de estado: He had known her for years."
+   "w": "<i lang=\"en\">He had been knowing her for years</i> ✗. <i lang=\"en\">Know</i> es de estado: <i lang=\"en\">He had known her for years</i>."
   },
   {
-   "t": "Used to y would: matices",
-   "p": "Used to sirve para hábitos y estados que ya no existen. Would solo para acciones repetidas, y necesita un marco temporal. El past simple sirve cuando dices cuántas veces o cuánto duró.",
+   "t": "<i lang=\"en\">Used to</i> y <i lang=\"en\">would</i>: matices",
+   "p": "<i lang=\"en\">Used to</i> sirve para hábitos y estados que ya no existen. <i lang=\"en\">Would</i> solo para acciones repetidas, y necesita un marco temporal. El <i lang=\"en\">past simple</i> sirve cuando dices cuántas veces o cuánto duró.",
    "x": [
     "Every summer we would sleep on the roof.",
     "There used to be a cinema here.",
     "I lived in Lyon for two years."
    ],
-   "w": "I would have a dog as a child ✗. Tener es un estado: I used to have a dog."
+   "w": "<i lang=\"en\">I would have a dog as a child</i> ✗. Tener es un estado: <i lang=\"en\">I used to have a dog</i>."
   },
   {
    "t": "El futuro visto desde el pasado",
-   "p": "Was going to: una intención, a menudo no cumplida. Was to: lo que el destino traería después. Was about to: a punto de ocurrir. Would también cuenta lo que vino luego.",
+   "p": "<i lang=\"en\">Was going to</i>: una intención, a menudo no cumplida. <i lang=\"en\">Was to</i>: lo que el destino traería después. <i lang=\"en\">Was about to</i>: a punto de ocurrir. <i lang=\"en\">Would</i> también cuenta lo que vino luego.",
    "x": [
     "I was going to call, but I forgot.",
     "He was to become a famous surgeon.",
     "We were about to leave when she arrived."
    ],
-   "w": "Con was to have + participio, el plan no se cumplió: They were to have married in June."
+   "w": "Con <i lang=\"en\">was to have</i> + participio, el plan no se cumplió: <i lang=\"en\">They were to have married in June</i>."
   },
   {
-   "t": "It's the first time, by the time",
-   "p": "Tras it is the first time va present perfect; tras it was the first time, past perfect. By the time + pasado suele pedir past perfect en la otra parte.",
+   "t": "<i lang=\"en\">It's the first time, by the time</i>",
+   "p": "Tras <i lang=\"en\">it is the first time</i> va <i lang=\"en\">present perfect</i>; tras <i lang=\"en\">it was the first time, past perfect</i>. <i lang=\"en\">By the time</i> + pasado suele pedir <i lang=\"en\">past perfect</i> en la otra parte.",
    "x": [
     "It's the first time I've eaten here.",
     "It was the first time I had seen snow.",
     "By the time we arrived, they had left."
    ],
-   "w": "It was the first time I saw snow ✗. En inglés cuidado: I had seen."
+   "w": "<i lang=\"en\">It was the first time I saw snow</i> ✗. En inglés cuidado: <i lang=\"en\">I had seen</i>."
   }
  ],
  "grammar": [
@@ -54,7 +54,7 @@
     "had painted up",
     "was painted"
    ],
-   "w": "La actividad y su duración explican las manchas: past perfect continuous.",
+   "w": "La actividad y su duración explican las manchas: <i lang=\"en\">past perfect continuous</i>.",
    "n": 0
   },
   {
@@ -67,7 +67,7 @@
     "was used to be",
     "use to be"
    ],
-   "w": "Es un estado del pasado, no una acción repetida: used to.",
+   "w": "Es un estado del pasado, no una acción repetida: <i lang=\"en\">used to</i>.",
    "n": 1
   },
   {
@@ -80,7 +80,7 @@
     "going",
     "near to"
    ],
-   "w": "Was about to: estaba a punto de ocurrir.",
+   "w": "<i lang=\"en\">Was about to</i>: estaba a punto de ocurrir.",
    "n": 2
   },
   {
@@ -93,7 +93,7 @@
     "goes",
     "would go"
    ],
-   "w": "By the time + past simple; lo que ya había ocurrido va en past perfect.",
+   "w": "<i lang=\"en\">By the time</i> + <i lang=\"en\">past simple</i>; lo que ya había ocurrido va en <i lang=\"en\">past perfect</i>.",
    "n": 3
   },
   {
@@ -104,8 +104,8 @@
     "had known",
     "'d known"
    ],
-   "w": "Know es un verbo de estado: no admite la forma continua.",
-   "h": "Es anterior a when I met him, y know no se usa en -ing.",
+   "w": "<i lang=\"en\">Know</i> es un verbo de estado: no admite la forma continua.",
+   "h": "Es anterior a <i lang=\"en\">when I met him</i>, y <i lang=\"en\">know</i> no se usa en -ing.",
    "n": 0
   },
   {
@@ -118,7 +118,7 @@
     "used to going",
     "was used to go"
    ],
-   "w": "Dices cuánto duró, así que ni would ni used to: past simple.",
+   "w": "Dices cuánto duró, así que ni <i lang=\"en\">would</i> ni <i lang=\"en\">used to</i>: <i lang=\"en\">past simple</i>.",
    "n": 1
   },
   {
@@ -131,7 +131,7 @@
     "is to open",
     "was opening to"
    ],
-   "w": "Was to cuenta lo que vendría después, visto desde el pasado.",
+   "w": "<i lang=\"en\">Was to</i> cuenta lo que vendría después, visto desde el pasado.",
    "n": 2
   },
   {
@@ -143,7 +143,7 @@
     "'d spoken",
     "had ever spoken"
    ],
-   "w": "It was the first time + past perfect.",
+   "w": "<i lang=\"en\">It was the first time</i> + <i lang=\"en\">past perfect</i>.",
    "h": "La frase está en pasado: retrocede un paso más.",
    "n": 3
   },
@@ -158,8 +158,8 @@
     "had ever felt so out of place",
     "'d ever felt so out of place"
    ],
-   "w": "Never… before se convierte en the first time + past perfect, sin negación.",
-   "h": "Mantén el past perfect, pero quita never y before.",
+   "w": "<i lang=\"en\">Never… before</i> se convierte en <i lang=\"en\">the first time</i> + <i lang=\"en\">past perfect</i>, sin negación.",
+   "h": "Mantén el <i lang=\"en\">past perfect</i>, pero quita <i lang=\"en\">never</i> y <i lang=\"en\">before</i>.",
    "n": 3
   },
   {
@@ -173,8 +173,8 @@
     "were to have stayed a week, but the storm changed everything",
     "were to have stayed for a week, but the storm changed everything"
    ],
-   "w": "Una intención que no se cumplió: were going to.",
-   "h": "Usa were going to y copia el resto.",
+   "w": "Una intención que no se cumplió: <i lang=\"en\">were going to</i>.",
+   "h": "Usa <i lang=\"en\">were going to</i> y copia el resto.",
    "n": 2
   },
   {
@@ -188,8 +188,8 @@
     "had been writing the novel since 2010",
     "'d been writing the novel since 2010"
    ],
-   "w": "Seguía en marcha y duró nueve años: had been writing… for nine years.",
-   "h": "Importa la duración: had been + -ing.",
+   "w": "Seguía en marcha y duró nueve años: <i lang=\"en\">had been writing… for nine years</i>.",
+   "h": "Importa la duración: <i lang=\"en\">had been</i> + -ing.",
    "n": 0
   },
   {
@@ -202,8 +202,8 @@
     "used to hide books under the bed",
     "'d hide books under the bed"
    ],
-   "w": "Acción repetida con marco temporal: valen would y used to.",
-   "h": "Una sola palabra delante de hide, o dos.",
+   "w": "Acción repetida con marco temporal: valen <i lang=\"en\">would</i> y <i lang=\"en\">used to</i>.",
+   "h": "Una sola palabra delante de <i lang=\"en\">hide</i>, o dos.",
    "n": 1
   }
  ],
@@ -226,7 +226,7 @@
      "Look for old letters",
      "Repair a wardrobe"
     ],
-    "w": "Solo pensaba “spend a weekend clearing the attic”."
+    "w": "Solo pensaba <i lang=\"en\">“spend a weekend clearing the attic”</i>."
    },
    {
     "s": 2,
@@ -238,7 +238,7 @@
      "They had been written by different people.",
      "They were not in any order."
     ],
-    "w": "“The letters did not agree with one another”: a cada persona le contaba algo distinto."
+    "w": "<i lang=\"en\">“The letters did not agree with one another”</i>: a cada persona le contaba algo distinto."
    },
    {
     "s": 2,
@@ -247,7 +247,7 @@
     "a": [
      "abandoned"
     ],
-    "w": "Abandon = dejar, renunciar a: “abandoned the idea”.",
+    "w": "<i lang=\"en\">Abandon</i> = dejar, renunciar a: <i lang=\"en\">“abandoned the idea”</i>.",
     "h": "Es lo que hizo con la idea de una biografía normal."
    },
    {
@@ -260,7 +260,7 @@
      "She had hidden the letters from her family.",
      "She did not believe he had been to Norway."
     ],
-    "w": "Buscaba la versión verdadera, hasta entender que “he wasn't lying to anybody”."
+    "w": "Buscaba la versión verdadera, hasta entender que <i lang=\"en\">“he wasn't lying to anybody”</i>."
    },
    {
     "s": 3,
@@ -272,7 +272,7 @@
      "People were more honest in the past.",
      "Biographies are usually unreliable."
     ],
-    "w": "“We all curate ourselves”: todos lo hacemos, solo que él lo dejó por escrito."
+    "w": "<i lang=\"en\">“We all curate ourselves”</i>: todos lo hacemos, solo que él lo dejó por escrito."
    }
   ]
  },
@@ -339,7 +339,7 @@
      "Ruth's mother",
      "A friend from Wales"
     ],
-    "w": "“It was my sister's kite, and I hadn't even been born.”"
+    "w": "<i lang=\"en\">“It was my sister's kite, and I hadn't even been born.”</i>"
    },
    {
     "s": 2,
@@ -348,7 +348,7 @@
     "a": [
      "performance"
     ],
-    "w": "“It's closer to a performance”: cada vez que recuerdas, lo vuelves a montar.",
+    "w": "<i lang=\"en\">“It's closer to a performance”</i>: cada vez que recuerdas, lo vuelves a montar.",
     "h": "Lo que hacen los actores en un escenario."
    },
    {
@@ -361,7 +361,7 @@
      "The ones from early childhood",
      "The ones other people deny"
     ],
-    "w": "“They're the ones we've handled the most”: cuanto más las tocas, más cambian."
+    "w": "<i lang=\"en\">“They're the ones we've handled the most”</i>: cuanto más las tocas, más cambian."
    },
    {
     "s": 2,
@@ -373,7 +373,7 @@
      "How many times a witness has been asked",
      "The opinion of the jury"
     ],
-    "w": "“What matters is what they said the very first time they were asked.”"
+    "w": "<i lang=\"en\">“What matters is what they said the very first time they were asked.”</i>"
    },
    {
     "s": 3,
@@ -385,7 +385,7 @@
      "She refuses to accept her mistake.",
      "She bought a similar kite."
     ],
-    "w": "Habla del recuerdo, no del objeto: “I know it isn't mine, but I'd miss it”."
+    "w": "Habla del recuerdo, no del objeto: <i lang=\"en\">“I know it isn't mine, but I'd miss it”</i>."
    }
   ]
  },
@@ -398,7 +398,7 @@
    "i": "think about, remembering",
    "c": [
     0.2,
-    4.09
+    4.51
    ]
   },
   {
@@ -408,8 +408,8 @@
    "x": "Visiting my old school was [a trip down memory lane].",
    "i": "a chance to remember the past",
    "c": [
-    4.54,
-    9.2
+    4.96,
+    10.09
    ]
   },
   {
@@ -419,8 +419,8 @@
    "x": "There is one sentence that will always [stick in my mind].",
    "i": "be something I never forget",
    "c": [
-    9.65,
-    13.91
+    10.54,
+    14.92
    ]
   },
   {
@@ -430,8 +430,8 @@
    "x": "Halfway home, [it dawned on me] that I had the wrong coat.",
    "i": "I suddenly realised",
    "c": [
-    14.36,
-    18.48
+    15.37,
+    20.18
    ]
   },
   {
@@ -441,8 +441,8 @@
    "x": "It took him years to [come to terms with] the news.",
    "i": "learn to accept",
    "c": [
-    18.93,
-    23.1
+    20.63,
+    24.6
    ]
   },
   {
@@ -452,8 +452,8 @@
    "x": "Meeting that teacher was [a turning point] in her life.",
    "i": "the moment when everything changed",
    "c": [
-    23.55,
-    27.58
+    25.05,
+    29.92
    ]
   },
   {
@@ -466,8 +466,8 @@
     "with hindsight"
    ],
    "c": [
-    28.03,
-    32.06
+    30.37,
+    34.72
    ]
   },
   {
@@ -477,8 +477,8 @@
    "x": "She [was brought up] by her aunt in Glasgow.",
    "i": "be raised",
    "c": [
-    32.51,
-    35.89
+    35.17,
+    39.12
    ]
   },
   {
@@ -491,8 +491,8 @@
     "against all the odds"
    ],
    "c": [
-    36.34,
-    40.75
+    39.57,
+    44.18
    ]
   },
   {
@@ -505,8 +505,8 @@
     "follow in his father's footsteps"
    ],
    "c": [
-    41.2,
-    46.54
+    44.63,
+    49.95
    ]
   },
   {
@@ -516,8 +516,8 @@
    "x": "Sign that contract and you'll [live to regret] it.",
    "i": "be sorry later about",
    "c": [
-    46.99,
-    51.18
+    50.4,
+    54.1
    ]
   },
   {
@@ -527,8 +527,8 @@
    "x": "That song is [a blast from the past]!",
    "i": "a sudden reminder of old times",
    "c": [
-    51.63,
-    55.5
+    54.55,
+    58.68
    ]
   }
  ],
@@ -572,7 +572,32 @@
      "She feels it hasn't paid off yet."
     ],
     "w": "No se arrepiente de haber dado siempre lo mejor de sí."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who did Lillian meet thanks to her school?",
+    "o": [
+     "The US ambassador",
+     "A famous translator",
+     "The president",
+     "Her future boss"
+    ],
+    "w": "Conoció al embajador de Estados Unidos en su país."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do we learn about working in the United States?",
+    "o": [
+     "She could do it in the future if she wanted to.",
+     "She has been doing it for years.",
+     "She was refused permission.",
+     "She has decided against it."
+    ],
+    "w": "Consiguió el visado para trabajar allí más adelante, si quiere."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1052708237?dnt=1"
  }
 }

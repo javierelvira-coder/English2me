@@ -22,14 +22,23 @@ service cloud.firestore {
         && request.resource.data.code is string && request.resource.data.code.size() >= 6 && request.resource.data.code.size() <= 40;
     }
 
-    // Alta: las cuatro fichas se crean juntas, con código válido y plaza libre (1 a 15)
+    // Límites que fija el administrador: max, usuarios (15 si no hay nada guardado), y rep, reportes al día (5)
+    function limit(k, d) { return exists(/databases/$(db)/documents/config/limits) ? get(/databases/$(db)/documents/config/limits).data[k] : d; }
+    match /config/limits {
+      allow get: if true;
+      allow create, update: if admin() && request.resource.data.keys().hasOnly(['max', 'rep']) && request.resource.data.keys().hasAll(['max', 'rep'])
+        && request.resource.data.max is int && request.resource.data.max >= 1 && request.resource.data.max <= 40
+        && request.resource.data.rep is int && request.resource.data.rep >= 1 && request.resource.data.rep <= 50;
+    }
+
+    // Alta: las cuatro fichas se crean juntas, con código válido y plaza libre (de 1 al máximo de usuarios)
     match /joins/{s} {
       allow create: if fresh(s) && request.resource.data.keys().hasOnly(['code']) && request.resource.data.code == conf().code;
       allow delete: if own(s) || admin();
     }
     match /slots/{n} {
       allow read: if signed();
-      allow create: if signed() && n.matches('([1-9]|1[0-5])') && request.resource.data.keys().hasOnly(['s'])
+      allow create: if signed() && n.matches('([1-9]|[1-3][0-9]|40)') && int(n) <= limit('max', 15) && request.resource.data.keys().hasOnly(['s'])
         && request.resource.data.s == me() && fresh(me())
         && !exists(/databases/$(db)/documents/nicks/$(me()))
         && getAfter(/databases/$(db)/documents/nicks/$(me())).data.slot == int(n);
@@ -103,12 +112,12 @@ service cloud.firestore {
       allow delete: if admin() || (own(s) && !existsAfter(/databases/$(db)/documents/nicks/$(s)));
     }
 
-    // Reportes: el identificador lleva usuario, día (UTC) y número del 1 al 5, así nadie pasa de 5 al día
+    // Reportes: el identificador lleva usuario, día (UTC) y número de orden, así nadie pasa del límite diario
     function text(k, top) { return request.resource.data[k] is string && request.resource.data[k].size() <= top; }
     match /issues/{id} {
       allow read: if admin() || (member() && resource.data.s == me());
       allow create: if member() && !off(me(), 'r')
-        && id.matches(me() + '-' + string(request.time.year() * 10000 + request.time.month() * 100 + request.time.day()) + '-[1-5]')
+        && id.matches(me() + '-' + string(request.time.year() * 10000 + request.time.month() * 100 + request.time.day()) + '-[1-9][0-9]?') && int(id.split('-')[2]) <= limit('rep', 5)
         && request.resource.data.keys().hasOnly(['n', 's', 'why', 'det', 'ex', 'q', 'ans', 'ver', 'dev', 'st', 'at'])
         && request.resource.data.s == me() && request.resource.data.st == 'new' && request.resource.data.at == request.time
         && request.resource.data.why in ['key', 'text', 'expl', 'media', 'load', 'points', 'duels', 'look', 'other']

@@ -1,11 +1,107 @@
-{"id":"u1","topic":"Past tenses and present perfect","who":"Bianca, from the United States, 1 min 47 s",
-"theory":[
-{"t":"Past simple or present perfect","p":"Past simple: a finished action at a finished time (yesterday, in 2024, last week). Present perfect: something connected to the present (ever, never, already, yet, since, for).","w":"I have finished it yesterday ✗. With yesterday, always use the past simple."},
-{"t":"Past continuous and past perfect","p":"Past continuous: what was in progress when something else happened. Past perfect: what happened before another past action.","w":"Don't use the past perfect for everything: only when you need to show which action came first."},
-{"t":"Present perfect continuous","p":"have/has been + -ing. It focuses on the duration or the activity, often with a result you can see now. With state verbs (know, be, like), use the simple form.","w":"I study here since three years ✗ → I have been studying here for three years."},
-{"t":"Used to and would","p":"Used to + infinitive: past habits or states that are no longer true. Would + infinitive: only repeated habits, never states.","x":["I used to live in Cádiz. (state)","Every summer we would go fishing. (habit)"],"w":"Negatives and questions lose the -d: I didn't use to like it."}],
-"grammar":["Yesterday is a finished time: past simple.","Since links the past to now: present perfect. Know is a state verb, so no -ing.","Yet goes at the end of questions and negatives.",["Past simple of see: saw.","Last weekend is a finished time. And the verb is irregular."],["An action in progress interrupted by another one: past continuous.","The argument was in progress when the teacher came in."],["By the time + past: the earlier action takes the past perfect.","What happened first: arriving, or the train leaving?"],"A recent activity with a result you can see now: present perfect continuous.","Having a motorbike is a state, so would doesn't work. Be used to means be accustomed to.",["start + ago → have been + -ing + for.","He is still learning, and you have to say for how long."],["The last time… was in → haven't + past participle + since.","From a specific point in time: for or since?"],["It's the first time I have… = I have never… before.","You need the past participle and one more word at the end."],["The earlier action takes the past perfect: had eaten.","Eating was the first of the two actions."]],
-"reading":["First paragraph: he discovered he was spending almost five hours a day looking at a screen.","“He missed two football practices because the team only used a group chat to announce changes.”","Everyone shares something he knows nothing about: he feels left out.",["Repaired = fixed.","It is something he did to his sister's bicycle."],"He says he isn't against it: he wants to be the one who decides when to use it."],
-"listening":["“…has just come second in a national robotics competition.”","The photography club was full: “it was full, so I ended up in robotics”.",["“We'd been building it for about five months.”","Listen to the answer to “how long”."],"They thought it was the software, but it was “a tiny loose cable”.","“When something fails, you should check the simple things first.” Obvious paraphrases simple."],
-"video":["She says several times that she has improved. Notice how used to compares now with the past.","She practises the journey first: a dry run.","Be frowned upon = be considered wrong or rude. It is a useful passive for your writing."],
-"vocab":["start studying seriously","stay up all night working or studying","learn how something new works","starting with nothing already made","a fast and difficult process of learning at the start","after a long time, not immediately","be in a situation that is too difficult for you","discover how to do something well","make a lot of progress over time","move forward, make progress","very rarely","not notice how late it is"]}
+{
+ "id": "u1",
+ "topic": "Past tenses and present perfect",
+ "who": "Bianca, from the United States, 1 min 47 s",
+ "theory": [
+  {
+   "t": "Past simple or present perfect",
+   "p": "Past simple: a finished action at a finished time (yesterday, in 2024, last week). Present perfect: something connected to the present (ever, never, already, yet, since, for).",
+   "w": "I have finished it yesterday ✗. With yesterday, always use the past simple."
+  },
+  {
+   "t": "Past continuous and past perfect",
+   "p": "Past continuous: what was in progress when something else happened. Past perfect: what happened before another past action.",
+   "w": "Don't use the past perfect for everything: only when you need to show which action came first."
+  },
+  {
+   "t": "Present perfect continuous",
+   "p": "have/has been + -ing. It focuses on the duration or the activity, often with a result you can see now. With state verbs (know, be, like), use the simple form.",
+   "w": "I study here since three years ✗ → I have been studying here for three years."
+  },
+  {
+   "t": "Used to and would",
+   "p": "Used to + infinitive: past habits or states that are no longer true. Would + infinitive: only repeated habits, never states.",
+   "x": [
+    "I used to live in Cádiz. (state)",
+    "Every summer we would go fishing. (habit)"
+   ],
+   "w": "Negatives and questions lose the -d: I didn't use to like it."
+  }
+ ],
+ "grammar": [
+  "Yesterday is a finished time: past simple.",
+  "Since links the past to now: present perfect. Know is a state verb, so no -ing.",
+  "Yet goes at the end of questions and negatives.",
+  [
+   "Past simple of see: saw.",
+   "Last weekend is a finished time. And the verb is irregular."
+  ],
+  [
+   "An action in progress interrupted by another one: past continuous.",
+   "The argument was in progress when the teacher came in."
+  ],
+  [
+   "By the time + past: the earlier action takes the past perfect.",
+   "What happened first: arriving, or the train leaving?"
+  ],
+  "A recent activity with a result you can see now: present perfect continuous.",
+  "Having a motorbike is a state, so would doesn't work. Be used to means be accustomed to.",
+  [
+   "start + ago → have been + -ing + for.",
+   "He is still learning, and you have to say for how long."
+  ],
+  [
+   "The last time… was in → haven't + past participle + since.",
+   "From a specific point in time: for or since?"
+  ],
+  [
+   "It's the first time I have… = I have never… before.",
+   "You need the past participle and one more word at the end."
+  ],
+  [
+   "The earlier action takes the past perfect: had eaten.",
+   "Eating was the first of the two actions."
+  ]
+ ],
+ "reading": [
+  "First paragraph: he discovered he was spending almost five hours a day looking at a screen.",
+  "“He missed two football practices because the team only used a group chat to announce changes.”",
+  "Everyone shares something he knows nothing about: he feels left out.",
+  [
+   "Repaired = fixed.",
+   "It is something he did to his sister's bicycle."
+  ],
+  "He says he isn't against it: he wants to be the one who decides when to use it."
+ ],
+ "listening": [
+  "“…has just come second in a national robotics competition.”",
+  "The photography club was full: “it was full, so I ended up in robotics”.",
+  [
+   "“We'd been building it for about five months.”",
+   "Listen to the answer to “how long”."
+  ],
+  "They thought it was the software, but it was “a tiny loose cable”.",
+  "“When something fails, you should check the simple things first.” Obvious paraphrases simple."
+ ],
+ "video": [
+  "She says several times that she has improved. Notice how used to compares now with the past.",
+  "She practises the journey first: a dry run.",
+  "Be frowned upon = be considered wrong or rude. It is a useful passive for your writing.",
+  "She would get on the metro going in the wrong direction.",
+  "A buffer is a safety margin: extra time in case she gets lost."
+ ],
+ "vocab": [
+  "start studying seriously",
+  "stay up all night working or studying",
+  "learn how something new works",
+  "starting with nothing already made",
+  "a fast and difficult process of learning at the start",
+  "after a long time, not immediately",
+  "be in a situation that is too difficult for you",
+  "discover how to do something well",
+  "make a lot of progress over time",
+  "move forward, make progress",
+  "very rarely",
+  "not notice how late it is"
+ ]
+}

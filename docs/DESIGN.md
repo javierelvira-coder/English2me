@@ -5,15 +5,18 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 ## Ideas que sostienen el diseño
 
 - **Hoy propone una sola cosa.** `next()` elige el siguiente paso del path activo: ejercicios nuevos, fallos por recuperar o, al terminar, otro path. El repaso y el resto van en una lista discreta.
-- **El inglés se lee en Source Serif 4; la interfaz, en Schibsted Grotesk.** Las dos están en `fonts/` con su licencia (OFL).
+- **El inglés se lee en Source Serif 4, siempre con `lang="en"`; la interfaz, en Schibsted Grotesk.** Dentro de una explicación en español va además en cursiva. Las dos están en `fonts/` con su licencia (OFL).
 - **La frase se completa.** Al responder, el hueco se rellena con la solución marcada en amarillo, y la explicación sale en un panel. En móvil el panel queda fijo abajo y «Continuar» no cambia de sitio.
 - **Al terminar se ve lo que has fallado**, con la frase corregida. No se repiten en el momento: vuelven tras otros 10 ejercicios.
+- **La unidad se nombra siempre como «Path / Unidad»** (`trail` y `crumb`), salvo en listas donde el path ya es el título.
+- **Los números van en cifra** en la interfaz.
 - **Las filas con flecha se abren**; las que no la llevan solo informan.
 - **El amarillo marca lo que aprendes y lo tuyo**: la expresión, la solución, la frase que da la respuesta, los XP ganados y tu fila del ranking. El marcador de retos usa los colores de cada diseño.
 - **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
 - **El avance se da en porcentajes** sobre los ejercicios resueltos, sin contar el vídeo (`upct`, `ppct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
 - **El saludo de Hoy va siempre en inglés**, con el nickname y un solo dato. Los textos y sus condiciones están en `js/greetings.js`; en pruebas se ven todos en `#saludos`.
+- **Pocas lecturas y escrituras.** Se envía cada 15 minutos (10 con un reto) y al salir; se consulta al abrir Retos o Ranking y cada 10 minutos. Ahí se ve la antigüedad del dato y «Actualizar». Los tiempos están al principio de «sincronización», en `app.js`.
 - **Durante una sesión desaparece el menú.**
 
 Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
@@ -57,10 +60,10 @@ La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día gua
 - `esc()` en todo dato que venga de otros usuarios.
 - `lang="en"` en los textos en inglés, `aria-live`, `aria-current`, las etiquetas de los campos y el foco visible.
 - Tema claro y oscuro, 360 px de ancho sin desplazamiento horizontal y zonas táctiles de 44 px.
-- Rutas relativas (la app vive en un subdirectorio) y ningún recurso externo, tampoco las fuentes, para que funcione sin conexión. Un fichero nuevo se añade a `FILES` en `sw.js`.
+- Rutas relativas (la app vive en un subdirectorio) y ningún recurso externo, tampoco las fuentes, para que funcione sin conexión. La única excepción es el vídeo, que se carga al pulsar. Un fichero nuevo se añade a `FILES` en `sw.js`.
 
 ## Estados que hay que cubrir
 
 Aviso de versión nueva (`#update`, bajo la cabecera): no sale durante un ejercicio ni mientras se escribe en un formulario.
 
-Sin conexión, sin repasos pendientes, ranking vacío, reto recibido, enviado, en curso, cerrándose, rechazado y caducado, 15 plazas ocupadas, PIN o código incorrectos, y modo local (`js/config.js` con `null`), donde la portada muestra «Empezar» y solo sale la primera vez.
+Sin conexión, sin repasos pendientes, ranking vacío, reto recibido, enviado, en curso, cerrándose, rechazado y caducado, sin plazas libres, PIN o código incorrectos, y modo local (`js/config.js` con `null`), donde la portada muestra «Empezar» y solo sale la primera vez.

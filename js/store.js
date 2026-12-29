@@ -57,6 +57,8 @@ export const mastery=(u,s)=>{const a=items(u,i=>i.s==s),n=a.filter(done).length,
 export const stars=u=>[1,2,3].map(s=>mastery(u,s).won);
 export const allStars=()=>UNITS.reduce((a,u)=>a+stars(u).filter(Boolean).length,0);
 // ---------- paths
+// Modo revisión: solo en /dev/ y activado de serie. Abre todo y no guarda lo que se responde.
+export const review=()=>E2.dev&&ls.get('e2-rev')!==0;
 export const path=()=>PATH[S.p?.pt.a];
 export const where=u=>{for(const p of PATHS){const n=p.units.findIndex(x=>x[3]==u);if(n>=0)return{p,n:n+1}}};
 export const choose=id=>{S.p.pt.a=id;S.p.pt.at=Date.now();keep()};
@@ -68,14 +70,14 @@ export const core=u=>items(u,i=>i.k!='w');
 export const need=u=>Math.ceil(core(u).length*.8);
 export const passed=u=>{const a=core(u);return a.every(tried)&&a.filter(done).length>=need(u)};
 export const beaten=p=>!!S.p.pt.s[p.id]?.ok;
-export const opened=u=>{const{p}=where(u),a=made(p),n=a.indexOf(u);return!n||beaten(p)||a.slice(0,n).every(passed)};
+export const opened=u=>{if(review())return true;const{p}=where(u),a=made(p),n=a.indexOf(u);return!n||beaten(p)||a.slice(0,n).every(passed)};
 // Un fallo vuelve cuando ya se han hecho otros 10 ejercicios distintos.
 const failed=i=>tried(i)&&!done(i);
 const ready=i=>failed(i)&&Object.values(S.p.i).filter(e=>e.t>S.p.i[i.id].t).length>=10;
 // Se puede practicar fuera del orden: lo ya resuelto y los fallos que toca recuperar.
-export const free=i=>done(i)||ready(i);
+export const free=i=>review()||done(i)||ready(i);
 // Con dos fallos seguidos, antes de repetirlo se enseña la teoría.
-export const stuck=i=>'gv'.includes(i.k)&&failed(i)&&S.p.i[i.id].f>1;
+export const stuck=i=>!review()&&'gv'.includes(i.k)&&failed(i)&&S.p.i[i.id].f>1;
 // Orden de una unidad. Las tres formas de una expresión quedan separadas y el vídeo va aparte.
 const run=(a,b,f)=>Array.from({length:b-a},(_,i)=>f(a+i));
 export function steps(u){const g=(a,b)=>run(a,b,i=>`${u}-g${i}`),v=(a,b,k)=>run(a,b,i=>`${u}-v${i}-${k}`),all=k=>items(u,i=>i.k==k).map(i=>i.id),
@@ -95,7 +97,7 @@ export function now(p=path()){const a=made(p),old=x=>x.sort((x,y)=>ready(y)-read
 export const share=p=>{const a=made(p);return a.length?a.reduce((n,u)=>n+core(u).filter(done).length/core(u).length,0)/p.units.length:0};
 export const lastOf=p=>{const a=made(p);return Math.max(0,...Object.entries(S.p.i).filter(([k])=>a.includes(k.split('-')[0])).map(([,e])=>e.t))};
 // ¿Se puede entrar ya en una sección con ejercicios? La teoría y las expresiones están siempre abiertas.
-export function reach(u,k){const c=SECTIONS[k][1];if('gv'.includes(c)||items(u,i=>i.k==c).some(tried))return true;if(where(u).p!=path()||!opened(u))return false;
+export function reach(u,k){if(review())return true;const c=SECTIONS[k][1];if('gv'.includes(c)||items(u,i=>i.k==c).some(tried))return true;if(where(u).p!=path()||!opened(u))return false;
  if(k=='video'||S.p.pt.l[u]&&k=='listening')return true;const w=now();return w.u==u&&w.k==k}
 // Gramática y expresiones ya vistas del path activo: de ahí salen el reto del día y los retos entre usuarios.
 export const seen=()=>{const a=made(path()||{units:[]});return items(0,i=>a.includes(i.u)&&'gv'.includes(i.k)&&tried(i))};
@@ -105,12 +107,12 @@ export const due=()=>{const a=made(path()||{units:[]});return items(0,i=>a.inclu
 export const record=()=>{const r={w:0,l:0,t:0};for(const d of Object.values(S.p.du))if(d.w in r)r[d.w]++;return r};
 export const summary=()=>{const r=record();return{xp:xp(),wk:week(),week:monday(),stars:allStars(),streak:streak(),last:day(),cd:day() in S.p.ch?day():'',cs:S.p.ch[day()]??0,...r}};
 const kind=(k,n)=>items(0,i=>k.includes(i.k)&&done(i)).length>=n;
-export const badges=()=>[[L('Primer acierto','First success'),L('Resuelve un ejercicio','Solve an exercise'),()=>items(0,done).length>0],[L('Constancia','Consistency'),L('3 días seguidos','3 days in a row'),()=>streak()>=3],[L('Semana completa','Full week'),L('7 días seguidos','7 days in a row'),()=>streak()>=7],[L('Nivel alto','High level'),L('10 ejercicios de ★★★','10 ★★★ exercises'),()=>items(0,i=>i.s==3&&done(i)).length>=10],[L('Oído fino','Sharp ear'),L('15 aciertos en listening o vídeo','15 correct in listening or video'),()=>kind('lw',15)],[L('Lectura atenta','Careful reader'),L('15 aciertos en reading','15 correct in reading'),()=>kind('r',15)],[L('Vocabulario','Vocabulary'),L('40 aciertos en expresiones','40 correct in expressions'),()=>kind('v',40)],[L('Unidad superada','Unit passed'),L('Supera una unidad de un path','Pass a unit of a path'),()=>UNITS.some(passed)],[L('Path superado','Path passed'),L('Supera todas las unidades de un path','Pass every unit of a path'),()=>PATHS.some(beaten)],[L('Doce estrellas','Twelve stars'),L('Consigue 12 estrellas','Earn 12 stars'),()=>allStars()>=12],[L('Rival','Rival'),L('Gana un reto','Win a duel'),()=>record().w>0],
+export const badges=()=>[[L('Primer acierto','First success'),L('Resuelve un ejercicio','Solve an exercise'),()=>items(0,done).length>0],[L('Constancia','Consistency'),L('3 días seguidos','3 days in a row'),()=>streak()>=3],[L('Semana completa','Full week'),L('7 días seguidos','7 days in a row'),()=>streak()>=7],[L('Nivel alto','High level'),L('10 ejercicios de ★★★','10 ★★★ exercises'),()=>items(0,i=>i.s==3&&done(i)).length>=10],[L('Oído fino','Sharp ear'),L('15 aciertos en listening o vídeo','15 correct in listening or video'),()=>kind('lw',15)],[L('Lectura atenta','Careful reader'),L('15 aciertos en reading','15 correct in reading'),()=>kind('r',15)],[L('Vocabulario','Vocabulary'),L('40 aciertos en expresiones','40 correct in expressions'),()=>kind('v',40)],[L('Unidad superada','Unit passed'),L('Supera una unidad de un path','Pass a unit of a path'),()=>UNITS.some(passed)],[L('Path superado','Path passed'),L('Supera todas las unidades de un path','Pass every unit of a path'),()=>PATHS.some(beaten)],[L('12 estrellas','12 stars'),L('Consigue 12 estrellas','Earn 12 stars'),()=>allStars()>=12],[L('Rival','Rival'),L('Gana un reto','Win a duel'),()=>record().w>0],
  // Las pruebas finales ya no existen: quien las superó conserva su logro.
  ...(Object.keys(S.p.bo).length?[[L('Prueba superada','Test passed'),L('Superaste una prueba final','You passed a final test'),()=>true]]:[]),...([1,2,3,4,5,6,7].every(n=>S.p.bo['u'+n])?[[L('Curso completo','Course completed'),L('Superaste todas las pruebas finales','You passed every final test'),()=>true]]:[])];
 export const give=x=>{if(x){const k=day()+'_'+dev;S.p.x[k]=(S.p.x[k]||0)+x}};
 // q: 1 a la primera, .5 a la segunda, 0 fallo. Devuelve el XP ganado.
-export const answer=(it,q,combo,duel)=>{const e=S.p.i[it.id],full=!e||e.d<=day()||!e.r,pts=full?Math.round(it.s*10*q)+(combo>2?5:0):2,x=q?easy(it)?Math.min(2,pts):pts:0,b=q==1?(full?(e?.b??-1)+1:e.b):0;
+export const answer=(it,q,combo,duel)=>{if(review())return 0;const e=S.p.i[it.id],full=!e||e.d<=day()||!e.r,pts=full?Math.round(it.s*10*q)+(combo>2?5:0):2,x=q?easy(it)?Math.min(2,pts):pts:0,b=q==1?(full?(e?.b??-1)+1:e.b):0;
  S.p.i[it.id]={b:Math.min(b,4),d:q==1&&!full?e.d:day([1,3,7,16,35][Math.min(b,4)]),r:(e?.r||0)+(q?1:0),t:Date.now(),...(q?{}:{f:(e?.f||0)+1})};give(x);
  const p=path();if(p&&!beaten(p)&&now(p).s=='end')(S.p.pt.s[p.id]??={}).ok=day();
  // En un reto cada ejercicio puntúa una vez, aunque ya estuviera dominado.
@@ -127,10 +129,10 @@ export const loadUnits=()=>{Object.assign(SECTIONS.grammar,[L('Gramática','Gram
   loadUnit(L(d,{...d,topic:en.topic,theory:d.theory.map((x,i)=>({...x,...en.theory[i]})),grammar:q(d.grammar,en.grammar),reading:{...d.reading,qs:q(d.reading.qs,en.reading)},listening:{...d.listening,qs:q(d.listening.qs,en.listening)},video:{...d.video,who:en.who,qs:q(d.video.qs,en.video)},vocab:d.vocab.map((x,i)=>({...x,m:en.vocab[i]}))}))}};
 const loadUnit=d=>{const u=d.id;U[u]=d;const add=(k,a)=>(a||[]).forEach((q,n)=>{const id=`${u}-${k}${n}`;IT[id]={...q,id,u,k}});
  add('g',d.grammar);add('r',d.reading.qs);add('l',d.listening.qs);add('w',d.video?.qs);
- d.vocab.forEach((v,n)=>{const bl=v.x.match(/\[(.+?)\]/)[1],b={u,k:'v',p:v.p,w:`${v.e}: ${v.m}. ${v.x.replace(/[\[\]]/g,'')}`},id=`${u}-v${n}-`,a=[...new Set([v.e,bl,...(v.a||[])])],c=bl.split(' ').length;
+ d.vocab.forEach((v,n)=>{const bl=v.x.match(/\[(.+?)\]/)[1],b={u,k:'v',p:v.p,w:`<i lang="en">${v.e}</i>: ${v.m}. <i lang="en">${v.x.replace(/[\[\]]/g,'')}</i>`},id=`${u}-v${n}-`,a=[...new Set([v.e,bl,...(v.a||[])])],c=bl.split(' ').length;
   IT[id+1]={...b,id:id+1,s:1,t:'mc',q:L(`¿Cómo se dice «${v.m}»?`,`Which expression means “${v.m}”?`),o:[v.e,...[3,6,9].map(z=>d.vocab[(n+z)%d.vocab.length].e)]};
   IT[id+2]={...b,id:id+2,s:2,t:'gap',q:v.x.replace(/\[.+?\]/,'___'),sub:`${v.m} · ${initials(bl)}`,a,h:L(`Tiene ${c} ${c>1?'palabras':'palabra'}. Revisa la ortografía.`,`It has ${c} ${c>1?'words':'word'}. Check your spelling.`)};
-  IT[id+3]={...b,id:id+3,s:3,t:'gap',q:L(`Di «${v.i}» con una expresión más natural.`,`Say “${v.i}” with a more natural expression.`),sub:v.m,a,h:L('Empieza así: ','It starts like this: ')+initials(bl)}})};
+  IT[id+3]={...b,id:id+3,s:3,t:'gap',q:L(`Di <i lang="en">«${v.i}»</i> con una expresión más natural.`,`Say “${v.i}” with a more natural expression.`),sub:v.m,a,h:L('Empieza así: ','It starts like this: ')+initials(bl)}})};
 const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"“”…]/g,' ').replace(/-/g,' ').replace(/can't|can not/g,'cannot').replace(/won't/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/\s+/g,' ').trim();
 export const isRight=(it,v)=>{v=norm(v);const s=it.st&&norm(it.st)+' ';if(s&&v.startsWith(s))v=v.slice(s.length);return it.a.some(a=>norm(a)==v)};
 const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};

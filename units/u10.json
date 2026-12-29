@@ -4,43 +4,43 @@
  "topic": "Present perfect",
  "theory": [
   {
-   "t": "Present perfect: experiencias",
-   "p": "Have o has + participio. Para lo que has hecho alguna vez, sin decir cuándo. Ever va en preguntas y never niega.",
+   "t": "<i lang=\"en\">Present perfect</i>: experiencias",
+   "p": "<i lang=\"en\">Have</i> o <i lang=\"en\">has</i> + participio. Para lo que has hecho alguna vez, sin decir cuándo. <i lang=\"en\">Ever</i> va en preguntas y <i lang=\"en\">never</i> niega.",
    "x": [
     "I've been to Portugal twice.",
     "Have you ever eaten sushi?",
     "She's never seen snow."
    ],
-   "w": "Have you ever saw…? ✗. Con have va el participio: Have you ever seen…?"
+   "w": "<i lang=\"en\">Have you ever saw</i>…? ✗. Con <i lang=\"en\">have</i> va el participio: <i lang=\"en\">Have you ever seen</i>…?"
   },
   {
-   "t": "For y since",
-   "p": "Para lo que empezó antes y sigue ahora. For va con la duración: for two years. Since va con el momento en que empezó: since 2024, since Monday.",
+   "t": "<i lang=\"en\">For</i> y <i lang=\"en\">since</i>",
+   "p": "Para lo que empezó antes y sigue ahora. <i lang=\"en\">For</i> va con la duración: <i lang=\"en\">for two years</i>. <i lang=\"en\">Since</i> va con el momento en que empezó: <i lang=\"en\">since</i> 2024, <i lang=\"en\">since Monday</i>.",
    "x": [
     "I've lived here for ten years.",
     "We've been friends since primary school."
    ],
-   "w": "I live here since 2020 ✗. Se dice: I've lived here since 2020."
+   "w": "<i lang=\"en\">I live here since</i> 2020 ✗. Se dice: <i lang=\"en\">I've lived here since</i> 2020."
   },
   {
-   "t": "Already, yet y just",
-   "p": "Already: ya, en afirmativas. Yet: ya en preguntas y todavía no en negativas, siempre al final. Just: algo que acaba de pasar.",
+   "t": "<i lang=\"en\">Already, yet</i> y <i lang=\"en\">just</i>",
+   "p": "<i lang=\"en\">Already</i>: ya, en afirmativas. <i lang=\"en\">Yet</i>: ya en preguntas y todavía no en negativas, siempre al final. <i lang=\"en\">Just</i>: algo que acaba de pasar.",
    "x": [
     "I've already packed.",
     "Have you finished yet?",
     "The train has just left."
    ],
-   "w": "I have yet finished ✗. Para «ya» en afirmativas: I've already finished."
+   "w": "<i lang=\"en\">I have yet finished</i> ✗. Para «ya» en afirmativas: <i lang=\"en\">I've already finished</i>."
   },
   {
-   "t": "¿Present perfect o past simple?",
-   "p": "Si dices cuándo pasó (yesterday, last year, in 2023), usa past simple. Si no lo dices o el periodo no ha terminado, present perfect.",
+   "t": "¿<i lang=\"en\">Present perfect</i> o <i lang=\"en\">past simple</i>?",
+   "p": "Si dices cuándo pasó (<i lang=\"en\">yesterday, last year, in</i> 2023), usa <i lang=\"en\">past simple</i>. Si no lo dices o el periodo no ha terminado, <i lang=\"en\">present perfect</i>.",
    "x": [
     "I went to London last year.",
     "I've been to London.",
     "When did you arrive?"
    ],
-   "w": "I have been to London last year ✗. Con last year: I went to London last year."
+   "w": "<i lang=\"en\">I have been to London last year</i> ✗. Con <i lang=\"en\">last year</i>: <i lang=\"en\">I went to London last year</i>."
   }
  ],
  "grammar": [
@@ -54,7 +54,7 @@
     "ride",
     "riding"
    ],
-   "w": "Have + participio: ride, rode, ridden.",
+   "w": "<i lang=\"en\">Have</i> + participio: <i lang=\"en\">ride, rode, ridden</i>.",
    "n": 0
   },
   {
@@ -67,7 +67,7 @@
     "during",
     "from"
    ],
-   "w": "Five years es una duración: for.",
+   "w": "<i lang=\"en\">Five years</i> es una duración: <i lang=\"en\">for</i>.",
    "n": 1
   },
   {
@@ -80,7 +80,7 @@
     "ever",
     "still"
    ],
-   "w": "Already, en frases afirmativas, significa «ya».",
+   "w": "<i lang=\"en\">Already</i>, en frases afirmativas, significa «ya».",
    "n": 2
   },
   {
@@ -93,7 +93,7 @@
     "have gone",
     "go"
    ],
-   "w": "Last summer dice cuándo: past simple.",
+   "w": "<i lang=\"en\">Last summer</i> dice cuándo: <i lang=\"en\">past simple</i>.",
    "n": 3
   },
   {
@@ -104,8 +104,8 @@
     "has never been",
     "'s never been"
    ],
-   "w": "Una experiencia que no ha tenido: has never been.",
-   "h": "Never va entre has y el participio de be.",
+   "w": "Una experiencia que no ha tenido: <i lang=\"en\">has never been</i>.",
+   "h": "<i lang=\"en\">Never</i> va entre <i lang=\"en\">has</i> y el participio de <i lang=\"en\">be</i>.",
    "n": 0
   },
   {
@@ -118,7 +118,7 @@
     "ever",
     "since"
    ],
-   "w": "Just: acaba de ocurrir.",
+   "w": "<i lang=\"en\">Just</i>: acaba de ocurrir.",
    "n": 2
   },
   {
@@ -131,7 +131,7 @@
     "when",
     "ago"
    ],
-   "w": "I was born marca el momento en que empezó: since.",
+   "w": "<i lang=\"en\">I was born</i> marca el momento en que empezó: <i lang=\"en\">since</i>.",
    "n": 1
   },
   {
@@ -141,8 +141,8 @@
    "a": [
     "did you buy"
    ],
-   "w": "When pregunta por un momento concreto: past simple.",
-   "h": "When pide past simple: empieza por did.",
+   "w": "<i lang=\"en\">When</i> pregunta por un momento concreto: <i lang=\"en\">past simple</i>.",
+   "h": "<i lang=\"en\">When</i> pide <i lang=\"en\">past simple</i>: empieza por <i lang=\"en\">did</i>.",
    "n": 3
   },
   {
@@ -153,8 +153,8 @@
    "a": [
     "since 2022"
    ],
-   "w": "2022 es el momento en que empezó: since.",
-   "h": "¿For o since? 2022 es un punto de partida.",
+   "w": "2022 es el momento en que empezó: <i lang=\"en\">since</i>.",
+   "h": "¿<i lang=\"en\">For</i> o <i lang=\"en\">since</i>? 2022 es un punto de partida.",
    "n": 1
   },
   {
@@ -168,8 +168,8 @@
     "been to Paris",
     "visited Paris"
    ],
-   "w": "Primera vez = nunca antes: have never been to… before.",
-   "h": "Usa been to y el nombre de la ciudad.",
+   "w": "Primera vez = nunca antes: <i lang=\"en\">have never been to… before</i>.",
+   "h": "Usa <i lang=\"en\">been to</i> y el nombre de la ciudad.",
    "n": 0
   },
   {
@@ -181,8 +181,8 @@
     "went to that museum in May",
     "visited that museum in May"
    ],
-   "w": "Al decir cuándo, in May, pasa a past simple: went.",
-   "h": "Ahora dices cuándo: usa el pasado de go.",
+   "w": "Al decir cuándo, <i lang=\"en\">in May</i>, pasa a <i lang=\"en\">past simple</i>: <i lang=\"en\">went</i>.",
+   "h": "Ahora dices cuándo: usa el pasado de <i lang=\"en\">go</i>.",
    "n": 3
   },
   {
@@ -196,8 +196,8 @@
     "has just begun",
     "'s just begun"
    ],
-   "w": "Hace un momento = just con present perfect.",
-   "h": "Usa has, just y el participio.",
+   "w": "Hace un momento = <i lang=\"en\">just</i> con <i lang=\"en\">present perfect</i>.",
+   "h": "Usa <i lang=\"en\">has, just</i> y el participio.",
    "n": 2
   }
  ],
@@ -220,7 +220,7 @@
      "They bought them in Vienna.",
      "A teacher sent them."
     ],
-    "w": "“Their children gave them two train tickets to Vienna.”"
+    "w": "<i lang=\"en\">“Their children gave them two train tickets to Vienna.”</i>"
    },
    {
     "s": 1,
@@ -230,7 +230,7 @@
      "False",
      "True"
     ],
-    "w": "Viajan “always by train, bus or ship”: lo que no usan es el avión."
+    "w": "Viajan <i lang=\"en\">“always by train, bus or ship”</i>: lo que no usan es el avión."
    },
    {
     "s": 2,
@@ -242,7 +242,7 @@
      "They are always on time.",
      "They stop at every airport."
     ],
-    "w": "“Trains show you everything in between”: ves todo lo que hay por el camino."
+    "w": "<i lang=\"en\">“Trains show you everything in between”</i>: ves todo lo que hay por el camino."
    },
    {
     "s": 2,
@@ -251,8 +251,8 @@
     "a": [
      "save"
     ],
-    "w": "Save money = ahorrar: “they save money on hotels”.",
-    "h": "Va delante de money."
+    "w": "<i lang=\"en\">Save money</i> = ahorrar: <i lang=\"en\">“they save money on hotels”</i>.",
+    "h": "Va delante de <i lang=\"en\">money</i>."
    },
    {
     "s": 3,
@@ -264,7 +264,7 @@
      "Start working",
      "Buy a plane ticket"
     ],
-    "w": "“I've already looked at the map”: ya está pensando en el siguiente viaje."
+    "w": "<i lang=\"en\">“I've already looked at the map”</i>: ya está pensando en el siguiente viaje."
    }
   ]
  },
@@ -331,7 +331,7 @@
      "Since yesterday",
      "For a year"
     ],
-    "w": "“It's been a busy week.”"
+    "w": "<i lang=\"en\">“It's been a busy week.”</i>"
    },
    {
     "s": 1,
@@ -343,7 +343,7 @@
      "At ten",
      "At seven"
     ],
-    "w": "“They have dinner at six o'clock!” A las diez es cuando ella tiene hambre."
+    "w": "<i lang=\"en\">“They have dinner at six o'clock!”</i> A las diez es cuando ella tiene hambre."
    },
    {
     "s": 2,
@@ -352,7 +352,7 @@
     "a": [
      "umbrella"
     ],
-    "w": "“I've lost my umbrella.” Por eso se compró un chubasquero.",
+    "w": "<i lang=\"en\">“I've lost my umbrella.”</i> Por eso se compró un chubasquero.",
     "h": "La necesitas cuando llueve."
    },
    {
@@ -365,7 +365,7 @@
      "Playing basketball",
      "Talking to the family"
     ],
-    "w": "“The driver spoke so fast!”"
+    "w": "<i lang=\"en\">“The driver spoke so fast!”</i>"
    },
    {
     "s": 3,
@@ -377,7 +377,7 @@
      "Her parents forgot it.",
      "The family doesn't like it."
     ],
-    "w": "“I posted two bottles yesterday”: ya va de camino."
+    "w": "<i lang=\"en\">“I posted two bottles yesterday”</i>: ya va de camino."
    }
   ]
  },
@@ -390,7 +390,7 @@
    "i": "until now",
    "c": [
     0.2,
-    3.03
+    3.5
    ]
   },
   {
@@ -400,8 +400,8 @@
    "x": "I haven't seen Marta [for ages].",
    "i": "for a very long time",
    "c": [
-    3.48,
-    6.56
+    3.95,
+    8.15
    ]
   },
   {
@@ -411,8 +411,8 @@
    "x": "A trip like this happens [once in a lifetime].",
    "i": "only one time in your life",
    "c": [
-    7.01,
-    11.22
+    8.6,
+    13.13
    ]
   },
   {
@@ -422,8 +422,8 @@
    "x": "We should [set off] before eight.",
    "i": "start the journey",
    "c": [
-    11.67,
-    14.36
+    13.58,
+    17.16
    ]
   },
   {
@@ -433,8 +433,8 @@
    "x": "Hurry up! We have to [get on] the train now.",
    "i": "enter a train or bus",
    "c": [
-    14.81,
-    18.46
+    17.61,
+    21.24
    ]
   },
   {
@@ -444,8 +444,8 @@
    "x": "What time did you [get back] last night?",
    "i": "return",
    "c": [
-    18.91,
-    21.7
+    21.69,
+    25.32
    ]
   },
   {
@@ -458,8 +458,8 @@
     "look round"
    ],
    "c": [
-    22.15,
-    25.2
+    25.77,
+    29.32
    ]
   },
   {
@@ -469,8 +469,8 @@
    "x": "Every summer I [try something new].",
    "i": "do a thing for the first time",
    "c": [
-    25.65,
-    28.78
+    29.77,
+    33.38
    ]
   },
   {
@@ -483,8 +483,8 @@
     "'s worth it"
    ],
    "c": [
-    29.23,
-    33.13
+    33.83,
+    38.2
    ]
   },
   {
@@ -494,8 +494,8 @@
    "x": "On the first day we want to [go sightseeing].",
    "i": "visit the famous places",
    "c": [
-    33.58,
-    37.15
+    38.65,
+    42.71
    ]
   },
   {
@@ -505,8 +505,8 @@
    "x": "I [miss home] when I'm away for a long time.",
    "i": "feel sad because you are far from home",
    "c": [
-    37.6,
-    40.97
+    43.16,
+    47.04
    ]
   },
   {
@@ -516,8 +516,8 @@
    "x": "It's easy to [make friends] in a small class.",
    "i": "meet people and like them",
    "c": [
-    41.42,
-    45.08
+    47.49,
+    52.33
    ]
   }
  ],
@@ -561,7 +561,32 @@
      "They ran out of petrol."
     ],
     "w": "Un caimán y un tapir les cortaron el paso."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the family eat at the border?",
+    "o": [
+     "Tacos and tortas",
+     "Pizza",
+     "Fish and chips",
+     "Sandwiches from home"
+    ],
+    "w": "Comieron tacos y tortas mexicanas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "They stopped at some “shabby” petrol stations. What were they like?",
+    "o": [
+     "Old and in bad condition",
+     "Modern and clean",
+     "Full of people",
+     "Very expensive"
+    ],
+    "w": "<i lang=\"en\">Shabby</i> = viejo y descuidado. En inglés americano dice <i lang=\"en\">gas stations</i>."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1057774571?dnt=1"
  }
 }

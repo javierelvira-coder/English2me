@@ -5,39 +5,39 @@
  "theory": [
   {
    "t": "Tipos 0 y 1: lo real",
-   "p": "Tipo 0, hechos: if + presente, presente. Tipo 1, posible: if + presente, will + infinitivo.",
+   "p": "Tipo 0, hechos: <i lang=\"en\">if</i> + presente, presente. Tipo 1, posible: <i lang=\"en\">if</i> + presente, <i lang=\"en\">will</i> + infinitivo.",
    "x": [
     "If you heat ice, it melts.",
     "If it rains, we will stay in."
    ],
-   "w": "If it will rain ✗. Detrás de if no va will."
+   "w": "<i lang=\"en\">If it will rain</i> ✗. Detrás de <i lang=\"en\">if</i> no va <i lang=\"en\">will</i>."
   },
   {
    "t": "Tipo 2: lo imaginario",
-   "p": "if + past simple, would + infinitivo. Hablas de ahora o del futuro, aunque el verbo esté en pasado. En registro cuidado, were para todas las personas.",
+   "p": "<i lang=\"en\">if</i> + <i lang=\"en\">past simple, would</i> + infinitivo. Hablas de ahora o del futuro, aunque el verbo esté en pasado. En registro cuidado, <i lang=\"en\">were</i> para todas las personas.",
    "x": [
     "If I were you, I would tell her.",
     "If we had more time, we could visit York."
    ],
-   "w": "If I would have more time ✗ → If I had more time."
+   "w": "<i lang=\"en\">If I would have more time</i> ✗ → <i lang=\"en\">If I had more time</i>."
   },
   {
    "t": "Tipo 3: lo que ya no tiene remedio",
-   "p": "if + past perfect, would have + participio. El hecho real fue justo el contrario.",
+   "p": "<i lang=\"en\">if</i> + <i lang=\"en\">past perfect, would have</i> + participio. El hecho real fue justo el contrario.",
    "x": [
     "If we had left earlier, we wouldn't have missed the bus."
    ],
-   "w": "Al transformar, cambia el signo: I didn't study → If I had studied."
+   "w": "Al transformar, cambia el signo: <i lang=\"en\">I didn't study</i> → <i lang=\"en\">If I had studied</i>."
   },
   {
-   "t": "Unless, wish e if only",
-   "p": "Unless = if not. Wish + past simple: quejas sobre el presente. Wish + past perfect: arrepentirse del pasado. If only es lo mismo con más fuerza.",
+   "t": "<i lang=\"en\">Unless, wish</i> e <i lang=\"en\">if only</i>",
+   "p": "<i lang=\"en\">Unless</i> = <i lang=\"en\">if not</i>. <i lang=\"en\">Wish</i> + <i lang=\"en\">past simple</i>: quejas sobre el presente. <i lang=\"en\">Wish</i> + <i lang=\"en\">past perfect</i>: arrepentirse del pasado. <i lang=\"en\">If only</i> es lo mismo con más fuerza.",
    "x": [
     "Unless you hurry, you'll be late.",
     "I wish I had more time.",
     "If only I had listened to you!"
    ],
-   "w": "Unless you don't hurry ✗. Unless ya es negativo."
+   "w": "<i lang=\"en\">Unless you don't hurry</i> ✗. <i lang=\"en\">Unless</i> ya es negativo."
   }
  ],
  "grammar": [
@@ -62,7 +62,7 @@
     "rained",
     "would rain"
    ],
-   "w": "Condicional 1: presente detrás de if, aunque hable de mañana.",
+   "w": "Condicional 1: presente detrás de <i lang=\"en\">if</i>, aunque hable de mañana.",
    "n": 0
   },
   {
@@ -75,7 +75,7 @@
     "would have",
     "had had"
    ],
-   "w": "Condicional 2: past simple detrás de if.",
+   "w": "Condicional 2: <i lang=\"en\">past simple</i> detrás de <i lang=\"en\">if</i>.",
    "n": 1
   },
   {
@@ -88,7 +88,7 @@
     "provided that",
     "as long as"
    ],
-   "w": "Unless = if you don't.",
+   "w": "<i lang=\"en\">Unless</i> = <i lang=\"en\">if you don't</i>.",
    "n": 3
   },
   {
@@ -100,7 +100,7 @@
     "was"
    ],
    "h": "Situación imaginaria: yo no soy tú.",
-   "w": "If I were you. Was se oye, pero were es lo recomendable en un examen.",
+   "w": "<i lang=\"en\">If I were you</i>. <i lang=\"en\">Was</i> se oye, pero <i lang=\"en\">were</i> es lo recomendable en un examen.",
    "n": 1
   },
   {
@@ -111,8 +111,8 @@
     "wouldn't have missed",
     "would not have missed"
    ],
-   "h": "Pasado sin remedio: would + ¿qué más?",
-   "w": "Condicional 3: would(n't) have + participio.",
+   "h": "Pasado sin remedio: <i lang=\"en\">would</i> + ¿qué más?",
+   "w": "Condicional 3: <i lang=\"en\">would</i>(<i lang=\"en\">n't</i>) <i lang=\"en\">have</i> + participio.",
    "n": 2
   },
   {
@@ -125,7 +125,7 @@
     "would have",
     "have had"
    ],
-   "w": "Queja sobre el presente: wish + past simple.",
+   "w": "Queja sobre el presente: <i lang=\"en\">wish</i> + <i lang=\"en\">past simple</i>.",
    "n": 3
   },
   {
@@ -138,7 +138,7 @@
     "would listen",
     "have listened"
    ],
-   "w": "Arrepentirse del pasado: past perfect.",
+   "w": "Arrepentirse del pasado: <i lang=\"en\">past perfect</i>.",
    "n": 3
   },
   {
@@ -169,8 +169,8 @@
     "were able to speak german",
     "was able to speak german"
    ],
-   "h": "Lamento sobre el presente: baja un tiempo el verbo can.",
-   "w": "can't → wish + could.",
+   "h": "Lamento sobre el presente: baja un tiempo el verbo <i lang=\"en\">can</i>.",
+   "w": "<i lang=\"en\">can't</i> → <i lang=\"en\">wish</i> + <i lang=\"en\">could</i>.",
    "n": 3
   },
   {
@@ -182,8 +182,8 @@
     "you hurry you'll be late",
     "you hurry up you'll be late"
    ],
-   "h": "Unless ya lleva la negación dentro.",
-   "w": "If you don't hurry = Unless you hurry.",
+   "h": "<i lang=\"en\">Unless</i> ya lleva la negación dentro.",
+   "w": "<i lang=\"en\">If you don't hurry</i> = <i lang=\"en\">Unless you hurry</i>.",
    "n": 3
   },
   {
@@ -196,7 +196,7 @@
     "had taken it"
    ],
    "h": "Se arrepiente de algo pasado.",
-   "w": "Regret sobre el pasado → wish + past perfect.",
+   "w": "<i lang=\"en\">Regret</i> sobre el pasado → <i lang=\"en\">wish</i> + <i lang=\"en\">past perfect</i>.",
    "n": 3
   }
  ],
@@ -219,7 +219,7 @@
      "There would be no hot water.",
      "Their bank cards would stop working."
     ],
-    "w": "El “blue dot” del mapa no aparecería."
+    "w": "El <i lang=\"en\">“blue dot”</i> del mapa no aparecería."
    },
    {
     "s": 1,
@@ -229,7 +229,7 @@
      "True",
      "False"
     ],
-    "w": "“They also tell our machines exactly what time it is.”"
+    "w": "<i lang=\"en\">“They also tell our machines exactly what time it is.”</i>"
    },
    {
     "s": 2,
@@ -238,8 +238,8 @@
     "a": [
      "rely on"
     ],
-    "h": "Es un phrasal verb: verbo + on.",
-    "w": "Rely on = depend on. Muy útil también en tus textos."
+    "h": "Es un <i lang=\"en\">phrasal verb</i>: verbo + <i lang=\"en\">on</i>.",
+    "w": "<i lang=\"en\">Rely on</i> = <i lang=\"en\">depend on</i>. Muy útil también en tus textos."
    },
    {
     "s": 2,
@@ -263,7 +263,7 @@
      "Because they give the exact time.",
      "Because satellites are disappearing."
     ],
-    "w": "“Nobody can switch them off”: fiables porque no dependen de un sistema humano."
+    "w": "<i lang=\"en\">“Nobody can switch them off”</i>: fiables porque no dependen de un sistema humano."
    }
   ]
  },
@@ -322,7 +322,7 @@
      "where to work this summer",
      "whether to move house"
     ],
-    "w": "“I have to choose my degree.” Degree = carrera; no confundir con career."
+    "w": "<i lang=\"en\">“I have to choose my degree.”</i> <i lang=\"en\">Degree</i> = carrera; no confundir con <i lang=\"en\">career</i>."
    },
    {
     "s": 1,
@@ -334,7 +334,7 @@
      "medicine",
      "an internship"
     ],
-    "w": "“My parents think I should do computer engineering.”"
+    "w": "<i lang=\"en\">“My parents think I should do computer engineering.”</i>"
    },
    {
     "s": 2,
@@ -346,7 +346,7 @@
      "He wasn't invited.",
      "He had an exam."
     ],
-    "w": "“I wish I had gone… but I was ill.”"
+    "w": "<i lang=\"en\">“I wish I had gone… but I was ill.”</i>"
    },
    {
     "s": 2,
@@ -358,7 +358,7 @@
      "14"
     ],
     "h": "Es un número ordinal. Ojo con confundir -teen y -ty.",
-    "w": "“The fourteenth of March.”"
+    "w": "<i lang=\"en\">“The fourteenth of March.”</i>"
    },
    {
     "s": 3,
@@ -383,7 +383,7 @@
    "i": "be creative",
    "c": [
     0.2,
-    5.5
+    4.82
    ]
   },
   {
@@ -393,8 +393,8 @@
    "x": "Before you decide, [weigh up the pros and cons].",
    "i": "think about it",
    "c": [
-    5.95,
-    12.01
+    5.27,
+    10.64
    ]
   },
   {
@@ -404,8 +404,8 @@
    "x": "You can't [be on the fence] forever: make a decision.",
    "i": "not know what to choose",
    "c": [
-    12.46,
-    16.81
+    11.09,
+    15.04
    ]
   },
   {
@@ -415,8 +415,8 @@
    "x": "We have clean water, but we often [take it for granted].",
    "i": "think it is normal",
    "c": [
-    17.26,
-    22.83
+    15.49,
+    20.86
    ]
   },
   {
@@ -426,8 +426,8 @@
    "x": "I haven't made any plans, so let's just [play it by ear].",
    "i": "improvise",
    "c": [
-    23.28,
-    28.24
+    21.31,
+    26.54
    ]
   },
   {
@@ -437,8 +437,8 @@
    "x": "Missing that flight was [a blessing in disguise]: I met my best friend at the airport.",
    "i": "something good in the end",
    "c": [
-    28.69,
-    36.54
+    26.99,
+    33.96
    ]
   },
   {
@@ -448,8 +448,8 @@
    "x": "I hate the dentist, but I'll have to [bite the bullet] and go.",
    "i": "do something unpleasant",
    "c": [
-    36.99,
-    42.28
+    34.41,
+    39.29
    ]
   },
   {
@@ -459,8 +459,8 @@
    "x": "Apply today or you'll [miss the boat].",
    "i": "be too late",
    "c": [
-    42.73,
-    47.2
+    39.74,
+    43.71
    ]
   },
   {
@@ -470,8 +470,8 @@
    "x": "Take an umbrella: [better safe than sorry].",
    "i": "be careful",
    "c": [
-    47.65,
-    52.07
+    44.16,
+    47.9
    ]
   },
   {
@@ -481,8 +481,8 @@
    "x": "I agreed to sing, but now I'm starting to [have second thoughts].",
    "i": "not be sure now",
    "c": [
-    52.52,
-    58.74
+    48.35,
+    53.79
    ]
   },
   {
@@ -492,8 +492,8 @@
    "x": "Good teachers always [go the extra mile] for their students.",
    "i": "work more than necessary",
    "c": [
-    59.19,
-    64.18
+    54.24,
+    58.93
    ]
   },
   {
@@ -503,8 +503,8 @@
    "x": "What if we lose? We'll [cross that bridge when we come to it].",
    "i": "think about it later",
    "c": [
-    64.63,
-    71.6
+    59.38,
+    65.66
    ]
   }
  ],
@@ -523,7 +523,7 @@
      "more patience",
      "more strength"
     ],
-    "w": "Quiere memoria fotográfica. Escucha cómo usan wish + pasado."
+    "w": "Quiere memoria fotográfica. Escucha cómo usan <i lang=\"en\">wish</i> + pasado."
    },
    {
     "s": 2,
@@ -546,8 +546,33 @@
      "dunk it"
     ],
     "h": "Es un movimiento de baloncesto: machacar.",
-    "w": "Dunk = hacer un mate."
+    "w": "<i lang=\"en\">Dunk</i> = hacer un mate."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which everyday things does Viyasan often forget?",
+    "o": [
+     "His keys and his water bottle",
+     "His phone and his wallet",
+     "His books and his umbrella",
+     "His trainers and his ball"
+    ],
+    "w": "Olvida las llaves del piso y la botella de agua cuando sale a clase."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Gyri says she looks “goofy” when she dances. What does she mean?",
+    "o": [
+     "She looks silly.",
+     "She looks elegant.",
+     "She looks tired.",
+     "She looks angry."
+    ],
+    "w": "<i lang=\"en\">Goofy</i> = ridículo, torpe. Dice que no tiene nada de ritmo."
    }
-  ]
+  ],
+  "embed": "https://www.youtube-nocookie.com/embed/ZksKaWXZWzY"
  }
 }

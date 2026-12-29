@@ -5,42 +5,42 @@
  "theory": [
   {
    "t": "Condicionales mixtos",
-   "p": "Combinan dos tiempos. Pasado que afecta al presente: if + past perfect, would + infinitivo. Rasgo permanente que afecta al pasado: if + past simple, would have + participio.",
+   "p": "Combinan dos tiempos. Pasado que afecta al presente: <i lang=\"en\">if</i> + <i lang=\"en\">past perfect, would</i> + infinitivo. Rasgo permanente que afecta al pasado: <i lang=\"en\">if</i> + <i lang=\"en\">past simple, would have</i> + participio.",
    "x": [
     "If I had taken that job, I would be in Oslo now.",
     "If she were more careful, she wouldn't have crashed."
    ],
-   "w": "If I would have known, I had called ✗. Would no va detrás de if: If I had known, I would have called."
+   "w": "<i lang=\"en\">If I would have known, I had called</i> ✗. <i lang=\"en\">Would</i> no va detrás de <i lang=\"en\">if</i>: <i lang=\"en\">If I had known, I would have called</i>."
   },
   {
-   "t": "Sin if: had I, were I, should you",
-   "p": "En registro formal se quita if y se adelanta el auxiliar. Should you… equivale a if you happen to… En negativo, not queda detrás del sujeto.",
+   "t": "Sin <i lang=\"en\">if</i>: <i lang=\"en\">had I, were I, should you</i>",
+   "p": "En registro formal se quita <i lang=\"en\">if</i> y se adelanta el auxiliar. <i lang=\"en\">Should you</i>… equivale a <i lang=\"en\">if you happen to</i>… En negativo, <i lang=\"en\">not</i> queda detrás del sujeto.",
    "x": [
     "Had I known, I would have stayed.",
     "Were I in charge, things would change.",
     "Should you need help, call me."
    ],
-   "w": "Hadn't I known ✗. La negación no se contrae: Had I not known."
+   "w": "<i lang=\"en\">Hadn't I known</i> ✗. La negación no se contrae: <i lang=\"en\">Had I not known</i>."
   },
   {
-   "t": "But for, provided that, otherwise",
-   "p": "But for + sustantivo: si no hubiera sido por. Provided that y as long as: siempre que. Otherwise: de lo contrario, y va en la frase siguiente.",
+   "t": "<i lang=\"en\">But for, provided that, otherwise</i>",
+   "p": "<i lang=\"en\">But for</i> + sustantivo: si no hubiera sido por. <i lang=\"en\">Provided that</i> y <i lang=\"en\">as long as</i>: siempre que. <i lang=\"en\">Otherwise</i>: de lo contrario, y va en la frase siguiente.",
    "x": [
     "But for the rope, he would have fallen.",
     "You can go provided that you call me.",
     "Leave now; otherwise you'll miss it."
    ],
-   "w": "But for he helped me ✗. Lleva un sustantivo: But for his help."
+   "w": "<i lang=\"en\">But for he helped me</i> ✗. Lleva un sustantivo: <i lang=\"en\">But for his help</i>."
   },
   {
-   "t": "If only, I'd rather, it's time",
-   "p": "Los tres piden pasado para hablar del presente y past perfect para el pasado. I'd rather + otra persona + pasado; si el sujeto es el mismo, infinitivo.",
+   "t": "<i lang=\"en\">If only, I'd rather, it's time</i>",
+   "p": "Los tres piden pasado para hablar del presente y <i lang=\"en\">past perfect</i> para el pasado. <i lang=\"en\">I'd rather</i> + otra persona + pasado; si el sujeto es el mismo, infinitivo.",
    "x": [
     "If only I spoke Finnish.",
     "I'd rather you didn't smoke here.",
     "It's time we left."
    ],
-   "w": "It's time we leave ✗. Se dice: It's time we left."
+   "w": "<i lang=\"en\">It's time we leave</i> ✗. Se dice: <i lang=\"en\">It's time we left</i>."
   }
  ],
  "grammar": [
@@ -54,7 +54,7 @@
     "won't be",
     "hadn't been"
    ],
-   "w": "Causa pasada, resultado presente (now): would + infinitivo.",
+   "w": "Causa pasada, resultado presente (<i lang=\"en\">now</i>): <i lang=\"en\">would</i> + infinitivo.",
    "n": 0
   },
   {
@@ -67,7 +67,7 @@
     "Had",
     "If should"
    ],
-   "w": "Should you have… = if you have…, en registro formal.",
+   "w": "<i lang=\"en\">Should you have</i>… = <i lang=\"en\">if you have</i>…, en registro formal.",
    "n": 1
   },
   {
@@ -80,7 +80,7 @@
     "Only",
     "If"
    ],
-   "w": "But for + sustantivo = si no hubiera sido por.",
+   "w": "<i lang=\"en\">But for</i> + sustantivo = si no hubiera sido por.",
    "n": 2
   },
   {
@@ -93,7 +93,7 @@
     "will do",
     "have done"
    ],
-   "w": "It's (high) time + pasado, aunque hables del presente.",
+   "w": "<i lang=\"en\">It's</i> (<i lang=\"en\">high</i>) <i lang=\"en\">time</i> + pasado, aunque hables del presente.",
    "n": 3
   },
   {
@@ -104,8 +104,8 @@
     "would have gone",
     "'d have gone"
    ],
-   "w": "Rasgo permanente con efecto en el pasado: would have + participio.",
-   "h": "El resultado es de ayer: would have…",
+   "w": "Rasgo permanente con efecto en el pasado: <i lang=\"en\">would have</i> + participio.",
+   "h": "El resultado es de ayer: <i lang=\"en\">would have</i>…",
    "n": 0
   },
   {
@@ -118,7 +118,7 @@
     "If were it",
     "Would it be"
    ],
-   "w": "Were it not for = if it weren't for.",
+   "w": "<i lang=\"en\">Were it not for</i> = <i lang=\"en\">if it weren't for</i>.",
    "n": 1
   },
   {
@@ -131,7 +131,7 @@
     "not tell",
     "won't tell"
    ],
-   "w": "I'd rather + otra persona + pasado.",
+   "w": "<i lang=\"en\">I'd rather</i> + otra persona + pasado.",
    "n": 3
   },
   {
@@ -141,8 +141,8 @@
    "a": [
     "long"
    ],
-   "w": "As long as = siempre que, con la condición de que.",
-   "h": "Tres palabras: as … as. Falta la del centro.",
+   "w": "<i lang=\"en\">As long as</i> = siempre que, con la condición de que.",
+   "h": "Tres palabras: <i lang=\"en\">as</i> … <i lang=\"en\">as</i>. Falta la del centro.",
    "n": 2
   },
   {
@@ -155,8 +155,8 @@
     "I realised how ill he was I would have come sooner",
     "I realised how ill he was, I'd have come sooner"
    ],
-   "w": "Sin if, had pasa al principio y el resto no cambia.",
-   "h": "Quita if y no toques lo demás.",
+   "w": "Sin <i lang=\"en\">if, had</i> pasa al principio y el resto no cambia.",
+   "h": "Quita <i lang=\"en\">if</i> y no toques lo demás.",
    "n": 1
   },
   {
@@ -171,7 +171,7 @@
     "could be a doctor today"
    ],
    "w": "Causa pasada y resultado de hoy: condicional mixto.",
-   "h": "El resultado es de today: would + infinitivo.",
+   "h": "El resultado es de <i lang=\"en\">today</i>: <i lang=\"en\">would</i> + infinitivo.",
    "n": 0
   },
   {
@@ -184,8 +184,8 @@
     "wouldn't have survived",
     "would have died"
    ],
-   "w": "But for ya expresa la condición; el resultado va en would have.",
-   "h": "Es pasado, y la condición no se dio: would not have…",
+   "w": "<i lang=\"en\">But for</i> ya expresa la condición; el resultado va en <i lang=\"en\">would have</i>.",
+   "h": "Es pasado, y la condición no se dio: <i lang=\"en\">would not have</i>…",
    "n": 2
   },
   {
@@ -197,8 +197,8 @@
     "had listened to her",
     "'d listened to her"
    ],
-   "w": "Lamentar un hecho pasado: if only + past perfect.",
-   "h": "El pesar es por algo pasado: had + participio.",
+   "w": "Lamentar un hecho pasado: <i lang=\"en\">if only</i> + <i lang=\"en\">past perfect</i>.",
+   "h": "El pesar es por algo pasado: <i lang=\"en\">had</i> + participio.",
    "n": 3
   }
  ],
@@ -221,7 +221,7 @@
      "They all happened in a hospital.",
      "They were commercial failures."
     ],
-    "w": "Son historias en las que el genio “trips over something in the dark”."
+    "w": "Son historias en las que el genio <i lang=\"en\">“trips over something in the dark”</i>."
    },
    {
     "s": 2,
@@ -233,7 +233,7 @@
      "He was the first to see mould on a dish.",
      "He worked with a team of chemists."
     ],
-    "w": "Su mérito fue “pausing before he reached for the bin”."
+    "w": "Su mérito fue <i lang=\"en\">“pausing before he reached for the bin”</i>."
    },
    {
     "s": 2,
@@ -242,7 +242,7 @@
     "a": [
      "footnote"
     ],
-    "w": "Footnote = nota a pie de página; aquí, algo secundario: “remained a footnote”.",
+    "w": "<i lang=\"en\">Footnote</i> = nota a pie de página; aquí, algo secundario: <i lang=\"en\">“remained a footnote”</i>.",
     "h": "Literalmente, algo que va al pie de una página."
    },
    {
@@ -255,7 +255,7 @@
      "Discoveries come only after many failures.",
      "Luck is more common among hard workers."
     ],
-    "w": "Hace falta alguien que “knows what ought to have happened”."
+    "w": "Hace falta alguien que <i lang=\"en\">“knows what ought to have happened”</i>."
    },
    {
     "s": 3,
@@ -267,7 +267,7 @@
      "Research is too expensive.",
      "Funding bodies trust scientists too much."
     ],
-    "w": "Controlar cada hora puede “plan them out of existence”: impedir los accidentes útiles."
+    "w": "Controlar cada hora puede <i lang=\"en\">“plan them out of existence”</i>: impedir los accidentes útiles."
    }
   ]
  },
@@ -275,59 +275,59 @@
   "title": "Plan B",
   "lines": [
    [
-    "m",
-    "In May, the climber Ines Duarte turned round a hundred metres below the summit of a mountain she had been dreaming about for eleven years. Ines, had you been feeling ill?"
+    "f",
+    "In May, the climber Daniel Duarte turned round a hundred metres below the summit of a mountain he had been dreaming about for eleven years. Daniel, had you been feeling ill?"
    ],
    [
-    "f",
+    "m",
     "Not at all, and that's what people find hard to understand. I'd never felt stronger. The weather was perfect. But it was ten past two, and we had agreed to turn round at two."
    ],
    [
-    "m",
+    "f",
     "Ten minutes! Couldn't you have made an exception?"
    ],
    [
-    "f",
+    "m",
     "Of course. And had I done so, I'd probably be sitting here telling you how wonderful the view was. That's the trap. You break the rule, nothing happens, and you conclude that the rule was silly."
    ],
    [
-    "m",
+    "f",
     "Whereas in fact you were just lucky."
    ],
    [
-    "f",
+    "m",
     "Exactly. The rule isn't there for the day when everything goes well. We'd written it down at sea level, with a cup of tea, precisely because we knew that up there we'd be stupid."
    ],
    [
-    "m",
+    "f",
     "Stupid?"
    ],
    [
-    "f",
+    "m",
     "There's a third of the oxygen. You feel brilliant and you can't count backwards from twenty. If I trusted my judgement at that height, I wouldn't have reached the age of forty."
    ],
    [
-    "m",
+    "f",
     "What was the walk down like?"
    ],
    [
-    "f",
+    "m",
     "Miserable. I cried for an hour, and I was furious with my partner for being right. Then, at about five, the cloud came in and we couldn't see our own boots."
    ],
    [
-    "m",
+    "f",
     "So it was the right decision."
    ],
    [
-    "f",
+    "m",
     "It would have been the right decision even if the sky had stayed blue. That's what I'd like people to take away. You can't judge a decision by how it happens to turn out."
    ],
    [
-    "m",
+    "f",
     "Will you go back?"
    ],
    [
-    "f",
+    "m",
     "Next spring. Same mountain, same time limit. My partner has suggested we leave half an hour earlier."
    ]
   ],
@@ -335,24 +335,24 @@
    {
     "s": 1,
     "t": "mc",
-    "q": "Why did Ines turn round?",
+    "q": "Why did Daniel turn round?",
     "o": [
      "They had passed the time they had agreed on.",
-     "She was feeling ill.",
+     "He was feeling ill.",
      "The weather had got worse.",
-     "Her partner was hurt."
+     "His partner was hurt."
     ],
-    "w": "“It was ten past two, and we had agreed to turn round at two.”"
+    "w": "<i lang=\"en\">“It was ten past two, and we had agreed to turn round at two.”</i>"
    },
    {
     "s": 2,
     "t": "gap",
-    "q": "Ines says that people who break a rule without consequences conclude that the rule was ___.",
+    "q": "Daniel says that people who break a rule without consequences conclude that the rule was ___.",
     "a": [
      "silly"
     ],
-    "w": "“You conclude that the rule was silly.” Esa es la trampa.",
-    "h": "Un sinónimo suave de stupid."
+    "w": "<i lang=\"en\">“You conclude that the rule was silly.”</i> Esa es la trampa.",
+    "h": "Un sinónimo suave de <i lang=\"en\">stupid</i>."
    },
    {
     "s": 2,
@@ -361,34 +361,34 @@
     "o": [
      "They knew they wouldn't think clearly higher up.",
      "They needed official permission.",
-     "Her partner didn't trust her.",
+     "His partner didn't trust him.",
      "It is a tradition among climbers."
     ],
-    "w": "“Precisely because we knew that up there we'd be stupid”: falta oxígeno."
+    "w": "<i lang=\"en\">“Precisely because we knew that up there we'd be stupid”</i>: falta oxígeno."
    },
    {
     "s": 3,
     "t": "mc",
-    "q": "What is Ines's view on judging decisions?",
+    "q": "What is Daniel's view on judging decisions?",
     "o": [
      "The result alone doesn't show whether a decision was good.",
      "A good decision always leads to a good result.",
      "Decisions are better when made quickly.",
      "Only experts can judge them."
     ],
-    "w": "“You can't judge a decision by how it happens to turn out.”"
+    "w": "<i lang=\"en\">“You can't judge a decision by how it happens to turn out.”</i>"
    },
    {
     "s": 3,
     "t": "mc",
-    "q": "What does her partner's suggestion tell us?",
+    "q": "What does his partner's suggestion tell us?",
     "o": [
      "They will keep the rule but give themselves more time.",
      "They have decided to ignore the rule.",
      "They no longer trust each other.",
      "They will choose an easier mountain."
     ],
-    "w": "“Same mountain, same time limit”, pero saliendo media hora antes."
+    "w": "<i lang=\"en\">“Same mountain, same time limit”</i>, pero saliendo media hora antes."
    }
   ]
  },
@@ -401,7 +401,7 @@
    "i": "a risk she had thought about carefully",
    "c": [
     0.2,
-    4.53
+    4.08
    ]
   },
   {
@@ -411,8 +411,8 @@
    "x": "I learnt to bake by [trial and error].",
    "i": "trying until something works",
    "c": [
-    4.98,
-    8.53
+    4.53,
+    8.21
    ]
   },
   {
@@ -422,8 +422,8 @@
    "x": "If you aren't sure about the dose, [err on the side of caution].",
    "i": "be more careful than necessary",
    "c": [
-    8.98,
-    13.7
+    8.66,
+    13.79
    ]
   },
   {
@@ -433,8 +433,8 @@
    "x": "Moving abroad without a job felt like [a leap in the dark].",
    "i": "something with unknown consequences",
    "c": [
-    14.15,
-    18.83
+    14.24,
+    19.37
    ]
   },
   {
@@ -444,8 +444,8 @@
    "x": "The police haven't [ruled out] an accident.",
    "i": "exclude",
    "c": [
-    19.28,
-    22.6
+    19.82,
+    23.22
    ]
   },
   {
@@ -458,8 +458,8 @@
     "'s at stake"
    ],
    "c": [
-    23.05,
-    27.52
+    23.67,
+    28.16
    ]
   },
   {
@@ -469,8 +469,8 @@
    "x": "The plan to frighten them could easily [backfire].",
    "i": "have the opposite effect",
    "c": [
-    27.97,
-    31.49
+    28.61,
+    32.15
    ]
   },
   {
@@ -480,8 +480,8 @@
    "x": "The company was [on the verge of] collapse.",
    "i": "very close to",
    "c": [
-    31.94,
-    35.51
+    32.6,
+    36.76
    ]
   },
   {
@@ -491,8 +491,8 @@
    "x": "Her research could [pave the way for] a new treatment.",
    "i": "make possible",
    "c": [
-    35.96,
-    39.83
+    37.21,
+    40.81
    ]
   },
   {
@@ -502,8 +502,8 @@
    "x": "One good interview may [tip the balance] in your favour.",
    "i": "be the deciding factor",
    "c": [
-    40.28,
-    44.3
+    41.26,
+    45.78
    ]
   },
   {
@@ -513,8 +513,8 @@
    "x": "[The odds are that] nobody will notice.",
    "i": "it is very likely that",
    "c": [
-    44.75,
-    48.16
+    46.23,
+    49.52
    ]
   },
   {
@@ -524,8 +524,8 @@
    "x": "With that team, victory was [a foregone conclusion].",
    "i": "certain from the beginning",
    "c": [
-    48.61,
-    53.27
+    49.97,
+    54.53
    ]
   }
  ],
@@ -569,7 +569,32 @@
      "They never answer questions."
     ],
     "w": "Muchos prometen cosas que no son posibles ni realistas para ganar votos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Preah not want to give people?",
+    "o": [
+     "Useless hope",
+     "Too much information",
+     "Bad news",
+     "Money"
+    ],
+    "w": "No quiere llenar a la gente de falsas esperanzas: <i lang=\"en\">useless hope</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why, according to Preah, should politicians not make some promises?",
+    "o": [
+     "They cannot realistically keep them.",
+     "They would cost too much money.",
+     "Voters do not understand them.",
+     "Other politicians made them first."
+    ],
+    "w": "Hay cosas que no son posibles, sensatas ni realistas."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1149850467?dnt=1"
  }
 }

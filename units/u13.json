@@ -4,42 +4,42 @@
  "topic": "Inversión enfática",
  "theory": [
   {
-   "t": "Never, rarely, seldom al principio",
-   "p": "Si una palabra negativa o restrictiva abre la frase, el auxiliar pasa delante del sujeto, como en una pregunta. Si no hay auxiliar, usa do, does o did. Suena formal o enfático.",
+   "t": "<i lang=\"en\">Never, rarely, seldom</i> al principio",
+   "p": "Si una palabra negativa o restrictiva abre la frase, el auxiliar pasa delante del sujeto, como en una pregunta. Si no hay auxiliar, usa <i lang=\"en\">do, does</i> o <i lang=\"en\">did</i>. Suena formal o enfático.",
    "x": [
     "Never have I heard such nonsense.",
     "Rarely does she complain.",
     "Seldom did they agree."
    ],
-   "w": "Rarely we see results this good ✗. Falta el auxiliar: Rarely do we see results this good."
+   "w": "<i lang=\"en\">Rarely we see results this good</i> ✗. Falta el auxiliar: <i lang=\"en\">Rarely do we see results this good</i>."
   },
   {
-   "t": "Not only… but also",
-   "p": "La inversión va solo en la primera parte. La segunda mantiene el orden normal, con but… also.",
+   "t": "<i lang=\"en\">Not only… but also</i>",
+   "p": "La inversión va solo en la primera parte. La segunda mantiene el orden normal, con <i lang=\"en\">but… also</i>.",
    "x": [
     "Not only did he apologise, but he also paid for the damage.",
     "Not only is it cheap, but it also works."
    ],
-   "w": "Not only he apologised ✗. Se dice: Not only did he apologise."
+   "w": "<i lang=\"en\">Not only he apologised</i> ✗. Se dice: <i lang=\"en\">Not only did he apologise</i>."
   },
   {
-   "t": "Hardly… when, no sooner… than",
-   "p": "Cuentan dos hechos casi seguidos: el primero va en past perfect con inversión y el segundo, en past simple. Hardly y scarcely van con when; no sooner, con than.",
+   "t": "<i lang=\"en\">Hardly… when, no sooner… than</i>",
+   "p": "Cuentan dos hechos casi seguidos: el primero va en <i lang=\"en\">past perfect</i> con inversión y el segundo, en <i lang=\"en\">past simple</i>. <i lang=\"en\">Hardly</i> y <i lang=\"en\">scarcely</i> van con <i lang=\"en\">when</i>; <i lang=\"en\">no sooner</i>, con <i lang=\"en\">than</i>.",
    "x": [
     "Hardly had I sat down when the phone rang.",
     "No sooner had we left than it began to rain."
    ],
-   "w": "No sooner had we left when it rained ✗. No sooner es un comparativo: than."
+   "w": "<i lang=\"en\">No sooner had we left when it rained</i> ✗. <i lang=\"en\">No sooner</i> es un comparativo: <i lang=\"en\">than</i>."
   },
   {
-   "t": "Only when, not until, under no circumstances",
-   "p": "Con only when, only after y not until, la inversión va en la oración principal, no en la que sigue a when o until. Under no circumstances y on no account expresan prohibición.",
+   "t": "<i lang=\"en\">Only when, not until, under no circumstances</i>",
+   "p": "Con <i lang=\"en\">only when, only after</i> y <i lang=\"en\">not until</i>, la inversión va en la oración principal, no en la que sigue a <i lang=\"en\">when</i> o <i lang=\"en\">until</i>. <i lang=\"en\">Under no circumstances</i> y <i lang=\"en\">on no account</i> expresan prohibición.",
    "x": [
     "Only when I got home did I notice.",
     "Not until midnight did the talks end.",
     "Under no circumstances should you open it."
    ],
-   "w": "Only when did I get home I noticed ✗. El orden cambia en la segunda parte: did I notice."
+   "w": "<i lang=\"en\">Only when did I get home I noticed</i> ✗. El orden cambia en la segunda parte: <i lang=\"en\">did I notice</i>."
   }
  ],
  "grammar": [
@@ -53,7 +53,7 @@
     "I heard",
     "have heard I"
    ],
-   "w": "Never al principio: auxiliar + sujeto + participio.",
+   "w": "<i lang=\"en\">Never</i> al principio: auxiliar + sujeto + participio.",
    "n": 0
   },
   {
@@ -66,7 +66,7 @@
     "he did arrive",
     "arrived he"
    ],
-   "w": "Inversión con did en la primera parte.",
+   "w": "Inversión con <i lang=\"en\">did</i> en la primera parte.",
    "n": 1
   },
   {
@@ -79,7 +79,7 @@
     "does",
     "to"
    ],
-   "w": "Under no circumstances + modal + sujeto.",
+   "w": "<i lang=\"en\">Under no circumstances</i> + modal + sujeto.",
    "n": 3
   },
   {
@@ -92,7 +92,7 @@
     "that",
     "as"
    ],
-   "w": "No sooner… than; hardly… when.",
+   "w": "<i lang=\"en\">No sooner… than</i>; <i lang=\"en\">hardly… when</i>.",
    "n": 2
   },
   {
@@ -102,7 +102,7 @@
    "a": [
     "does she lose"
    ],
-   "w": "Hábito en presente con she: does she lose.",
+   "w": "Hábito en presente con <i lang=\"en\">she</i>: <i lang=\"en\">does she lose</i>.",
    "h": "Hazlo como si fuera una pregunta en presente.",
    "n": 0
   },
@@ -116,7 +116,7 @@
     "they did announce",
     "had announced they"
    ],
-   "w": "La inversión va en la oración principal, no tras not until.",
+   "w": "La inversión va en la oración principal, no tras <i lang=\"en\">not until</i>.",
    "n": 3
   },
   {
@@ -126,8 +126,8 @@
    "a": [
     "is"
    ],
-   "w": "Con be no hace falta do: el propio verbo se adelanta.",
-   "h": "Be no necesita auxiliar. Mira el tiempo de la segunda parte.",
+   "w": "Con <i lang=\"en\">be</i> no hace falta <i lang=\"en\">do</i>: el propio verbo se adelanta.",
+   "h": "<i lang=\"en\">Be</i> no necesita auxiliar. Mira el tiempo de la segunda parte.",
    "n": 1
   },
   {
@@ -140,7 +140,7 @@
     "did she picked up",
     "she picked up"
    ],
-   "w": "Hardly + past perfect con inversión.",
+   "w": "<i lang=\"en\">Hardly</i> + <i lang=\"en\">past perfect</i> con inversión.",
    "n": 2
   },
   {
@@ -151,8 +151,8 @@
    "a": [
     "have I read a more balanced report"
    ],
-   "w": "Se adelanta have, que ya es auxiliar.",
-   "h": "Ya tienes un auxiliar: have.",
+   "w": "Se adelanta <i lang=\"en\">have</i>, que ya es auxiliar.",
+   "h": "Ya tienes un auxiliar: <i lang=\"en\">have</i>.",
    "n": 0
   },
   {
@@ -164,8 +164,8 @@
     "had we reached an agreement than they changed their minds",
     "had we reached agreement than they changed their minds"
    ],
-   "w": "As soon as + pasado = no sooner had… than.",
-   "h": "Past perfect con inversión, y luego than.",
+   "w": "<i lang=\"en\">As soon as</i> + pasado = <i lang=\"en\">no sooner had… than</i>.",
+   "h": "<i lang=\"en\">Past perfect</i> con inversión, y luego <i lang=\"en\">than</i>.",
    "n": 2
   },
   {
@@ -179,8 +179,8 @@
     "does she speak five languages, but she teaches two of them too",
     "does she speak five languages, but she teaches two of them as well"
    ],
-   "w": "Not only does she speak…, but she also teaches…",
-   "h": "Empieza con does she y une con but she also.",
+   "w": "<i lang=\"en\">Not only does she speak</i>…, <i lang=\"en\">but she also teaches</i>…",
+   "h": "Empieza con <i lang=\"en\">does she</i> y une con <i lang=\"en\">but she also</i>.",
    "n": 1
   },
   {
@@ -191,8 +191,8 @@
    "a": [
     "did I understand his point"
    ],
-   "w": "La inversión llega en la segunda parte: did I understand.",
-   "h": "Necesitas did delante de I.",
+   "w": "La inversión llega en la segunda parte: <i lang=\"en\">did I understand</i>.",
+   "h": "Necesitas <i lang=\"en\">did</i> delante de <i lang=\"en\">I</i>.",
    "n": 3
   }
  ],
@@ -215,7 +215,7 @@
      "Aisha",
      "Tom"
     ],
-    "w": "“It has moved to the ring road, past my shop and past the primary school.”"
+    "w": "<i lang=\"en\">“It has moved to the ring road, past my shop and past the primary school.”</i>"
    },
    {
     "s": 2,
@@ -227,7 +227,7 @@
      "Both want the scheme to be abandoned.",
      "Both live in the city centre."
     ],
-    "w": "A Colin le preocupa su barrio, “never consulted”; a Aisha, los pacientes para los que el coche es “a pair of legs”."
+    "w": "A Colin le preocupa su barrio, <i lang=\"en\">“never consulted”</i>; a Aisha, los pacientes para los que el coche es <i lang=\"en\">“a pair of legs”</i>."
    },
    {
     "s": 2,
@@ -236,7 +236,7 @@
     "a": [
      "scarce"
     ],
-    "w": "Scarce = escaso: “Road space is scarce”.",
+    "w": "<i lang=\"en\">Scarce</i> = escaso: <i lang=\"en\">“Road space is scarce”</i>.",
     "h": "Describe el espacio de las calles."
    },
    {
@@ -249,7 +249,7 @@
      "It has already been used by shopkeepers.",
      "It makes politicians nervous."
     ],
-    "w": "Prefiere decir “giving the space back”: recuperar algo, no prohibirlo."
+    "w": "Prefiere decir <i lang=\"en\">“giving the space back”</i>: recuperar algo, no prohibirlo."
    },
    {
     "s": 3,
@@ -261,7 +261,7 @@
      "New roads are a waste of money.",
      "Bans are more effective than prices."
     ],
-    "w": "“Prices work”, pero no lucen: un político no puede inaugurarlos."
+    "w": "<i lang=\"en\">“Prices work”</i>, pero no lucen: un político no puede inaugurarlos."
    }
   ]
  },
@@ -332,7 +332,7 @@
      "They present a TV show.",
      "They are lawyers."
     ],
-    "w": "“We've both coached school debating teams for years.”"
+    "w": "<i lang=\"en\">“We've both coached school debating teams for years.”</i>"
    },
    {
     "s": 2,
@@ -344,7 +344,7 @@
      "Students who lose too often",
      "Students who shout at the audience"
     ],
-    "w": "Teme formar “charming people who never actually defend anything”."
+    "w": "Teme formar <i lang=\"en\">“charming people who never actually defend anything”</i>."
    },
    {
     "s": 2,
@@ -353,7 +353,7 @@
     "a": [
      "exactly"
     ],
-    "w": "Tienen que explicarlo tan bien que el rival diga “exactly”.",
+    "w": "Tienen que explicarlo tan bien que el rival diga <i lang=\"en\">“exactly”</i>.",
     "h": "Es un adverbio que usas para dar la razón del todo."
    },
    {
@@ -366,7 +366,7 @@
      "Neil copied her method.",
      "The method takes too long."
     ],
-    "w": "Defiende que no se trata de ganar, y resulta que “they win rather a lot”."
+    "w": "Defiende que no se trata de ganar, y resulta que <i lang=\"en\">“they win rather a lot”</i>."
    },
    {
     "s": 3,
@@ -378,7 +378,7 @@
      "With Neil refusing to continue",
      "With an argument"
     ],
-    "w": "Cada uno ve en el resultado su propia tesis: “Let's call it a draw”."
+    "w": "Cada uno ve en el resultado su propia tesis: <i lang=\"en\">“Let's call it a draw”</i>."
    }
   ]
  },
@@ -391,7 +391,7 @@
    "i": "disagree",
    "c": [
     0.2,
-    3.85
+    3.97
    ]
   },
   {
@@ -401,8 +401,8 @@
    "x": "I hate to admit it, but you [have a point].",
    "i": "say something sensible",
    "c": [
-    4.3,
-    7.74
+    4.42,
+    8.44
    ]
   },
   {
@@ -412,8 +412,8 @@
    "x": "Whether the law helped at all is [a moot point].",
    "i": "a question with no clear answer",
    "c": [
-    8.19,
-    11.98
+    8.89,
+    12.77
    ]
   },
   {
@@ -426,8 +426,8 @@
     "drive her point home"
    ],
    "c": [
-    12.43,
-    16.77
+    13.22,
+    17.65
    ]
   },
   {
@@ -437,8 +437,8 @@
    "x": "They'll put pressure on you, so [stand your ground].",
    "i": "refuse to give in",
    "c": [
-    17.22,
-    21.52
+    18.1,
+    22.64
    ]
   },
   {
@@ -448,8 +448,8 @@
    "x": "A good debater knows when to [concede a point].",
    "i": "admit the other person is right",
    "c": [
-    21.97,
-    26.22
+    23.09,
+    27.5
    ]
   },
   {
@@ -459,8 +459,8 @@
    "x": "Who is going to pay? That is [the crux of the matter].",
    "i": "the most important part",
    "c": [
-    26.67,
-    31.61
+    27.95,
+    33.14
    ]
   },
   {
@@ -473,8 +473,8 @@
     "'s up for debate"
    ],
    "c": [
-    32.06,
-    36.71
+    33.59,
+    38.28
    ]
   },
   {
@@ -484,8 +484,8 @@
    "x": "His claims [fly in the face of] all the evidence.",
    "i": "go completely against",
    "c": [
-    37.16,
-    41.88
+    38.73,
+    43.59
    ]
   },
   {
@@ -495,8 +495,8 @@
    "x": "That excuse simply doesn't [hold water].",
    "i": "seem true",
    "c": [
-    42.33,
-    45.63
+    44.04,
+    48.05
    ]
   },
   {
@@ -506,8 +506,8 @@
    "x": "“Nobody reads any more” is [a sweeping statement].",
    "i": "a claim that is too general",
    "c": [
-    46.08,
-    50.38
+    48.5,
+    53.19
    ]
   },
   {
@@ -517,8 +517,8 @@
    "x": "The result is [by no means] certain.",
    "i": "not at all",
    "c": [
-    50.83,
-    54.11
+    53.64,
+    57.64
    ]
   }
  ],
@@ -562,7 +562,32 @@
      "It helps them know themselves better."
     ],
     "w": "La gente enseña solo lo emocionante o lo que impresiona."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which reactions to a post does Saif mention?",
+    "o": [
+     "Likes, shares and comments",
+     "Photos, videos and links",
+     "Messages, calls and emails",
+     "Friends, groups and pages"
+    ],
+    "w": "Habla de <i lang=\"en\">likes, shares and comments</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "He describes a “superficial ego bubble”. What does “superficial” suggest?",
+    "o": [
+     "It has no real depth.",
+     "It is hard to break.",
+     "It is good for you.",
+     "It takes years to build."
+    ],
+    "w": "Superficial = sin profundidad, que se queda en la apariencia."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1149851214?dnt=1"
  }
 }

@@ -4,42 +4,42 @@
  "topic": "Presentes y verbos de estado",
  "theory": [
   {
-   "t": "Present simple: hábitos",
-   "p": "Para lo que haces normalmente y para lo que siempre es verdad. Con he, she e it se añade -s. Las preguntas y negaciones llevan do o does.",
+   "t": "<i lang=\"en\">Present simple</i>: hábitos",
+   "p": "Para lo que haces normalmente y para lo que siempre es verdad. Con <i lang=\"en\">he, she</i> e <i lang=\"en\">it</i> se añade -s. Las preguntas y negaciones llevan <i lang=\"en\">do</i> o <i lang=\"en\">does</i>.",
    "x": [
     "I play tennis on Saturdays.",
     "She doesn't eat meat.",
     "Do you like football?"
    ],
-   "w": "She play tennis ✗. Con he, she e it: She plays tennis."
+   "w": "<i lang=\"en\">She play tennis</i> ✗. Con <i lang=\"en\">he, she</i> e <i lang=\"en\">it</i>: <i lang=\"en\">She plays tennis</i>."
   },
   {
-   "t": "Present continuous: ahora",
-   "p": "Am, is o are + verbo en -ing. Para lo que pasa en este momento o estos días. Suele ir con now, at the moment o this week.",
+   "t": "<i lang=\"en\">Present continuous</i>: ahora",
+   "p": "<i lang=\"en\">Am, is</i> o <i lang=\"en\">are</i> + verbo en -ing. Para lo que pasa en este momento o estos días. Suele ir con <i lang=\"en\">now, at the moment</i> o <i lang=\"en\">this week</i>.",
    "x": [
     "I'm reading a great book at the moment.",
     "They're staying with us this week."
    ],
-   "w": "I reading a book ✗. No olvides el verbo be: I'm reading."
+   "w": "<i lang=\"en\">I reading a book</i> ✗. No olvides el verbo <i lang=\"en\">be</i>: <i lang=\"en\">I'm reading</i>."
   },
   {
-   "t": "Verbos de estado: like, know, want…",
-   "p": "Expresan gustos, ideas, deseos o posesión, no acciones: like, love, hate, know, believe, want, need, understand. Van en present simple aunque hables de ahora mismo.",
+   "t": "Verbos de estado: <i lang=\"en\">like, know, want</i>…",
+   "p": "Expresan gustos, ideas, deseos o posesión, no acciones: <i lang=\"en\">like, love, hate, know, believe, want, need, understand</i>. Van en <i lang=\"en\">present simple</i> aunque hables de ahora mismo.",
    "x": [
     "I want a drink now.",
     "I don't understand this question."
    ],
-   "w": "I am liking this game ✗. Se dice: I like this game."
+   "w": "<i lang=\"en\">I am liking this game</i> ✗. Se dice: <i lang=\"en\">I like this game</i>."
   },
   {
-   "t": "Always, usually, never: dónde van",
-   "p": "Los adverbios de frecuencia van delante del verbo principal, pero detrás de be. Every day, once a week y otros grupos largos van al final.",
+   "t": "<i lang=\"en\">Always, usually, never</i>: dónde van",
+   "p": "Los adverbios de frecuencia van delante del verbo principal, pero detrás de <i lang=\"en\">be</i>. <i lang=\"en\">Every day, once a week</i> y otros grupos largos van al final.",
    "x": [
     "I usually get up late on Sundays.",
     "He is always hungry.",
     "We go swimming twice a week."
    ],
-   "w": "I go always by bus ✗. Delante del verbo: I always go by bus."
+   "w": "<i lang=\"en\">I go always by bus</i> ✗. Delante del verbo: <i lang=\"en\">I always go by bus</i>."
   }
  ],
  "grammar": [
@@ -53,7 +53,7 @@
     "is play",
     "playing"
    ],
-   "w": "Es un hábito y el sujeto es she: plays, con -s.",
+   "w": "Es un hábito y el sujeto es <i lang=\"en\">she</i>: <i lang=\"en\">plays</i>, con -s.",
    "n": 0
   },
   {
@@ -66,7 +66,7 @@
     "are usually stay",
     "usually are stay"
    ],
-   "w": "El adverbio va delante del verbo principal: usually stay.",
+   "w": "El adverbio va delante del verbo principal: <i lang=\"en\">usually stay</i>.",
    "n": 3
   },
   {
@@ -79,7 +79,7 @@
     "sleeping",
     "sleep"
    ],
-   "w": "Está pasando ahora mismo: is + verbo en -ing.",
+   "w": "Está pasando ahora mismo: <i lang=\"en\">is</i> + verbo en -ing.",
    "n": 1
   },
   {
@@ -89,8 +89,8 @@
    "a": [
     "don't know"
    ],
-   "w": "Know es un verbo de estado: present simple.",
-   "h": "Know no se usa en -ing. Necesitas don't.",
+   "w": "<i lang=\"en\">Know</i> es un verbo de estado: <i lang=\"en\">present simple</i>.",
+   "h": "<i lang=\"en\">Know</i> no se usa en -ing. Necesitas <i lang=\"en\">don't</i>.",
    "n": 2
   },
   {
@@ -103,7 +103,7 @@
     "Does",
     "Is"
    ],
-   "w": "Your parents = they, así que la pregunta lleva do.",
+   "w": "<i lang=\"en\">Your parents</i> = <i lang=\"en\">they</i>, así que la pregunta lleva <i lang=\"en\">do</i>.",
    "n": 0
   },
   {
@@ -114,7 +114,7 @@
     "are having",
     "'re having"
    ],
-   "w": "Aquí have lunch es una acción que ocurre ahora: are having.",
+   "w": "Aquí <i lang=\"en\">have lunch</i> es una acción que ocurre ahora: <i lang=\"en\">are having</i>.",
    "h": "Está pasando en este momento. Son dos palabras.",
    "n": 1
   },
@@ -128,7 +128,7 @@
     "loving",
     "loves"
    ],
-   "w": "Love es un verbo de estado: present simple aunque hables de ahora.",
+   "w": "<i lang=\"en\">Love</i> es un verbo de estado: <i lang=\"en\">present simple</i> aunque hables de ahora.",
    "n": 2
   },
   {
@@ -141,7 +141,7 @@
     "take",
     "is take"
    ],
-   "w": "This week indica algo temporal, distinto de lo habitual: present continuous.",
+   "w": "<i lang=\"en\">This week</i> indica algo temporal, distinto de lo habitual: <i lang=\"en\">present continuous</i>.",
    "n": 1
   },
   {
@@ -152,8 +152,8 @@
    "a": [
     "this word mean"
    ],
-   "w": "Mean es un verbo de estado. Con does, el verbo va sin -s.",
-   "h": "Usa el verbo mean, sin -s porque ya está does.",
+   "w": "<i lang=\"en\">Mean</i> es un verbo de estado. Con <i lang=\"en\">does</i>, el verbo va sin -s.",
+   "h": "Usa el verbo <i lang=\"en\">mean</i>, sin -s porque ya está <i lang=\"en\">does</i>.",
    "n": 2
   },
   {
@@ -165,8 +165,8 @@
     "am always late for class",
     "'m always late for class"
    ],
-   "w": "Always va detrás de be: I am always late.",
-   "h": "Usa always. ¿Va delante o detrás de am?",
+   "w": "<i lang=\"en\">Always</i> va detrás de <i lang=\"en\">be</i>: <i lang=\"en\">I am always late</i>.",
+   "h": "Usa <i lang=\"en\">always</i>. ¿Va delante o detrás de <i lang=\"en\">am</i>?",
    "n": 3
   },
   {
@@ -179,8 +179,8 @@
     "is taking a drawing course",
     "is attending a drawing course"
    ],
-   "w": "Es algo temporal que sigue en marcha: is doing.",
-   "h": "El curso sigue en marcha: usa is y un verbo en -ing.",
+   "w": "Es algo temporal que sigue en marcha: <i lang=\"en\">is doing</i>.",
+   "h": "El curso sigue en marcha: usa <i lang=\"en\">is</i> y un verbo en -ing.",
    "n": 1
   },
   {
@@ -194,8 +194,8 @@
     "goes to the chess club every Monday",
     "goes to his chess club every Monday"
    ],
-   "w": "Un hábito con he: goes. Every Monday va al final.",
-   "h": "Empieza con goes to y deja el día para el final.",
+   "w": "Un hábito con <i lang=\"en\">he</i>: <i lang=\"en\">goes</i>. <i lang=\"en\">Every Monday</i> va al final.",
+   "h": "Empieza con <i lang=\"en\">goes to</i> y deja el día para el final.",
    "n": 0
   }
  ],
@@ -218,7 +218,7 @@
      "In the park",
      "At a bakery"
     ],
-    "w": "Los guardaron en “a kitchen drawer”."
+    "w": "Los guardaron en <i lang=\"en\">“a kitchen drawer”</i>."
    },
    {
     "s": 1,
@@ -228,7 +228,7 @@
      "False",
      "True"
     ],
-    "w": "“I usually listen to music when I run.” Ese sábado fue distinto."
+    "w": "<i lang=\"en\">“I usually listen to music when I run.”</i> Ese sábado fue distinto."
    },
    {
     "s": 2,
@@ -240,7 +240,7 @@
      "There wasn't enough for everyone.",
      "He forgot the vegetables."
     ],
-    "w": "La sopa “had too much salt”, aunque nadie se quejó."
+    "w": "La sopa <i lang=\"en\">“had too much salt”</i>, aunque nadie se quejó."
    },
    {
     "s": 2,
@@ -249,8 +249,8 @@
     "a": [
      "complained"
     ],
-    "w": "Complain = quejarse. En el texto: “nobody complained”.",
-    "h": "Está cerca de nobody."
+    "w": "<i lang=\"en\">Complain</i> = quejarse. En el texto: <i lang=\"en\">“nobody complained”</i>.",
+    "h": "Está cerca de <i lang=\"en\">nobody</i>."
    },
    {
     "s": 3,
@@ -262,7 +262,7 @@
      "Omar doesn't want to come again.",
      "Ellie doesn't like bread."
     ],
-    "w": "Es una broma: la sopa “took three hours” y salió salada. Hay que deducirlo."
+    "w": "Es una broma: la sopa <i lang=\"en\">“took three hours”</i> y salió salada. Hay que deducirlo."
    }
   ]
  },
@@ -325,7 +325,7 @@
      "Before Wednesday",
      "Next month"
     ],
-    "w": "“I need to choose one before Thursday.”"
+    "w": "<i lang=\"en\">“I need to choose one before Thursday.”</i>"
    },
    {
     "s": 1,
@@ -337,7 +337,7 @@
      "Fifteen pounds a month",
      "Fifteen pounds a year"
     ],
-    "w": "“It's free.” Las quince libras al mes son de escalada."
+    "w": "<i lang=\"en\">“It's free.”</i> Las quince libras al mes son de escalada."
    },
    {
     "s": 2,
@@ -346,7 +346,7 @@
     "a": [
      "shoes"
     ],
-    "w": "“You need special shoes.”",
+    "w": "<i lang=\"en\">“You need special shoes.”</i>",
     "h": "Te los pones en los pies."
    },
    {
@@ -359,7 +359,7 @@
      "It is more fun than climbing.",
      "It takes a lot of time."
     ],
-    "w": "Max es tímido, y su hermano “says drama helps with that”."
+    "w": "Max es tímido, y su hermano <i lang=\"en\">“says drama helps with that”</i>."
    },
    {
     "s": 3,
@@ -371,7 +371,7 @@
      "Wednesday",
      "Thursday"
     ],
-    "w": "Ella escala “every Tuesday” y él irá con ella “tomorrow”: hoy es lunes."
+    "w": "Ella escala <i lang=\"en\">“every Tuesday”</i> y él irá con ella <i lang=\"en\">“tomorrow”</i>: hoy es lunes."
    }
   ]
  },
@@ -384,7 +384,7 @@
    "i": "like something a lot",
    "c": [
     0.2,
-    3.21
+    3.55
    ]
   },
   {
@@ -397,8 +397,8 @@
     "'m keen on"
    ],
    "c": [
-    3.66,
-    6.8
+    4.0,
+    7.83
    ]
   },
   {
@@ -408,8 +408,8 @@
    "x": "My dad wants to [take up] yoga.",
    "i": "start a new hobby",
    "c": [
-    7.25,
-    9.91
+    8.28,
+    11.41
    ]
   },
   {
@@ -419,8 +419,8 @@
    "x": "On Saturdays I [hang out with] my friends in the park.",
    "i": "spend free time with",
    "c": [
-    10.36,
-    14.86
+    11.86,
+    17.11
    ]
   },
   {
@@ -433,8 +433,8 @@
     "have a great time"
    ],
    "c": [
-    15.31,
-    18.56
+    17.56,
+    21.29
    ]
   },
   {
@@ -444,8 +444,8 @@
    "x": "I see my old neighbours [from time to time].",
    "i": "sometimes",
    "c": [
-    19.01,
-    22.6
+    21.74,
+    26.35
    ]
   },
   {
@@ -458,8 +458,8 @@
     "'re good at"
    ],
    "c": [
-    23.05,
-    26.46
+    26.8,
+    30.24
    ]
   },
   {
@@ -472,8 +472,8 @@
     "cannot stand"
    ],
    "c": [
-    26.91,
-    30.29
+    30.69,
+    34.38
    ]
   },
   {
@@ -483,8 +483,8 @@
    "x": "I don't [feel like] going out tonight.",
    "i": "want to have or do",
    "c": [
-    30.74,
-    33.54
+    34.83,
+    38.03
    ]
   },
   {
@@ -497,8 +497,8 @@
     "stay at home"
    ],
    "c": [
-    33.99,
-    38.09
+    38.48,
+    43.06
    ]
   },
   {
@@ -508,8 +508,8 @@
    "x": "If you want to meet people, [join a club].",
    "i": "become a member of a group",
    "c": [
-    38.54,
-    41.82
+    43.51,
+    47.64
    ]
   },
   {
@@ -519,8 +519,8 @@
    "x": "[In my free time] I read comics.",
    "i": "when I have nothing to do",
    "c": [
-    42.27,
-    45.44
+    48.09,
+    52.56
    ]
   }
  ],
@@ -564,7 +564,32 @@
      "It should always be competitive."
     ],
     "w": "Cree que moverse es de lo mejor que puedes hacer por ti y por tu salud."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often does Rocio train?",
+    "o": [
+     "Every day",
+     "At weekends",
+     "Twice a week",
+     "Only in summer"
+    ],
+    "w": "Entrena todos los días, sin faltar uno: <i lang=\"en\">every single day</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "She says that you kick the ball “instead of” hitting it. What does “instead of” mean?",
+    "o": [
+     "in place of",
+     "as well as",
+     "because of",
+     "just before"
+    ],
+    "w": "<i lang=\"en\">Instead of</i> = en lugar de."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1136705437?dnt=1"
  }
 }

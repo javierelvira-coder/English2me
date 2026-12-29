@@ -4,41 +4,41 @@
  "topic": "Past simple y past continuous",
  "theory": [
   {
-   "t": "Past simple: lo que pasó",
-   "p": "Acciones terminadas. Los verbos regulares añaden -ed y los irregulares se aprenden: go, went; see, saw. Con did y didn't, el verbo vuelve a su forma base.",
+   "t": "<i lang=\"en\">Past simple</i>: lo que pasó",
+   "p": "Acciones terminadas. Los verbos regulares añaden -ed y los irregulares se aprenden: <i lang=\"en\">go, went</i>; <i lang=\"en\">see, saw</i>. Con <i lang=\"en\">did</i> y <i lang=\"en\">didn't</i>, el verbo vuelve a su forma base.",
    "x": [
     "We walked home.",
     "I saw a fox last night.",
     "Did you hear that?"
    ],
-   "w": "I didn't went ✗. Con didn't, forma base: I didn't go."
+   "w": "<i lang=\"en\">I didn't went</i> ✗. Con <i lang=\"en\">didn't</i>, forma base: <i lang=\"en\">I didn't go</i>."
   },
   {
-   "t": "Past continuous: la escena de fondo",
-   "p": "Was o were + verbo en -ing. Para lo que estaba en marcha en un momento del pasado.",
+   "t": "<i lang=\"en\">Past continuous</i>: la escena de fondo",
+   "p": "<i lang=\"en\">Was</i> o <i lang=\"en\">were</i> + verbo en -ing. Para lo que estaba en marcha en un momento del pasado.",
    "x": [
     "At ten o'clock I was sleeping.",
     "It was raining and people were running."
    ],
-   "w": "They was waiting ✗. Con we, you y they: were waiting."
+   "w": "<i lang=\"en\">They was waiting</i> ✗. Con <i lang=\"en\">we, you</i> y <i lang=\"en\">they</i>: <i lang=\"en\">were waiting</i>."
   },
   {
-   "t": "When y while",
-   "p": "La acción larga va en past continuous y la corta que la interrumpe, en past simple. While suele ir con la larga y when con la corta.",
+   "t": "<i lang=\"en\">When</i> y <i lang=\"en\">while</i>",
+   "p": "La acción larga va en <i lang=\"en\">past continuous</i> y la corta que la interrumpe, en <i lang=\"en\">past simple</i>. <i lang=\"en\">While</i> suele ir con la larga y <i lang=\"en\">when</i> con la corta.",
    "x": [
     "While I was walking home, I saw a fox.",
     "I was having a shower when the phone rang."
    ],
-   "w": "While I walked home, I was seeing a fox ✗. Ver el zorro es la acción corta: I saw."
+   "w": "<i lang=\"en\">While I walked home, I was seeing a fox</i> ✗. Ver el zorro es la acción corta: <i lang=\"en\">I saw</i>."
   },
   {
    "t": "Ordenar una historia",
-   "p": "First, then, after that y finally ordenan los hechos. Suddenly introduce una sorpresa. So da el resultado y because, la causa.",
+   "p": "<i lang=\"en\">First, then, after that</i> y <i lang=\"en\">finally</i> ordenan los hechos. <i lang=\"en\">Suddenly</i> introduce una sorpresa. <i lang=\"en\">So</i> da el resultado y <i lang=\"en\">because</i>, la causa.",
    "x": [
     "First we got on the wrong bus. Then it broke down.",
     "I was tired, so I went to bed."
    ],
-   "w": "After of that ✗. Se dice: after that."
+   "w": "<i lang=\"en\">After of that</i> ✗. Se dice: <i lang=\"en\">after that</i>."
   }
  ],
  "grammar": [
@@ -52,7 +52,7 @@
     "heared",
     "were hear"
    ],
-   "w": "Hear es irregular: heard.",
+   "w": "<i lang=\"en\">Hear</i> es irregular: <i lang=\"en\">heard</i>.",
    "n": 0
   },
   {
@@ -65,7 +65,7 @@
     "seen",
     "seeing"
    ],
-   "w": "Después de didn't, forma base: see.",
+   "w": "Después de <i lang=\"en\">didn't</i>, forma base: <i lang=\"en\">see</i>.",
    "n": 0
   },
   {
@@ -78,7 +78,7 @@
     "having",
     "were have"
    ],
-   "w": "They + were + -ing: la acción estaba en marcha a las ocho.",
+   "w": "<i lang=\"en\">They</i> + <i lang=\"en\">were</i> + -ing: la acción estaba en marcha a las ocho.",
    "n": 1
   },
   {
@@ -91,7 +91,7 @@
     "but",
     "while"
    ],
-   "w": "So da el resultado: no funcionaba, así que subieron andando.",
+   "w": "<i lang=\"en\">So</i> da el resultado: no funcionaba, así que subieron andando.",
    "n": 3
   },
   {
@@ -101,7 +101,7 @@
    "a": [
     "was cooking"
    ],
-   "w": "La acción larga, interrumpida por el apagón: was cooking.",
+   "w": "La acción larga, interrumpida por el apagón: <i lang=\"en\">was cooking</i>.",
    "h": "Es la acción larga. Son dos palabras.",
    "n": 2
   },
@@ -115,7 +115,7 @@
     "was you doing",
     "were you do"
    ],
-   "w": "Pregunta por algo en marcha a esa hora: were you doing.",
+   "w": "Pregunta por algo en marcha a esa hora: <i lang=\"en\">were you doing</i>.",
    "n": 1
   },
   {
@@ -128,7 +128,7 @@
     "So",
     "Until"
    ],
-   "w": "While va con la acción larga. During necesita un sustantivo: during the journey.",
+   "w": "<i lang=\"en\">While</i> va con la acción larga. <i lang=\"en\">During</i> necesita un sustantivo: <i lang=\"en\">during the journey</i>.",
    "n": 2
   },
   {
@@ -138,7 +138,7 @@
    "a": [
     "left"
    ],
-   "w": "Leave es irregular: left.",
+   "w": "<i lang=\"en\">Leave</i> es irregular: <i lang=\"en\">left</i>.",
    "h": "Es irregular y empieza por l.",
    "n": 0
   },
@@ -152,8 +152,8 @@
     "was in the shower",
     "was taking a shower"
    ],
-   "w": "While introduce la acción larga: was having a shower.",
-   "h": "Tras while va la acción larga, con was.",
+   "w": "<i lang=\"en\">While</i> introduce la acción larga: <i lang=\"en\">was having a shower</i>.",
+   "h": "Tras <i lang=\"en\">while</i> va la acción larga, con <i lang=\"en\">was</i>.",
    "n": 2
   },
   {
@@ -167,8 +167,8 @@
     "go for your last holiday",
     "spend your last holiday"
    ],
-   "w": "Con did, el verbo va en forma base: go.",
-   "h": "Tras did, usa go sin cambiarlo.",
+   "w": "Con <i lang=\"en\">did</i>, el verbo va en forma base: <i lang=\"en\">go</i>.",
+   "h": "Tras <i lang=\"en\">did</i>, usa <i lang=\"en\">go</i> sin cambiarlo.",
    "n": 0
   },
   {
@@ -180,8 +180,8 @@
     "were walking in the forest, we found a small cat",
     "were walking in the forest we found a small cat"
    ],
-   "w": "During + sustantivo = while + frase con verbo.",
-   "h": "Convierte walk en verbo: were…",
+   "w": "<i lang=\"en\">During</i> + sustantivo = <i lang=\"en\">while</i> + frase con verbo.",
+   "h": "Convierte <i lang=\"en\">walk</i> en verbo: <i lang=\"en\">were</i>…",
    "n": 2
   },
   {
@@ -193,8 +193,8 @@
     "he stayed at home",
     "he stayed home"
    ],
-   "w": "Because da la causa y so, el resultado: cambia el orden.",
-   "h": "So introduce el resultado: ¿qué hizo?",
+   "w": "<i lang=\"en\">Because</i> da la causa y <i lang=\"en\">so</i>, el resultado: cambia el orden.",
+   "h": "<i lang=\"en\">So</i> introduce el resultado: ¿qué hizo?",
    "n": 3
   }
  ],
@@ -217,7 +217,7 @@
      "Physics books",
      "A passport"
     ],
-    "w": "Había “six hats, a pair of enormous red shoes and a plastic chicken”: cosas de payaso."
+    "w": "Había <i lang=\"en\">“six hats, a pair of enormous red shoes and a plastic chicken”</i>: cosas de payaso."
    },
    {
     "s": 1,
@@ -227,7 +227,7 @@
      "True",
      "False"
     ],
-    "w": "“They were exactly the same colour.” Por eso se confundieron."
+    "w": "<i lang=\"en\">“They were exactly the same colour.”</i> Por eso se confundieron."
    },
    {
     "s": 2,
@@ -239,7 +239,7 @@
      "There was a name on the suitcase.",
      "The hotel called him."
     ],
-    "w": "Dentro de un sombrero había “a small card” con un teléfono."
+    "w": "Dentro de un sombrero había <i lang=\"en\">“a small card”</i> con un teléfono."
    },
    {
     "s": 2,
@@ -248,7 +248,7 @@
     "a": [
      "immediately"
     ],
-    "w": "Immediately = inmediatamente: “She called immediately”.",
+    "w": "<i lang=\"en\">Immediately</i> = inmediatamente: <i lang=\"en\">“She called immediately”</i>.",
     "h": "Dice cómo llamó Lucía."
    },
    {
@@ -261,7 +261,7 @@
      "Because Alan gave it to her",
      "Because the case is broken"
     ],
-    "w": "El texto no lo dice: se deduce, porque las maletas eran “exactly the same colour”."
+    "w": "El texto no lo dice: se deduce, porque las maletas eran <i lang=\"en\">“exactly the same colour”</i>."
    }
   ]
  },
@@ -328,7 +328,7 @@
      "Science",
      "English"
     ],
-    "w": "“I was studying for the history exam.”"
+    "w": "<i lang=\"en\">“I was studying for the history exam.”</i>"
    },
    {
     "s": 1,
@@ -340,7 +340,7 @@
      "Ten o'clock",
      "Half past ten"
     ],
-    "w": "“It was half past nine.” A las diez le abrieron la puerta."
+    "w": "<i lang=\"en\">“It was half past nine.”</i> A las diez le abrieron la puerta."
    },
    {
     "s": 2,
@@ -349,7 +349,7 @@
     "a": [
      "shelf"
     ],
-    "w": "“I was sitting on the floor behind a shelf.” Shelf = estantería.",
+    "w": "<i lang=\"en\">“I was sitting on the floor behind a shelf.”</i> <i lang=\"en\">Shelf</i> = estantería.",
     "h": "En una biblioteca, ahí están los libros."
    },
    {
@@ -362,7 +362,7 @@
      "The police didn't answer.",
      "She had the key."
     ],
-    "w": "“It's the only number I know!”"
+    "w": "<i lang=\"en\">“It's the only number I know!”</i>"
    },
    {
     "s": 3,
@@ -374,7 +374,7 @@
      "He was frightened.",
      "He was too tired to talk."
     ],
-    "w": "“He was laughing” e hizo una broma: le pareció divertido."
+    "w": "<i lang=\"en\">“He was laughing”</i> e hizo una broma: le pareció divertido."
    }
   ]
  },
@@ -387,7 +387,7 @@
    "i": "suddenly",
    "c": [
     0.2,
-    3.77
+    4.5
    ]
   },
   {
@@ -397,8 +397,8 @@
    "x": "It rained all morning, but [in the end] we had our picnic.",
    "i": "finally",
    "c": [
-    4.22,
-    8.41
+    4.95,
+    9.94
    ]
   },
   {
@@ -408,8 +408,8 @@
    "x": "I deleted the photo [by accident].",
    "i": "without wanting to",
    "c": [
-    8.86,
-    12.51
+    10.39,
+    14.55
    ]
   },
   {
@@ -419,8 +419,8 @@
    "x": "I met Clara [on my way to] school.",
    "i": "while I was going to",
    "c": [
-    12.96,
-    15.88
+    15.0,
+    19.25
    ]
   },
   {
@@ -430,8 +430,8 @@
    "x": "Take a map, or you'll [get lost].",
    "i": "not find the way",
    "c": [
-    16.33,
-    19.46
+    19.7,
+    23.29
    ]
   },
   {
@@ -441,8 +441,8 @@
    "x": "Don't [fall asleep] during the film!",
    "i": "start to sleep",
    "c": [
-    19.91,
-    23.4
+    23.74,
+    27.52
    ]
   },
   {
@@ -452,8 +452,8 @@
    "x": "I always [wake up] before the alarm.",
    "i": "stop sleeping",
    "c": [
-    23.85,
-    26.88
+    27.97,
+    31.46
    ]
   },
   {
@@ -463,8 +463,8 @@
    "x": "[At first] I was nervous, but then I relaxed.",
    "i": "in the beginning",
    "c": [
-    27.33,
-    31.49
+    31.91,
+    36.59
    ]
   },
   {
@@ -474,8 +474,8 @@
    "x": "Don't worry if you [make a mistake].",
    "i": "do something wrong",
    "c": [
-    31.94,
-    35.22
+    37.04,
+    40.67
    ]
   },
   {
@@ -485,8 +485,8 @@
    "x": "The cat always tries to [run away] from the dog.",
    "i": "escape quickly",
    "c": [
-    35.67,
-    39.05
+    41.12,
+    45.61
    ]
   },
   {
@@ -496,8 +496,8 @@
    "x": "That video made me [laugh out loud].",
    "i": "laugh with a lot of noise",
    "c": [
-    39.5,
-    42.95
+    46.06,
+    49.98
    ]
   },
   {
@@ -507,8 +507,8 @@
    "x": "[Believe it or not], I met the president in a lift.",
    "i": "it is surprising, but true",
    "c": [
-    43.4,
-    48.49
+    50.43,
+    55.55
    ]
   }
  ],
@@ -551,8 +551,33 @@
      "That Preah was angry with them",
      "That Preah didn't like Mexico"
     ],
-    "w": "Embarrassed y embarazada se parecen, pero no significan lo mismo: es un falso amigo."
+    "w": "<i lang=\"en\">Embarrassed</i> y embarazada se parecen, pero no significan lo mismo: es un falso amigo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Preah when she decided to move to Mexico?",
+    "o": [
+     "18",
+     "8",
+     "21",
+     "30"
+    ],
+    "w": "Tenía 18 años y se sentía capaz de todo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Preah “kept telling” the man the same thing. What does that mean?",
+    "o": [
+     "She said it again and again.",
+     "She said it very quietly.",
+     "She stopped saying it.",
+     "She said it only once."
+    ],
+    "w": "<i lang=\"en\">Keep</i> + -ing = hacer algo una y otra vez."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1057779874?dnt=1"
  }
 }

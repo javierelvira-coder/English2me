@@ -4,42 +4,42 @@
  "topic": "Futuros y modales de obligación",
  "theory": [
   {
-   "t": "Will, be going to y present continuous",
-   "p": "Will: decisiones del momento, promesas y predicciones. Be going to: intenciones y lo que se ve venir. Present continuous: planes ya acordados con alguien.",
+   "t": "<i lang=\"en\">Will, be going to</i> y <i lang=\"en\">present continuous</i>",
+   "p": "<i lang=\"en\">Will</i>: decisiones del momento, promesas y predicciones. <i lang=\"en\">Be going to</i>: intenciones y lo que se ve venir. <i lang=\"en\">Present continuous</i>: planes ya acordados con alguien.",
    "x": [
     "I'll carry that for you.",
     "I'm going to study physics.",
     "We're meeting Ana at six."
    ],
-   "w": "I will meet Ana at six, we agreed yesterday ✗. Si ya está acordado: I'm meeting Ana."
+   "w": "<i lang=\"en\">I will meet Ana at six, we agreed yesterday</i> ✗. Si ya está acordado: <i lang=\"en\">I'm meeting Ana</i>."
   },
   {
-   "t": "Future continuous y future perfect",
-   "p": "will be + -ing: algo que estará en marcha en un momento futuro. will have + participio: algo que ya habrá terminado antes de ese momento (by + fecha).",
+   "t": "<i lang=\"en\">Future continuous</i> y <i lang=\"en\">future perfect</i>",
+   "p": "<i lang=\"en\">will be</i> + -ing: algo que estará en marcha en un momento futuro. <i lang=\"en\">will have</i> + participio: algo que ya habrá terminado antes de ese momento (<i lang=\"en\">by</i> + fecha).",
    "x": [
     "This time tomorrow I'll be flying to Dublin.",
     "By Friday I'll have finished the essay."
    ],
-   "w": "By Friday I will finish ✗ si quieres decir que ya estará hecho: I will have finished."
+   "w": "<i lang=\"en\">By Friday I will finish</i> ✗ si quieres decir que ya estará hecho: <i lang=\"en\">I will have finished</i>."
   },
   {
-   "t": "When, as soon as, until, before",
-   "p": "Después de estas palabras, el futuro se expresa en presente. El will va solo en la otra parte de la frase.",
+   "t": "<i lang=\"en\">When, as soon as, until, before</i>",
+   "p": "Después de estas palabras, el futuro se expresa en presente. El <i lang=\"en\">will</i> va solo en la otra parte de la frase.",
    "x": [
     "I'll call you when I arrive.",
     "Wait here until she comes back."
    ],
-   "w": "I'll call you when I will arrive ✗."
+   "w": "<i lang=\"en\">I'll call you when I will arrive</i> ✗."
   },
   {
-   "t": "Must, have to, mustn't, don't have to, should",
-   "p": "Must y have to: obligación. Mustn't: prohibido. Don't have to: no hace falta, pero puedes. Should y had better: consejo.",
+   "t": "<i lang=\"en\">Must, have to, mustn't, don't have to, should</i>",
+   "p": "<i lang=\"en\">Must</i> y <i lang=\"en\">have to</i>: obligación. <i lang=\"en\">Mustn't</i>: prohibido. <i lang=\"en\">Don't have to</i>: no hace falta, pero puedes. <i lang=\"en\">Should</i> y <i lang=\"en\">had better</i>: consejo.",
    "x": [
     "You mustn't open that door. (prohibido)",
     "You don't have to come. (no hace falta)",
     "You'd better hurry."
    ],
-   "w": "Mustn't y don't have to no significan lo mismo: uno prohíbe y el otro te deja elegir."
+   "w": "<i lang=\"en\">Mustn't</i> y <i lang=\"en\">don't have to</i> no significan lo mismo: uno prohíbe y el otro te deja elegir."
   }
  ],
  "grammar": [
@@ -53,7 +53,7 @@
     "goes to",
     "is going"
    ],
-   "w": "Hay una señal clara de lo que va a pasar: be going to + infinitivo.",
+   "w": "Hay una señal clara de lo que va a pasar: <i lang=\"en\">be going to</i> + infinitivo.",
    "n": 0
   },
   {
@@ -66,7 +66,7 @@
     "I getting",
     "I'm got"
    ],
-   "w": "Lo decide en ese momento: will.",
+   "w": "Lo decide en ese momento: <i lang=\"en\">will</i>.",
    "n": 0
   },
   {
@@ -79,7 +79,7 @@
     "shouldn't have",
     "haven't to"
    ],
-   "w": "No es obligatorio, pero está permitido: don't have to.",
+   "w": "No es obligatorio, pero está permitido: <i lang=\"en\">don't have to</i>.",
    "n": 3
   },
   {
@@ -91,7 +91,7 @@
     "are going to meet",
     "will be meeting"
    ],
-   "w": "Plan ya acordado: present continuous.",
+   "w": "Plan ya acordado: <i lang=\"en\">present continuous</i>.",
    "h": "Está todo acordado: usa el presente que termina en -ing.",
    "n": 0
   },
@@ -105,7 +105,7 @@
     "fly",
     "will have flown"
    ],
-   "w": "Acción en marcha en un momento futuro: will be + -ing.",
+   "w": "Acción en marcha en un momento futuro: <i lang=\"en\">will be</i> + -ing.",
    "n": 1
   },
   {
@@ -116,7 +116,7 @@
     "will have finished",
     "'ll have finished"
    ],
-   "w": "By + fecha futura: ya estará terminado, will have + participio.",
+   "w": "<i lang=\"en\">By</i> + fecha futura: ya estará terminado, <i lang=\"en\">will have</i> + participio.",
    "h": "Antes de esa fecha ya estará hecho. Son tres palabras.",
    "n": 1
   },
@@ -130,7 +130,7 @@
     "am going to get",
     "got"
    ],
-   "w": "Después de as soon as, presente aunque hables del futuro.",
+   "w": "Después de <i lang=\"en\">as soon as</i>, presente aunque hables del futuro.",
    "n": 2
   },
   {
@@ -143,7 +143,7 @@
     "needn't",
     "wouldn't"
    ],
-   "w": "Está prohibido contarlo: mustn't. Don't have to significaría que puedes hacerlo.",
+   "w": "Está prohibido contarlo: <i lang=\"en\">mustn't</i>. <i lang=\"en\">Don't have to</i> significaría que puedes hacerlo.",
    "n": 3
   },
   {
@@ -155,8 +155,8 @@
     "have to bring a laptop",
     "need to bring a laptop"
    ],
-   "w": "It isn't necessary = don't have to o don't need to.",
-   "h": "No es obligatorio: te faltan el verbo have y to.",
+   "w": "<i lang=\"en\">It isn't necessary</i> = <i lang=\"en\">don't have to</i> o <i lang=\"en\">don't need to</i>.",
+   "h": "No es obligatorio: te faltan el verbo <i lang=\"en\">have</i> y <i lang=\"en\">to</i>.",
    "n": 3
   },
   {
@@ -169,8 +169,8 @@
     "'ll have finished the bridge",
     "will have finished building the bridge"
    ],
-   "w": "By + fecha → will have + participio.",
-   "h": "Con by, el puente ya estará acabado.",
+   "w": "<i lang=\"en\">By</i> + fecha → <i lang=\"en\">will have</i> + participio.",
+   "h": "Con <i lang=\"en\">by</i>, el puente ya estará acabado.",
    "n": 1
   },
   {
@@ -184,7 +184,7 @@
     "had better start revising now",
     "'d better start revising now"
    ],
-   "w": "Consejo: should + infinitivo sin to. Had better suena más urgente.",
+   "w": "Consejo: <i lang=\"en\">should</i> + infinitivo sin <i lang=\"en\">to</i>. <i lang=\"en\">Had better</i> suena más urgente.",
    "h": "Da el consejo con un verbo modal.",
    "n": 3
   },
@@ -203,7 +203,7 @@
     "can't use your phone in the exam",
     "are not allowed to use your phone in the exam"
    ],
-   "w": "Forbidden → mustn't, can't o be not allowed to.",
+   "w": "<i lang=\"en\">Forbidden</i> → <i lang=\"en\">mustn't, can't</i> o <i lang=\"en\">be not allowed to</i>.",
    "h": "Está prohibido, no es solo innecesario.",
    "n": 3
   }
@@ -227,7 +227,7 @@
      "In Priya's house",
      "In the town museum"
     ],
-    "w": "No la enterraron: está en “a cupboard under the stairs”."
+    "w": "No la enterraron: está en <i lang=\"en\">“a cupboard under the stairs”</i>."
    },
    {
     "s": 1,
@@ -237,7 +237,7 @@
      "False",
      "True"
     ],
-    "w": "“The phone will have stopped working.” Es future perfect: para entonces ya no funcionará."
+    "w": "<i lang=\"en\">“The phone will have stopped working.”</i> Es <i lang=\"en\">future perfect</i>: para entonces ya no funcionará."
    },
    {
     "s": 2,
@@ -249,7 +249,7 @@
      "Worried about everything",
      "Not very interested in it"
     ],
-    "w": "Son pesimistas con el mundo, pero con sus propias vidas “they are surprisingly cheerful”."
+    "w": "Son pesimistas con el mundo, pero con sus propias vidas <i lang=\"en\">“they are surprisingly cheerful”</i>."
    },
    {
     "s": 2,
@@ -258,7 +258,7 @@
     "a": [
      "gloomy"
     ],
-    "w": "Gloomy = pesimista, sombrío.",
+    "w": "<i lang=\"en\">Gloomy</i> = pesimista, sombrío.",
     "h": "Describe las predicciones sobre el mundo."
    },
    {
@@ -271,7 +271,7 @@
      "They make young people worry too much.",
      "They should be kept secret from teachers."
     ],
-    "w": "Dice que revelan “a lot about what people are worried about today”."
+    "w": "Dice que revelan <i lang=\"en\">“a lot about what people are worried about today”</i>."
    }
   ]
  },
@@ -334,7 +334,7 @@
      "at ten",
      "at eleven"
     ],
-    "w": "“The science fair starts at nine tomorrow.”"
+    "w": "<i lang=\"en\">“The science fair starts at nine tomorrow.”</i>"
    },
    {
     "s": 1,
@@ -346,7 +346,7 @@
      "It is at the copy shop.",
      "It is too slow."
     ],
-    "w": "“Our printer ran out of ink on Tuesday.” Run out of = quedarse sin."
+    "w": "<i lang=\"en\">“Our printer ran out of ink on Tuesday.”</i> <i lang=\"en\">Run out of</i> = quedarse sin."
    },
    {
     "s": 2,
@@ -355,7 +355,7 @@
     "a": [
      "hand"
     ],
-    "w": "“We mustn't write them by hand.” By hand = a mano.",
+    "w": "<i lang=\"en\">“We mustn't write them by hand.”</i> <i lang=\"en\">By hand</i> = a mano.",
     "h": "Es una parte del cuerpo."
    },
    {
@@ -368,7 +368,7 @@
      "She'll buy a new printer.",
      "She'll phone the teacher."
     ],
-    "w": "Pasará por la copistería a las ocho: “I'll print them for you on the way”."
+    "w": "Pasará por la copistería a las ocho: <i lang=\"en\">“I'll print them for you on the way”</i>."
    },
    {
     "s": 3,
@@ -380,7 +380,7 @@
      "He wants his mother to stay at home all day.",
      "He never asks for help."
     ],
-    "w": "Pensaba hacerlo el fin de semana y lo dejó para el final: “I left it to the last minute”."
+    "w": "Pensaba hacerlo el fin de semana y lo dejó para el final: <i lang=\"en\">“I left it to the last minute”</i>."
    }
   ]
  },
@@ -393,7 +393,7 @@
    "i": "coming soon",
    "c": [
     0.2,
-    4.05
+    4.48
    ]
   },
   {
@@ -403,8 +403,8 @@
    "x": "Was it the right decision? [Only time will tell].",
    "i": "we will know in the future",
    "c": [
-    4.5,
-    8.7
+    4.93,
+    10.04
    ]
   },
   {
@@ -414,8 +414,8 @@
    "x": "Our plans for the summer may [be up in the air] until June.",
    "i": "not be decided",
    "c": [
-    9.15,
-    13.74
+    10.49,
+    15.08
    ]
   },
   {
@@ -425,8 +425,8 @@
    "x": "It's getting late, so let's [stick to the plan].",
    "i": "not change what we decided",
    "c": [
-    14.19,
-    18.14
+    15.53,
+    20.59
    ]
   },
   {
@@ -436,8 +436,8 @@
    "x": "Start the essay today; don't [leave it to the last minute].",
    "i": "do it very late",
    "c": [
-    18.59,
-    23.35
+    21.04,
+    26.21
    ]
   },
   {
@@ -447,8 +447,8 @@
    "x": "If you don't write it down, you [are bound to] forget it.",
    "i": "be certain to",
    "c": [
-    23.8,
-    27.86
+    26.66,
+    31.3
    ]
   },
   {
@@ -458,8 +458,8 @@
    "x": "The ambulance arrived [in the nick of time].",
    "i": "almost too late",
    "c": [
-    28.31,
-    32.09
+    31.75,
+    35.63
    ]
   },
   {
@@ -469,8 +469,8 @@
    "x": "Sign up now, before you [get cold feet].",
    "i": "become too nervous to do it",
    "c": [
-    32.54,
-    36.49
+    36.08,
+    40.93
    ]
   },
   {
@@ -480,8 +480,8 @@
    "x": "You can't [cut corners] when safety is important.",
    "i": "do it quickly and badly",
    "c": [
-    36.94,
-    41.08
+    41.38,
+    45.82
    ]
   },
   {
@@ -491,8 +491,8 @@
    "x": "We've done enough, so let's [call it a day].",
    "i": "stop working now",
    "c": [
-    41.53,
-    45.11
+    46.27,
+    50.54
    ]
   },
   {
@@ -505,8 +505,8 @@
     "the sky is the limit"
    ],
    "c": [
-    45.56,
-    49.56
+    50.99,
+    55.03
    ]
   },
   {
@@ -516,8 +516,8 @@
    "x": "[Make up your mind]: are you coming or not?",
    "i": "decide",
    "c": [
-    50.01,
-    53.78
+    55.48,
+    59.92
    ]
   }
  ],
@@ -536,7 +536,7 @@
      "To a friend's house",
      "To the cinema"
     ],
-    "w": "Le relaja salir a la naturaleza: the great outdoors."
+    "w": "Le relaja salir a la naturaleza: <i lang=\"en\">the great outdoors</i>."
    },
    {
     "s": 2,
@@ -560,8 +560,33 @@
      "even though",
      "in the same way that"
     ],
-    "w": "As long as introduce una condición, como if o provided that. Le sigue el presente aunque hables del futuro."
+    "w": "<i lang=\"en\">As long as</i> introduce una condición, como <i lang=\"en\">if</i> o <i lang=\"en\">provided that</i>. Le sigue el presente aunque hables del futuro."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does he take with him to the lake or the sea?",
+    "o": [
+     "A fishing rod",
+     "A tent",
+     "A camera",
+     "A book"
+    ],
+    "w": "Lleva su caña: <i lang=\"en\">with my fishing rod</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "He says that being outside “does miracles” for his stress. What does he mean?",
+    "o": [
+     "It helps him a lot.",
+     "It makes no difference.",
+     "It works only sometimes.",
+     "It surprises his friends."
+    ],
+    "w": "<i lang=\"en\">Do miracles</i> = hacer milagros, sentar muy bien."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1058140758?dnt=1"
  }
 }

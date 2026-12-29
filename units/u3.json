@@ -4,41 +4,41 @@
  "topic": "Pasiva y estilo indirecto",
  "theory": [
   {
-   "t": "La pasiva: be + participio",
-   "p": "El verbo be lleva el tiempo de la frase activa y el participio no cambia. Úsala cuando importa lo que se hizo, no quién.",
+   "t": "La pasiva: <i lang=\"en\">be</i> + participio",
+   "p": "El verbo <i lang=\"en\">be</i> lleva el tiempo de la frase activa y el participio no cambia. Úsala cuando importa lo que se hizo, no quién.",
    "x": [
     "They built it in 1992. → It was built in 1992.",
     "They are repairing it. → It is being repaired.",
     "They will publish it. → It will be published."
    ],
-   "w": "English is speaking here ✗ → English is spoken here."
+   "w": "<i lang=\"en\">English is speaking here</i> ✗ → <i lang=\"en\">English is spoken here</i>."
   },
   {
    "t": "Pasiva para subir nota",
-   "p": "Para “se dice que” hay dos estructuras formales que quedan muy bien en un texto.",
+   "p": "Para <i lang=\"en\">“se dice que”</i> hay dos estructuras formales que quedan muy bien en un texto.",
    "x": [
     "It is said that he is a genius.",
     "He is said to be a genius."
    ],
-   "w": "La segunda lleva to + infinitivo, no that."
+   "w": "La segunda lleva <i lang=\"en\">to</i> + infinitivo, no <i lang=\"en\">that</i>."
   },
   {
    "t": "Estilo indirecto: un paso atrás",
-   "p": "Si el verbo introductor está en pasado, retrocede un tiempo: present → past, past → past perfect, will → would, can → could. Cambian también today → that day, tomorrow → the next day, here → there.",
+   "p": "Si el verbo introductor está en pasado, retrocede un tiempo: <i lang=\"en\">present</i> → <i lang=\"en\">past, past</i> → <i lang=\"en\">past perfect, will</i> → <i lang=\"en\">would, can</i> → <i lang=\"en\">could</i>. Cambian también <i lang=\"en\">today</i> → <i lang=\"en\">that day, tomorrow</i> → <i lang=\"en\">the next day, here</i> → <i lang=\"en\">there</i>.",
    "x": [
     "“I am tired,” she said. → She said that she was tired."
    ],
-   "w": "She said me ✗ → She told me, o she said to me."
+   "w": "<i lang=\"en\">She said me</i> ✗ → <i lang=\"en\">She told me</i>, o <i lang=\"en\">she said to me</i>."
   },
   {
    "t": "Preguntas y órdenes",
-   "p": "Preguntas: orden de frase afirmativa, sin do ni inversión; if o whether si se responde con sí o no. Órdenes: tell/ask + persona + (not) to + infinitivo.",
+   "p": "Preguntas: orden de frase afirmativa, sin <i lang=\"en\">do</i> ni inversión; <i lang=\"en\">if</i> o <i lang=\"en\">whether</i> si se responde con sí o no. Órdenes: <i lang=\"en\">tell</i>/<i lang=\"en\">ask</i> + persona + (<i lang=\"en\">not</i>) <i lang=\"en\">to</i> + infinitivo.",
    "x": [
     "He asked me where I lived.",
     "She asked if I had finished.",
     "They told us not to touch it."
    ],
-   "w": "He asked me where did I live ✗."
+   "w": "<i lang=\"en\">He asked me where did I live</i> ✗."
   }
  ],
  "grammar": [
@@ -50,7 +50,7 @@
     "was built"
    ],
    "h": "El puente no construye. Y es pasado.",
-   "w": "Pasiva en past simple: was + participio.",
+   "w": "Pasiva en <i lang=\"en\">past simple</i>: <i lang=\"en\">was</i> + participio.",
    "n": 0
   },
   {
@@ -63,7 +63,7 @@
     "speaks",
     "is spoke"
    ],
-   "w": "Pasiva en presente: is + spoken.",
+   "w": "Pasiva en presente: <i lang=\"en\">is</i> + <i lang=\"en\">spoken</i>.",
    "n": 0
   },
   {
@@ -76,7 +76,7 @@
     "explained",
     "spoke"
    ],
-   "w": "Tell lleva la persona directamente; say y explain necesitan to.",
+   "w": "<i lang=\"en\">Tell</i> lleva la persona directamente; <i lang=\"en\">say</i> y <i lang=\"en\">explain</i> necesitan <i lang=\"en\">to</i>.",
    "n": 2
   },
   {
@@ -89,7 +89,7 @@
     "is liking",
     "had like"
    ],
-   "w": "Un paso atrás: present simple → past simple.",
+   "w": "Un paso atrás: <i lang=\"en\">present simple</i> → <i lang=\"en\">past simple</i>.",
    "n": 2
   },
   {
@@ -102,7 +102,7 @@
     "has repaired",
     "is been repaired"
    ],
-   "w": "Presente continuo en pasiva: is being + participio.",
+   "w": "Presente continuo en pasiva: <i lang=\"en\">is being</i> + participio.",
    "n": 0
   },
   {
@@ -115,7 +115,7 @@
     "are publishing",
     "will been published"
    ],
-   "w": "Futuro en pasiva: will be + participio.",
+   "w": "Futuro en pasiva: <i lang=\"en\">will be</i> + participio.",
    "n": 0
   },
   {
@@ -126,7 +126,7 @@
     "was working"
    ],
    "h": "Presente continuo, un paso atrás.",
-   "w": "am working → was working.",
+   "w": "<i lang=\"en\">am working</i> → <i lang=\"en\">was working</i>.",
    "n": 2
   },
   {
@@ -150,8 +150,8 @@
    "a": [
     "has been stolen"
    ],
-   "h": "El verbo be va en present perfect.",
-   "w": "has stolen → has been stolen. By someone sobra.",
+   "h": "El verbo <i lang=\"en\">be</i> va en <i lang=\"en\">present perfect</i>.",
+   "w": "<i lang=\"en\">has stolen</i> → <i lang=\"en\">has been stolen</i>. <i lang=\"en\">By someone</i> sobra.",
    "n": 0
   },
   {
@@ -165,8 +165,8 @@
     "if i finished the project",
     "whether i finished the project"
    ],
-   "h": "Se responde con sí o no, y did retrocede un tiempo.",
-   "w": "if/whether + sujeto + past perfect.",
+   "h": "Se responde con sí o no, y <i lang=\"en\">did</i> retrocede un tiempo.",
+   "w": "<i lang=\"en\">if</i>/<i lang=\"en\">whether</i> + sujeto + <i lang=\"en\">past perfect</i>.",
    "n": 3
   },
   {
@@ -178,8 +178,8 @@
     "not to touch that cable",
     "not to touch the cable"
    ],
-   "h": "Es una orden negativa: ¿dónde va not?",
-   "w": "tell + persona + not to + infinitivo.",
+   "h": "Es una orden negativa: ¿dónde va <i lang=\"en\">not</i>?",
+   "w": "<i lang=\"en\">tell</i> + persona + <i lang=\"en\">not to</i> + infinitivo.",
    "n": 3
   },
   {
@@ -190,8 +190,8 @@
    "a": [
     "said to be a genius"
    ],
-   "h": "Pasiva de say más un infinitivo.",
-   "w": "He is said to be…: estructura formal que sube el nivel de un texto.",
+   "h": "Pasiva de <i lang=\"en\">say</i> más un infinitivo.",
+   "w": "<i lang=\"en\">He is said to be</i>…: estructura formal que sube el nivel de un texto.",
    "n": 1
   }
  ],
@@ -214,7 +214,7 @@
      "A restaurant had asked for his help.",
      "His popcorn had burnt."
     ],
-    "w": "“A chocolate bar in his pocket had melted.”"
+    "w": "<i lang=\"en\">“A chocolate bar in his pocket had melted.”</i>"
    },
    {
     "s": 1,
@@ -233,8 +233,8 @@
     "a": [
      "fed up"
     ],
-    "h": "Es una expresión con up.",
-    "w": "Be fed up with = estar harto de. Va seguida de -ing."
+    "h": "Es una expresión con <i lang=\"en\">up</i>.",
+    "w": "<i lang=\"en\">Be fed up with</i> = estar harto de. Va seguida de -ing."
    },
    {
     "s": 2,
@@ -258,7 +258,7 @@
      "Laboratories should keep every failed experiment.",
      "Accidents are more useful than hard work."
     ],
-    "w": "Último párrafo: “What made the difference was curiosity.”"
+    "w": "Último párrafo: <i lang=\"en\">“What made the difference was curiosity.”</i>"
    }
   ]
  },
@@ -293,7 +293,7 @@
      "an electricity company",
      "a science magazine"
     ],
-    "w": "“…started two years ago by a group of physics students.”"
+    "w": "<i lang=\"en\">“…started two years ago by a group of physics students.”</i>"
    },
    {
     "s": 1,
@@ -305,7 +305,7 @@
      "the lights",
      "the heating"
     ],
-    "w": "“…but the drinks machines in the corridors.”"
+    "w": "<i lang=\"en\">“…but the drinks machines in the corridors.”</i>"
    },
    {
     "s": 2,
@@ -315,7 +315,7 @@
      "month"
     ],
     "h": "Es un periodo de tiempo.",
-    "w": "“We repeated the measurements for a whole month.”"
+    "w": "<i lang=\"en\">“We repeated the measurements for a whole month.”</i>"
    },
    {
     "s": 2,
@@ -327,7 +327,7 @@
      "to repair the sports hall",
      "to pay the students"
     ],
-    "w": "“The money saved would be spent on new laboratory equipment.”"
+    "w": "<i lang=\"en\">“The money saved would be spent on new laboratory equipment.”</i>"
    },
    {
     "s": 3,
@@ -352,7 +352,7 @@
    "i": "make people know about it",
    "c": [
     0.2,
-    5.2
+    5.12
    ]
   },
   {
@@ -362,8 +362,8 @@
    "x": "The hospital has [state-of-the-art] equipment.",
    "i": "very modern",
    "c": [
-    5.65,
-    10.61
+    5.57,
+    10.08
    ]
   },
   {
@@ -373,8 +373,8 @@
    "x": "Listen to both sides before you [jump to conclusions].",
    "i": "think something too fast",
    "c": [
-    11.06,
-    15.78
+    10.53,
+    15.63
    ]
   },
   {
@@ -384,8 +384,8 @@
    "x": "It's only a rumour, so [take it with a pinch of salt].",
    "i": "don't believe everything",
    "c": [
-    16.23,
-    22.41
+    16.08,
+    21.33
    ]
   },
   {
@@ -395,8 +395,8 @@
    "x": "The discovery is certain to [hit the headlines] tomorrow.",
    "i": "be in the news",
    "c": [
-    22.86,
-    27.94
+    21.78,
+    26.21
    ]
   },
   {
@@ -406,8 +406,8 @@
    "x": "These complaints are just [the tip of the iceberg].",
    "i": "a small part of the problem",
    "c": [
-    28.39,
-    33.56
+    26.66,
+    31.57
    ]
   },
   {
@@ -417,8 +417,8 @@
    "x": "Teachers [play a key role in] our education.",
    "i": "be important for",
    "c": [
-    34.01,
-    38.51
+    32.02,
+    36.38
    ]
   },
   {
@@ -428,8 +428,8 @@
    "x": "The new study may [shed light on] the causes of the disease.",
    "i": "explain",
    "c": [
-    38.96,
-    44.49
+    36.83,
+    41.91
    ]
   },
   {
@@ -439,8 +439,8 @@
    "x": "[It goes without saying that] honesty is essential.",
    "i": "obviously",
    "c": [
-    44.94,
-    49.96
+    42.36,
+    47.23
    ]
   },
   {
@@ -450,8 +450,8 @@
    "x": "Social media is [a double-edged sword]: it connects us, but it also distracts us.",
    "i": "good and bad",
    "c": [
-    50.41,
-    58.54
+    47.68,
+    54.58
    ]
   },
   {
@@ -461,8 +461,8 @@
    "x": "There were a few problems, but [by and large] the trip was a success.",
    "i": "in general",
    "c": [
-    58.99,
-    64.99
+    55.03,
+    60.57
    ]
   },
   {
@@ -472,8 +472,8 @@
    "x": "This laboratory is [at the cutting edge] of robotics.",
    "i": "very advanced",
    "c": [
-    65.44,
-    71.15
+    61.02,
+    65.92
    ]
   }
  ],
@@ -516,8 +516,33 @@
      "We should stop using technology.",
      "Digital life is only a problem for young people."
     ],
-    "w": "Es una opinión matizada. Fíjate en cómo encadena although y however: te sirve para un essay."
+    "w": "Es una opinión matizada. Fíjate en cómo encadena <i lang=\"en\">although</i> y <i lang=\"en\">however</i>: te sirve para un <i lang=\"en\">essay</i>."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Billie living now?",
+    "o": [
+     "In South Africa",
+     "In Cameroon",
+     "In the UK",
+     "In Canada"
+    ],
+    "w": "Lo dice al presentarse: <i lang=\"en\">I am currently living in South Africa</i>."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Billie says that life is “supposedly” better. What does this word suggest?",
+    "o": [
+     "Billie isn't sure that it is true.",
+     "It is certainly true.",
+     "It was true only in the past.",
+     "Everybody agrees about it."
+    ],
+    "w": "<i lang=\"en\">Supposedly</i> = supuestamente: la gente lo dice, pero no está claro."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1058142889?dnt=1"
  }
 }

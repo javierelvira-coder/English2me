@@ -5,41 +5,41 @@
  "theory": [
   {
    "t": "Comparar con precisión",
-   "p": "Refuerza con much, far, a lot; suaviza con slightly, a bit. Igualdad: as + adjetivo + as. Inferioridad: not as… as o less… than.",
+   "p": "Refuerza con <i lang=\"en\">much, far, a lot</i>; suaviza con <i lang=\"en\">slightly, a bit</i>. Igualdad: <i lang=\"en\">as</i> + adjetivo + <i lang=\"en\">as</i>. Inferioridad: <i lang=\"en\">not as… as</i> o <i lang=\"en\">less… than</i>.",
    "x": [
     "Trains are far more comfortable.",
     "It isn't as easy as it looks."
    ],
-   "w": "more easier ✗ → much easier."
+   "w": "<i lang=\"en\">more easier</i> ✗ → <i lang=\"en\">much easier</i>."
   },
   {
-   "t": "The more…, the more…",
-   "p": "Dos comparativos con the delante: cuando cambia una cosa, cambia la otra. Cada parte conserva su sujeto y su verbo.",
+   "t": "<i lang=\"en\">The more</i>…, <i lang=\"en\">the more</i>…",
+   "p": "Dos comparativos con <i lang=\"en\">the</i> delante: cuando cambia una cosa, cambia la otra. Cada parte conserva su sujeto y su verbo.",
    "x": [
     "The more you read, the faster you learn.",
     "The sooner, the better."
    ],
-   "w": "More you read, more you learn ✗. Falta the en las dos partes."
+   "w": "<i lang=\"en\">More you read, more you learn</i> ✗. Falta <i lang=\"en\">the</i> en las dos partes."
   },
   {
    "t": "Cantidad",
-   "p": "Much y little: incontables. Many y few: contables. A little y a few son positivos (algo, algunos); little y few, negativos (casi nada). So + adjetivo; such + (a) + nombre.",
+   "p": "<i lang=\"en\">Much</i> y <i lang=\"en\">little</i>: incontables. <i lang=\"en\">Many</i> y <i lang=\"en\">few</i>: contables. <i lang=\"en\">A little</i> y <i lang=\"en\">a few</i> son positivos (algo, algunos); <i lang=\"en\">little</i> y <i lang=\"en\">few</i>, negativos (casi nada). <i lang=\"en\">So</i> + adjetivo; <i lang=\"en\">such</i> + (a) + nombre.",
    "x": [
     "We have a little time. (algo)",
     "We have little time. (casi nada)",
     "It was such a good idea!"
    ],
-   "w": "too much people ✗ → too many people."
+   "w": "<i lang=\"en\">too much people</i> ✗ → <i lang=\"en\">too many people</i>."
   },
   {
    "t": "Conectores",
-   "p": "Although + frase; despite o in spite of + nombre o -ing. Because + frase; because of + nombre. So that + frase, para expresar finalidad. However empieza frase nueva y lleva coma.",
+   "p": "<i lang=\"en\">Although</i> + frase; <i lang=\"en\">despite</i> o <i lang=\"en\">in spite of</i> + nombre o -ing. <i lang=\"en\">Because</i> + frase; <i lang=\"en\">because of</i> + nombre. <i lang=\"en\">So that</i> + frase, para expresar finalidad. <i lang=\"en\">However</i> empieza frase nueva y lleva coma.",
    "x": [
     "Although it was late, we stayed.",
     "Despite the cold, we went out.",
     "Speak up so that I can hear you."
    ],
-   "w": "Despite it was raining ✗ → Although it was raining, o Despite the rain."
+   "w": "<i lang=\"en\">Despite it was raining</i> ✗ → <i lang=\"en\">Although it was raining</i>, o <i lang=\"en\">Despite the rain</i>."
   }
  ],
  "grammar": [
@@ -53,7 +53,7 @@
     "much light",
     "the lightest"
    ],
-   "w": "Comparativo corto con -er; much lo refuerza. More y -er no van juntos.",
+   "w": "Comparativo corto con -er; <i lang=\"en\">much</i> lo refuerza. <i lang=\"en\">More</i> y -er no van juntos.",
    "n": 0
   },
   {
@@ -66,7 +66,7 @@
     "lots",
     "a lot"
    ],
-   "w": "People es contable y plural: many.",
+   "w": "<i lang=\"en\">People</i> es contable y plural: <i lang=\"en\">many</i>.",
    "n": 2
   },
   {
@@ -79,7 +79,7 @@
     "However",
     "Because of"
    ],
-   "w": "Le sigue una frase con verbo: although.",
+   "w": "Le sigue una frase con verbo: <i lang=\"en\">although</i>.",
    "n": 3
   },
   {
@@ -89,7 +89,7 @@
    "a": [
     "best"
    ],
-   "w": "Superlativo irregular: good, better, best.",
+   "w": "Superlativo irregular: <i lang=\"en\">good, better, best</i>.",
    "h": "Es irregular.",
    "n": 0
   },
@@ -103,7 +103,7 @@
     "However",
     "Even"
    ],
-   "w": "Solo hay un nombre detrás: despite.",
+   "w": "Solo hay un nombre detrás: <i lang=\"en\">despite</i>.",
    "n": 3
   },
   {
@@ -113,7 +113,7 @@
    "a": [
     "easier"
    ],
-   "w": "The + comparativo en las dos partes.",
+   "w": "<i lang=\"en\">The</i> + comparativo en las dos partes.",
    "h": "Tiene que ser un comparativo, y cambia la y.",
    "n": 1
   },
@@ -127,7 +127,7 @@
     "because of",
     "for"
    ],
-   "w": "Finalidad con sujeto y verbo: so that.",
+   "w": "Finalidad con sujeto y verbo: <i lang=\"en\">so that</i>.",
    "n": 3
   },
   {
@@ -140,7 +140,7 @@
     "a few",
     "few"
    ],
-   "w": "Time es incontable y el sentido es positivo: a little.",
+   "w": "<i lang=\"en\">Time</i> es incontable y el sentido es positivo: <i lang=\"en\">a little</i>.",
    "n": 2
   },
   {
@@ -153,8 +153,8 @@
     "as good as the first one",
     "as good as the first film"
    ],
-   "w": "Not as + adjetivo + as.",
-   "h": "Compara con as… as y el adjetivo good.",
+   "w": "<i lang=\"en\">Not as</i> + adjetivo + <i lang=\"en\">as</i>.",
+   "h": "Compara con <i lang=\"en\">as… as</i> y el adjetivo <i lang=\"en\">good</i>.",
    "n": 0
   },
   {
@@ -167,8 +167,8 @@
     "the fact that he was tired, he finished the race",
     "his tiredness, he finished the race"
    ],
-   "w": "In spite of + -ing.",
-   "h": "Of es preposición: ¿qué forma del verbo be va detrás?",
+   "w": "<i lang=\"en\">In spite of</i> + -ing.",
+   "h": "<i lang=\"en\">Of</i> es preposición: ¿qué forma del verbo <i lang=\"en\">be</i> va detrás?",
    "n": 3
   },
   {
@@ -180,8 +180,8 @@
     "such an easy test that everyone passed",
     "such an easy test everyone passed"
    ],
-   "w": "So + adjetivo → such + a/an + adjetivo + nombre.",
-   "h": "Con un nombre no va so, sino…",
+   "w": "<i lang=\"en\">So</i> + adjetivo → <i lang=\"en\">such</i> + a/an + adjetivo + nombre.",
+   "h": "Con un nombre no va <i lang=\"en\">so</i>, sino…",
    "n": 3
   },
   {
@@ -194,8 +194,8 @@
     "you leave, the sooner you'll arrive",
     "you leave, the sooner you arrive"
    ],
-   "w": "The + comparativo…, the + comparativo.",
-   "h": "Repite the delante del segundo comparativo.",
+   "w": "<i lang=\"en\">The</i> + comparativo…, <i lang=\"en\">the</i> + comparativo.",
+   "h": "Repite <i lang=\"en\">the</i> delante del segundo comparativo.",
    "n": 1
   }
  ],
@@ -218,7 +218,7 @@
      "They arrived together",
      "The text doesn't say"
     ],
-    "w": "“Marc won.” Llegó una hora y media antes."
+    "w": "<i lang=\"en\">“Marc won.”</i> Llegó una hora y media antes."
    },
    {
     "s": 1,
@@ -228,7 +228,7 @@
      "True",
      "False"
     ],
-    "w": "“It left from the city centre.”"
+    "w": "<i lang=\"en\">“It left from the city centre.”</i>"
    },
    {
     "s": 2,
@@ -240,7 +240,7 @@
      "A taxi in Paris",
      "Changing his flight"
     ],
-    "w": "Gastó más por “the bus to the airport and an overpriced sandwich”."
+    "w": "Gastó más por <i lang=\"en\">“the bus to the airport and an overpriced sandwich”</i>."
    },
    {
     "s": 2,
@@ -249,7 +249,7 @@
     "a": [
      "overpriced"
     ],
-    "w": "Over- significa «demasiado»: overpriced, overcrowded, overslept.",
+    "w": "<i lang=\"en\">Over</i>- significa «demasiado»: <i lang=\"en\">overpriced, overcrowded, overslept</i>.",
     "h": "Describe el bocadillo."
    },
    {
@@ -262,7 +262,7 @@
      "Planes should be banned for short trips.",
      "Marc didn't win fairly."
     ],
-    "w": "Cree que “we count the minutes, but not what we can do with them”."
+    "w": "Cree que <i lang=\"en\">“we count the minutes, but not what we can do with them”</i>."
    }
   ]
  },
@@ -329,7 +329,7 @@
      "£120",
      "£800"
     ],
-    "w": "“It's also two hundred pounds more expensive.”"
+    "w": "<i lang=\"en\">“It's also two hundred pounds more expensive.”</i>"
    },
    {
     "s": 1,
@@ -341,7 +341,7 @@
      "Coding",
      "Playing games"
     ],
-    "w": "“I mostly write essays and watch series.” Programar es algo que le gustaría aprender."
+    "w": "<i lang=\"en\">“I mostly write essays and watch series.”</i> Programar es algo que le gustaría aprender."
    },
    {
     "s": 2,
@@ -351,7 +351,7 @@
      "twelve",
      "12"
     ],
-    "w": "“It lasts about twelve hours, whereas the silver one only lasts eight.”",
+    "w": "<i lang=\"en\">“It lasts about twelve hours, whereas the silver one only lasts eight.”</i>",
     "h": "Cuidado: el dependiente da dos cifras."
    },
    {
@@ -364,7 +364,7 @@
      "It is newer than the other one.",
      "It is better for editing videos."
     ],
-    "w": "Para lo que ella hace, “you don't need a powerful computer”."
+    "w": "Para lo que ella hace, <i lang=\"en\">“you don't need a powerful computer”</i>."
    },
    {
     "s": 3,
@@ -389,7 +389,7 @@
    "i": "be very different from",
    "c": [
     0.2,
-    4.71
+    5.08
    ]
   },
   {
@@ -399,8 +399,8 @@
    "x": "My grandmother's soup is [second to none].",
    "i": "the best",
    "c": [
-    5.16,
-    9.46
+    5.53,
+    9.69
    ]
   },
   {
@@ -410,8 +410,8 @@
    "x": "It's expensive. [On the other hand], it will last for years.",
    "i": "but",
    "c": [
-    9.91,
-    15.28
+    10.14,
+    15.92
    ]
   },
   {
@@ -421,8 +421,8 @@
    "x": "[At the end of the day], it's your decision.",
    "i": "in conclusion",
    "c": [
-    15.73,
-    19.67
+    16.37,
+    20.59
    ]
   },
   {
@@ -432,8 +432,8 @@
    "x": "The film was OK, but [nothing to write home about].",
    "i": "not very special",
    "c": [
-    20.12,
-    25.12
+    21.04,
+    26.46
    ]
   },
   {
@@ -443,8 +443,8 @@
    "x": "Those trainers [cost an arm and a leg].",
    "i": "be very expensive",
    "c": [
-    25.57,
-    30.14
+    26.91,
+    31.0
    ]
   },
   {
@@ -454,8 +454,8 @@
    "x": "One tree is [a drop in the ocean], but it's a start.",
    "i": "a very small amount",
    "c": [
-    30.59,
-    35.24
+    31.45,
+    36.46
    ]
   },
   {
@@ -465,8 +465,8 @@
    "x": "Good cafés are [few and far between] in this area.",
    "i": "not common",
    "c": [
-    35.69,
-    40.51
+    36.91,
+    41.6
    ]
   },
   {
@@ -476,8 +476,8 @@
    "x": "[More often than not], the simplest answer is the right one.",
    "i": "usually",
    "c": [
-    40.96,
-    46.09
+    42.05,
+    47.75
    ]
   },
   {
@@ -487,8 +487,8 @@
    "x": "I'm not bored. [As a matter of fact], I'm having a great time.",
    "i": "actually",
    "c": [
-    46.54,
-    52.08
+    48.2,
+    54.24
    ]
   },
   {
@@ -498,8 +498,8 @@
    "x": "Stay until closing time to [get your money's worth].",
    "i": "receive good value",
    "c": [
-    52.53,
-    56.75
+    54.69,
+    59.3
    ]
   },
   {
@@ -509,8 +509,8 @@
    "x": "Living near the city but by the sea is [the best of both worlds].",
    "i": "the advantages of two things",
    "c": [
-    57.2,
-    62.84
+    59.75,
+    65.9
    ]
   }
  ],
@@ -541,7 +541,7 @@
      "She only buys clothes for other people.",
      "She prefers very large clothes."
     ],
-    "w": "Compra en tiendas concretas cuyas tallas ya conoce. Try on = probarse."
+    "w": "Compra en tiendas concretas cuyas tallas ya conoce. <i lang=\"en\">Try on</i> = probarse."
    },
    {
     "s": 3,
@@ -553,8 +553,33 @@
      "It is a problem.",
      "It is a secret."
     ],
-    "w": "Be a thing: existir y ser habitual. Es informal: úsalo al hablar, no en un writing formal."
+    "w": "<i lang=\"en\">Be a thing</i>: existir y ser habitual. Es informal: úsalo al hablar, no en un <i lang=\"en\">writing</i> formal."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Stacy live?",
+    "o": [
+     "In Edinburgh",
+     "In Sydney",
+     "In London",
+     "In Dublin"
+    ],
+    "w": "Es australiana, pero vive en Edimburgo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Stacy often has several online shopping baskets open. What does she use them for?",
+    "o": [
+     "As a list of things she would like to buy",
+     "To compare prices with her friends",
+     "To send things back",
+     "To get free delivery"
+    ],
+    "w": "Le gusta tener una pequeña lista de deseos: <i lang=\"en\">a little wishlist</i>."
    }
-  ]
+  ],
+  "embed": "https://player.vimeo.com/video/1058140891?dnt=1"
  }
 }

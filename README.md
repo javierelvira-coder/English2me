@@ -1,6 +1,6 @@
 # English2me
 
-Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e inglés profesional: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos entre un máximo de 15 usuarios. Sin compilación: GitHub Pages publica `main` (producción) y `dev` (preproducción, en `/dev/`) con `.github/workflows/publicar.yml`.
+Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e inglés profesional: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos. El administrador fija el máximo de usuarios, 15 de serie y 40 como tope. Sin compilación: GitHub Pages publica `main` (producción) y `dev` (preproducción, en `/dev/`) con `.github/workflows/publicar.yml`.
 
 | Ruta | Qué contiene |
 |---|---|
@@ -14,7 +14,7 @@ Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e 
 | `js/store.js` | Lógica de juego, reglas de los paths y progreso |
 | `js/cloud.js`, `js/config.js` | Usuarios, ranking y retos (Firebase) |
 | `firestore.rules` | Seguridad de la base de datos |
-| `units/`, `audio/` | Contenido y audios (voces sintéticas Piper) |
+| `units/`, `audio/` | Contenido y audios (voces sintéticas, ver «Voces») |
 | `vendor/firebase.js` | SDK de Firebase 13.5.1 (auth + firestore/lite), empaquetado con esbuild |
 | `sw.js` | Funcionamiento sin conexión |
 
@@ -33,4 +33,14 @@ Cada unidad necesita 12 ejercicios de gramática, 5 de reading, 5 de listening y
 
 Los identificadores de los ejercicios dependen de su posición: añade los nuevos al final para no alterar el progreso guardado.
 
-Los vídeos se enlazan a elllo.org y no se copian aquí.
+Cada vídeo lleva 5 preguntas y `embed`, la dirección del reproductor de Vimeo o YouTube. No se copian aquí: son de elllo.org, se cargan solo al pulsar «Ver vídeo» y siempre se enlaza su página.
+
+En las explicaciones en español, el inglés va entre `<i lang="en">` y `</i>` para que salga en su letra. Las etiquetas quedan fuera de las comillas de una cita.
+
+## Revisar contenido
+
+En `/dev/` hay un modo revisión, activado de serie: abre todas las unidades, no guarda nada y añade a cada unidad la página `#revisar-uN`, con todos los ejercicios y sus soluciones. Se apaga en Perfil para probar las reglas reales. En producción no existe.
+
+## Voces
+
+Sintetizadas con [Piper](https://github.com/OHF-Voice/piper1-gpl): `alba` (Centre for Speech Technology Research, Universidad de Edimburgo, CC BY 4.0), `cori` (grabaciones de LibriVox, dominio público) y los hablantes p226, p252, p274 y p300 de `vctk` ([corpus VCTK 0.92](https://datashare.ed.ac.uk/handle/10283/3443), CC BY 4.0). No uses `alan`: su licencia no es libre.
