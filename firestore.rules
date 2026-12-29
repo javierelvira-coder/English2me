@@ -79,6 +79,14 @@ service cloud.firestore {
       allow delete: if own(s) || admin();
     }
 
+    // Aceptación del texto de privacidad: versión y fecha. Solo la ven su autor y el administrador
+    match /consents/{s} {
+      allow get: if own(s) || admin();
+      allow create, update: if own(s) && request.resource.data.keys().hasOnly(['v', 'at']) && request.resource.data.keys().hasAll(['v', 'at'])
+        && request.resource.data.v is string && request.resource.data.v.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}') && request.resource.data.at == request.time;
+      allow delete: if own(s) || admin();
+    }
+
     // Retos: pend → on (acepta el rival) → end; o pend → no
     match /duels/{id} {
       function part() { return me() == resource.data.a || me() == resource.data.b; }
@@ -101,6 +109,9 @@ service cloud.firestore {
         || (resource.data.st == 'on' && !over() && me() == resource.data.a && changed().hasOnly(['pa']) && rises('pa'))
         || (resource.data.st == 'on' && !over() && me() == resource.data.b && changed().hasOnly(['pb']) && rises('pb'))
         || (resource.data.st == 'on' && over() && changed().hasOnly(['st', 'win']) && request.resource.data.st == 'end' && request.resource.data.win == winner()));
+      // Se borran al eliminar a uno de los dos usuarios o pasados 30 días
+      allow delete: if admin() || (member() && (resource.data.at < request.time - duration.value(30, 'd')
+        || (part() && !existsAfter(/databases/$(db)/documents/users/$(me())))));
     }
 
     // Bloqueos: solo los gestiona el administrador. El afectado puede leer el suyo para saber qué le pasa
@@ -135,6 +146,9 @@ service cloud.firestore {
         && request.resource.data.n == (resource == null ? 1 : resource.data.n + 1)
         && !exists(/databases/$(db)/documents/issues/$(request.resource.data.id))
         && getAfter(/databases/$(db)/documents/issues/$(request.resource.data.id)).data.n == request.resource.data.n;
+      // Al eliminar un usuario se quita su nickname, si el último reporte fue suyo
+      allow update: if changed().hasOnly(['id']) && request.resource.data.id == ''
+        && (admin() || (member() && resource.data.id.split('-')[0] == me() && !existsAfter(/databases/$(db)/documents/users/$(me()))));
     }
   }
 }

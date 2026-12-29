@@ -13,6 +13,7 @@ Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e 
 | `js/paths.js` | Los nueve paths: fichas, reglas para el usuario y títulos de todas las unidades |
 | `js/store.js` | Lógica de juego, reglas de los paths y progreso |
 | `js/cloud.js`, `js/config.js` | Usuarios, ranking y retos (Firebase) |
+| `js/privacy.js` | Texto de privacidad, créditos y casillas del registro |
 | `firestore.rules` | Seguridad de la base de datos |
 | `units/`, `audio/` | Contenido y audios (voces sintéticas, ver «Voces») |
 | `vendor/firebase.js` | SDK de Firebase 13.5.1 (auth + firestore/lite), empaquetado con esbuild |
@@ -36,6 +37,10 @@ Los identificadores de los ejercicios dependen de su posición: añade los nuevo
 Cada vídeo lleva 5 preguntas y `embed`, la dirección del reproductor de Vimeo o YouTube. No se copian aquí: son de elllo.org, se cargan solo al pulsar «Ver vídeo» y siempre se enlaza su página.
 
 En las explicaciones en español, el inglés va entre `<i lang="en">` y `</i>` para que salga en su letra. Las etiquetas quedan fuera de las comillas de una cita.
+
+## Privacidad y créditos
+
+El texto está en `js/privacy.js`, en español e inglés. `TERMS` es su versión: si cambia lo que se guarda, para qué o quién lo ve, súbela y todos los usuarios tendrán que aceptarlo de nuevo. Al guardar un dato nuevo, actualiza el texto y bórralo también en `wipe()` (`js/cloud.js`). Antes de publicar en `main`, rellena `OWNER`.
 
 ## Revisar contenido
 

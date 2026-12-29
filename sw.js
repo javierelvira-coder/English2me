@@ -1,7 +1,7 @@
 // Funcionamiento sin conexión. Sube VERSION al cambiar un audio, un icono, una fuente o vendor/.
 // La versión de pruebas (/dev/) tiene su propia caché y la real no toca sus ficheros.
 const BASE=new URL('./',self.location).pathname,DEV=BASE.endsWith('/dev/'),PRE=DEV?'dev-e2-':'e2-';
-const VERSION=PRE+'9';
+const VERSION=PRE+'10';
 // Los audios de las unidades no van aquí: app.js guarda los del path activo (warm).
 const FILES=[
  "./",
@@ -20,6 +20,7 @@ const FILES=[
  "js/i18n.js",
  "js/issues.js",
  "js/paths.js",
+ "js/privacy.js",
  "js/store.js",
  "js/update.js",
  "js/version.js",

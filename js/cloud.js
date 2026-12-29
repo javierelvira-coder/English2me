@@ -39,6 +39,9 @@ export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)t
 export const BLOCKED=()=>L('Tu acceso está bloqueado.','Your access is blocked.');
 // Bloqueos propios: a, acceso; r, reportes. Si no se pueden leer, no hay bloqueo que mostrar: las reglas mandan igualmente.
 export const block=async s=>{try{const d=await F.getDoc(ref('blocks',s));return d.exists()?d.data():{}}catch{return{}}};
+// Aceptación del texto de privacidad: versión y fecha. undefined si no se puede leer; null si no consta.
+export const agree=(s,v)=>{const b=F.writeBatch(db);b.set(ref('consents',s),{v,at:F.serverTimestamp()});return b.commit()};
+export async function agreed(s){try{const d=await F.getDoc(ref('consents',s));return d.exists()?d.data().v:null}catch{return undefined}}
 export const logout=()=>F.signOut(auth);
 export async function load(s){const d=await F.getDoc(ref('progress',s));return d.exists()?JSON.parse(d.data().j):null}
 export async function save(s,p,sum){const b=F.writeBatch(db);b.set(ref('progress',s),{j:JSON.stringify(p)});b.update(ref('users',s),sum);await b.commit()}
@@ -49,6 +52,8 @@ export async function duels(){const q=F.query(F.collection(db,'duels'),F.where('
 export const challenge=(a,b,h)=>F.addDoc(F.collection(db,'duels'),{a,b,h,st:'pend',pa:0,pb:0,at:F.serverTimestamp()}).catch(e=>{throw say(e)});
 export const reply=(id,yes)=>F.updateDoc(ref('duels',id),yes?{st:'on',start:F.serverTimestamp()}:{st:'no'}).catch(e=>{throw say(e)});
 export const points=(id,k,n)=>F.updateDoc(ref('duels',id),{[k]:n});
+// Los retos de hace más de 30 días se borran: la app solo enseña los de los últimos 14.
+export async function sweep(){try{const d=(await F.getDocs(F.query(F.collection(db,'duels'),F.where('at','<',F.Timestamp.fromMillis(Date.now()-30*24*H)),F.limit(100)))).docs;if(!d.length)return;const b=F.writeBatch(db);for(const x of d)b.delete(x.ref);await b.commit()}catch{}}
 export const finish=async id=>{const d=(await F.getDoc(ref('duels',id))).data();if(d.st=='on')await F.updateDoc(ref('duels',id),{st:'end',win:d.pa>d.pb?'a':d.pb>d.pa?'b':d.pa?'=':''})};
 // ---------- reportes de problemas
 const asIssue=d=>({id:d.id,...d.data(),at:ms(d.data().at)}),newest=a=>a.sort((x,y)=>y.n-x.n);
@@ -61,6 +66,10 @@ export async function report(s,x){const go=async()=>{const day=s+'-'+new Date().
  for(let i=0;;i++)try{return await go()}catch(e){if(!denied(e)||i>1)throw say(e);if((await block(s)).r)throw fail(MUTED())}}
 export const MUTED=()=>L('El envío de reportes está desactivado para tu usuario.','Sending reports is turned off for your user.');
 async function wipe(s,slot){const b=F.writeBatch(db);let own=[];try{own=await written(s)}catch(e){if(!denied(e))throw e}for(const d of own)b.delete(ref('issues',d.id));
+ // Sus retos también llevan el nickname, igual que el contador si el último reporte fue suyo.
+ const mine=await Promise.all(['a','b'].map(k=>F.getDocs(F.query(F.collection(db,'duels'),F.where(k,'==',s)))));for(const q of mine)for(const d of q.docs)b.delete(d.ref);
+ const last=await F.getDoc(ref('counters','issues'));if(last.data()?.id?.startsWith(s+'-'))b.update(ref('counters','issues'),{id:''});
+ if(await agreed(s))b.delete(ref('consents',s));
  if((await block(s)).r!=null)b.delete(ref('blocks',s));for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
 export async function removeMe(s,pin){try{const n=(await F.getDoc(ref('nicks',s))).data();const u=(await F.signInWithEmailAndPassword(auth,mail(s,n.v),pass(s,pin))).user;await wipe(s,n.slot);await F.deleteUser(u)}catch(e){throw say(e)}}
 const putLimits=x=>{const b=F.writeBatch(db);b.set(ref('config','limits'),x);return b.commit()};

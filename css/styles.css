@@ -275,3 +275,6 @@ textarea{display:block;width:100%;margin:6px 0 8px;padding:10px 14px;border:1px 
 }
 @media (min-width:960px) and (hover:hover){.options kbd{display:inline}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* Privacidad y créditos, y casillas del registro */
+.legal{max-width:68ch}.legal h3{margin:28px 0 6px;font-size:18px}.legal p{margin:0 0 12px}.legal ul{margin:0 0 12px;padding-left:1.2em}.legal li{margin-bottom:6px}.legal a{overflow-wrap:anywhere}
+.tick{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:8px 0;color:var(--text);cursor:pointer}.tick input{flex:none;width:24px;height:24px;min-height:0;margin:0;padding:0;accent-color:var(--accent)}

@@ -16,14 +16,14 @@ export const monday=()=>day(-((new Date().getDay()+6)%7));
 let dev=ls.get('e2-dev2');if(!dev){dev=Math.random().toString(36).slice(2,8);ls.set('e2-dev2',dev)}
 const D=/^\d{4}-\d\d-\d\d$/,ID=/^[\w-]{1,40}$/;
 // i: ejercicios · x: XP por día y dispositivo · ch: reto del día · bo: pruebas finales
-// du: retos terminados · dd: puntos por ejercicio en el reto activo
+// du: retos terminados (el nickname del rival, r, solo se conserva 7 días) · dd: puntos por ejercicio en el reto activo
 // pt: paths. a, el activo, y at, cuándo se eligió · s: reglas vistas (v) y día en que se superó (ok) · l: unidades con el listening aplazado
 export const clean=o=>{const r={i:{},x:{},ch:{},bo:{},du:{},dd:{},pt:{a:null,at:0,s:{},l:{}}};o=o&&typeof o=='object'?o:{};
  for(const k in o.i||{})if(/^u\d+-[a-z]\d+(-\d)?$/.test(k)){const a=o.i[k]||{};r.i[k]={b:+a.b||0,d:D.test(a.d)?a.d:day(),r:+a.r||0,t:+a.t||0,...(+a.f?{f:+a.f}:{})}}
  for(const k in o.x||{})if(/^\d{4}-\d\d-\d\d_\w+$/.test(k))r.x[k]=+o.x[k]||0;
  for(const k in o.ch||{})if(D.test(k))r.ch[k]=+o.ch[k]||0;
  for(const k in o.bo||{})if(/^u\d+$/.test(k))r.bo[k]=1;
- for(const k in o.du||{}){const a=o.du[k]||{};if(ID.test(k)&&D.test(a.d))r.du[k]={x:+a.x||0,d:a.d,r:String(a.r||'').slice(0,20),w:'wltn'.includes(a.w)?a.w:'n'}}
+ for(const k in o.du||{}){const a=o.du[k]||{};if(ID.test(k)&&D.test(a.d))r.du[k]={x:+a.x||0,d:a.d,r:a.d<day(-7)?'':String(a.r||'').slice(0,20),w:'wltn'.includes(a.w)?a.w:'n'}}
  for(const k in o.dd||{})if(ID.test(k)){r.dd[k]={};for(const i in o.dd[k])if(/^u\d+-[a-z]\d+(-\d)?$/.test(i))r.dd[k][i]=+o.dd[k][i]||0}
  const t=o.pt||{};if(PATH[t.a]){r.pt.a=t.a;r.pt.at=+t.at||1}
  for(const k in t.s||{})if(PATH[k]){const a=t.s[k]||{};r.pt.s[k]={...(a.v?{v:1}:{}),...(D.test(a.ok)?{ok:a.ok}:{})}}

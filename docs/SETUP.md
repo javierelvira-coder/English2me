@@ -32,6 +32,13 @@ Las reglas no se publican solas. Cuando cambie `firestore.rules`, repite el paso
 
 Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija. Hasta que lo haga, la cuenta queda abierta, así que conviene hacerlo en el momento.
 
+## Privacidad
+
+- Al registrarse, cada usuario declara que tiene 14 años o más y acepta el texto de privacidad. En `consents/{nickname}` quedan la versión y la fecha. Los usuarios anteriores lo aceptan al volver a entrar.
+- Hasta que publiques las reglas nuevas, la aceptación no se guarda ni se pide a los usuarios anteriores, y eliminar un usuario puede fallar.
+- Al eliminar un usuario se borran también sus retos, reportes y aceptación. Los retos se borran solos a los 30 días.
+- Si el usuario lo eliminas tú, o tras restablecer un PIN, queda su cuenta interna antigua. Bórrala en Firebase → Authentication: empieza por su nickname y un punto. Tras un cambio de PIN, borra la del número menor.
+
 ## Reportes de problemas
 
 Cada usuario puede enviar 5 reportes al día (día UTC) y solo ve los suyos: número, fecha, problema y estado. No hay respuestas ni mensajes. El estado «Ignorado» lo ve como «Cerrado». Un issue borrado desaparece también de su lista. Al eliminar un usuario se borran sus reportes.
