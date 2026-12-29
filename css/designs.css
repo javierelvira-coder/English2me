@@ -116,8 +116,8 @@
 
 /* 6. Vietnam: terrazas de borde curvo, sin tarjetas */
 :root[data-design=vietnam]{
-  --edge:max(var(--pad),calc(50vw - var(--width)/2 + var(--pad)));
-  .sheet,.units{margin-inline:calc(50% - 50vw)}
+  --edge:max(var(--pad),calc(var(--half,50vw) - var(--width)/2 + var(--pad)));
+  .sheet,.units{margin-inline:calc(50% - var(--half,50vw))}
   .goalbox,.act,.ucard,[data-scene=full] .cols{position:relative}
   .goalbox::before,.act::before,.ucard::before{content:"";position:absolute;inset:auto 0 calc(100% - 1px);height:40px;background:inherit;-webkit-mask:var(--wave) 0 0/100% 100%;mask:var(--wave) 0 0/100% 100%}
   .act::before,.ucard:nth-child(even)::before{-webkit-mask-image:var(--wave-2);mask-image:var(--wave-2)}
@@ -133,13 +133,13 @@
   .ucard .uh .small,.ucard .due,.ucard .lines a>:last-child,.ucard .pc.zero{color:var(--text)!important}
   .ucard .lines{margin-top:var(--s1)}.ucard .lines>li{border-color:light-dark(rgb(46 26 20/.16),rgb(255 240 220/.18))}.ucard .lines a::after{border-color:var(--text)}
   .cover{background-position:30% 54%}
-  .score:not(.slim){align-items:flex-end;margin:clamp(72px,15svh,150px) calc(50% - 50vw) 0}
+  .score:not(.slim){align-items:flex-end;margin:clamp(72px,15svh,150px) calc(50% - var(--half,50vw)) 0}
   .score:not(.slim)>div{position:relative;height:calc(140px + 120px*var(--p));padding:0 var(--pad);background:var(--you)}
   .score:not(.slim)>div+div{background:var(--rival);text-align:right}
   .score:not(.slim)>div::before{content:"";position:absolute;inset:auto 0 calc(100% - 1px);height:32px;background:inherit;-webkit-mask:var(--wave) 0 0/100% 100%;mask:var(--wave) 0 0/100% 100%}
   .score:not(.slim)>div+div::before{-webkit-mask-image:var(--wave-2);mask-image:var(--wave-2)}
   .score:not(.slim)>div:first-child b{color:var(--accent)}
-  [data-scene=full] .cols{flex:1;margin-inline:calc(50% - 50vw);padding:4px var(--edge) calc(var(--nav) + 32px + env(safe-area-inset-bottom));background:var(--bg)}
+  [data-scene=full] .cols{flex:1;margin-inline:calc(50% - var(--half,50vw));padding:4px var(--edge) calc(var(--nav) + 32px + env(safe-area-inset-bottom));background:var(--bg)}
   [data-s=sesion]{background:radial-gradient(90% 40% at 85% 0,light-dark(#ffe9bd,#3a2a18),transparent) no-repeat var(--bg)}
   @media (max-width:759px){
     .session .done,.docked{border:0;padding-top:44px;-webkit-mask:var(--wave) 0 0/100% 40px no-repeat,linear-gradient(#000 0 0) 0 39px/100% 100% no-repeat;mask:var(--wave) 0 0/100% 40px no-repeat,linear-gradient(#000 0 0) 0 39px/100% 100% no-repeat}
@@ -156,7 +156,7 @@
     .act{padding-block:4px 24px}
     .more{max-width:760px}
     .units{margin:var(--s4) 0 0}.ucard{border-radius:28px;padding:24px 28px 12px}.ucard::before{display:none}
-    .score:not(.slim)>div{padding-inline:max(48px,calc(50vw - var(--width)/2 + 48px))}
+    .score:not(.slim)>div{padding-inline:max(48px,calc(var(--half,50vw) - var(--width)/2 + 48px))}
     [data-scene=full] .cols{padding-bottom:var(--s4)}
   }
 }
@@ -219,7 +219,7 @@
   .hero .next p{margin-bottom:var(--s2)}.hero .big{background:#fff;color:#15271d;border-color:#fff}
   .peek{width:136px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:16px 16px 24px;text-decoration:none;font-weight:600;line-height:1.3;background-position:0 0,42% 50%!important}.peek b{font-size:24px}
   .goalbox{padding-block:var(--s3) var(--s2)}
-  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;height:40svh;max-height:440px;margin:-60px calc(50% - 50vw) 0;position:relative;z-index:-1}
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;height:40svh;max-height:440px;margin:-60px calc(50% - var(--half,50vw)) 0;position:relative;z-index:-1}
   .strip i{background:url(../img/paisaje-u1.webp) 30% 50%/cover}.strip i:nth-child(2){background-image:url(../img/paisaje-u2.webp);background-position:25% 50%}.strip i:nth-child(3){background-image:url(../img/paisaje-u3.webp);background-position:40% 50%}.strip i:nth-child(4){background-image:url(../img/paisaje-u4.webp);background-position:60% 50%}
   .landing .next{min-height:0;padding-block:var(--s3) var(--s1)}
   .landing .sheet{display:grid;gap:var(--s3);align-content:start}
@@ -229,7 +229,7 @@
   .uh .small,.uh .pc{color:#fff!important}.cur .uh{min-height:208px}
   .ucard .lines{padding:0 20px 8px}
   .cover{background-image:var(--land)}
-  .score:not(.slim){gap:4px;margin:var(--s2) calc(50% - 50vw) 0}
+  .score:not(.slim){gap:4px;margin:var(--s2) calc(50% - var(--half,50vw)) 0}
   .score:not(.slim)>div{display:flex;flex-direction:column;justify-content:flex-end;height:min(340px,42svh);padding:24px var(--pad);color:#fff;background:linear-gradient(rgb(15 42 30/.05) 25%,rgb(15 42 30/.85) 85%),url(../img/paisaje-u1.webp) 40% 50%/cover}
   .score:not(.slim)>div+div{background-image:linear-gradient(rgb(77 47 24/.05) 25%,rgb(77 47 24/.9) 85%),url(../img/paisaje-u4.webp)}
   @media (max-width:759px){
