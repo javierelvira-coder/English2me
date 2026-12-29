@@ -17,6 +17,7 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 - **En Escocia la tela es un adorno y se ve siempre entera.** El avance va en una barra normal: una tela a medias parecía una imagen rota.
 - **En Listening, el audio queda fijo arriba en móvil** mientras se responde.
 - **Tamaños de letra:** 14, 16, 18, 20, 24, 32 y 44, más 12 y 13 en contadores y menú inferior. Solo los títulos grandes crecen con la pantalla.
+- **En Hoy, la foto se reconoce siempre.** El velo cubre solo el texto y cuelga de él, así que crece con los títulos largos. Nunca un velo oscuro sobre toda la foto.
 - **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
 - **El avance se da en porcentajes** sobre los ejercicios resueltos, sin contar el vídeo (`upct`, `ppct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
