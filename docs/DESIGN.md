@@ -13,6 +13,7 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 - **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
 - **El avance se da en porcentajes** sobre todos los ejercicios (`pct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
+- **El saludo de Hoy va siempre en inglés**, con el nickname y un solo dato. Los textos y sus condiciones están en `js/greetings.js`; en pruebas se ven todos en `#saludos`.
 - **Durante una sesión desaparece el menú.**
 
 Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).

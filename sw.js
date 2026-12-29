@@ -29,6 +29,7 @@ const FILES=[
  "js/clave.js",
  "js/cloud.js",
  "js/config.js",
+ "js/greetings.js",
  "js/i18n.js",
  "js/store.js",
  "js/update.js",

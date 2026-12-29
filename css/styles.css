@@ -86,6 +86,11 @@ progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress
 .duel{display:block;margin-bottom:var(--s3);text-decoration:none}
 .phrase{border-top:1px solid var(--line);padding-block:var(--s3)}
 .phrase blockquote{margin:0 0 var(--s2);font-family:var(--serif);font-size:clamp(28px,4.4vw,46px);line-height:1.28;letter-spacing:-.015em;max-width:26ch}
+/* Saludo */
+.next .hello{margin-bottom:14px}.next .hello p{font-size:18px}
+.hello p{margin:0 0 var(--s1);font:500 19px/1.4 var(--serif);max-width:34em}.hello .gloss{font:600 15px/1.4 var(--font)}.hello .gloss:empty{display:none}
+.idiom{display:inline;min-height:0;padding:0;border:0;border-radius:2px;background:none;box-shadow:none;color:inherit;font:inherit;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:4px;text-align:inherit}
+.hello a{color:inherit;font-weight:700;white-space:nowrap}
 /* 6. Unidades y porcentajes */
 .pc{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;font-size:21px;color:var(--text)!important}
 .pc.zero{font-weight:400;color:var(--muted)!important}
