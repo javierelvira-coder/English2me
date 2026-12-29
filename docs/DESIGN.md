@@ -38,7 +38,8 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |
 | `#ajustes` | Idioma (español o inglés), diseño (Vietnam por defecto, Escocia o Paisajes) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
-| `#perfil` | Datos, logros, administración y cuenta |
+| `#perfil` | Datos, logros y cuenta |
+| `#admin` | Solo para el administrador: resumen de uso, usuarios y código. La pestaña no existe para los demás; función `administration` |
 
 La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día guarda cada respuesta en el dispositivo (`e2-day-…`) y se retoma por la siguiente: no se puede empezar de nuevo.
 

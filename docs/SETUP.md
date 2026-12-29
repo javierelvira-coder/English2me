@@ -24,7 +24,7 @@ export default {
 
 Estos valores son públicos por diseño. El código de invitación, en cambio, no debe escribirse nunca en el repositorio.
 
-7. **Regístrate tú primero**, con el nickname que pusiste en `admin`. En Perfil verás la sección Administración: cambiar el código, restablecer un PIN o eliminar usuarios.
+7. **Regístrate tú primero**, con el nickname que pusiste en `admin`. Verás una pestaña Admin en el menú: cambiar el código, restablecer un PIN o eliminar usuarios.
 
 Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija. Hasta que lo haga, la cuenta queda abierta, así que conviene hacerlo en el momento.
 
