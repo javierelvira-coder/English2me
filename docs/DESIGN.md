@@ -9,7 +9,8 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 - **La frase se completa.** Al responder, el hueco se rellena con la solución marcada en amarillo, y la explicación sale en un panel. En móvil el panel queda fijo abajo y «Continuar» no cambia de sitio.
 - **Al terminar se ve lo que has fallado**, con la frase corregida y un botón para repetir solo esos ejercicios.
 - **Las filas con flecha se abren**; las que no la llevan solo informan.
-- **El amarillo es lo tuyo**: la expresión que aprendes, la solución, la frase que da la respuesta, tus puntos y tu fila del ranking. No se usa para nada más.
+- **El amarillo marca lo que aprendes y lo tuyo**: la expresión, la solución, la frase que da la respuesta, los XP ganados y tu fila del ranking. El marcador de retos usa los colores de cada diseño.
+- **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
 - **El avance se da en porcentajes** sobre todos los ejercicios (`pct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
 - **Durante una sesión desaparece el menú.**
@@ -18,7 +19,9 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 
 ## Dónde tocar
 
-- `css/styles.css`: sección 1, variables de color, tipografía, espacio y radio. Las demás secciones agrupan componentes.
+- `css/styles.css`: tipografía, espacio y componentes comunes a los tres diseños.
+- `css/designs.css`: variables de color y radio de cada diseño, imagen de fondo y composición propia (secciones 6, 7 y 8).
+- `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (una por unidad), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
 - `js/app.js`: el HTML de cada pantalla está en su función: `landing`, `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
 - No hace falta tocar `store.js`, `cloud.js` ni `firestore.rules`.
 
@@ -34,7 +37,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |
-| `#ajustes` | Idioma (español o inglés), color (Salvia por defecto o Rosa) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
+| `#ajustes` | Idioma (español o inglés), diseño (Vietnam por defecto, Escocia o Paisajes) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
 | `#perfil` | Datos, logros, administración y cuenta |
 
 La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día guarda cada respuesta en el dispositivo (`e2-day-…`) y se retoma por la siguiente: no se puede empezar de nuevo.
@@ -43,7 +46,8 @@ La sesión de ejercicios ocupa `#view` sin cambiar el hash. El reto del día gua
 
 - Los atributos `data-*` y los `id` de formularios y campos: los eventos dependen de ellos. En las opciones, `data-o="0"` es siempre la correcta.
 - `L('español','English')` en todo texto visible: cada cadena nueva necesita los dos idiomas.
-- El color va en `data-color` y el tema claro u oscuro en `data-theme`, los dos en `<html>`; se combinan. Un color nuevo es otro bloque de variables como el de Rosa. Los colores usan `light-dark()`: ningún color fijo fuera de las variables, ni `prefers-color-scheme` en el CSS.
+- El diseño va en `data-design` y el tema claro u oscuro en `data-theme`, los dos en `<html>`; se combinan. En `<body>`, `data-s` es la pantalla, `data-scene` el tipo de fondo (`full`, `band` o `none`) y `data-u` la unidad: los pone `scene()` en `app.js`. Un diseño nuevo es un bloque de variables, su composición en `designs.css`, su nombre en `DESIGNS` (`app.js`), en `i18n.js` y en `e2look` (`index.html`), y su `mini-*.webp`. Los colores usan `light-dark()`; nunca `prefers-color-scheme` en el CSS.
+- El texto sobre una foto se comprueba en claro y oscuro, en 360 × 640, tableta y ordenador.
 - `esc()` en todo dato que venga de otros usuarios.
 - `lang="en"` en los textos en inglés, `aria-live`, `aria-current`, las etiquetas de los campos y el foco visible.
 - Tema claro y oscuro, 360 px de ancho sin desplazamiento horizontal y zonas táctiles de 44 px.

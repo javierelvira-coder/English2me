@@ -6,9 +6,10 @@ Web app para practicar inglés de 1º de Bachillerato: gramática, reading, list
 |---|---|
 | `index.html` | Estructura |
 | `fonts/` | Tipografías, con su licencia |
-| `css/styles.css` | Estilos, con las variables al principio |
+| `css/styles.css` | Estilos comunes |
+| `css/designs.css`, `img/` | Los tres diseños que se eligen en Ajustes y sus imágenes |
 | `js/app.js` | Pantallas y eventos |
-| `js/i18n.js` | Idioma y tema de cada dispositivo |
+| `js/i18n.js` | Idioma, diseño y tema de cada dispositivo |
 | `js/store.js` | Lógica de juego y progreso |
 | `js/cloud.js`, `js/config.js` | Usuarios, ranking y retos (Firebase) |
 | `firestore.rules` | Seguridad de la base de datos |

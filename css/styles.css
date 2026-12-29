@@ -3,50 +3,22 @@
 @font-face{font-family:"Source Serif 4";src:url(../fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{
   color-scheme:light dark;
-  /* Color por defecto: Salvia. Fondo blanco, un solo tono pastel */
-  --bg:light-dark(#ffffff,#101612);
-  --surface:light-dark(#f6fbf8,#18211b);
-  --soft:light-dark(#eef8f1,#1b2a21);
-  --text:light-dark(#1c3326,#e8f3eb);
-  --muted:light-dark(#51655a,#a3b5a9);
-  --line:light-dark(#dcebe1,#2a3a30);
-  --field:light-dark(#7a9183,#6f8578);
-  --accent:light-dark(#2a7850,#8fd3a8);
-  --on-accent:light-dark(#ffffff,#101612);
-  --fill:#cbe8d3;
-  --fill-line:light-dark(#a9d4b7,#cbe8d3);
-  --on-fill:#1c3326;
+  /* Los colores de cada diseño (--bg, --text, --accent…) están en designs.css */
   --ok:light-dark(#0f6b45,#7fd6ad);
   --ok-bg:light-dark(#e6f4ed,#17342a);
   --bad:light-dark(#a8321c,#ffb09f);
   --bad-bg:light-dark(#fceeea,#3b2320);
   --due:light-dark(#944b00,#f3b56b);
-  /* El amarillo es siempre lo tuyo: la expresión que aprendes y tus puntos */
+  /* El amarillo marca lo que aprendes: la expresión, la solución y tus puntos */
   --mark:#ffe14d;
-  --rival:#a9cfe4;
   --ink:#14161b;
   --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:"Source Serif 4",Georgia,serif; /* solo para textos en inglés */
-  --radius:12px;
+
   --s1:8px; --s2:16px; --s3:24px; --s4:40px;
   --pad:20px;
   --width:1180px;
   --nav:68px;
-}
-/* Color Rosa: se elige en Ajustes */
-:root[data-color=rosa]{
-  --bg:light-dark(#ffffff,#1a1015);
-  --surface:light-dark(#fff6fa,#251820);
-  --soft:light-dark(#fff0f6,#32202a);
-  --text:light-dark(#4d1631,#fbe9f1);
-  --muted:light-dark(#7b5568,#c9a9b8);
-  --line:light-dark(#f5dfe8,#3d2a34);
-  --field:light-dark(#a07f90,#8c6e7c);
-  --accent:light-dark(#b63a74,#f08fb8);
-  --on-accent:light-dark(#ffffff,#1a1015);
-  --fill:#fad2e2;
-  --fill-line:light-dark(#efb4cd,#fad2e2);
-  --on-fill:#4d1631;
 }
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 /* 2. Base */
@@ -79,9 +51,9 @@ main{padding-block:var(--s3) calc(var(--nav) + 40px + env(safe-area-inset-bottom
 .tabs.few{justify-content:flex-start;gap:var(--s3)}.tabs.few a{font-size:17px}
 .back{display:inline-block;padding:10px 0;font-weight:600;text-decoration:none}
 /* 4. Controles */
-button,.button{font:600 17px/1.25 var(--font);min-height:48px;padding:10px 20px;border:1px solid var(--field);border-radius:var(--radius);background:var(--surface);color:var(--text);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button,.button{font:600 17px/1.25 var(--font);min-height:48px;padding:10px 20px;border:1px solid var(--field);border-radius:var(--button);background:var(--surface);color:var(--text);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .primary{background:var(--fill);border-color:var(--fill-line);color:var(--on-fill);font-weight:700}
-.big{min-height:64px;border-radius:16px;font-size:20px;width:100%}
+.big{min-height:60px;font-size:18px;width:100%}
 .danger{color:var(--bad);border-color:var(--bad)}
 button:disabled{cursor:default;opacity:.55}
 @media (hover:hover){button:not(:disabled):hover,.button:hover{border-color:var(--text)}.primary:not(:disabled):hover{border-color:var(--accent);filter:brightness(.97)}}
@@ -95,28 +67,22 @@ input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10p
 .choice input{position:absolute;inset:0;margin:0;min-height:0;height:100%;opacity:0;cursor:pointer}
 .choice span{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 14px;border:1px solid var(--field);border-radius:var(--radius);background:var(--surface);color:var(--text);font-size:17px;font-weight:600;text-align:center}
 .choice input:checked+span{background:var(--soft);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
-.sw{flex:none;width:24px;height:24px;margin-right:10px;border-radius:50%;border:1px solid var(--accent)}.sw.salvia{background:#cbe8d3}.sw.rosa{background:#fad2e2}
 .choice input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
-/* 5. Hoy */
-.today{display:grid;gap:var(--s4)}
-.next h1{font-size:clamp(46px,12.5vw,56px);line-height:1;letter-spacing:-.035em;margin:var(--s3) 0 var(--s2)}
-.next p{font-size:19px;color:var(--muted);margin-bottom:var(--s3)}
+/* 5. Listas, objetivo y expresión. La composición de Hoy y la portada está en designs.css */
 .lines{list-style:none;margin:0;padding:0}
 .lines>li{border-top:1px solid var(--line)}
-.lines a,.lines button,.line{width:100%;min-height:60px;padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:var(--s2);border:0;border-radius:0;background:none;color:var(--text);font-size:18px;font-weight:600;text-align:left;text-decoration:none}
+.lines a,.lines button,.line{width:100%;min-height:60px;padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:var(--s2);border:0;border-radius:0;box-shadow:none;background:none;color:var(--text);font-size:18px;font-weight:600;text-align:left;text-decoration:none}
 .lines a>:last-child,.lines button>:last-child{font-weight:400;font-size:16px;color:var(--muted);text-align:right}
 .lines a>:first-child,.lines button>:first-child{flex:1}
 /* La flecha distingue lo que se abre de lo que solo informa */
 .lines a::after,.lines button::after{content:"";flex:none;width:8px;height:8px;margin:0 3px 0 -4px;border:solid var(--muted);border-width:2px 2px 0 0;transform:rotate(45deg)}
 @media (hover:hover){.lines a:hover>:first-child,.lines button:hover>:first-child{color:var(--accent)}}
-.goal{display:grid;gap:10px;margin-top:var(--s3)}.next .goal{max-width:460px}.next .goal p{font-size:15px;margin:0}.goal p{margin:0}.goal div{display:flex;justify-content:space-between;gap:12px;font-size:16px}
+.goal{display:grid;gap:10px}.goal p{margin:0}.goal div{display:flex;justify-content:space-between;gap:12px;font-size:16px}
 progress{appearance:none;display:block;width:100%;height:8px;border:0;border-radius:4px;overflow:hidden;background:var(--line)}
 progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--accent);border-radius:4px}progress::-moz-progress-bar{background:var(--accent);border-radius:4px}
 .duel{display:block;margin-bottom:var(--s3);text-decoration:none}
-.phrase{border-top:1px solid var(--line);padding-top:var(--s3)}
+.phrase{border-top:1px solid var(--line);padding-block:var(--s3)}
 .phrase blockquote{margin:0 0 var(--s2);font-family:var(--serif);font-size:clamp(28px,4.4vw,46px);line-height:1.28;letter-spacing:-.015em;max-width:26ch}
-/* Portada: usa la composición de Hoy */
-.landing .next h1{font-size:clamp(40px,11.5vw,56px);letter-spacing:-.03em}.landing .line>:last-child{font-weight:400;font-size:16px;color:var(--muted);text-align:right}
 /* 6. Unidades y porcentajes */
 .pc{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;font-size:21px;color:var(--text)!important}
 .pc.zero{font-weight:400;color:var(--muted)!important}
@@ -125,7 +91,6 @@ progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress
 .unit-head .pc{font-size:52px;line-height:.9;letter-spacing:-.03em}.unit-head .pc:not(.zero){color:var(--accent)!important}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 20px 6px;margin-block:var(--s2) var(--s4)}
 .lines .due{font-weight:400;color:var(--due)}
-.wide{display:none}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:13px 10px 13px 0;border-top:1px solid var(--line);font-weight:400;vertical-align:top}
 thead th{font-size:15px;color:var(--muted);border:0;padding-top:0}td.num,th.num{text-align:right}
@@ -175,12 +140,11 @@ audio{width:100%;margin-block:var(--s2)}
 .context{margin-top:var(--s2)}.context summary{padding:12px 0;font-weight:600;cursor:pointer}.context .text{font-size:18px}
 .result{font-size:clamp(46px,12vw,84px);line-height:1;font-weight:700;letter-spacing:-.035em;margin:var(--s3) 0 var(--s2)}
 /* 9. Marcador */
-.score{display:flex;color:var(--ink);margin-inline:calc(50% - 50vw);overflow:hidden}
-.score>div{flex:1 1 0;padding:18px var(--pad) 22px;display:flex;flex-direction:column;justify-content:space-between;min-width:36%;min-height:210px;font-weight:600;background:var(--mark)}
-.score>div+div{background:var(--rival)}
-.score b{font-size:clamp(56px,16.5vw,210px);line-height:.85;white-space:nowrap;letter-spacing:-.06em;font-variant-numeric:tabular-nums;font-weight:700}
-.score.slim{margin-inline:0;border-radius:var(--radius);margin-bottom:var(--s1)}
-.score.slim>div{min-height:0;flex-direction:row;align-items:center;padding:10px 16px}.score.slim b{font-size:34px;letter-spacing:-.03em}
+.score{display:flex;color:var(--text)}
+.score>div{flex:1 1 0;min-width:36%;font-weight:600;overflow-wrap:anywhere}
+.score b{display:block;font-size:clamp(72px,22vw,96px);line-height:1;white-space:nowrap;letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:700}
+.score.slim{border-radius:var(--radius);overflow:hidden;margin-bottom:var(--s1)}
+.score.slim>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;background:var(--you);color:var(--on-you)}.score.slim>div+div{background:var(--rival);color:var(--on-rival)}.score.slim b{flex:none;font-size:34px;letter-spacing:-.03em}
 .lead{font-size:clamp(25px,4vw,36px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:var(--s3) 0;max-width:24ch}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:var(--s3) var(--s2);margin:var(--s3) 0}
 .stats b{display:block;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
@@ -221,15 +185,8 @@ audio{width:100%;margin-block:var(--s2)}
   .top-in{min-height:76px}.brand{margin-right:var(--s2);font-size:20px}
   .nav{position:static;display:flex;gap:28px;border:0;padding:0;margin-right:auto;background:none;order:1}.status{order:2;margin-left:auto}.gear{order:3}
   .nav a{flex-direction:row;height:48px;font-size:17px;font-weight:400;color:var(--text)}.nav svg{display:none}.nav b{position:static;margin-left:3px}.nav a[aria-current]{color:var(--accent)}
-  .today{grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);column-gap:88px;align-items:center;padding-top:var(--s4)}
-  .next h1{font-size:clamp(64px,7.4vw,104px)}.next p{font-size:21px}.landing .next h1{font-size:clamp(52px,5.6vw,80px)}
-  .phrase{grid-column:1/-1;display:flex;align-items:end;justify-content:space-between;gap:var(--s4)}
-  .wide{display:table}.narrow{display:none}
-  .units th,.units td{padding:16px 12px 16px 0}.units td .pc{font-size:23px}.units td:nth-child(2) .pc:not(.zero){font-size:30px;line-height:1.1;color:var(--accent)!important}
-  .units a{color:inherit;text-decoration:none;display:block;min-height:46px}.units a:hover{color:var(--accent)}.units .due{display:block}
   .split{grid-template-columns:minmax(0,1fr) 360px;column-gap:88px}
   .words{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
-  .score:not(.slim)>div{min-height:300px;padding:24px 48px 32px}.score:not(.slim)>div:first-child{padding-left:max(48px,calc(50vw - 542px))}
   .levels.across{grid-template-columns:1fr}
   .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:88px;align-items:start}
 }
