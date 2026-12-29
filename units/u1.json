@@ -560,5 +560,179 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/700615171?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "drawer",
+   "p": "drɔː",
+   "m": "cajón",
+   "d": "a box in a desk or cupboard that you pull out to open",
+   "x": "My passport is in the top [drawer].",
+   "g": 1,
+   "c": [
+    0.2,
+    0.95
+   ]
+  },
+  {
+   "e": "awful",
+   "p": "ˈɔːfl",
+   "m": "horrible, malísimo",
+   "d": "very bad or unpleasant",
+   "x": "The weather was [awful], so we stayed at home.",
+   "g": 1,
+   "c": [
+    1.33,
+    2.11
+   ]
+  },
+  {
+   "e": "reach for",
+   "p": "ˈriːtʃ fə",
+   "m": "alargar la mano para coger",
+   "d": "to stretch out your hand to take something",
+   "x": "She [reached for] the light switch in the dark.",
+   "g": 1,
+   "c": [
+    2.49,
+    3.52
+   ]
+  },
+  {
+   "e": "spare",
+   "p": "speə",
+   "m": "libre, de sobra",
+   "d": "extra, or free to use as you like",
+   "x": "What do you do in your [spare] time?",
+   "g": 1,
+   "c": [
+    3.9,
+    4.67
+   ]
+  },
+  {
+   "e": "device",
+   "p": "dɪˈvaɪs",
+   "m": "aparato, dispositivo",
+   "d": "a machine or tool made for a particular job",
+   "x": "You can only use one [device] at a time.",
+   "g": 1,
+   "c": [
+    5.05,
+    5.89
+   ]
+  },
+  {
+   "e": "insist",
+   "p": "ɪnˈsɪst",
+   "m": "insistir, asegurar",
+   "d": "to say something firmly, especially when others may not agree",
+   "x": "He [insists] that he told us the truth.",
+   "g": 1,
+   "c": [
+    6.27,
+    7.1
+   ]
+  },
+  {
+   "e": "repair",
+   "p": "rɪˈpeə",
+   "m": "reparar, arreglar",
+   "d": "to make something that is broken work again",
+   "x": "They managed to [repair] the old radio.",
+   "g": 2,
+   "c": [
+    7.48,
+    8.17
+   ]
+  },
+  {
+   "e": "notice",
+   "p": "ˈnəʊtɪs",
+   "m": "darse cuenta de",
+   "d": "to see or hear something and become aware of it",
+   "x": "Did you [notice] anything strange last night?",
+   "c": [
+    8.55,
+    9.49
+   ]
+  },
+  {
+   "e": "announce",
+   "p": "əˈnaʊns",
+   "m": "anunciar, comunicar",
+   "d": "to tell people something officially",
+   "x": "The teacher will [announce] the results tomorrow.",
+   "c": [
+    9.87,
+    10.81
+   ]
+  },
+  {
+   "e": "classmate",
+   "p": "ˈklɑːsmeɪt",
+   "m": "compañero de clase",
+   "d": "someone who is in the same class as you",
+   "x": "I share my notes with a [classmate].",
+   "c": [
+    11.19,
+    12.25
+   ]
+  },
+  {
+   "e": "loose",
+   "p": "luːs",
+   "m": "suelto, flojo",
+   "d": "not fixed or fastened firmly",
+   "x": "One of the buttons on my coat is [loose].",
+   "c": [
+    12.63,
+    13.28
+   ]
+  },
+  {
+   "e": "tiny",
+   "p": "ˈtaɪni",
+   "m": "diminuto",
+   "d": "extremely small",
+   "x": "There was a [tiny] hole in the bag.",
+   "c": [
+    13.66,
+    14.31
+   ]
+  },
+  {
+   "e": "sign up for",
+   "p": "ˌsaɪn ˈʌp fə",
+   "m": "apuntarse a",
+   "d": "to add your name to a list to do an activity",
+   "x": "I want to [sign up for] the drama club.",
+   "c": [
+    14.69,
+    15.79
+   ]
+  },
+  {
+   "e": "harmful",
+   "p": "ˈhɑːmfl",
+   "m": "perjudicial, dañino",
+   "d": "causing damage or making people ill",
+   "x": "Too much sun can be [harmful] to your skin.",
+   "c": [
+    16.17,
+    17.13
+   ]
+  },
+  {
+   "e": "ban",
+   "p": "bæn",
+   "m": "prohibir",
+   "d": "to say officially that something is not allowed",
+   "x": "Some schools have decided to [ban] mobile phones.",
+   "c": [
+    17.51,
+    18.24
+   ]
+  }
+ ]
 }
