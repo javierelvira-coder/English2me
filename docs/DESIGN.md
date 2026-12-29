@@ -4,14 +4,19 @@ Público: estudiantes de 16 a 18 años, en móvil, tableta y ordenador. Estilo *
 
 ## Ideas que sostienen el diseño
 
-- **Hoy propone una sola cosa.** `next()` elige el siguiente paso del path activo: ejercicios nuevos, fallos por recuperar o, al terminar, otro path. El repaso y el resto van en una lista discreta.
+- **Hoy propone una sola cosa.** `next()` elige el siguiente paso del path activo: ejercicios nuevos, fallos por recuperar o, al terminar, otro path. El paso, la parte y los minutos van en una línea con tramos (`stepLine`), justo encima del botón. El objetivo del día va después. El repaso y el resto, en una lista discreta.
 - **El inglés se lee en Source Serif 4, siempre con `lang="en"`; la interfaz, en Schibsted Grotesk.** Dentro de una explicación en español va además en cursiva. Las dos están en `fonts/` con su licencia (OFL).
 - **La frase se completa.** Al responder, el hueco se rellena con la solución marcada en amarillo, y la explicación sale en un panel. En móvil el panel queda fijo abajo y «Continuar» no cambia de sitio.
 - **Al terminar se ve lo que has fallado**, con la frase corregida. No se repiten en el momento: vuelven tras otros 10 ejercicios.
 - **La unidad se nombra siempre como «Path / Unidad»** (`trail` y `crumb`), salvo en listas donde el path ya es el título.
 - **Los números van en cifra** en la interfaz.
 - **Las filas con flecha se abren**; las que no la llevan solo informan.
-- **El amarillo marca lo que aprendes y lo tuyo**: la expresión, la solución, la frase que da la respuesta, los XP ganados y tu fila del ranking. El marcador de retos usa los colores de cada diseño.
+- **El amarillo marca lo que aprendes y lo tuyo**: la expresión, la solución, la frase que da la respuesta, los XP ganados. El marcador de retos y tu fila del ranking usan los colores de cada diseño (`--you`).
+- **Lo cerrado va en segundo plano.** Una unidad cerrada (`ucard`) lleva candado y cuándo se abre, sin ceros ni filas. Lo mismo en Paths: primero los que se pueden empezar.
+- **La unidad enseña su meta**: una barra con lo que está bien y una marca donde se supera.
+- **En Escocia la tela es un adorno y se ve siempre entera.** El avance va en una barra normal: una tela a medias parecía una imagen rota.
+- **En Listening, el audio queda fijo arriba en móvil** mientras se responde.
+- **Tamaños de letra:** 14, 16, 18, 20, 24, 32 y 44, más 12 y 13 en contadores y menú inferior. Solo los títulos grandes crecen con la pantalla.
 - **Tres diseños, una sola estructura.** La persona elige Vietnam (por defecto), Escocia o Paisajes en Ajustes. Cambian la imagen, los colores y la composición, no el contenido.
 - **El avance se da en porcentajes** sobre los ejercicios resueltos, sin contar el vídeo (`upct`, `ppct`). Las estrellas van aparte y piden el 80 %.
 - **En Reading, texto y pregunta se ven a la vez**: en columnas desde 760 px y, en móvil, con la pregunta en un panel que sube desde abajo.
