@@ -172,7 +172,7 @@ function finish(q){const n=R.ids.length,pass=R.li!==0;if(!R.end){R.end=1;if(R.ki
  const tr=$('#tr');if(tr)tr.innerHTML=`<h2>${L('Transcripción','Transcript')}</h2><div class="text" lang="en">${U[R.u].listening.lines.map(([v,x])=>`<p>${x}</p>`).join('')}</div>`}
 // ---------- navegación
 const here=()=>location.hash.slice(1)||'inicio';
-function route(){hush();const h=here(),[u,s='']=h.split('-');if(S.key==DEMO){try{localStorage.removeItem(DEMO)}catch{}S.key=S.p=null;if(!C.on)G.open('local')}mode();status();nav(u);if(h=='ajustes')return settings();if(visitor())return C.on&&(err||h=='entrar')?access('in'):C.on&&h=='crear'?access():landing();if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile(),...(isAdmin?{admin:()=>administration()}:{})}[u]||home)()}
+function route(){hush();const h=here(),[u,s='']=h.split('-');if(S.key==DEMO){G.ls.del(DEMO);S.key=S.p=null;if(!C.on)G.open('local')}mode();status();nav(u);if(h=='ajustes')return settings();if(visitor())return C.on&&(err||h=='entrar')?access('in'):C.on&&h=='crear'?access():landing();if(U[u]&&(!s||SECTIONS[s]))unit(u,s);else({unidades:units,ranking,retos:()=>challenges(),perfil:()=>profile(),...(isAdmin?{admin:()=>administration()}:{})}[u]||home)()}
 const go=()=>{if(['crear','entrar'].includes(here()))history.replaceState(null,'','#inicio');route();scrollTo(0,0)};
 const live=()=>['ranking','retos','admin'].includes(here())&&!R;
 async function reload(){if(!me)return;await refresh();if(!R&&me&&(['ranking','retos','inicio','unidades'].includes(here())||here()=='admin'&&!$('[data-sure]')&&(!$('#code')||$('#code').value==invite))&&!V.contains(document.activeElement?.closest('form')))route();else nav(here().split('-')[0])}
@@ -210,7 +210,7 @@ document.addEventListener('submit',e=>{e.preventDefault();const f=e.target.id,b=
  else if(f=='f-in')act(b,async()=>{await enter(await C.login(val('nick'),val('pin')));go()});
  else if(f=='f-duel')act(b,async()=>{const r=val('rival'),h=+val('hours');await refresh();if(duels.some(x=>x.st=='on'&&Date.now()<x.end&&(x.a==r||x.b==r)))throw Object.assign(new Error(L(`Ese usuario ya tiene un reto en curso.`,`That user already has a duel in progress.`)),{user:1});await C.challenge(me,r,h);await refresh();route()});
  else if(f=='f-code')act(b,async()=>{await C.admin.setCode(val('code').trim());invite=val('code').trim();administration();$('.error').textContent=L(`Código guardado.`,`Code saved.`)});
- else if(f=='f-del')act(b,async()=>{const s=me;await C.removeMe(s,val('pin'));me=null;isAdmin=false;invite=null;try{localStorage.removeItem('e2-s-'+s)}catch{}err='';location.hash='#inicio';route()})});
+ else if(f=='f-del')act(b,async()=>{const s=me;await C.removeMe(s,val('pin'));me=null;isAdmin=false;invite=null;G.ls.del('e2-s-'+s);err='';location.hash='#inicio';route()})});
 // En el ordenador, las opciones se eligen también con las teclas 1 a 4.
 addEventListener('keydown',e=>{if(!/^[1-4]$/.test(e.key)||e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT/.test(e.target.tagName))return;document.querySelectorAll('.options button')[e.key-1]?.click()});
 document.addEventListener('change',e=>{const{name:n,value:v,id}=e.target;if(n=='theme')I.setTheme(v);else if(n=='design')I.setDesign(v);else if(n=='lang'){I.setLang(v);texts()}else return;route();$('#'+id)?.focus()});

@@ -1,6 +1,6 @@
 # English2me
 
-Web app para practicar inglés de 1º de Bachillerato: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos entre un máximo de 15 usuarios. Sin compilación: se publica tal cual en GitHub Pages.
+Web app para practicar inglés de 1º de Bachillerato: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos entre un máximo de 15 usuarios. Sin compilación: GitHub Pages publica `main` (producción) y `dev` (preproducción, en `/dev/`) con `.github/workflows/publicar.yml`.
 
 | Ruta | Qué contiene |
 |---|---|

@@ -1,9 +1,12 @@
 // Funcionamiento sin conexión. Sube VERSION al cambiar un audio, un icono, una fuente o vendor/.
-const VERSION='e2-6';
+// La versión de pruebas (/dev/) tiene su propia caché y la real no toca sus ficheros.
+const BASE=new URL('./',self.location).pathname,DEV=BASE.endsWith('/dev/'),PRE=DEV?'dev-e2-':'e2-';
+const VERSION=PRE+'7';
 const FILES=[
  "./",
  "index.html",
  "manifest.webmanifest",
+ "manifest.dev.webmanifest",
  "css/styles.css",
  "css/designs.css",
  "fonts/schibsted-grotesk.woff2",
@@ -62,8 +65,8 @@ const FILES=[
  "icons/icon-512.png"
 ];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('e2-')&&x!=VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PRE)&&x!=VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||!DEV&&u.pathname.startsWith(BASE+'dev/'))return;
  const fixed=/\.(mp3|png|webp|woff2)$|\/vendor\//.test(u.pathname);
  const net=()=>fetch(e.request,fixed?{}:{cache:'no-cache'}).then(r=>{if(r.status==200){const c=r.clone();e.waitUntil(caches.open(VERSION).then(x=>x.put(e.request,c)))}return r});
  e.respondWith(fixed?caches.match(e.request).then(r=>r||net()):net().catch(()=>caches.match(e.request,{ignoreSearch:true}).then(r=>r||Response.error())))});

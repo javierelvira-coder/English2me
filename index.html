@@ -8,15 +8,18 @@
 <meta name="theme-color" content="#d9c9bd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#2b211d" media="(prefers-color-scheme: dark)">
 <script>
+// Preproducción: la rama dev se publica en /dev/. Comparte dominio con la app real, así que guarda sus datos con otro prefijo.
+window.E2=(dev=>({dev,key:k=>dev?'dev-'+k:k}))(location.pathname.includes('/dev/'));
 // Aplica el diseño y el tema guardados antes de pintar, para que no parpadee.
 window.e2look=(design,theme)=>{const r=document.documentElement,bars={vietnam:['#d9c9bd','#2b211d'],escocia:['#b9bfca','#1d222b'],paisajes:['#ffffff','#111613']};r.dataset.design=design=bars[design]?design:'vietnam';
  if(theme=='light'||theme=='dark')r.dataset.theme=theme;else delete r.dataset.theme;const[light,dark]=bars[design];
  document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>{m.content=theme=='light'?light:theme=='dark'?dark:i?dark:light})};
 // Media anchura sin contar la barra de desplazamiento, para que los paneles a sangre queden alineados.
 new ResizeObserver(()=>document.documentElement.style.setProperty('--half',document.documentElement.clientWidth/2+'px')).observe(document.documentElement);
-try{e2look(localStorage.getItem('e2-design'),localStorage.getItem('e2-theme'))}catch{e2look()}
+try{e2look(localStorage.getItem(E2.key('e2-design')),localStorage.getItem(E2.key('e2-theme')))}catch{e2look()}
 </script>
 <link rel="manifest" href="manifest.webmanifest">
+<script>if(E2.dev){document.title='Pruebas English2me';document.querySelector('link[rel=manifest]').href='manifest.dev.webmanifest'}</script>
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="css/styles.css">
@@ -25,7 +28,7 @@ try{e2look(localStorage.getItem('e2-design'),localStorage.getItem('e2-theme'))}c
 <body>
 <div class="scene" aria-hidden="true"></div>
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="#inicio">English2me</a>
+  <a class="brand" href="#inicio">English2me</a><script>if(E2.dev)document.querySelector('.brand').innerHTML='<span class="env">Pruebas</span>'</script>
   <p class="status" id="status" aria-live="polite"></p>
   <a class="gear" id="gear" href="#ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></a>
   <nav class="nav" id="nav" aria-label="Principal"></nav>

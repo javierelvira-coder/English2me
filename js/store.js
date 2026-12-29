@@ -5,7 +5,7 @@ export const SECTIONS={grammar:['Gramática','g'],reading:['Reading','r'],listen
 export const LEVELS=[0,300,800,1600,2800,4500,7000];
 export const U={},IT={};
 export const S={p:null,key:null};
-const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const ls={del(k){try{localStorage.removeItem(E2.key(k))}catch{}},get(k){try{return JSON.parse(localStorage.getItem(E2.key(k)))}catch{return null}},set(k,v){try{localStorage.setItem(E2.key(k),JSON.stringify(v))}catch{}}};
 export {ls};
 export const dayOf=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 export const day=(o=0)=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()+o);return dayOf(d)};
@@ -32,7 +32,7 @@ export const merge=(a,b)=>{const r=clean(a);b=clean(b);
 export const open=key=>{S.key='e2-s-'+key;S.p=clean(ls.get(S.key));
  // Una sola vez: recupera lo jugado antes de tener usuario en este dispositivo.
  if(key!='local'&&!ls.get('e2-taken')){S.p=merge(S.p,ls.get('e2-s-local'));ls.set('e2-taken',1)}
- if(!ls.get('e2-legacy')){let w=null;try{w=localStorage.getItem('e2-who')}catch{}if(w=='p1'||w=='p2'||ls.get('e2-p1'))S.p=merge(S.p,ls.get('e2-'+(w=='p2'?'p2':'p1')));ls.set('e2-legacy',1);keep()}};
+ if(!ls.get('e2-legacy')){let w=null;try{w=localStorage.getItem(E2.key('e2-who'))}catch{}if(w=='p1'||w=='p2'||ls.get('e2-p1'))S.p=merge(S.p,ls.get('e2-'+(w=='p2'?'p2':'p1')));ls.set('e2-legacy',1);keep()}};
 export const keep=()=>ls.set(S.key,S.p);
 export const absorb=o=>{S.p=merge(S.p,o);keep()};
 export const xp=(f=()=>1)=>Object.entries(S.p.x).reduce((a,[k,v])=>a+(f(k.slice(0,10))?v:0),0)+Object.values(S.p.du).reduce((a,v)=>a+(f(v.d)?v.x:0),0);
