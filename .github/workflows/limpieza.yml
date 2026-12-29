@@ -24,3 +24,15 @@ jobs:
         env:
           PROYECTO: english2me-dev
           CLAVE: ${{ secrets.FIREBASE_DEV }}
+  # Producción: solo desde main. Un cambio en dev nunca actúa sobre los usuarios reales.
+  produccion:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: node .github/scripts/limpieza.mjs
+        env:
+          PROYECTO: english2me-67d3e
+          CLAVE: ${{ secrets.FIREBASE_PROD }}

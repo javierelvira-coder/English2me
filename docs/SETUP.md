@@ -41,12 +41,12 @@ Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija
 
 ## Limpieza automática de cuentas
 
-`.github/workflows/limpieza.yml` borra cada día las cuentas internas que sobran en Firebase Authentication. De momento solo actúa en el proyecto de pruebas. Necesita una clave, que se crea una vez:
+`.github/workflows/limpieza.yml` borra cada día las cuentas internas que sobran en Firebase Authentication. Actúa en los dos proyectos, cada uno con su propia clave, que se crea una vez:
 
-1. En Google Cloud, proyecto `english2me-dev` → IAM y administración → Cuentas de servicio → Crear cuenta de servicio, con el nombre `limpieza`.
+1. En Google Cloud, proyecto `english2me-dev` (pruebas) o `english2me-67d3e` (producción) → IAM y administración → Cuentas de servicio → Crear cuenta de servicio, con el nombre `limpieza`.
 2. Dale solo dos roles: **Firebase Authentication Admin** y **Cloud Datastore Viewer**.
 3. Ábrela → Claves → Agregar clave → Crear clave nueva → JSON. Se descarga un fichero.
-4. En GitHub → Settings → Secrets and variables → Actions → New repository secret: nombre `FIREBASE_DEV` y, como valor, el contenido entero del fichero. Después bórralo del ordenador.
+4. En GitHub → Settings → Secrets and variables → Actions → New repository secret: nombre `FIREBASE_DEV` (pruebas) o `FIREBASE_PROD` (producción) y, como valor, el contenido entero del fichero. Después bórralo del ordenador.
 
 La clave no se escribe nunca en el repositorio. El registro de Actions es público, así que el proceso solo muestra cantidades.
 
