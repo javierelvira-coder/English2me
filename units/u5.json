@@ -1,0 +1,555 @@
+{
+ "id": "u5",
+ "title": "What happens next?",
+ "topic": "Futuros y modales de obligación",
+ "theory": [
+  {
+   "t": "Will, be going to y present continuous",
+   "p": "Will: decisiones del momento, promesas y predicciones. Be going to: intenciones y lo que se ve venir. Present continuous: planes ya acordados con alguien.",
+   "x": [
+    "I'll carry that for you.",
+    "I'm going to study physics.",
+    "We're meeting Ana at six."
+   ],
+   "w": "I will meet Ana at six, we agreed yesterday ✗. Si ya está acordado: I'm meeting Ana."
+  },
+  {
+   "t": "Future continuous y future perfect",
+   "p": "will be + -ing: algo que estará en marcha en un momento futuro. will have + participio: algo que ya habrá terminado antes de ese momento (by + fecha).",
+   "x": [
+    "This time tomorrow I'll be flying to Dublin.",
+    "By Friday I'll have finished the essay."
+   ],
+   "w": "By Friday I will finish ✗ si quieres decir que ya estará hecho: I will have finished."
+  },
+  {
+   "t": "When, as soon as, until, before",
+   "p": "Después de estas palabras, el futuro se expresa en presente. El will va solo en la otra parte de la frase.",
+   "x": [
+    "I'll call you when I arrive.",
+    "Wait here until she comes back."
+   ],
+   "w": "I'll call you when I will arrive ✗."
+  },
+  {
+   "t": "Must, have to, mustn't, don't have to, should",
+   "p": "Must y have to: obligación. Mustn't: prohibido. Don't have to: no hace falta, pero puedes. Should y had better: consejo.",
+   "x": [
+    "You mustn't open that door. (prohibido)",
+    "You don't have to come. (no hace falta)",
+    "You'd better hurry."
+   ],
+   "w": "Mustn't y don't have to no significan lo mismo: uno prohíbe y el otro te deja elegir."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Look at those black clouds! It ___ rain.",
+   "o": [
+    "is going to",
+    "will to",
+    "goes to",
+    "is going"
+   ],
+   "w": "Hay una señal clara de lo que va a pasar: be going to + infinitivo."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I'm thirsty.” “Wait, ___ you some water.”",
+   "o": [
+    "I'll get",
+    "I'm get",
+    "I getting",
+    "I'm got"
+   ],
+   "w": "Lo decide en ese momento: will."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ wear a uniform at my school, but you can if you want.",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "shouldn't have",
+    "haven't to"
+   ],
+   "w": "No es obligatorio, pero está permitido: don't have to."
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "We ___ (meet) Ana at six tomorrow. It's all arranged.",
+   "a": [
+    "are meeting",
+    "are going to meet",
+    "will be meeting"
+   ],
+   "w": "Plan ya acordado: present continuous.",
+   "h": "Está todo acordado: usa el presente que termina en -ing."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This time tomorrow we ___ over the Atlantic.",
+   "o": [
+    "will be flying",
+    "will fly",
+    "fly",
+    "will have flown"
+   ],
+   "w": "Acción en marcha en un momento futuro: will be + -ing."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "By the end of June I ___ (finish) all my exams.",
+   "a": [
+    "will have finished",
+    "'ll have finished"
+   ],
+   "w": "By + fecha futura: ya estará terminado, will have + participio.",
+   "h": "Antes de esa fecha ya estará hecho. Son tres palabras."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'll text you as soon as I ___ home.",
+   "o": [
+    "get",
+    "will get",
+    "am going to get",
+    "got"
+   ],
+   "w": "Después de as soon as, presente aunque hables del futuro."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "It's a surprise party, so you ___ tell her anything!",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "needn't",
+    "wouldn't"
+   ],
+   "w": "Está prohibido contarlo: mustn't. Don't have to significaría que puedes hacerlo."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't necessary for you to bring a laptop.",
+   "st": "You don't",
+   "a": [
+    "have to bring a laptop",
+    "need to bring a laptop"
+   ],
+   "w": "It isn't necessary = don't have to o don't need to.",
+   "h": "No es obligatorio: te faltan el verbo have y to."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They will finish the bridge before the end of 2030.",
+   "st": "By the end of 2030, they",
+   "a": [
+    "will have finished the bridge",
+    "'ll have finished the bridge",
+    "will have finished building the bridge"
+   ],
+   "w": "By + fecha → will have + participio.",
+   "h": "Con by, el puente ya estará acabado."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My advice is to start revising now.",
+   "st": "You",
+   "a": [
+    "should start revising now",
+    "ought to start revising now",
+    "had better start revising now",
+    "'d better start revising now"
+   ],
+   "w": "Consejo: should + infinitivo sin to. Had better suena más urgente.",
+   "h": "Da el consejo con un verbo modal."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It is forbidden to use phones in the exam.",
+   "st": "You",
+   "a": [
+    "mustn't use phones in the exam",
+    "can't use phones in the exam",
+    "are not allowed to use phones in the exam",
+    "'re not allowed to use phones in the exam",
+    "may not use phones in the exam",
+    "mustn't use your phone in the exam",
+    "can't use your phone in the exam",
+    "are not allowed to use your phone in the exam"
+   ],
+   "w": "Forbidden → mustn't, can't o be not allowed to.",
+   "h": "Está prohibido, no es solo innecesario."
+  }
+ ],
+ "reading": {
+  "title": "The box under the stairs",
+  "text": [
+   "On the last day of term, the students of a small secondary school near Bristol did not bury anything. Their time capsule, a metal box the size of a suitcase, is going to spend the next twenty-five years in a cupboard under the stairs, because the gardener refused to let them dig up his lawn.",
+   "Inside there are thirty-two letters, a school tie, a bus ticket and a mobile phone. “By the time somebody opens it, the phone will have stopped working, of course,” says Priya Shah, who organised the project. “That's the point. We want them to laugh at us.” Each student had to make three predictions: one about the world, one about the town and one about themselves.",
+   "The predictions about the world are rather gloomy. Most of the students believe that summers will be unbearable and that people will be living in smaller homes. When they write about their own lives, however, they are surprisingly cheerful. One boy is certain that he will be running his own bakery; another promises that he will have learnt to swim by then.",
+   "Priya's teacher, Mr Cole, was not allowed to read the letters, but he added one of his own. “Predictions tell you very little about the future,” he says. “They tell you a lot about what people are worried about today.” He will be seventy-one when the box is opened, and he has already put the date in his diary."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the time capsule?",
+    "o": [
+     "In a cupboard at the school",
+     "Under the school lawn",
+     "In Priya's house",
+     "In the town museum"
+    ],
+    "w": "No la enterraron: está en “a cupboard under the stairs”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Priya expects the phone to work when the box is opened.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“The phone will have stopped working.” Es future perfect: para entonces ya no funcionará."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How do the students feel about the future?",
+    "o": [
+     "Worried about the world, but positive about themselves",
+     "Positive about the world, but worried about themselves",
+     "Worried about everything",
+     "Not very interested in it"
+    ],
+    "w": "Son pesimistas con el mundo, pero con sus propias vidas “they are surprisingly cheerful”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “without much hope”.",
+    "a": [
+     "gloomy"
+    ],
+    "w": "Gloomy = pesimista, sombrío.",
+    "h": "Describe las predicciones sobre el mundo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Mr Cole think about predictions?",
+    "o": [
+     "They say more about the present than about the future.",
+     "They usually come true in the end.",
+     "They make young people worry too much.",
+     "They should be kept secret from teachers."
+    ],
+    "w": "Dice que revelan “a lot about what people are worried about today”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The night before the science fair",
+  "lines": [
+   [
+    "f",
+    "Tom, are you still up? It's nearly eleven."
+   ],
+   [
+    "m",
+    "I know, Mum. The science fair starts at nine tomorrow, and my volcano isn't finished."
+   ],
+   [
+    "f",
+    "I thought you were going to do that last weekend."
+   ],
+   [
+    "m",
+    "I was, but I left it to the last minute. Don't worry, I'll have finished by midnight."
+   ],
+   [
+    "f",
+    "You'd better be in bed by midnight. What's left to do?"
+   ],
+   [
+    "m",
+    "I still have to paint it, and I must print the labels. The teacher says we mustn't write them by hand."
+   ],
+   [
+    "f",
+    "But our printer ran out of ink on Tuesday."
+   ],
+   [
+    "m",
+    "Oh no! What am I going to do?"
+   ],
+   [
+    "f",
+    "Calm down. I'm driving past the copy shop at eight, so I'll print them for you on the way. You just paint the volcano."
+   ],
+   [
+    "m",
+    "You're a lifesaver. And you don't have to stay for the whole fair, you know."
+   ],
+   [
+    "f",
+    "Are you joking? At ten o'clock I'll be watching you win a prize."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does the science fair start?",
+    "o": [
+     "at nine",
+     "at eight",
+     "at ten",
+     "at eleven"
+    ],
+    "w": "“The science fair starts at nine tomorrow.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the problem with the printer?",
+    "o": [
+     "It has no ink.",
+     "It has no paper.",
+     "It is at the copy shop.",
+     "It is too slow."
+    ],
+    "w": "“Our printer ran out of ink on Tuesday.” Run out of = quedarse sin."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The students mustn't write the labels by ___.",
+    "a": [
+     "hand"
+    ],
+    "w": "“We mustn't write them by hand.” By hand = a mano.",
+    "h": "Es una parte del cuerpo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How will Tom's mother help him?",
+    "o": [
+     "She'll have the labels printed before the fair.",
+     "She'll paint the volcano.",
+     "She'll buy a new printer.",
+     "She'll phone the teacher."
+    ],
+    "w": "Pasará por la copistería a las ocho: “I'll print them for you on the way”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we learn about Tom?",
+    "o": [
+     "He tends to put things off.",
+     "He dislikes science.",
+     "He wants his mother to stay at home all day.",
+     "He never asks for help."
+    ],
+    "w": "Pensaba hacerlo el fin de semana y lo dejó para el final: “I left it to the last minute”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "on the horizon",
+   "p": "ɒn ðə həˈraɪzn",
+   "m": "a la vista, que se acerca",
+   "x": "There are big changes [on the horizon] at our school.",
+   "i": "coming soon",
+   "c": [
+    0.2,
+    4.05
+   ]
+  },
+  {
+   "e": "only time will tell",
+   "p": "ˌəʊnli ˌtaɪm wɪl ˈtel",
+   "m": "el tiempo lo dirá",
+   "x": "Was it the right decision? [Only time will tell].",
+   "i": "we will know in the future",
+   "c": [
+    4.5,
+    8.7
+   ]
+  },
+  {
+   "e": "be up in the air",
+   "p": "bi ˌʌp ɪn ði ˈeə",
+   "m": "estar en el aire, sin decidir",
+   "x": "Our plans for the summer may [be up in the air] until June.",
+   "i": "not be decided",
+   "c": [
+    9.15,
+    13.74
+   ]
+  },
+  {
+   "e": "stick to the plan",
+   "p": "ˌstɪk tə ðə ˈplæn",
+   "m": "ceñirse al plan",
+   "x": "It's getting late, so let's [stick to the plan].",
+   "i": "not change what we decided",
+   "c": [
+    14.19,
+    18.14
+   ]
+  },
+  {
+   "e": "leave it to the last minute",
+   "p": "ˌliːv ɪt tə ðə ˌlɑːst ˈmɪnɪt",
+   "m": "dejarlo para el último momento",
+   "x": "Start the essay today; don't [leave it to the last minute].",
+   "i": "do it very late",
+   "c": [
+    18.59,
+    23.35
+   ]
+  },
+  {
+   "e": "be bound to",
+   "p": "bi ˈbaʊnd tə",
+   "m": "ser seguro que algo pasará",
+   "x": "If you don't write it down, you [are bound to] forget it.",
+   "i": "be certain to",
+   "c": [
+    23.8,
+    27.86
+   ]
+  },
+  {
+   "e": "in the nick of time",
+   "p": "ɪn ðə ˌnɪk əv ˈtaɪm",
+   "m": "justo a tiempo",
+   "x": "The ambulance arrived [in the nick of time].",
+   "i": "almost too late",
+   "c": [
+    28.31,
+    32.09
+   ]
+  },
+  {
+   "e": "get cold feet",
+   "p": "ˌɡet ˌkəʊld ˈfiːt",
+   "m": "echarse atrás por miedo",
+   "x": "Sign up now, before you [get cold feet].",
+   "i": "become too nervous to do it",
+   "c": [
+    32.54,
+    36.49
+   ]
+  },
+  {
+   "e": "cut corners",
+   "p": "ˌkʌt ˈkɔːnəz",
+   "m": "hacer algo deprisa y mal para ahorrar",
+   "x": "You can't [cut corners] when safety is important.",
+   "i": "do it quickly and badly",
+   "c": [
+    36.94,
+    41.08
+   ]
+  },
+  {
+   "e": "call it a day",
+   "p": "ˌkɔːl ɪt ə ˈdeɪ",
+   "m": "dejarlo por hoy",
+   "x": "We've done enough, so let's [call it a day].",
+   "i": "stop working now",
+   "c": [
+    41.53,
+    45.11
+   ]
+  },
+  {
+   "e": "the sky's the limit",
+   "p": "ðə ˌskaɪz ðə ˈlɪmɪt",
+   "m": "no hay límites",
+   "x": "With your talent, [the sky's the limit].",
+   "i": "anything is possible",
+   "a": [
+    "the sky is the limit"
+   ],
+   "c": [
+    45.56,
+    49.56
+   ]
+  },
+  {
+   "e": "make up your mind",
+   "p": "ˌmeɪk ʌp jɔː ˈmaɪnd",
+   "m": "decidirse",
+   "x": "[Make up your mind]: are you coming or not?",
+   "i": "decide",
+   "c": [
+    50.01,
+    53.78
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you do to manage stress?",
+  "who": "Simon, del Reino Unido, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-020-SIMON-MANAGE-STRESS.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Simon go to calm down?",
+    "o": [
+     "Out into nature",
+     "To the gym",
+     "To a friend's house",
+     "To the cinema"
+    ],
+    "w": "Le relaja salir a la naturaleza: the great outdoors."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How important is it for him to catch a fish?",
+    "o": [
+     "Not very: being outside is what helps.",
+     "Very: he feels bad if he doesn't.",
+     "Very: he sells them.",
+     "Not at all: he has never fished."
+    ],
+    "w": "Lo que le ayuda es estar al aire libre, no la pesca en sí."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "He is happy in any weather “as long as” he is alone near water. What does “as long as” mean here?",
+    "o": [
+     "on condition that",
+     "during the time that",
+     "even though",
+     "in the same way that"
+    ],
+    "w": "As long as introduce una condición, como if o provided that. Le sigue el presente aunque hables del futuro."
+   }
+  ]
+ }
+}

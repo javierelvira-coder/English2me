@@ -22,8 +22,9 @@ Web app para practicar inglés de 1º de Bachillerato: gramática, reading, list
 
 ## Añadir una unidad
 
-1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t`: `mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir. Son 12 expresiones por unidad.
+1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t`: `mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir. Son 12 expresiones por unidad, cada una con su transcripción fonética británica en `p`, sin barras.
 2. Añade sus audios en `audio/`. En `vocab`, `c` es el inicio y el fin de cada expresión, en segundos.
+   Las frases de gramática no llevan audio: las lee la voz inglesa del dispositivo.
 3. Crea su versión inglesa en `units/en/`: mismas posiciones que el original, con `[explicación, pista]` cuando el ejercicio lleva pista.
 4. Añade el identificador a `UNITS` en `js/store.js` y los ficheros a `FILES` en `sw.js`, y sube `VERSION`.
 

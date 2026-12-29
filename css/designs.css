@@ -66,6 +66,10 @@
 [data-u=u2]{--land:url(../img/paisaje-u2.webp);--shade:28 58 72;--cloth:url(../img/tela-2.webp)}
 [data-u=u3]{--land:url(../img/paisaje-u3.webp);--shade:60 47 77;--cloth:url(../img/tela-3.webp)}
 [data-u=u4]{--land:url(../img/paisaje-u4.webp);--shade:77 47 24;--cloth:url(../img/tela-4.webp)}
+/* Las unidades 5 a 7 reutilizan imágenes, con otro tono */
+[data-u=u5]{--land:url(../img/paisaje-u2.webp);--shade:18 62 66;--cloth:url(../img/tela-2.webp)}
+[data-u=u6]{--land:url(../img/paisaje-u3.webp);--shade:74 34 58;--cloth:url(../img/tela-3.webp)}
+[data-u=u7]{--land:url(../img/paisaje-u1.webp);--shade:44 54 20;--cloth:url(../img/tela-1.webp)}
 
 /* 2. Escena: la imagen de fondo */
 .scene{position:absolute;z-index:-1;inset:0 0 auto;pointer-events:none;background-repeat:no-repeat;background-size:cover}
@@ -101,7 +105,7 @@
 /* 4. Unidades: una sola estructura y tres aspectos */
 .units{display:grid;margin-top:var(--s3)}
 .uh{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s2);color:var(--text);text-decoration:none}
-.uh h2{margin:0;font-size:18px}.uh .pc{font-size:24px}.cur .uh .pc:not(.zero){font-size:42px;line-height:1}
+.uh h2{margin:0;font-size:18px}.uh .pc{flex:none;font-size:24px}.cur .uh .pc:not(.zero){font-size:42px;line-height:1}
 .uh .small{color:var(--muted)}
 .units progress{display:none}
 @media (max-width:959px){.ucard:not(.cur) .lines{display:none}}

@@ -347,6 +347,7 @@
  "vocab": [
   {
    "e": "hit the books",
+   "p": "ˌhɪt ðə ˈbʊks",
    "m": "ponerse a estudiar en serio",
    "x": "The exam is on Friday, so it's time to [hit the books].",
    "i": "study a lot",
@@ -357,6 +358,7 @@
   },
   {
    "e": "pull an all-nighter",
+   "p": "ˌpʊl ən ˌɔːl ˈnaɪtə",
    "m": "pasar la noche en vela trabajando o estudiando",
    "x": "I had to [pull an all-nighter] to finish the essay.",
    "i": "not sleep",
@@ -367,6 +369,7 @@
   },
   {
    "e": "learn the ropes",
+   "p": "ˌlɜːn ðə ˈrəʊps",
    "m": "aprender cómo funciona algo nuevo",
    "x": "It took me a month to [learn the ropes] at my new job.",
    "i": "learn how to do it",
@@ -377,6 +380,7 @@
   },
   {
    "e": "from scratch",
+   "p": "frəm ˈskrætʃ",
    "m": "desde cero",
    "x": "We built the robot [from scratch].",
    "i": "from the beginning",
@@ -387,6 +391,7 @@
   },
   {
    "e": "a steep learning curve",
+   "p": "ə ˌstiːp ˈlɜːnɪŋ kɜːv",
    "m": "un aprendizaje rápido y difícil al principio",
    "x": "Coding was [a steep learning curve], but I enjoyed it.",
    "i": "very difficult to learn",
@@ -397,6 +402,7 @@
   },
   {
    "e": "in the long run",
+   "p": "ɪn ðə ˈlɒŋ rʌn",
    "m": "a la larga",
    "x": "Reading every day will help you [in the long run].",
    "i": "in the future",
@@ -407,6 +413,7 @@
   },
   {
    "e": "be out of your depth",
+   "p": "bi ˌaʊt əv jɔː ˈdepθ",
    "m": "que algo te venga grande",
    "x": "I didn't want to [be out of my depth] in the advanced class.",
    "a": [
@@ -420,6 +427,7 @@
   },
   {
    "e": "get the hang of it",
+   "p": "ˌɡet ðə ˈhæŋ əv ɪt",
    "m": "cogerle el truco",
    "x": "Driving is hard at first, but you'll soon [get the hang of it].",
    "i": "learn it",
@@ -430,6 +438,7 @@
   },
   {
    "e": "come a long way",
+   "p": "ˌkʌm ə ˌlɒŋ ˈweɪ",
    "m": "haber avanzado mucho",
    "x": "Mobile phones have [come a long way] since the 1990s.",
    "i": "improve a lot",
@@ -440,6 +449,7 @@
   },
   {
    "e": "make headway",
+   "p": "ˌmeɪk ˈhedweɪ",
    "m": "avanzar, hacer progresos",
    "x": "We are finally starting to [make headway] with the project.",
    "i": "advance",
@@ -450,6 +460,7 @@
   },
   {
    "e": "once in a blue moon",
+   "p": "ˌwʌns ɪn ə ˌbluː ˈmuːn",
    "m": "muy de vez en cuando",
    "x": "I hate shopping, so I only go [once in a blue moon].",
    "i": "almost never",
@@ -460,6 +471,7 @@
   },
   {
    "e": "lose track of time",
+   "p": "ˌluːz ˌtræk əv ˈtaɪm",
    "m": "perder la noción del tiempo",
    "x": "When I play chess, I always [lose track of time].",
    "i": "forget what time it is",

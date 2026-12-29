@@ -1,5 +1,5 @@
 // Funcionamiento sin conexión. Sube VERSION al cambiar un audio, un icono, una fuente o vendor/.
-const VERSION='e2-5';
+const VERSION='e2-6';
 const FILES=[
  "./",
  "index.html",
@@ -16,6 +16,12 @@ const FILES=[
  "audio/u3-vocab.mp3",
  "audio/u4-listening.mp3",
  "audio/u4-vocab.mp3",
+ "audio/u5-listening.mp3",
+ "audio/u5-vocab.mp3",
+ "audio/u6-listening.mp3",
+ "audio/u6-vocab.mp3",
+ "audio/u7-listening.mp3",
+ "audio/u7-vocab.mp3",
  "js/app.js",
  "js/cloud.js",
  "js/config.js",
@@ -25,10 +31,16 @@ const FILES=[
  "units/u2.json",
  "units/u3.json",
  "units/u4.json",
+ "units/u5.json",
+ "units/u6.json",
+ "units/u7.json",
  "units/en/u1.json",
  "units/en/u2.json",
  "units/en/u3.json",
  "units/en/u4.json",
+ "units/en/u5.json",
+ "units/en/u6.json",
+ "units/en/u7.json",
  "vendor/firebase.js",
  "img/arrozal.webp",
  "img/escocia-w.webp",

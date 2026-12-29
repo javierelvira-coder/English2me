@@ -21,7 +21,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 
 - `css/styles.css`: tipografía, espacio y componentes comunes a los tres diseños.
 - `css/designs.css`: variables de color y radio de cada diseño, imagen de fondo y composición propia (secciones 6, 7 y 8).
-- `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (una por unidad), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
+- `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (unidades 1 a 4; las 5 a 7 las reutilizan con otro tono), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
 - `js/app.js`: el HTML de cada pantalla está en su función: `landing`, `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
 - No hace falta tocar `store.js`, `cloud.js` ni `firestore.rules`.
 
@@ -33,7 +33,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#crear`, `#entrar` | Registro y acceso |
 | `#inicio` | Siguiente paso, objetivo diario y racha, marcador del reto en curso, alternativas y expresión del día |
 | `#unidades` | Porcentaje por unidad y sección |
-| `#u1` … `#u4` | Resumen de la unidad, niveles y prueba final |
+| `#u1` … `#u7` | Resumen de la unidad, niveles y prueba final |
 | `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |

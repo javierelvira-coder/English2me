@@ -1,0 +1,535 @@
+{
+ "id": "u6",
+ "title": "Worth trying",
+ "topic": "Gerundio, infinitivo y phrasal verbs",
+ "theory": [
+  {
+   "t": "Verbos y expresiones con -ing",
+   "p": "Llevan -ing: enjoy, avoid, finish, suggest, keep, mind; y también todo verbo que va detrás de una preposición, de can't help, be worth o it's no use.",
+   "x": [
+    "She avoids talking about it.",
+    "I'm interested in learning Japanese."
+   ],
+   "w": "I enjoy to play ✗ → I enjoy playing."
+  },
+  {
+   "t": "Verbos con infinitivo",
+   "p": "Con to: decide, want, hope, promise, offer, refuse, agree. Con persona + to: ask, tell, encourage, want. Sin to: make, let y los modales.",
+   "x": [
+    "He refused to answer.",
+    "They want me to sing.",
+    "My parents let me drive."
+   ],
+   "w": "I want that you come ✗ → I want you to come."
+  },
+  {
+   "t": "Cambian de significado",
+   "p": "Stop doing: dejar de hacerlo. Stop to do: parar para hacerlo. Remember y forget + -ing: recuerdos; + to: tareas pendientes.",
+   "x": [
+    "He stopped smoking. (lo dejó)",
+    "He stopped to phone me. (paró para llamar)",
+    "Remember to lock the door."
+   ],
+   "w": "I remember to meet her ✗ si es un recuerdo → I remember meeting her."
+  },
+  {
+   "t": "Phrasal verbs: dónde va el objeto",
+   "p": "Muchos se separan: turn off the light o turn the light off. Si el objeto es un pronombre, va siempre en medio. Otros no se separan nunca: look after, run out of, get on with.",
+   "x": [
+    "Turn it off, please.",
+    "Can you look after him?"
+   ],
+   "w": "Turn off it ✗ → Turn it off."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister enjoys ___ old computers.",
+   "o": [
+    "repairing",
+    "to repair",
+    "repair",
+    "to repairing"
+   ],
+   "w": "Enjoy siempre lleva -ing."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "In the end we decided ___ the bus.",
+   "o": [
+    "to take",
+    "taking",
+    "take",
+    "to taking"
+   ],
+   "w": "Decide lleva to + infinitivo."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My parents let me ___ out until midnight.",
+   "o": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "w": "Let + persona + infinitivo sin to."
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "He's really good at ___ (solve) puzzles.",
+   "a": [
+    "solving"
+   ],
+   "w": "Detrás de una preposición (at), -ing.",
+   "h": "Hay una preposición justo antes."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We had no milk left, so we stopped ___ some on the way home.",
+   "o": [
+    "to buy",
+    "buying",
+    "buy",
+    "for buying"
+   ],
+   "w": "Pararon con ese propósito: stop to + infinitivo. Stop buying sería dejar de comprar."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I'll never forget ___ (see) the sea for the first time.",
+   "a": [
+    "seeing"
+   ],
+   "w": "Es un recuerdo: forget + -ing.",
+   "h": "No es una tarea pendiente, sino un recuerdo."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“When is the meeting?” “They've ___ until Monday.”",
+   "o": [
+    "put it off",
+    "put off it",
+    "putting it off",
+    "put off to it"
+   ],
+   "w": "El pronombre va en medio: put it off."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It's no use ___ (worry) about it now.",
+   "a": [
+    "worrying"
+   ],
+   "w": "It's no use + -ing: no sirve de nada.",
+   "h": "Funciona igual que be worth."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sorry that I didn't listen to you.",
+   "st": "I regret",
+   "a": [
+    "not listening to you",
+    "not having listened to you",
+    "that I didn't listen to you"
+   ],
+   "w": "Regret + -ing para algo pasado; la negación va delante: not listening.",
+   "h": "La negación va delante del verbo en -ing."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“You should join the team,” Marta said to me.",
+   "st": "Marta encouraged me",
+   "a": [
+    "to join the team"
+   ],
+   "w": "Encourage + persona + to + infinitivo.",
+   "h": "Mismo patrón que ask o tell."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Waking up early is normal for him now.",
+   "st": "He is used",
+   "a": [
+    "to waking up early",
+    "to waking up early now"
+   ],
+   "w": "Be used to + -ing: estar acostumbrado. Aquí to es preposición.",
+   "h": "Ese to es una preposición: ¿qué forma va detrás?"
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They cancelled the concert because of the storm.",
+   "st": "They called",
+   "a": [
+    "off the concert because of the storm",
+    "the concert off because of the storm"
+   ],
+   "w": "Call off = cancelar. Con un nombre, el objeto va en medio o al final.",
+   "h": "Call y una partícula que significa «fuera»."
+  }
+ ],
+ "reading": {
+  "title": "Saturday at the repair café",
+  "text": [
+   "On the first Saturday of every month, the library in Elena Ward's town stops being quiet. Between ten and two, people turn up with broken toasters, torn jackets and bicycles that refuse to brake, and a group of volunteers tries to fix them for free.",
+   "Elena, who is seventeen, joined them by chance. “I only went in to return a book,” she remembers. “A man asked me to hold a torch while he was mending a radio, and I ended up staying for three hours.” At first she was afraid of making mistakes, so she spent weeks just watching. Then somebody handed her a screwdriver and told her to get on with it.",
+   "Not everything can be saved. About a third of the objects go home in the same state as they arrived, and the volunteers have learnt to admit it honestly. What matters, they insist, is that the owners sit down and take part. Nobody is allowed to drop off a lamp and disappear to have a coffee.",
+   "Elena has now repaired eleven pairs of headphones, two kettles and a talking doll that terrified everyone. She used to throw things away without thinking; these days she can't help opening them first. Next year she hopes to study engineering, although she admits that the doll nearly made her give up."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Elena go into the library the first time?",
+    "o": [
+     "To give back a book",
+     "To repair a radio",
+     "To meet the volunteers",
+     "To have a coffee"
+    ],
+    "w": "“I only went in to return a book.” Return = devolver."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The volunteers manage to repair everything.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Not everything can be saved.” Un tercio vuelve a casa igual."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do the owners have to do?",
+    "o": [
+     "Stay and help with the repair",
+     "Pay a small amount",
+     "Come back in a month",
+     "Bring their own tools"
+    ],
+    "w": "Lo importante es que “the owners sit down and take part”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “repairing”.",
+    "a": [
+     "mending"
+    ],
+    "w": "Mend = repair, fix.",
+    "h": "Es lo que un hombre hacía con una radio."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How has Elena changed?",
+    "o": [
+     "She now looks inside things before getting rid of them.",
+     "She now buys fewer electronic products.",
+     "She no longer worries about her studies.",
+     "She has lost interest in repairing dolls and toys."
+    ],
+    "w": "Antes tiraba las cosas sin pensar; ahora “she can't help opening them first”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The instrument nobody wanted",
+  "lines": [
+   [
+    "f",
+    "Today on Second Chances we're talking to Adam, who plays the double bass in a youth orchestra. Adam, is it true that you never wanted to play it?"
+   ],
+   [
+    "m",
+    "Completely true. I wanted to learn the drums, but our neighbours begged my parents not to let me."
+   ],
+   [
+    "f",
+    "So how did you end up with such a huge instrument?"
+   ],
+   [
+    "m",
+    "My school had one that nobody used. The music teacher offered to teach me for free if I promised to practise every day."
+   ],
+   [
+    "f",
+    "And did you keep your promise?"
+   ],
+   [
+    "m",
+    "Not at first. I kept making excuses, and after two months I was about to give up. Then the orchestra needed a bass player for one concert, so I agreed to help them out."
+   ],
+   [
+    "f",
+    "What was that like?"
+   ],
+   [
+    "m",
+    "Terrifying! I forgot to turn a page and got completely lost. But I remember feeling the floor shake when we all played together, and I thought: I don't want to stop doing this."
+   ],
+   [
+    "f",
+    "Any advice for our listeners?"
+   ],
+   [
+    "m",
+    "Try doing something you didn't choose. And measure your car first. We had to buy a bigger one."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which instrument did Adam want to learn at first?",
+    "o": [
+     "the drums",
+     "the double bass",
+     "the guitar",
+     "the piano"
+    ],
+    "w": "“I wanted to learn the drums.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Adam have to promise his teacher?",
+    "o": [
+     "To practise every day",
+     "To buy his own instrument",
+     "To join the orchestra",
+     "To play in one concert"
+    ],
+    "w": "Las clases eran gratis “if I promised to practise every day”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Adam almost gave up after ___ months.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "w": "“After two months I was about to give up.”",
+    "h": "Escucha lo que dice después de “making excuses”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What went wrong at the concert?",
+    "o": [
+     "He didn't turn a page.",
+     "He arrived late.",
+     "He broke his instrument.",
+     "He fell off the stage."
+    ],
+    "w": "“I forgot to turn a page and got completely lost.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did he decide to continue?",
+    "o": [
+     "He loved the feeling of playing with others.",
+     "His parents had bought a bigger car.",
+     "The teacher offered him money.",
+     "He wanted to prove his neighbours wrong."
+    ],
+    "w": "Lo que recuerda es sentir temblar el suelo “when we all played together”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "come up with",
+   "p": "ˌkʌm ˈʌp wɪð",
+   "m": "ocurrírsele a uno",
+   "x": "We need to [come up with] a better name for the band.",
+   "i": "think of",
+   "c": [
+    0.2,
+    3.86
+   ]
+  },
+  {
+   "e": "put off",
+   "p": "ˌpʊt ˈɒf",
+   "m": "aplazar",
+   "x": "Don't [put off] your homework until Sunday night.",
+   "i": "postpone",
+   "c": [
+    4.31,
+    7.6
+   ]
+  },
+  {
+   "e": "give up",
+   "p": "ˌɡɪv ˈʌp",
+   "m": "rendirse",
+   "x": "It's difficult, but don't [give up] now.",
+   "i": "stop trying",
+   "c": [
+    8.05,
+    11.09
+   ]
+  },
+  {
+   "e": "look forward to",
+   "p": "ˌlʊk ˈfɔːwəd tə",
+   "m": "tener ganas de, esperar con ilusión",
+   "x": "I [look forward to] hearing from you.",
+   "i": "be excited about",
+   "c": [
+    11.54,
+    14.4
+   ]
+  },
+  {
+   "e": "figure out",
+   "p": "ˌfɪɡər ˈaʊt",
+   "m": "averiguar, llegar a entender",
+   "x": "I can't [figure out] how this app works.",
+   "i": "understand",
+   "c": [
+    14.85,
+    17.92
+   ]
+  },
+  {
+   "e": "end up",
+   "p": "ˌend ˈʌp",
+   "m": "acabar (en una situación)",
+   "x": "If you don't book, you'll [end up] sitting on the floor.",
+   "i": "finally be",
+   "c": [
+    18.37,
+    22.32
+   ]
+  },
+  {
+   "e": "run out of",
+   "p": "ˌrʌn ˈaʊt əv",
+   "m": "quedarse sin",
+   "x": "Hurry up or we'll [run out of] time.",
+   "i": "have no more",
+   "c": [
+    22.77,
+    25.95
+   ]
+  },
+  {
+   "e": "get on with",
+   "p": "ˌɡet ˈɒn wɪð",
+   "m": "llevarse bien con",
+   "x": "I [get on with] everyone in my class.",
+   "i": "have a good relationship with",
+   "c": [
+    26.4,
+    29.49
+   ]
+  },
+  {
+   "e": "turn down",
+   "p": "ˌtɜːn ˈdaʊn",
+   "m": "rechazar",
+   "x": "You can't [turn down] an offer like that.",
+   "i": "reject",
+   "c": [
+    29.94,
+    33.07
+   ]
+  },
+  {
+   "e": "fall behind",
+   "p": "ˌfɔːl bɪˈhaɪnd",
+   "m": "quedarse atrás",
+   "x": "If you miss a week, you'll [fall behind].",
+   "i": "progress too slowly",
+   "c": [
+    33.52,
+    37.31
+   ]
+  },
+  {
+   "e": "catch up",
+   "p": "ˌkætʃ ˈʌp",
+   "m": "ponerse al día",
+   "x": "I was ill last week, so I have to [catch up].",
+   "i": "do the work I missed",
+   "c": [
+    37.76,
+    41.23
+   ]
+  },
+  {
+   "e": "carry on",
+   "p": "ˌkæri ˈɒn",
+   "m": "seguir, continuar",
+   "x": "Sorry I interrupted you. Please [carry on].",
+   "i": "continue",
+   "c": [
+    41.68,
+    46.14
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are some odd jobs you have had?",
+  "who": "Nev, de Canadá, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-037-Nevena-Odd-Jobs.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did this job involve?",
+    "o": [
+     "Reading sentences aloud and recording them",
+     "Translating documents",
+     "Teaching English to children",
+     "Answering phone calls"
+    ],
+    "w": "Grababa frases con el móvil leyéndolas en voz alta: reading aloud."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was the job strange?",
+    "o": [
+     "Many of the sentences had mistakes or made no sense.",
+     "It was only at night.",
+     "There were no colleagues.",
+     "It was too well paid."
+    ],
+    "w": "Muchas frases estaban en broken English: inglés mal construido."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does “odd” mean in “odd jobs” in this video?",
+    "o": [
+     "strange",
+     "difficult",
+     "badly paid",
+     "dangerous"
+    ],
+    "w": "Odd = raro. En general, odd jobs también son trabajillos sueltos. Recuerda the odd one out, de la unidad 4."
+   }
+  ]
+ }
+}

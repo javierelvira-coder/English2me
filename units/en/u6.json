@@ -1,0 +1,106 @@
+{
+ "id": "u6",
+ "topic": "Gerunds, infinitives and phrasal verbs",
+ "who": "Nev, from Canada, about 1 minute",
+ "theory": [
+  {
+   "t": "Verbs and expressions with -ing",
+   "p": "These take -ing: enjoy, avoid, finish, suggest, keep, mind; and so does any verb after a preposition, can't help, be worth or it's no use.",
+   "w": "I enjoy to play ✗ → I enjoy playing."
+  },
+  {
+   "t": "Verbs with the infinitive",
+   "p": "With to: decide, want, hope, promise, offer, refuse, agree. With person + to: ask, tell, encourage, want. Without to: make, let and modals.",
+   "w": "I want that you come ✗ → I want you to come."
+  },
+  {
+   "t": "Two forms, two meanings",
+   "p": "Stop doing: give it up. Stop to do: pause in order to do it. Remember and forget + -ing: memories; + to: things you still have to do.",
+   "w": "I remember to meet her ✗ if it is a memory → I remember meeting her.",
+   "x": [
+    "He stopped smoking. (he gave it up)",
+    "He stopped to phone me. (he paused to call)",
+    "Remember to lock the door."
+   ]
+  },
+  {
+   "t": "Phrasal verbs: where the object goes",
+   "p": "Many can be separated: turn off the light or turn the light off. If the object is a pronoun, it always goes in the middle. Others are never separated: look after, run out of, get on with.",
+   "w": "Turn off it ✗ → Turn it off."
+  }
+ ],
+ "grammar": [
+  "Enjoy always takes -ing.",
+  "Decide takes to + infinitive.",
+  "Let + person + infinitive without to.",
+  [
+   "After a preposition (at), use -ing.",
+   "There is a preposition just before."
+  ],
+  "They paused for that purpose: stop to + infinitive. Stop buying would mean giving it up.",
+  [
+   "It is a memory: forget + -ing.",
+   "It is a memory, not something left to do."
+  ],
+  "The pronoun goes in the middle: put it off.",
+  [
+   "It's no use + -ing: it doesn't help.",
+   "It works like be worth."
+  ],
+  [
+   "Regret + -ing for something in the past; the negative goes first: not listening.",
+   "The negative goes before the -ing verb."
+  ],
+  [
+   "Encourage + person + to + infinitive.",
+   "Same pattern as ask or tell."
+  ],
+  [
+   "Be used to + -ing: be accustomed to. Here to is a preposition.",
+   "That to is a preposition: which form follows it?"
+  ],
+  [
+   "Call off = cancel. With a noun, the object goes in the middle or at the end.",
+   "Call plus a short word that is the opposite of on."
+  ]
+ ],
+ "reading": [
+  "“I only went in to return a book.” Return = give back.",
+  "“Not everything can be saved.” A third goes home in the same state.",
+  "What matters is that “the owners sit down and take part”.",
+  [
+   "Mend = repair, fix.",
+   "It is what a man was doing to a radio."
+  ],
+  "She used to throw things away without thinking; now “she can't help opening them first”."
+ ],
+ "listening": [
+  "“I wanted to learn the drums.”",
+  "The lessons were free “if I promised to practise every day”.",
+  [
+   "“After two months I was about to give up.”",
+   "Listen to what he says after “making excuses”."
+  ],
+  "“I forgot to turn a page and got completely lost.”",
+  "What he remembers is the floor shaking “when we all played together”."
+ ],
+ "video": [
+  "The job was recording sentences on a phone by reading them aloud.",
+  "Many sentences were in broken English: full of mistakes.",
+  "Odd = strange. In general, odd jobs can also be small, occasional jobs. Remember the odd one out, from unit 4."
+ ],
+ "vocab": [
+  "think of an idea",
+  "move to a later time",
+  "stop trying",
+  "feel excited about something in the future",
+  "understand after thinking",
+  "finally be in a situation",
+  "have none left",
+  "have a good relationship with",
+  "say no to an offer",
+  "make less progress than others",
+  "reach the level of the others",
+  "continue"
+ ]
+}

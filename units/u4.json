@@ -367,6 +367,7 @@
  "vocab": [
   {
    "e": "ring a bell",
+   "p": "ˌrɪŋ ə ˈbel",
    "m": "sonar de algo, resultar familiar",
    "x": "Does the name Ada Lovelace [ring a bell]?",
    "i": "be familiar",
@@ -377,6 +378,7 @@
   },
   {
    "e": "put two and two together",
+   "p": "ˌpʊt ˌtuː ən ˌtuː təˈɡeðə",
    "m": "atar cabos",
    "x": "He saw the balloons and [put two and two together].",
    "i": "understand what happened",
@@ -387,6 +389,7 @@
   },
   {
    "e": "a needle in a haystack",
+   "p": "ə ˌniːdl ɪn ə ˈheɪstæk",
    "m": "una aguja en un pajar",
    "x": "Finding that photo is like looking for [a needle in a haystack].",
    "i": "very difficult to find",
@@ -397,6 +400,7 @@
   },
   {
    "e": "out of the blue",
+   "p": "ˌaʊt əv ðə ˈbluː",
    "m": "de repente, sin previo aviso",
    "x": "She called me [out of the blue] after three years.",
    "i": "suddenly",
@@ -407,6 +411,7 @@
   },
   {
    "e": "get to the bottom of",
+   "p": "ˌɡet tə ðə ˈbɒtəm əv",
    "m": "llegar al fondo de",
    "x": "The police want to [get to the bottom of] the mystery.",
    "i": "discover the truth about",
@@ -417,6 +422,7 @@
   },
   {
    "e": "see eye to eye",
+   "p": "ˌsiː ˌaɪ tu ˈaɪ",
    "m": "estar de acuerdo",
    "x": "My sister and I don't always [see eye to eye].",
    "i": "agree",
@@ -427,6 +433,7 @@
   },
   {
    "e": "keep an eye on",
+   "p": "ˌkiːp ən ˈaɪ ɒn",
    "m": "vigilar, echar un ojo a",
    "x": "Could you [keep an eye on] my bag for a minute?",
    "i": "watch",
@@ -437,6 +444,7 @@
   },
   {
    "e": "beat around the bush",
+   "p": "ˌbiːt əˌraʊnd ðə ˈbʊʃ",
    "m": "andarse por las ramas",
    "x": "Don't [beat around the bush]: tell me what happened.",
    "i": "not say it directly",
@@ -447,6 +455,7 @@
   },
   {
    "e": "let the cat out of the bag",
+   "p": "ˌlet ðə ˌkæt aʊt əv ðə ˈbæɡ",
    "m": "descubrir el pastel, irse de la lengua",
    "x": "It's a surprise party, so don't [let the cat out of the bag].",
    "i": "tell the secret",
@@ -457,6 +466,7 @@
   },
   {
    "e": "be on the same wavelength",
+   "p": "bi ˌɒn ðə ˌseɪm ˈweɪvleŋθ",
    "m": "estar en la misma onda",
    "x": "Good teammates need to [be on the same wavelength].",
    "i": "think the same",
@@ -467,6 +477,7 @@
   },
   {
    "e": "the odd one out",
+   "p": "ði ˌɒd wʌn ˈaʊt",
    "m": "el que no encaja en el grupo",
    "x": "Everyone wore black, so in my red coat I was [the odd one out].",
    "i": "different from the others",
@@ -477,6 +488,7 @@
   },
   {
    "e": "read between the lines",
+   "p": "ˌriːd bɪˌtwiːn ðə ˈlaɪnz",
    "m": "leer entre líneas",
    "x": "She said she was fine, but you had to [read between the lines].",
    "i": "understand what is not said",

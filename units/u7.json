@@ -1,0 +1,548 @@
+{
+ "id": "u7",
+ "title": "The more, the better",
+ "topic": "Comparar, cuantificar y conectar ideas",
+ "theory": [
+  {
+   "t": "Comparar con precisión",
+   "p": "Refuerza con much, far, a lot; suaviza con slightly, a bit. Igualdad: as + adjetivo + as. Inferioridad: not as… as o less… than.",
+   "x": [
+    "Trains are far more comfortable.",
+    "It isn't as easy as it looks."
+   ],
+   "w": "more easier ✗ → much easier."
+  },
+  {
+   "t": "The more…, the more…",
+   "p": "Dos comparativos con the delante: cuando cambia una cosa, cambia la otra. Cada parte conserva su sujeto y su verbo.",
+   "x": [
+    "The more you read, the faster you learn.",
+    "The sooner, the better."
+   ],
+   "w": "More you read, more you learn ✗. Falta the en las dos partes."
+  },
+  {
+   "t": "Cantidad",
+   "p": "Much y little: incontables. Many y few: contables. A little y a few son positivos (algo, algunos); little y few, negativos (casi nada). So + adjetivo; such + (a) + nombre.",
+   "x": [
+    "We have a little time. (algo)",
+    "We have little time. (casi nada)",
+    "It was such a good idea!"
+   ],
+   "w": "too much people ✗ → too many people."
+  },
+  {
+   "t": "Conectores",
+   "p": "Although + frase; despite o in spite of + nombre o -ing. Because + frase; because of + nombre. So that + frase, para expresar finalidad. However empieza frase nueva y lleva coma.",
+   "x": [
+    "Although it was late, we stayed.",
+    "Despite the cold, we went out.",
+    "Speak up so that I can hear you."
+   ],
+   "w": "Despite it was raining ✗ → Although it was raining, o Despite the rain."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This laptop is ___ than my old one.",
+   "o": [
+    "much lighter",
+    "more lighter",
+    "much light",
+    "the lightest"
+   ],
+   "w": "Comparativo corto con -er; much lo refuerza. More y -er no van juntos."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There are too ___ people in this room.",
+   "o": [
+    "many",
+    "much",
+    "lots",
+    "a lot"
+   ],
+   "w": "People es contable y plural: many."
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ it was raining, we went for a run.",
+   "o": [
+    "Although",
+    "Despite",
+    "However",
+    "Because of"
+   ],
+   "w": "Le sigue una frase con verbo: although."
+  },
+  {
+   "s": 1,
+   "t": "gap",
+   "q": "She is the ___ (good) player in the team.",
+   "a": [
+    "best"
+   ],
+   "w": "Superlativo irregular: good, better, best.",
+   "h": "Es irregular."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ the noise, I slept really well.",
+   "o": [
+    "Despite",
+    "Although",
+    "However",
+    "Even"
+   ],
+   "w": "Solo hay un nombre detrás: despite."
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The more you practise, the ___ (easy) it gets.",
+   "a": [
+    "easier"
+   ],
+   "w": "The + comparativo en las dos partes.",
+   "h": "Tiene que ser un comparativo, y cambia la y."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'm writing it down ___ I don't forget.",
+   "o": [
+    "so that",
+    "in order to",
+    "because of",
+    "for"
+   ],
+   "w": "Finalidad con sujeto y verbo: so that."
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We've got ___ time before the bus comes, so let's have a coffee.",
+   "o": [
+    "a little",
+    "little",
+    "a few",
+    "few"
+   ],
+   "w": "Time es incontable y el sentido es positivo: a little."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The first film was better than the second.",
+   "st": "The second film wasn't",
+   "a": [
+    "as good as the first",
+    "as good as the first one",
+    "as good as the first film"
+   ],
+   "w": "Not as + adjetivo + as.",
+   "h": "Compara con as… as y el adjetivo good."
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Although he was tired, he finished the race.",
+   "st": "In spite of",
+   "a": [
+    "being tired, he finished the race",
+    "the fact that he was tired, he finished the race",
+    "his tiredness, he finished the race"
+   ],
+   "w": "In spite of + -ing.",
+   "h": "Of es preposición: ¿qué forma del verbo be va detrás?"
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The test was so easy that everyone passed.",
+   "st": "It was",
+   "a": [
+    "such an easy test that everyone passed",
+    "such an easy test everyone passed"
+   ],
+   "w": "So + adjetivo → such + a/an + adjetivo + nombre.",
+   "h": "Con un nombre no va so, sino…"
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If you leave earlier, you will arrive sooner.",
+   "st": "The earlier",
+   "a": [
+    "you leave, the sooner you will arrive",
+    "you leave, the sooner you'll arrive",
+    "you leave, the sooner you arrive"
+   ],
+   "w": "The + comparativo…, the + comparativo.",
+   "h": "Repite the delante del segundo comparativo."
+  }
+ ],
+ "reading": {
+  "title": "The race to Paris",
+  "text": [
+   "When Marc and his cousin Irene had to travel from Barcelona to Paris for a family wedding, they could not agree on how to get there. Marc said that flying was far quicker. Irene replied that the train was much less stressful. In the end they turned the argument into a competition: he would fly, she would take the train, and the first to reach their aunt's front door would win.",
+   "Marc's flight took less than two hours, but that was only part of the story. He had to be at the airport early, his plane left forty minutes late and he waited a long time for his suitcase. Irene's train needed almost seven hours. However, it left from the city centre, and she spent most of the journey reading, sleeping and looking at the coast.",
+   "Marc won, although not by as much as he had expected: he rang the doorbell only an hour and a half before his cousin. He had also spent slightly more, because of the bus to the airport and an overpriced sandwich. “I was faster,” he says, “but I arrived in such a bad mood that nobody wanted to sit next to me.”",
+   "Despite losing, Irene has not changed her mind. She believes that we compare the wrong things: we count the minutes, but not what we can do with them. They are already planning the next race, to Lisbon. This time Marc wants to go by bike."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who reached their aunt's house first?",
+    "o": [
+     "Marc",
+     "Irene",
+     "They arrived together",
+     "The text doesn't say"
+    ],
+    "w": "“Marc won.” Llegó una hora y media antes."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Irene's train left from the city centre.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "w": "“It left from the city centre.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What made Marc's trip more expensive?",
+    "o": [
+     "Transport to the airport and food",
+     "Paying for his suitcase",
+     "A taxi in Paris",
+     "Changing his flight"
+    ],
+    "w": "Gastó más por “the bus to the airport and an overpriced sandwich”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “costing too much”.",
+    "a": [
+     "overpriced"
+    ],
+    "w": "Over- significa «demasiado»: overpriced, overcrowded, overslept.",
+    "h": "Describe el bocadillo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Irene think?",
+    "o": [
+     "How you spend the journey matters too.",
+     "The train is always faster in the end.",
+     "Planes should be banned for short trips.",
+     "Marc didn't win fairly."
+    ],
+    "w": "Cree que “we count the minutes, but not what we can do with them”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The honest shop assistant",
+  "lines": [
+   [
+    "m",
+    "Good afternoon. Can I help you?"
+   ],
+   [
+    "f",
+    "I hope so. I need a laptop for school, and I can't decide between these two."
+   ],
+   [
+    "m",
+    "Well, the silver one is much faster, but it's also two hundred pounds more expensive."
+   ],
+   [
+    "f",
+    "That's quite a lot. What about the battery?"
+   ],
+   [
+    "m",
+    "The black one is actually better. It lasts about twelve hours, whereas the silver one only lasts eight."
+   ],
+   [
+    "f",
+    "Really? I expected the expensive one to be better at everything."
+   ],
+   [
+    "m",
+    "Not always. The silver one has far more power, so that people can edit films on it. Do you edit videos?"
+   ],
+   [
+    "f",
+    "Hardly ever. I mostly write essays and watch series, although I'd like to learn to code."
+   ],
+   [
+    "m",
+    "You don't need a powerful computer for that. To be honest, the cheaper it is, the less you'll worry about carrying it around."
+   ],
+   [
+    "f",
+    "You're not a very good salesman, are you?"
+   ],
+   [
+    "m",
+    "Maybe not, but my customers come back. The black one, then?"
+   ],
+   [
+    "f",
+    "The black one. And I'll spend the difference on a decent backpack."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much more does the silver laptop cost?",
+    "o": [
+     "£200",
+     "£100",
+     "£120",
+     "£800"
+    ],
+    "w": "“It's also two hundred pounds more expensive.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the girl mostly use a computer for?",
+    "o": [
+     "Writing essays and watching series",
+     "Editing films",
+     "Coding",
+     "Playing games"
+    ],
+    "w": "“I mostly write essays and watch series.” Programar es algo que le gustaría aprender."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The battery of the black laptop lasts about ___ hours.",
+    "a": [
+     "twelve",
+     "12"
+    ],
+    "w": "“It lasts about twelve hours, whereas the silver one only lasts eight.”",
+    "h": "Cuidado: el dependiente da dos cifras."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does the assistant recommend the cheaper laptop?",
+    "o": [
+     "It is enough for what she does.",
+     "It is the last one in the shop.",
+     "It is newer than the other one.",
+     "It is better for editing videos."
+    ],
+    "w": "Para lo que ella hace, “you don't need a powerful computer”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she say he isn't a very good salesman?",
+    "o": [
+     "He is persuading her to spend less.",
+     "He doesn't know the products.",
+     "He is being rude to her.",
+     "He has forgotten the prices."
+    ],
+    "w": "Es una broma: un vendedor suele recomendar lo más caro, y él hace lo contrario."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be a far cry from",
+   "p": "bi ə ˌfɑː ˈkraɪ frəm",
+   "m": "no parecerse en nada a",
+   "x": "The hotel turned out to [be a far cry from] the photos.",
+   "i": "be very different from",
+   "c": [
+    0.2,
+    4.71
+   ]
+  },
+  {
+   "e": "second to none",
+   "p": "ˌsekənd tə ˈnʌn",
+   "m": "insuperable",
+   "x": "My grandmother's soup is [second to none].",
+   "i": "the best",
+   "c": [
+    5.16,
+    9.46
+   ]
+  },
+  {
+   "e": "on the other hand",
+   "p": "ɒn ði ˈʌðə hænd",
+   "m": "por otra parte",
+   "x": "It's expensive. [On the other hand], it will last for years.",
+   "i": "but",
+   "c": [
+    9.91,
+    15.28
+   ]
+  },
+  {
+   "e": "at the end of the day",
+   "p": "ət ði ˌend əv ðə ˈdeɪ",
+   "m": "al fin y al cabo",
+   "x": "[At the end of the day], it's your decision.",
+   "i": "in conclusion",
+   "c": [
+    15.73,
+    19.67
+   ]
+  },
+  {
+   "e": "nothing to write home about",
+   "p": "ˌnʌθɪŋ tə ˌraɪt ˈhəʊm əˌbaʊt",
+   "m": "nada del otro mundo",
+   "x": "The film was OK, but [nothing to write home about].",
+   "i": "not very special",
+   "c": [
+    20.12,
+    25.12
+   ]
+  },
+  {
+   "e": "cost an arm and a leg",
+   "p": "ˌkɒst ən ˌɑːm ən ə ˈleɡ",
+   "m": "costar un ojo de la cara",
+   "x": "Those trainers [cost an arm and a leg].",
+   "i": "be very expensive",
+   "c": [
+    25.57,
+    30.14
+   ]
+  },
+  {
+   "e": "a drop in the ocean",
+   "p": "ə ˌdrɒp ɪn ði ˈəʊʃn",
+   "m": "una gota en el océano",
+   "x": "One tree is [a drop in the ocean], but it's a start.",
+   "i": "a very small amount",
+   "c": [
+    30.59,
+    35.24
+   ]
+  },
+  {
+   "e": "few and far between",
+   "p": "ˌfjuː ən ˌfɑː bɪˈtwiːn",
+   "m": "muy escasos",
+   "x": "Good cafés are [few and far between] in this area.",
+   "i": "not common",
+   "c": [
+    35.69,
+    40.51
+   ]
+  },
+  {
+   "e": "more often than not",
+   "p": "ˌmɔːr ˌɒfn ðən ˈnɒt",
+   "m": "la mayoría de las veces",
+   "x": "[More often than not], the simplest answer is the right one.",
+   "i": "usually",
+   "c": [
+    40.96,
+    46.09
+   ]
+  },
+  {
+   "e": "as a matter of fact",
+   "p": "əz ə ˌmætər əv ˈfækt",
+   "m": "de hecho",
+   "x": "I'm not bored. [As a matter of fact], I'm having a great time.",
+   "i": "actually",
+   "c": [
+    46.54,
+    52.08
+   ]
+  },
+  {
+   "e": "get your money's worth",
+   "p": "ˌɡet jɔː ˈmʌniz wɜːθ",
+   "m": "sacarle partido a lo que pagas",
+   "x": "Stay until closing time to [get your money's worth].",
+   "i": "receive good value",
+   "c": [
+    52.53,
+    56.75
+   ]
+  },
+  {
+   "e": "the best of both worlds",
+   "p": "ðə ˌbest əv ˌbəʊθ ˈwɜːldz",
+   "m": "lo mejor de cada cosa",
+   "x": "Living near the city but by the sea is [the best of both worlds].",
+   "i": "the advantages of two things",
+   "c": [
+    57.2,
+    62.84
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you prefer shopping at a mall or online?",
+  "who": "Stacy, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-024-STACY-AUSTRALIA-SHOPPING.htm",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Stacy prefer to shop?",
+    "o": [
+     "Online",
+     "At a shopping centre",
+     "At street markets",
+     "She hates shopping"
+    ],
+    "w": "Prefiere comprar por internet, sin dudarlo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why doesn't she need to try clothes on?",
+    "o": [
+     "She buys from shops where she knows her size.",
+     "She always returns what she doesn't like.",
+     "She only buys clothes for other people.",
+     "She prefers very large clothes."
+    ],
+    "w": "Compra en tiendas concretas cuyas tallas ya conoce. Try on = probarse."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "She says that online shopping is now “a thing”. What does that mean?",
+    "o": [
+     "It is something common today.",
+     "It is a physical object.",
+     "It is a problem.",
+     "It is a secret."
+    ],
+    "w": "Be a thing: existir y ser habitual. Es informal: úsalo al hablar, no en un writing formal."
+   }
+  ]
+ }
+}

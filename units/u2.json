@@ -365,6 +365,7 @@
  "vocab": [
   {
    "e": "think outside the box",
+   "p": "ˌθɪŋk aʊtˌsaɪd ðə ˈbɒks",
    "m": "pensar de forma original",
    "x": "To solve this puzzle you need to [think outside the box].",
    "i": "be creative",
@@ -375,6 +376,7 @@
   },
   {
    "e": "weigh up the pros and cons",
+   "p": "ˌweɪ ʌp ðə ˌprəʊz ən ˈkɒnz",
    "m": "sopesar ventajas e inconvenientes",
    "x": "Before you decide, [weigh up the pros and cons].",
    "i": "think about it",
@@ -385,6 +387,7 @@
   },
   {
    "e": "be on the fence",
+   "p": "bi ˌɒn ðə ˈfens",
    "m": "estar indeciso",
    "x": "You can't [be on the fence] forever: make a decision.",
    "i": "not know what to choose",
@@ -395,6 +398,7 @@
   },
   {
    "e": "take it for granted",
+   "p": "ˌteɪk ɪt fə ˈɡrɑːntɪd",
    "m": "darlo por hecho, no valorarlo",
    "x": "We have clean water, but we often [take it for granted].",
    "i": "think it is normal",
@@ -405,6 +409,7 @@
   },
   {
    "e": "play it by ear",
+   "p": "ˌpleɪ ɪt baɪ ˈɪə",
    "m": "improvisar sobre la marcha",
    "x": "I haven't made any plans, so let's just [play it by ear].",
    "i": "improvise",
@@ -415,6 +420,7 @@
   },
   {
    "e": "a blessing in disguise",
+   "p": "ə ˌblesɪŋ ɪn dɪsˈɡaɪz",
    "m": "no hay mal que por bien no venga",
    "x": "Missing that flight was [a blessing in disguise]: I met my best friend at the airport.",
    "i": "something good in the end",
@@ -425,6 +431,7 @@
   },
   {
    "e": "bite the bullet",
+   "p": "ˌbaɪt ðə ˈbʊlɪt",
    "m": "hacer de tripas corazón",
    "x": "I hate the dentist, but I'll have to [bite the bullet] and go.",
    "i": "do something unpleasant",
@@ -435,6 +442,7 @@
   },
   {
    "e": "miss the boat",
+   "p": "ˌmɪs ðə ˈbəʊt",
    "m": "perder la oportunidad",
    "x": "Apply today or you'll [miss the boat].",
    "i": "be too late",
@@ -445,6 +453,7 @@
   },
   {
    "e": "better safe than sorry",
+   "p": "ˌbetə ˌseɪf ðən ˈsɒri",
    "m": "más vale prevenir que curar",
    "x": "Take an umbrella: [better safe than sorry].",
    "i": "be careful",
@@ -455,6 +464,7 @@
   },
   {
    "e": "have second thoughts",
+   "p": "ˌhæv ˌsekənd ˈθɔːts",
    "m": "empezar a dudar de una decisión",
    "x": "I agreed to sing, but now I'm starting to [have second thoughts].",
    "i": "not be sure now",
@@ -465,6 +475,7 @@
   },
   {
    "e": "go the extra mile",
+   "p": "ˌɡəʊ ði ˌekstrə ˈmaɪl",
    "m": "hacer un esfuerzo adicional",
    "x": "Good teachers always [go the extra mile] for their students.",
    "i": "work more than necessary",
@@ -475,6 +486,7 @@
   },
   {
    "e": "cross that bridge when we come to it",
+   "p": "ˌkrɒs ðæt ˈbrɪdʒ wen wi ˈkʌm tu ɪt",
    "m": "ya nos preocuparemos cuando llegue el momento",
    "x": "What if we lose? We'll [cross that bridge when we come to it].",
    "i": "think about it later",

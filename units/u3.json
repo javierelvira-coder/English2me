@@ -334,6 +334,7 @@
  "vocab": [
   {
    "e": "raise awareness",
+   "p": "ˌreɪz əˈweənəs",
    "m": "concienciar",
    "x": "The campaign wants to [raise awareness] of climate change.",
    "i": "make people know about it",
@@ -344,6 +345,7 @@
   },
   {
    "e": "state-of-the-art",
+   "p": "ˌsteɪt əv ði ˈɑːt",
    "m": "de última generación",
    "x": "The hospital has [state-of-the-art] equipment.",
    "i": "very modern",
@@ -354,6 +356,7 @@
   },
   {
    "e": "jump to conclusions",
+   "p": "ˌdʒʌmp tə kənˈkluːʒnz",
    "m": "sacar conclusiones precipitadas",
    "x": "Listen to both sides before you [jump to conclusions].",
    "i": "think something too fast",
@@ -364,6 +367,7 @@
   },
   {
    "e": "take it with a pinch of salt",
+   "p": "ˌteɪk ɪt wɪð ə ˌpɪntʃ əv ˈsɔːlt",
    "m": "no creérselo del todo",
    "x": "It's only a rumour, so [take it with a pinch of salt].",
    "i": "don't believe everything",
@@ -374,6 +378,7 @@
   },
   {
    "e": "hit the headlines",
+   "p": "ˌhɪt ðə ˈhedlaɪnz",
    "m": "saltar a los titulares",
    "x": "The discovery is certain to [hit the headlines] tomorrow.",
    "i": "be in the news",
@@ -384,6 +389,7 @@
   },
   {
    "e": "the tip of the iceberg",
+   "p": "ðə ˌtɪp əv ði ˈaɪsbɜːɡ",
    "m": "solo la parte visible de un problema",
    "x": "These complaints are just [the tip of the iceberg].",
    "i": "a small part of the problem",
@@ -394,6 +400,7 @@
   },
   {
    "e": "play a key role in",
+   "p": "ˌpleɪ ə ˌkiː ˈrəʊl ɪn",
    "m": "desempeñar un papel clave en",
    "x": "Teachers [play a key role in] our education.",
    "i": "be important for",
@@ -404,6 +411,7 @@
   },
   {
    "e": "shed light on",
+   "p": "ˌʃed ˈlaɪt ɒn",
    "m": "arrojar luz sobre",
    "x": "The new study may [shed light on] the causes of the disease.",
    "i": "explain",
@@ -414,6 +422,7 @@
   },
   {
    "e": "it goes without saying that",
+   "p": "ɪt ˌɡəʊz wɪˌðaʊt ˈseɪɪŋ ðət",
    "m": "ni que decir tiene que",
    "x": "[It goes without saying that] honesty is essential.",
    "i": "obviously",
@@ -424,6 +433,7 @@
   },
   {
    "e": "a double-edged sword",
+   "p": "ə ˌdʌbl edʒd ˈsɔːd",
    "m": "un arma de doble filo",
    "x": "Social media is [a double-edged sword]: it connects us, but it also distracts us.",
    "i": "good and bad",
@@ -434,6 +444,7 @@
   },
   {
    "e": "by and large",
+   "p": "ˌbaɪ ən ˈlɑːdʒ",
    "m": "en términos generales",
    "x": "There were a few problems, but [by and large] the trip was a success.",
    "i": "in general",
@@ -444,6 +455,7 @@
   },
   {
    "e": "at the cutting edge",
+   "p": "ət ðə ˌkʌtɪŋ ˈedʒ",
    "m": "a la vanguardia",
    "x": "This laboratory is [at the cutting edge] of robotics.",
    "i": "very advanced",
