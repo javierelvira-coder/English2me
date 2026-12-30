@@ -599,5 +599,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1052708237?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "settle",
+   "p": "ˈsetl",
+   "m": "establecerse, instalarse",
+   "d": "to go and live in a place permanently",
+   "x": "After years of travelling, they [settled] in Leeds.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.95
+   ]
+  },
+  {
+   "e": "puzzling",
+   "p": "ˈpʌzlɪŋ",
+   "m": "desconcertante",
+   "d": "hard to understand or explain",
+   "x": "Her sudden change of mind was [puzzling].",
+   "g": 1,
+   "c": [
+    1.33,
+    2.2
+   ]
+  },
+  {
+   "e": "homesick",
+   "p": "ˈhəʊmsɪk",
+   "m": "que echa de menos su casa",
+   "d": "unhappy because you are away from home",
+   "x": "I felt [homesick] during my first week abroad.",
+   "g": 1,
+   "c": [
+    2.58,
+    3.36
+   ]
+  },
+  {
+   "e": "hold up",
+   "p": "ˌhəʊld ˈʌp",
+   "m": "sostenerse, resistir un examen",
+   "d": "to remain true or strong when it is tested",
+   "x": "His version of events did not [hold up] in court.",
+   "g": 1,
+   "c": [
+    3.74,
+    4.69
+   ]
+  },
+  {
+   "e": "cope with",
+   "p": "ˈkəʊp wɪð",
+   "m": "sobrellevar, manejar",
+   "d": "to deal successfully with something difficult",
+   "x": "She has learnt to [cope with] pressure.",
+   "g": 1,
+   "c": [
+    5.07,
+    5.81
+   ]
+  },
+  {
+   "e": "curate",
+   "p": "kjʊəˈreɪt",
+   "m": "seleccionar qué mostrar",
+   "d": "to choose carefully what other people will see",
+   "x": "They [curate] every photo they post online.",
+   "g": 1,
+   "c": [
+    6.19,
+    7.02
+   ]
+  },
+  {
+   "e": "unmoved",
+   "p": "ˌʌnˈmuːvd",
+   "m": "impasible",
+   "d": "not affected by what others feel or say",
+   "x": "He remained [unmoved] by their complaints.",
+   "g": 1,
+   "c": [
+    7.4,
+    8.42
+   ]
+  },
+  {
+   "e": "abandon",
+   "p": "əˈbændən",
+   "m": "abandonar, renunciar a",
+   "d": "to stop doing or supporting something before it is finished",
+   "x": "Bad weather forced them to [abandon] the climb.",
+   "g": 2,
+   "c": [
+    8.8,
+    9.64
+   ]
+  },
+  {
+   "e": "inherit",
+   "p": "ɪnˈherɪt",
+   "m": "heredar",
+   "d": "to receive money or property from someone who has died",
+   "x": "She will [inherit] her aunt's flat.",
+   "c": [
+    10.02,
+    10.95
+   ]
+  },
+  {
+   "e": "attic",
+   "p": "ˈætɪk",
+   "m": "desván",
+   "d": "a room or space just under the roof of a house",
+   "x": "We keep the Christmas decorations in the [attic].",
+   "c": [
+    11.33,
+    11.99
+   ]
+  },
+  {
+   "e": "contradictory",
+   "p": "ˌkɒntrəˈdɪktəri",
+   "m": "contradictorio",
+   "d": "saying two things that cannot both be true",
+   "x": "The two witnesses gave [contradictory] accounts.",
+   "c": [
+    12.37,
+    13.42
+   ]
+  },
+  {
+   "e": "unsettling",
+   "p": "ʌnˈsetlɪŋ",
+   "m": "inquietante",
+   "d": "making you feel slightly worried or uneasy",
+   "x": "There was an [unsettling] silence in the house.",
+   "c": [
+    13.8,
+    14.79
+   ]
+  },
+  {
+   "e": "recall",
+   "p": "rɪˈkɔːl",
+   "m": "recordar, rememorar",
+   "d": "to bring something back into your mind",
+   "x": "I cannot [recall] where we first met.",
+   "c": [
+    15.17,
+    16.12
+   ]
+  },
+  {
+   "e": "utterly",
+   "p": "ˈʌtəli",
+   "m": "completamente",
+   "d": "completely; used to make a word stronger",
+   "x": "The plan was [utterly] ridiculous.",
+   "c": [
+    16.5,
+    17.2
+   ]
+  },
+  {
+   "e": "witness",
+   "p": "ˈwɪtnəs",
+   "m": "testigo",
+   "d": "a person who sees something happen, especially a crime",
+   "x": "The police are looking for a [witness] to the accident.",
+   "c": [
+    17.58,
+    18.43
+   ]
+  }
+ ]
 }

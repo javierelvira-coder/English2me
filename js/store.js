@@ -4,7 +4,9 @@ import {PATHS,PATH} from './paths.js';
 // Unidades publicadas de un path, en orden, y de todos.
 export const made=p=>p.units.map(u=>u[3]).filter(Boolean);
 export const UNITS=PATHS.flatMap(made);
-export const SECTIONS={grammar:['Gramática','g'],reading:['Reading','r'],listening:['Listening','l'],video:['Vídeo','w'],words:['Expresiones','v']};
+export const SECTIONS={grammar:['Gramática','g'],reading:['Reading','r'],listening:['Listening','l'],video:['Vídeo','w'],words:['Expresiones','v'],cards:['Vocabulario','c']};
+// Las tarjetas de vocabulario van llegando por unidades: la sección solo sale donde ya hay palabras.
+export const sections=u=>Object.entries(SECTIONS).filter(([k])=>k!='cards'||U[u].words);
 export const LEVELS=[0,300,800,1600,2800,4500,7000];
 export const U={},IT={};
 export const S={p:null,key:null};
@@ -53,7 +55,7 @@ export const levelOf=x=>{let n=0;while(LEVELS[n+1]&&x>=LEVELS[n+1])n++;return{n:
 export const streak=()=>{let n=0,o=today()>=30?0:-1;while(xp(k=>k==day(o))>=30){n++;o--}return n};
 export const items=(u,f=()=>1)=>Object.values(IT).filter(i=>(!u||i.u==u)&&f(i));
 export const done=i=>S.p.i[i.id]?.r>0;
-export const mastery=(u,s)=>{const a=items(u,i=>i.s==s),n=a.filter(done).length,need=Math.ceil(a.length*.8);return{n,need,won:n>=need}};
+export const mastery=(u,s)=>{const a=items(u,i=>i.s==s&&i.k!='c'),n=a.filter(done).length,need=Math.ceil(a.length*.8);return{n,need,won:n>=need}};
 export const stars=u=>[1,2,3].map(s=>mastery(u,s).won);
 export const allStars=()=>UNITS.reduce((a,u)=>a+stars(u).filter(Boolean).length,0);
 // ---------- paths
@@ -65,8 +67,9 @@ export const choose=id=>{S.p.pt.a=id;S.p.pt.at=Date.now();keep()};
 export const read=id=>{(S.p.pt.s[id]??={}).v=1;keep()};
 export const postpone=u=>{S.p.pt.l[u]=1;keep()};
 export const tried=i=>!!S.p.i[i.id];
-// Lo que cuenta para superar una unidad: todo menos el vídeo, que depende de otra web.
-export const core=u=>items(u,i=>i.k!='w');
+// Lo que cuenta para superar una unidad: todo menos el vídeo, que depende de otra web, y las tarjetas, que son práctica libre.
+export const core=u=>items(u,i=>!'wc'.includes(i.k));
+export const canCards=u=>review()||where(u).p==path()&&opened(u);
 export const need=u=>Math.ceil(core(u).length*.8);
 export const passed=u=>{const a=core(u);return a.every(tried)&&a.filter(done).length>=need(u)};
 export const beaten=p=>!!S.p.pt.s[p.id]?.ok;
@@ -97,7 +100,7 @@ export function now(p=path()){const a=made(p),old=x=>x.sort((x,y)=>ready(y)-read
 export const share=p=>{const a=made(p);return a.length?a.reduce((n,u)=>n+core(u).filter(done).length/core(u).length,0)/p.units.length:0};
 export const lastOf=p=>{const a=made(p);return Math.max(0,...Object.entries(S.p.i).filter(([k])=>a.includes(k.split('-')[0])).map(([,e])=>e.t))};
 // ¿Se puede entrar ya en una sección con ejercicios? La teoría y las expresiones están siempre abiertas.
-export function reach(u,k){if(review())return true;const c=SECTIONS[k][1];if('gv'.includes(c)||items(u,i=>i.k==c).some(tried))return true;if(where(u).p!=path()||!opened(u))return false;
+export function reach(u,k){if(review())return true;const c=SECTIONS[k][1];if('gvc'.includes(c)||items(u,i=>i.k==c).some(tried))return true;if(where(u).p!=path()||!opened(u))return false;
  if(k=='video'||S.p.pt.l[u]&&k=='listening')return true;const w=now();return w.u==u&&w.k==k}
 // Gramática y expresiones ya vistas del path activo: de ahí salen el reto del día y los retos entre usuarios.
 export const seen=()=>{const a=made(path()||{units:[]});return items(0,i=>a.includes(i.u)&&'gv'.includes(i.k)&&tried(i))};
@@ -124,11 +127,14 @@ const initials=s=>s.split(' ').map(w=>w.length<3?w:w[0]+'…').join(' ');
 const RAW={};
 export const addUnit=(d,en)=>{RAW[d.id]={d,en}};
 // Contenido en el idioma elegido. En inglés, units/en/ sustituye solo las explicaciones, pistas y significados.
-export const loadUnits=()=>{Object.assign(SECTIONS.grammar,[L('Gramática','Grammar')]);Object.assign(SECTIONS.video,[L('Vídeo','Video')]);Object.assign(SECTIONS.words,[L('Expresiones','Expressions')]);
+export const loadUnits=()=>{Object.assign(SECTIONS.grammar,[L('Gramática','Grammar')]);Object.assign(SECTIONS.video,[L('Vídeo','Video')]);Object.assign(SECTIONS.words,[L('Expresiones','Expressions')]);Object.assign(SECTIONS.cards,[L('Vocabulario','Vocabulary')]);
  for(const u of UNITS){const{d,en}=RAW[u],q=(a,b)=>a.map((x,i)=>{const[w,h]=[b[i]].flat();return{...x,w,...(x.h?{h}:{})}});
   loadUnit(L(d,{...d,topic:en.topic,theory:d.theory.map((x,i)=>({...x,...en.theory[i]})),grammar:q(d.grammar,en.grammar),reading:{...d.reading,qs:q(d.reading.qs,en.reading)},listening:{...d.listening,qs:q(d.listening.qs,en.listening)},video:{...d.video,who:en.who,qs:q(d.video.qs,en.video)},vocab:d.vocab.map((x,i)=>({...x,m:en.vocab[i]}))}))}};
+// Una palabra es un solo ejercicio con dos formas: elegir el significado o escribirla en inglés. En la app en inglés, el significado es la definición.
+export const written=it=>{const v=U[it.u].words[+it.id.match(/c(\d+)/)[1]],m=L(v.m,v.d),n=v.e.replace(/ /g,'').length;return{...it,s:2,t:'gap',q:L(`¿Cómo se dice «${m}»?`,`Which word means “${m}”?`),sub:`${L('Pista','Clue')}: ${initials(v.e)}`,a:[v.e,'to '+v.e],h:L(`Tiene ${n} letras. Revisa la ortografía.`,`It has ${n} letters. Check your spelling.`)}};
 const loadUnit=d=>{const u=d.id;U[u]=d;const add=(k,a)=>(a||[]).forEach((q,n)=>{const id=`${u}-${k}${n}`;IT[id]={...q,id,u,k}});
  add('g',d.grammar);add('r',d.reading.qs);add('l',d.listening.qs);add('w',d.video?.qs);
+ d.words?.forEach((v,n)=>{const id=`${u}-c${n}`,o=d.words.map(w=>L(w.m,w.d));IT[id]={u,k:'c',id,s:1,t:'mc',p:v.p,q:L(`¿Qué significa <i lang="en">${v.e}</i>?`,`What does <i lang="en">${v.e}</i> mean?`),o:[o[n],...[4,7,11].map(z=>o[(n+z)%o.length])],w:`<i lang="en">${v.e}</i>: ${o[n]}. <i lang="en">${v.x.replace(/[\[\]]/g,'')}</i>`}});
  d.vocab.forEach((v,n)=>{const bl=v.x.match(/\[(.+?)\]/)[1],b={u,k:'v',p:v.p,w:`<i lang="en">${v.e}</i>: ${v.m}. <i lang="en">${v.x.replace(/[\[\]]/g,'')}</i>`},id=`${u}-v${n}-`,a=[...new Set([v.e,bl,...(v.a||[])])],c=bl.split(' ').length;
   IT[id+1]={...b,id:id+1,s:1,t:'mc',q:L(`¿Cómo se dice «${v.m}»?`,`Which expression means “${v.m}”?`),o:[v.e,...[3,6,9].map(z=>d.vocab[(n+z)%d.vocab.length].e)]};
   IT[id+2]={...b,id:id+2,s:2,t:'gap',q:v.x.replace(/\[.+?\]/,'___'),sub:`${v.m} · ${initials(bl)}`,a,h:L(`Tiene ${c} ${c>1?'palabras':'palabra'}. Revisa la ortografía.`,`It has ${c} ${c>1?'words':'word'}. Check your spelling.`)};
