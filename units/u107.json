@@ -1,0 +1,591 @@
+{
+ "id": "u107",
+ "title": "Beyond the exam",
+ "topic": "Reto: textos de divulgación cercanos al C1",
+ "theory": [
+  {
+   "t": "Leer ciencia: hechos, hipótesis y opiniones",
+   "p": "Hecho: Researchers found that… Hipótesis: It may be that…, One possible explanation is… Opinión: It is worrying that… El grado de certeza está en los verbos: show, suggest, claim.",
+   "x": [
+    "The data suggest a link, but they do not prove it."
+   ],
+   "w": "Leer suggest como demuestra ✗. Suggest = apunta a, sin probarlo."
+  },
+  {
+   "t": "Frases largas: encontrar el esqueleto",
+   "p": "Busca primero sujeto y verbo principal; lo demás son añadidos entre comas, relativas o participios. The birds, tagged in May by a team from Oslo, returned.",
+   "x": [
+    "The bees studied by the team learned to count. (sujeto: the bees; verbo: learned)"
+   ],
+   "w": "Tomar studied por el verbo principal ✗. Es un participio: que fueron estudiadas."
+  },
+  {
+   "t": "Nominalización y pasiva: el tono científico",
+   "p": "People discovered it → its discovery. We measured it → It was measured. Con preposición: the discovery of, a rise in, research into.",
+   "x": [
+    "The discovery of the fossil was announced in June."
+   ],
+   "w": "the discover of the fossil ✗. Nombre: the discovery."
+  },
+  {
+   "t": "Relacionar ideas en un texto académico",
+   "p": "Whereas y while contrastan; thus y hence concluyen; provided that condiciona; the more… the more… relaciona dos cambios. This, that y such recogen lo anterior.",
+   "x": [
+    "The ice melts, and this process speeds up every year.",
+    "Hence the concern."
+   ],
+   "w": "No saber a qué se refiere this ✗. Mira siempre la frase anterior."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Which verb shows the least certainty? “The results ___ a link.”",
+   "o": [
+    "suggest",
+    "prove",
+    "demonstrate",
+    "confirm"
+   ],
+   "w": "Suggest apunta, no demuestra.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The whales ___ last year by the team have come back.",
+   "o": [
+    "tagged",
+    "were tagged",
+    "tagging",
+    "have tagged"
+   ],
+   "w": "Participio = that were tagged.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The ___ of the planet was announced in 2016.",
+   "o": [
+    "discovery",
+    "discover",
+    "discovering of",
+    "discovered"
+   ],
+   "w": "Detrás de the, un nombre.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Adults sleep eight hours, ___ babies sleep sixteen.",
+   "o": [
+    "whereas",
+    "hence",
+    "thus",
+    "provided"
+   ],
+   "w": "Contraste: whereas.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Scientists discovered the fossil in Kenya.",
+   "st": "The fossil",
+   "a": [
+    "was discovered in kenya"
+   ],
+   "w": "Pasiva en pasado.",
+   "h": "Usa was discovered.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The bees which were studied by the team could count.",
+   "st": "The bees studied",
+   "a": [
+    "by the team could count"
+   ],
+   "w": "Relativa reducida: studied by.",
+   "h": "Quita which were.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "There has been a sharp rise ___ temperatures.",
+   "a": [
+    "in"
+   ],
+   "w": "A rise in + lo que sube.",
+   "h": "Preposición de dos letras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "If you sleep less, you remember less.",
+   "st": "The less you sleep,",
+   "a": [
+    "the less you remember",
+    "the less you'll remember"
+   ],
+   "w": "The less…, the less…",
+   "h": "Repite the less.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People think that crows recognise faces.",
+   "st": "Crows",
+   "a": [
+    "are thought to recognise faces",
+    "are thought to recognize faces"
+   ],
+   "w": "Sujeto + are thought to.",
+   "h": "Usa are thought to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It is possible that the asteroid caused the change.",
+   "st": "The asteroid",
+   "a": [
+    "may have caused the change",
+    "might have caused the change",
+    "could have caused the change"
+   ],
+   "w": "May have + participio.",
+   "h": "Usa may have.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They measured the ice, and then they left.",
+   "st": "Having",
+   "a": [
+    "measured the ice, they left"
+   ],
+   "w": "Having + participio.",
+   "h": "Usa measured.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The temperature rose quickly, and this surprised everyone.",
+   "st": "The quick rise",
+   "a": [
+    "in temperature surprised everyone",
+    "in the temperature surprised everyone",
+    "in temperatures surprised everyone"
+   ],
+   "w": "Rise (verbo) → a rise in (nombre).",
+   "h": "Sigue con in.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The animal that forgets on purpose",
+  "text": [
+   "Every autumn, a grey squirrel buries several thousand nuts, one at a time, in several thousand different places. By spring it will have dug up a good many of them. The rest stay in the ground, and some of them become trees. For a long time this was regarded as a charming example of bad memory. More recent work suggests that it is nothing of the kind.",
+   "In a series of experiments carried out at the University of California, squirrels were given different types of nut in a fixed order. When they were allowed to collect them at a single spot, they didn't bury them just anywhere: they tended to place almonds with almonds and hazelnuts with hazelnuts, much as we might arrange a kitchen cupboard. Psychologists call this strategy “chunking”, and humans use it to remember telephone numbers. An animal that organises its shopping is hardly an animal with no memory.",
+   "Why, then, are so many nuts left behind? One possible explanation is that forgetting is a by-product of insurance. No squirrel can predict how long the winter will be, or how many of its stores will be robbed by its neighbours, which is a frequent occurrence. It is therefore safer to hide more than one could ever need. There is even evidence that squirrels pretend: watched by a rival, they will dig a hole, make a show of covering it, and carry the nut off in their cheeks.",
+   "The consequences are larger than the squirrel. Oaks cannot walk, and acorns are heavy; without somebody to carry them, a forest would hardly move at all. Whole woods have thus been planted by animals with no intention of planting anything. It may be unwise to draw a moral from this. Still, students who, the week after an exam, discover that half of what they had stored has vanished might take some comfort in the thought. It isn't necessarily lost. Some of it may simply be growing."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to recent research, squirrels leave nuts in the ground because they have a poor memory.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“More recent work suggests that it is nothing of the kind.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the experiments show?",
+    "o": [
+     "Squirrels group their food by type.",
+     "Squirrels prefer almonds to hazelnuts.",
+     "Squirrels can remember telephone numbers.",
+     "Squirrels bury nuts only when they are alone."
+    ],
+    "w": "“Almonds with almonds and hazelnuts with hazelnuts.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that is a SYNONYM of “common”.",
+    "a": [
+     "frequent"
+    ],
+    "w": "Frequent = frecuente: “a frequent occurrence”.",
+    "h": "Es un adjetivo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means the OPPOSITE of “sensible”.",
+    "a": [
+     "unwise"
+    ],
+    "w": "Unwise = imprudente: “It may be unwise to draw a moral”.",
+    "h": "Empieza por un-."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What comparison does the writer make at the end?",
+    "o": [
+     "Forgotten knowledge may still have an effect later.",
+     "Students should study in the same way as squirrels.",
+     "Exams make students forget everything they know.",
+     "Forests grow faster than the knowledge of students."
+    ],
+    "w": "Lo olvidado puede estar “growing”, como las nueces."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The night sky for beginners",
+  "lines": [
+   [
+    "m",
+    "So, Doctor Mbeki, my first question may sound silly. Why is the sky dark at night?"
+   ],
+   [
+    "f",
+    "It's one of the best questions there is. Think about it. If the universe were infinite, eternal and full of stars, wherever you looked you'd see one."
+   ],
+   [
+    "m",
+    "And the whole sky would be bright."
+   ],
+   [
+    "f",
+    "As bright as the sun. Astronomers worried about it for centuries."
+   ],
+   [
+    "m",
+    "So what's the answer?"
+   ],
+   [
+    "f",
+    "That the universe had a beginning. Light takes time to travel, so we can only see stars whose light has had time to reach us."
+   ],
+   [
+    "m",
+    "You mean that the darkness is…"
+   ],
+   [
+    "f",
+    "The part that hasn't arrived yet. Or that has been stretched so much that our eyes can't see it."
+   ],
+   [
+    "m",
+    "That's rather beautiful."
+   ],
+   [
+    "f",
+    "Interestingly, one of the first people to suggest something like it wasn't a scientist. It was Edgar Allan Poe."
+   ],
+   [
+    "m",
+    "The writer of horror stories?"
+   ],
+   [
+    "f",
+    "The very same. In 1848. He'd have made a terrible astronomer, but he had looked up and wondered."
+   ],
+   [
+    "m",
+    "Is that what you tell your students?"
+   ],
+   [
+    "f",
+    "I tell them that being puzzled isn't the opposite of knowing. It's how it starts."
+   ],
+   [
+    "m",
+    "And do you still look up?"
+   ],
+   [
+    "f",
+    "Every night. I walk into a lot of lamp posts."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What question do they discuss?",
+    "o": [
+     "Why it's dark at night",
+     "Why stars change colour",
+     "How far away the sun is",
+     "Who invented the telescope"
+    ],
+    "w": "“Why is the sky dark at night?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the darkness tell us, according to the doctor?",
+    "o": [
+     "That the universe isn't eternal",
+     "That there are very few stars",
+     "That the sun is getting colder",
+     "That our eyes are getting worse"
+    ],
+    "w": "“That the universe had a beginning.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Edgar Allan Poe wrote ___ stories.",
+    "a": [
+     "horror"
+    ],
+    "w": "“The writer of horror stories?”",
+    "h": "Dan miedo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does she mention Poe?",
+    "o": [
+     "Curiosity matters as much as training.",
+     "Writers know more than scientists.",
+     "He was an excellent astronomer.",
+     "He discovered several new stars."
+    ],
+    "w": "No era científico, pero “he had looked up and wondered”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does she mean by “being puzzled isn't the opposite of knowing”?",
+    "o": [
+     "Not understanding is the first step to learning.",
+     "Scientists are always sure about their answers.",
+     "Some questions will never have an answer.",
+     "Students ask questions that are too difficult."
+    ],
+    "w": "“It's how it starts”: el desconcierto es el comienzo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "a by-product",
+   "p": "ə ˈbaɪ ˌprɒdʌkt",
+   "m": "un efecto secundario, un subproducto",
+   "x": "Heat is [a by-product] of the process.",
+   "i": "something extra that comes out",
+   "c": [
+    0.2,
+    3.9
+   ]
+  },
+  {
+   "e": "nothing of the kind",
+   "p": "ˌnʌθɪŋ əv ðə ˈkaɪnd",
+   "m": "nada de eso",
+   "x": "They said it was easy; it was [nothing of the kind].",
+   "i": "completely different",
+   "c": [
+    4.35,
+    9.23
+   ]
+  },
+  {
+   "e": "broaden your mind",
+   "p": "ˌbrɔːdn jɔː ˈmaɪnd",
+   "m": "abrir la mente",
+   "x": "Reading can [broaden your mind].",
+   "i": "make you more open to ideas",
+   "c": [
+    9.68,
+    13.29
+   ]
+  },
+  {
+   "e": "the missing link",
+   "p": "ðə ˌmɪsɪŋ ˈlɪŋk",
+   "m": "el eslabón perdido",
+   "x": "This fossil could be [the missing link].",
+   "i": "the piece that completes the story",
+   "c": [
+    13.74,
+    17.69
+   ]
+  },
+  {
+   "e": "food for thought",
+   "p": "ˌfuːd fə ˈθɔːt",
+   "m": "algo que da que pensar",
+   "x": "Her talk gave us [food for thought].",
+   "i": "a lot to think about",
+   "c": [
+    18.14,
+    21.52
+   ]
+  },
+  {
+   "e": "be on the right track",
+   "p": "bi ɒn ðə ˌraɪt ˈtræk",
+   "m": "ir por buen camino",
+   "x": "The experiment shows that we must [be on the right track].",
+   "i": "be getting close to the answer",
+   "c": [
+    21.97,
+    26.82
+   ]
+  },
+  {
+   "e": "by chance",
+   "p": "baɪ ˈtʃɑːns",
+   "m": "por casualidad",
+   "x": "Penicillin was discovered [by chance].",
+   "i": "because of a lucky accident",
+   "c": [
+    27.27,
+    30.87
+   ]
+  },
+  {
+   "e": "the naked eye",
+   "p": "ðə ˌneɪkɪd ˈaɪ",
+   "m": "a simple vista",
+   "x": "You can see it with [the naked eye].",
+   "i": "no special equipment",
+   "c": [
+    31.32,
+    34.93
+   ]
+  },
+  {
+   "e": "a rule of thumb",
+   "p": "ə ˌruːl əv ˈθʌm",
+   "m": "una regla general, orientativa",
+   "x": "As [a rule of thumb], drink when you're thirsty.",
+   "i": "a simple guide",
+   "c": [
+    35.38,
+    39.12
+   ]
+  },
+  {
+   "e": "in the making",
+   "p": "ɪn ðə ˈmeɪkɪŋ",
+   "m": "en ciernes, gestándose",
+   "x": "She's a scientist [in the making].",
+   "i": "who's on her way to becoming one",
+   "c": [
+    39.57,
+    43.11
+   ]
+  },
+  {
+   "e": "stand the test of time",
+   "p": "ˌstænd ðə ˌtest əv ˈtaɪm",
+   "m": "resistir el paso del tiempo",
+   "x": "Few theories [stand the test of time].",
+   "i": "are still accepted a century later",
+   "c": [
+    43.56,
+    47.83
+   ]
+  },
+  {
+   "e": "take with it",
+   "p": "ˈteɪk wɪð ɪt",
+   "m": "llevarse consigo",
+   "x": "The storm may [take with it] every leaf.",
+   "i": "carry away",
+   "c": [
+    48.28,
+    52.08
+   ]
+  }
+ ],
+ "video": {
+  "title": "What industry will AI put out of business?",
+  "who": "Carla, de Sudáfrica, alrededor de 2 minutos",
+  "url": "https://elllo.org/video/C1ADV/C1-008-CARLA-AI-PUT-OUT-OF-BUSINESS.htm",
+  "embed": "https://player.vimeo.com/video/1043178948?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the speaker think about predictions on AI?",
+    "o": [
+     "Nobody knows enough to be certain.",
+     "They are usually completely right.",
+     "They are only made by journalists.",
+     "They come too late to be useful."
+    ],
+    "w": "Nadie sabe lo bastante para afirmarlo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which example from the past does the speaker give?",
+    "o": [
+     "Telephone operators",
+     "Taxi drivers",
+     "Factory workers",
+     "Shop assistants"
+    ],
+    "w": "Quienes conectaban las llamadas a mano."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does that example show?",
+    "o": [
+     "Jobs disappear, but the need behind them remains.",
+     "New technology always creates more jobs than before.",
+     "People stop needing contact when machines improve.",
+     "Old industries never change, whatever happens."
+    ],
+    "w": "El puesto quedó obsoleto, pero seguimos necesitando comunicarnos."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What will happen to most industries, in the speaker's view?",
+    "o": [
+     "They'll survive in a different form.",
+     "They'll disappear in a few years.",
+     "They'll stay exactly as they are.",
+     "They'll refuse to use AI."
+    ],
+    "w": "Existirán de alguna forma, con muchos cambios."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Something “obsolete” is…",
+    "o": [
+     "no longer used because something newer exists",
+     "very expensive to produce",
+     "difficult to understand",
+     "forbidden by law"
+    ],
+    "w": "Obsolete = obsoleto."
+   }
+  ]
+ }
+}

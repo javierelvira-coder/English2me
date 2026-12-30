@@ -1,0 +1,100 @@
+{
+ "id": "u110",
+ "topic": "Situation: trip, client visit and business lunch",
+ "who": "Rocio, from Colombia, about 1 minute",
+ "theory": [
+  {
+   "t": "Welcoming and being welcomed",
+   "p": "Did you have any trouble finding us? How was your trip? Can I get you anything? Answers: None at all, thank you. It was fine, thanks. First names come early: Please, call me Ana.",
+   "w": "Did you have a good travel? ✗. Travel is uncountable: a good trip or journey."
+  },
+  {
+   "t": "Conversation before business",
+   "p": "Safe topics: the trip, the city, food, the weekend. Avoid salaries, politics and health. To move on to work: Well, shall we get started? I know you're busy, so…",
+   "w": "How much do you earn? ✗. Too personal for a new contact."
+  },
+  {
+   "t": "At lunch: ordering, inviting, refusing",
+   "p": "What would you recommend? I'll have the… Is there anything you don't eat? Paying: This is on us. Let me get this. Refusing: It looks delicious, but I'm afraid I don't eat meat.",
+   "w": "I invite you ✗ (to say you're paying). Say: It's on me, or This is on us."
+  },
+  {
+   "t": "Saying goodbye and following up",
+   "p": "Thank you for having us. It's been a pleasure. We'll be in touch. The next day: It was a pleasure to meet you yesterday. As promised, I attach…",
+   "w": "Nice to meet you ✗ if you already know each other. Say: Nice to see you again."
+  }
+ ],
+ "grammar": [
+  "Have trouble + -ing.",
+  "It's on us = we're paying.",
+  "See again, not meet.",
+  "Travel is uncountable.",
+  [
+   "Thank you for + -ing.",
+   "It takes -ing."
+  ],
+  "As promised = as I said I would.",
+  "Local food makes nobody uncomfortable.",
+  [
+   "I'm afraid softens the refusal.",
+   "It is an adjective."
+  ],
+  [
+   "To be on somebody.",
+   "Three words."
+  ],
+  [
+   "What would you recommend?",
+   "Use would."
+  ],
+  [
+   "Would you like + to.",
+   "Use to see."
+  ],
+  [
+   "Shall we…? moves from greeting to work.",
+   "Continue with shall we."
+  ]
+ ],
+ "reading": [
+  "“I thought they were avoiding the subject.”",
+  "They “had read everything” and “had already chosen the model”.",
+  "They wanted to know “who would pick up the phone”.",
+  [
+   "Brochure: “wasn't in the brochure”.",
+   "It has photos and information."
+  ],
+  "What works in Liguria “may well fail in Zurich”."
+ ],
+ "listening": [
+  "“The taxi driver used to work here.”",
+  "“I thought I'd show you the workshop first.”",
+  [
+   "“Nobody had mentioned that it sparkles.”",
+   "It shines with small points of light."
+  ],
+  "She says something nice about the city and agrees to try the food.",
+  "Big Sandy was the cook, and he is looking at the canteen."
+ ],
+ "video": [
+  "Journalist.",
+  "At least two times every month.",
+  "Rocio loves it: new places, new people and new food.",
+  "To different cities in the country.",
+  "Unforgettable = impossible to forget."
+ ],
+ "vocab": [
+  "entertain a client with good meals",
+  "I'm paying",
+  "stop somewhere on a long trip",
+  "a plane that travels all night",
+  "travel so much that you're never home",
+  "do as the local people do",
+  "enjoy yourself while you're working",
+  "prepare for something later",
+  "ask your company to return what you paid",
+  "begin a relationship well",
+  "like somebody or something very much",
+  "arrange a date that may change"
+ ]
+}

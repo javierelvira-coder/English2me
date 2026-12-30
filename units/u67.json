@@ -1,0 +1,601 @@
+{
+ "id": "u67",
+ "title": "Could it be true?",
+ "topic": "Modales de deducción",
+ "theory": [
+  {
+   "t": "Must: casi seguro que sí",
+   "p": "Must + verbo sin to para sacar una conclusión: You've walked ten miles. You must be tired. No es una obligación.",
+   "x": [
+    "The lights are on. They must be at home."
+   ],
+   "w": "They must to be at home ✗. Sin to: They must be at home."
+  },
+  {
+   "t": "Can't: casi seguro que no",
+   "p": "El contrario de must es can't, no mustn't: That can't be Tom. He's in France.",
+   "x": [
+    "It can't be midnight already!",
+    "You can't be serious."
+   ],
+   "w": "That mustn't be Tom, he's in France ✗. Es una deducción: can't be."
+  },
+  {
+   "t": "Might, may y could: quizá",
+   "p": "Indican una posibilidad. Los tres sirven en afirmativo. En negativo, might not o may not (couldn't significa que es imposible).",
+   "x": [
+    "It might be a planet.",
+    "She may not know.",
+    "There could be another way."
+   ],
+   "w": "It could not be true, I'm not sure ✗. Quizá no: It might not be true."
+  },
+  {
+   "t": "Deducir sobre lo que ocurre ahora: be + -ing",
+   "p": "Para algo en marcha, modal + be + -ing: They must be sleeping. He might be working.",
+   "x": [
+    "Listen! Someone must be playing the piano.",
+    "She can't be studying: I can hear music."
+   ],
+   "w": "He must sleeping ✗. Falta be: He must be sleeping."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You haven't eaten all day. You ___ be hungry!",
+   "o": [
+    "must",
+    "can't",
+    "mustn't",
+    "might not"
+   ],
+   "w": "Conclusión casi segura: must.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It ___ be a ghost. Ghosts don't exist.",
+   "o": [
+    "can't",
+    "must",
+    "mustn't",
+    "could"
+   ],
+   "w": "Imposible: can't.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm not sure where Ann is. She ___ be in the library.",
+   "o": [
+    "might",
+    "must",
+    "can't",
+    "has"
+   ],
+   "w": "No es seguro: might.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Shh! The baby must ___.",
+   "o": [
+    "be sleeping",
+    "sleeping",
+    "to sleep",
+    "is sleeping"
+   ],
+   "w": "Must + be + -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "That ___ (impossible) be her brother. She's an only child.",
+   "a": [
+    "can't",
+    "cannot",
+    "couldn't",
+    "could not"
+   ],
+   "w": "Es imposible: can't be.",
+   "h": "No es mustn't.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The neighbours are shouting. They must ___ (have) an argument.",
+   "a": [
+    "be having"
+   ],
+   "w": "En marcha: must be having.",
+   "h": "Usa be y -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This painting is worth ten million. It ___ be a copy! The museum has checked it.",
+   "o": [
+    "can't",
+    "must",
+    "might",
+    "should"
+   ],
+   "w": "El museo lo ha comprobado: no puede ser.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Take a coat. It ___ cold up there, I don't know.",
+   "o": [
+    "could be",
+    "can't be",
+    "must to be",
+    "mustn't be"
+   ],
+   "w": "Posibilidad: could be.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure this is the right house.",
+   "st": "This",
+   "a": [
+    "must be the right house"
+   ],
+   "w": "I'm sure + sí = must.",
+   "h": "Usa must be.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure he isn't fifteen. He drives a car!",
+   "st": "He",
+   "a": [
+    "can't be fifteen",
+    "can't be 15"
+   ],
+   "w": "I'm sure + no = can't.",
+   "h": "Usa can't be.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Perhaps there is water on that planet.",
+   "st": "There",
+   "a": [
+    "might be water on that planet",
+    "may be water on that planet",
+    "could be water on that planet"
+   ],
+   "w": "Perhaps = might, may o could.",
+   "h": "Usa might be.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure they are watching us.",
+   "st": "They",
+   "a": [
+    "must be watching us"
+   ],
+   "w": "Must + be + -ing.",
+   "h": "Usa must be.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The stones that go for a walk",
+  "text": [
+   "In Death Valley, California, there is a dry lake called Racetrack Playa. The ground is flat and hard, and on it there are stones, some as heavy as a person. Behind many of them there is a long line in the mud, as if somebody had pushed them. But there are never any footprints. For almost a hundred years, visitors asked the same question: who, or what, is moving the stones?",
+   "“It must be the wind,” said some. “It can't be the wind,” said others. “A stone of three hundred kilos doesn't fly.” There were stranger ideas too. It could be magnetism. It might be animals. It may be students from a nearby university, who have too much free time. A few people were sure that it had to be aliens, although nobody could explain why aliens would be interested in stones.",
+   "In 2011, a group of researchers put fifteen stones with small GPS devices on the lake, and waited. One of them said it might be the most boring experiment in the history of science. Then, one sunny morning in December 2013, they were standing there when they heard the ice break.",
+   "That was the answer. On some winter nights, a little water on the lake freezes. In the morning, the thin ice breaks into huge pieces, and even a light wind can push them, very slowly, against the stones. It happens so rarely, and so slowly, that you could be looking straight at it and not notice. The stones weren't alone after all. They were just very, very patient."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was strange about the lines in the mud?",
+    "o": [
+     "There were no footprints near them.",
+     "They were always perfectly straight.",
+     "They appeared only at night.",
+     "They were made by cars."
+    ],
+    "w": "Parecía que alguien las empujaba, pero “there are never any footprints”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which explanation was correct?",
+    "o": [
+     "Ice and wind together",
+     "Magnetism",
+     "Students at night",
+     "Heavy rain"
+    ],
+    "w": "Las placas de hielo, movidas por el viento, empujan las piedras."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the writer think about the alien theory?",
+    "o": [
+     "It's a bit silly.",
+     "It's quite likely.",
+     "It's proved by science.",
+     "It's the oldest one."
+    ],
+    "w": "Bromea: “nobody could explain why aliens would be interested in stones”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “the marks that people leave when they walk”.",
+    "a": [
+     "footprints"
+    ],
+    "w": "Footprints = huellas: “never any footprints”.",
+    "h": "Palabra compuesta con foot."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why had nobody seen the stones move before?",
+    "o": [
+     "It happens rarely and very slowly.",
+     "It only happens in the dark.",
+     "Visitors were not allowed to go there.",
+     "The stones are too small to see."
+    ],
+    "w": "“It happens so rarely, and so slowly.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The light on the hill",
+  "lines": [
+   [
+    "f",
+    "Look! There's a light on the hill again. It's moving."
+   ],
+   [
+    "m",
+    "It must be a car."
+   ],
+   [
+    "f",
+    "It can't be a car. There's no road up there."
+   ],
+   [
+    "m",
+    "Then it might be somebody with a torch."
+   ],
+   [
+    "f",
+    "At three in the morning? For the fourth night this week?"
+   ],
+   [
+    "m",
+    "OK, that's a bit strange. It could be a drone."
+   ],
+   [
+    "f",
+    "A drone makes noise. Listen. Nothing."
+   ],
+   [
+    "m",
+    "Hmm. It's getting closer. It must be coming down the path."
+   ],
+   [
+    "f",
+    "I'm scared. Should we call someone?"
+   ],
+   [
+    "m",
+    "Wait. I can hear something. Is that… singing?"
+   ],
+   [
+    "f",
+    "Yes! That's a song my grandmother knows. It must be someone old."
+   ],
+   [
+    "m",
+    "Hello? Who's there?"
+   ],
+   [
+    "f",
+    "Oh! It's Mr Vidal, from the bakery! What's he carrying?"
+   ],
+   [
+    "m",
+    "A bucket. And a net. He must be looking for snails!"
+   ],
+   [
+    "f",
+    "Of course. It rained yesterday. Good evening, Mr Vidal!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why can't it be a car?",
+    "o": [
+     "There isn't a road on the hill.",
+     "It makes no noise.",
+     "It's too late.",
+     "The light is too small."
+    ],
+    "w": "“There's no road up there.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many nights have they seen the light this week?",
+    "o": [
+     "Four",
+     "Three",
+     "One",
+     "Seven"
+    ],
+    "w": "“For the fourth night this week.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The person on the hill was ___ a song.",
+    "a": [
+     "singing"
+    ],
+    "w": "“Is that… singing?”",
+    "h": "Se hace con la voz."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who was on the hill?",
+    "o": [
+     "A baker",
+     "A policeman",
+     "Her grandmother",
+     "A tourist"
+    ],
+    "w": "“Mr Vidal, from the bakery.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the rain help to explain it?",
+    "o": [
+     "Snails come out when it's wet.",
+     "The path is easier to walk.",
+     "Bakers don't work when it rains.",
+     "The bucket was full of water."
+    ],
+    "w": "Los caracoles salen con la lluvia."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "make sense",
+   "p": "ˌmeɪk ˈsens",
+   "m": "tener sentido",
+   "x": "This story doesn't [make sense].",
+   "i": "be clear and logical",
+   "c": [
+    0.2,
+    3.41
+   ]
+  },
+  {
+   "e": "solve a mystery",
+   "p": "ˌsɒlv ə ˈmɪstəri",
+   "m": "resolver un misterio",
+   "x": "The detective will [solve the mystery].",
+   "i": "find the answer to something strange",
+   "a": [
+    "solve a mystery"
+   ],
+   "c": [
+    3.86,
+    8.31
+   ]
+  },
+  {
+   "e": "have no idea",
+   "p": "ˌhæv nəʊ aɪˈdɪə",
+   "m": "no tener ni idea",
+   "x": "I [have no idea] who did it.",
+   "i": "not know at all",
+   "c": [
+    8.76,
+    11.85
+   ]
+  },
+  {
+   "e": "be sure about",
+   "p": "bi ˈʃʊər əˌbaʊt",
+   "m": "estar seguro de",
+   "x": "You need to [be sure about] this before you sign.",
+   "i": "have no doubt about",
+   "c": [
+    12.3,
+    17.1
+   ]
+  },
+  {
+   "e": "no way",
+   "p": "ˌnəʊ ˈweɪ",
+   "m": "ni hablar, imposible",
+   "x": "“Would you sleep in that house?” “[No way]!”",
+   "i": "Certainly not, never!",
+   "c": [
+    17.55,
+    21.77
+   ]
+  },
+  {
+   "e": "it turns out that",
+   "p": "ɪt ˌtɜːnz ˈaʊt ðət",
+   "m": "resulta que",
+   "x": "[It turns out that] the ghost was a cat.",
+   "i": "the surprising truth is",
+   "c": [
+    22.22,
+    26.97
+   ]
+  },
+  {
+   "e": "believe in ghosts",
+   "p": "bɪˌliːv ɪn ˈɡəʊsts",
+   "m": "creer en fantasmas",
+   "x": "Do you [believe in ghosts]?",
+   "i": "think that spirits are real",
+   "c": [
+    27.42,
+    30.65
+   ]
+  },
+  {
+   "e": "play a trick on",
+   "p": "ˌpleɪ ə ˈtrɪk ɒn",
+   "m": "gastar una broma a",
+   "x": "They wanted to [play a trick on] the teacher.",
+   "i": "do something funny to fool",
+   "c": [
+    31.1,
+    35.39
+   ]
+  },
+  {
+   "e": "look into",
+   "p": "ˌlʊk ˈɪntuː",
+   "m": "investigar",
+   "x": "The police will [look into] the case.",
+   "i": "try to find the facts about",
+   "c": [
+    35.84,
+    39.11
+   ]
+  },
+  {
+   "e": "fall into place",
+   "p": "ˌfɔːl ˌɪntə ˈpleɪs",
+   "m": "encajar todo",
+   "x": "When she showed me the photo, everything [fell into place].",
+   "i": "finally become clear, like a puzzle",
+   "a": [
+    "fall into place"
+   ],
+   "c": [
+    39.56,
+    45.05
+   ]
+  },
+  {
+   "e": "in the dark",
+   "p": "ɪn ðə ˈdɑːk",
+   "m": "a oscuras",
+   "x": "Cats can see well [in the dark].",
+   "i": "with no light",
+   "c": [
+    45.5,
+    49.1
+   ]
+  },
+  {
+   "e": "keep your eyes open",
+   "p": "ˌkiːp jɔːr ˈaɪz ˌəʊpən",
+   "m": "estar atento",
+   "x": "[Keep your eyes open]: there may be a clue.",
+   "i": "watch carefully for something",
+   "c": [
+    49.55,
+    54.7
+   ]
+  }
+ ],
+ "video": {
+  "title": "Would you like to have a dangerous job?",
+  "who": "Nev, de Canadá, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-039-Nevena-Dangerous-Job.htm",
+  "embed": "https://player.vimeo.com/video/782004344?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Would Nev like a dangerous job?",
+    "o": [
+     "No",
+     "Yes",
+     "Only for one day",
+     "Nev isn't sure"
+    ],
+    "w": "La respuesta es que no."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Nev's job?",
+    "o": [
+     "Kindergarten teacher",
+     "Firefighter",
+     "Doctor",
+     "Police officer"
+    ],
+    "w": "Trabaja en una escuela infantil."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why couldn't Nev do a dangerous job?",
+    "o": [
+     "It's hard for Nev to see people in pain.",
+     "It's too far from home.",
+     "It isn't paid well enough.",
+     "Nev is afraid of children."
+    ],
+    "w": "Es muy sensible y sufre si ve a alguien con dolor."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How does Nev feel about the job?",
+    "o": [
+     "Nev loves it.",
+     "Nev hates it.",
+     "Nev finds it boring.",
+     "Nev wants to change it."
+    ],
+    "w": "Le encanta su trabajo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Something that you do “on a daily basis” happens…",
+    "o": [
+     "every day",
+     "once a week",
+     "at night",
+     "only at weekends"
+    ],
+    "w": "On a daily basis = a diario."
+   }
+  ]
+ }
+}

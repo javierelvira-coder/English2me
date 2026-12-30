@@ -1,0 +1,600 @@
+{
+ "id": "u105",
+ "title": "Aiming higher",
+ "topic": "Reto: condicionales mixtos y transformaciones difíciles",
+ "theory": [
+  {
+   "t": "Condicional mixto: pasado con efecto en el presente",
+   "p": "If + past perfect, would + verbo. If I had slept (anoche), I wouldn't be tired (ahora). Cada parte lleva el tiempo de su momento.",
+   "x": [
+    "If she had studied medicine, she'd be a doctor today."
+   ],
+   "w": "If I had slept, I wouldn't have been tired now ✗. El efecto es ahora: I wouldn't be."
+  },
+  {
+   "t": "Condicional mixto: presente permanente con efecto en el pasado",
+   "p": "If + pasado simple, would have + participio. If I weren't shy (soy así), I would have spoken (ayer).",
+   "x": [
+    "If he spoke French, he would have got the job last month."
+   ],
+   "w": "If he spoke French, he would get the job last month ✗. Pasado: would have got."
+  },
+  {
+   "t": "Transformar con wish, should have y regret",
+   "p": "Las tres dicen casi lo mismo: I wish I hadn't lied = I shouldn't have lied = I regret lying. Con would, wish critica una costumbre ajena: I wish you wouldn't shout.",
+   "x": [
+    "I wish you would listen to me.",
+    "I wish I had listened to you."
+   ],
+   "w": "I wish I would be taller ✗. Sobre ti, pasado: I wish I were taller."
+  },
+  {
+   "t": "Transformaciones difíciles",
+   "p": "It's time + pasado: It's time we left. I'd rather you + pasado: I'd rather you didn't smoke. It's no good + -ing. Without your help = If it hadn't been for your help.",
+   "x": [
+    "I'd rather you came tomorrow.",
+    "It's time you went to bed."
+   ],
+   "w": "It's time we leave ✗. Con sujeto, pasado: It's time we left."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you had listened to me, you ___ in trouble now.",
+   "o": [
+    "wouldn't be",
+    "wouldn't have been",
+    "won't be",
+    "weren't"
+   ],
+   "w": "Efecto ahora: would + verbo.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I weren't afraid of heights, I ___ with you yesterday.",
+   "o": [
+    "would have climbed",
+    "would climb",
+    "had climbed",
+    "will climb"
+   ],
+   "w": "Efecto en el pasado: would have + participio.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's time you ___ to cook. You're eighteen!",
+   "o": [
+    "learned",
+    "learn",
+    "will learn",
+    "to learn"
+   ],
+   "w": "It's time + sujeto + pasado.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I wish you ___ leave your shoes in the kitchen!",
+   "o": [
+    "wouldn't",
+    "won't",
+    "didn't to",
+    "don't"
+   ],
+   "w": "Wish + would para criticar una costumbre.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I'd rather you ___ (not, tell) anyone.",
+   "a": [
+    "didn't tell",
+    "did not tell"
+   ],
+   "w": "Would rather + otra persona + pasado.",
+   "h": "Usa didn't.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If we ___ (take) the other road, we'd be there by now.",
+   "a": [
+    "had taken",
+    "'d taken"
+   ],
+   "w": "Causa en el pasado: had + participio.",
+   "h": "El participio de take es taken.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "If it ___ for your map, we'd still be lost.",
+   "o": [
+    "hadn't been",
+    "wasn't been",
+    "wouldn't be",
+    "hasn't been"
+   ],
+   "w": "If it hadn't been for = de no ser por.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "He's very organised. If he ___, he would have forgotten the date.",
+   "o": [
+    "weren't",
+    "hadn't",
+    "wouldn't be",
+    "isn't"
+   ],
+   "w": "Rasgo permanente: if + pasado.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't bring a coat, so I'm cold now.",
+   "st": "If I had brought a coat,",
+   "a": [
+    "i wouldn't be cold now",
+    "i would not be cold now",
+    "i wouldn't be cold"
+   ],
+   "w": "Efecto ahora: wouldn't be.",
+   "h": "No uses have.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She doesn't like flying, so she didn't come with us.",
+   "st": "If she liked flying,",
+   "a": [
+    "she would have come with us",
+    "she'd have come with us"
+   ],
+   "w": "Efecto en el pasado: would have come.",
+   "h": "Usa would have.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You should go to the dentist. (time)",
+   "st": "It's time",
+   "a": [
+    "you went to the dentist"
+   ],
+   "w": "It's time + sujeto + pasado.",
+   "h": "Go, went.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Please don't sit there. (rather)",
+   "st": "I'd",
+   "a": [
+    "rather you didn't sit there"
+   ],
+   "w": "I'd rather you + pasado.",
+   "h": "Sigue con rather you.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The mountain that was seven metres too short",
+  "text": [
+   "If you had visited Mount Corran twenty years ago, you would have found a bus, a café and a sign saying that you were standing at the foot of the highest peak in the region. You would still find the café today. In 2006, two students of geography measured the mountain again for a class project, and discovered that it was 993 metres high instead of exactly 1,000. The mountain on the other side of the valley, which nobody had ever paid any attention to, was 996.",
+   "The village was furious. “If they had measured something else, we'd be rich now,” says Aled Pryce, whose family has run the café for three generations. The bus was cancelled. For a while, some neighbours carried stones up to the top at weekends, and they managed to add almost two metres before the council stopped them. It was argued that a mountain ought to be natural, even in July.",
+   "It was one of the students, Bethan Lowe, who came back with an idea. She felt guilty, and she had noticed something on her many climbs. Because it was slightly lower than its neighbour, Corran was sheltered from the wind, and it was the only one of the two with a view of the sea. She suggested a new sign. It says: “The second-highest mountain in the region. The best place to sit down.”",
+   "Visitors have doubled since then. People, it seems, are tired of the highest, the fastest and the best, or perhaps they simply like a good bench. Bethan is a teacher now, and she brings her classes every spring. She always asks them the same question at the top. “If you weren't so busy trying to be first,” she says, “what would you have noticed on the way up?”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the two students discover?",
+    "o": [
+     "The mountain wasn't as high as people thought.",
+     "The mountain on the other side was dangerous.",
+     "The bus to the mountain had been cancelled.",
+     "The sea could be seen from both mountains."
+    ],
+    "w": "Medía 993 metros “instead of exactly 1,000”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did some neighbours do?",
+    "o": [
+     "They tried to make the mountain higher.",
+     "They measured the other mountain again.",
+     "They opened a second café at the top.",
+     "They built a wall against the wind."
+    ],
+    "w": "“Some neighbours carried stones up to the top.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “protected from bad weather”.",
+    "a": [
+     "sheltered"
+    ],
+    "w": "Sheltered = resguardado: “sheltered from the wind”.",
+    "h": "Va seguido de from."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Bethan come back?",
+    "o": [
+     "She felt responsible for the village's problem.",
+     "She wanted to buy the family's café.",
+     "She had to repeat her class project.",
+     "She had forgotten to measure the bench."
+    ],
+    "w": "“She felt guilty.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What lesson does the story suggest?",
+    "o": [
+     "Not being the best can become an advantage.",
+     "Science should not interfere with tourism.",
+     "Signs should always tell visitors the truth.",
+     "Climbing is safer in the spring than in winter."
+    ],
+    "w": "El segundo puesto les dio más visitas: “Visitors have doubled”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The scholarship",
+  "lines": [
+   [
+    "f",
+    "Hello, Ivo? It's Professor Lang, about your application."
+   ],
+   [
+    "m",
+    "Oh! Good morning. Is it bad news?"
+   ],
+   [
+    "f",
+    "It's strange news. You answered question four with a drawing of a bicycle."
+   ],
+   [
+    "m",
+    "Yes. It asked what I would have invented if I'd been born two hundred years earlier."
+   ],
+   [
+    "f",
+    "And you drew a bicycle with a lamp and a small oven."
+   ],
+   [
+    "m",
+    "For bread. If people had had one of those, nobody would have arrived at work hungry."
+   ],
+   [
+    "f",
+    "The committee argued about it for an hour. Two of them thought you were joking."
+   ],
+   [
+    "m",
+    "And the others?"
+   ],
+   [
+    "f",
+    "One of them has already built it."
+   ],
+   [
+    "m",
+    "Really? Does it work?"
+   ],
+   [
+    "f",
+    "It's in my office. It smells wonderful, but it's burnt my curtains."
+   ],
+   [
+    "m",
+    "I'm so sorry! I should have put a door on the oven."
+   ],
+   [
+    "f",
+    "That's what I wanted to hear. If you'd simply said sorry, I'd be calling somebody else now."
+   ],
+   [
+    "m",
+    "Does that mean I've got the scholarship?"
+   ],
+   [
+    "f",
+    "It means you start on the third of September. And Ivo?"
+   ],
+   [
+    "m",
+    "Yes?"
+   ],
+   [
+    "f",
+    "I'd rather you didn't cycle here."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did Ivo answer question four?",
+    "o": [
+     "With a picture",
+     "With a long essay",
+     "With a joke about bread",
+     "With another question"
+    ],
+    "w": "“A drawing of a bicycle.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happened to Professor Lang's curtains?",
+    "o": [
+     "They were burnt.",
+     "They were stolen.",
+     "They were used in the machine.",
+     "They were washed."
+    ],
+    "w": "“It's burnt my curtains.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Ivo says he should have put a ___ on the oven.",
+    "a": [
+     "door"
+    ],
+    "w": "“I should have put a door on the oven.”",
+    "h": "Se abre y se cierra."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did the committee react to the drawing?",
+    "o": [
+     "They didn't agree about it.",
+     "They all thought it was a joke.",
+     "They all wanted to build it.",
+     "They didn't understand it."
+    ],
+    "w": "“The committee argued about it for an hour.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did Ivo's reaction convince the professor?",
+    "o": [
+     "He thought at once about how to improve the design.",
+     "He offered to pay for the curtains that were damaged.",
+     "He apologised more politely than the others had done.",
+     "He admitted that the drawing had only been a joke."
+    ],
+    "w": "No solo se disculpó: buscó la solución."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "aim high",
+   "p": "ˌeɪm ˈhaɪ",
+   "m": "apuntar alto",
+   "x": "Don't be afraid to [aim high].",
+   "i": "try to do great things",
+   "c": [
+    0.2,
+    2.97
+   ]
+  },
+  {
+   "e": "raise the bar",
+   "p": "ˌreɪz ðə ˈbɑː",
+   "m": "subir el listón",
+   "x": "Her project will [raise the bar] for everyone.",
+   "i": "make things more difficult, in a good way,",
+   "c": [
+    3.42,
+    7.85
+   ]
+  },
+  {
+   "e": "set a goal",
+   "p": "ˌset ə ˈɡəʊl",
+   "m": "marcarse un objetivo",
+   "x": "[Set a goal] for each week.",
+   "i": "Decide what you want to achieve",
+   "c": [
+    8.3,
+    11.22
+   ]
+  },
+  {
+   "e": "apply for a scholarship",
+   "p": "əˌplaɪ fər ə ˈskɒləʃɪp",
+   "m": "solicitar una beca",
+   "x": "You should [apply for a scholarship].",
+   "i": "ask for money to pay for your studies",
+   "c": [
+    11.67,
+    15.84
+   ]
+  },
+  {
+   "e": "push yourself",
+   "p": "ˈpʊʃ jɔːˌself",
+   "m": "exigirse, esforzarse",
+   "x": "You won't improve if you don't [push yourself].",
+   "i": "make a real effort",
+   "c": [
+    16.29,
+    19.97
+   ]
+  },
+  {
+   "e": "fall short of",
+   "p": "ˌfɔːl ˈʃɔːt əv",
+   "m": "quedarse corto, no llegar a",
+   "x": "The result may [fall short of] what we expected.",
+   "i": "be less than",
+   "c": [
+    20.42,
+    25.11
+   ]
+  },
+  {
+   "e": "be capable of",
+   "p": "bi ˈkeɪpəbl əv",
+   "m": "ser capaz de",
+   "x": "You must [be capable of] working alone.",
+   "i": "have the ability to manage",
+   "c": [
+    25.56,
+    29.47
+   ]
+  },
+  {
+   "e": "a stepping stone",
+   "p": "ə ˈstepɪŋ ˌstəʊn",
+   "m": "un trampolín, un paso intermedio",
+   "x": "This job is [a stepping stone] to a better one.",
+   "i": "a first step on the way",
+   "c": [
+    29.92,
+    34.74
+   ]
+  },
+  {
+   "e": "overcome an obstacle",
+   "p": "ˌəʊvəˌkʌm ən ˈɒbstəkl",
+   "m": "superar un obstáculo",
+   "x": "We all have to [overcome an obstacle] sometimes.",
+   "i": "deal with a difficulty",
+   "c": [
+    35.19,
+    40.1
+   ]
+  },
+  {
+   "e": "play it safe",
+   "p": "ˌpleɪ ɪt ˈseɪf",
+   "m": "no arriesgarse",
+   "x": "If you always [play it safe], you'll never learn.",
+   "i": "avoid risks",
+   "c": [
+    40.55,
+    44.95
+   ]
+  },
+  {
+   "e": "second best",
+   "p": "ˌsekənd ˈbest",
+   "m": "segundo, inferior al mejor",
+   "x": "Being [second best] isn't a tragedy.",
+   "i": "number two",
+   "c": [
+    45.4,
+    49.19
+   ]
+  },
+  {
+   "e": "against the odds",
+   "p": "əˌɡenst ði ˈɒdz",
+   "m": "contra todo pronóstico",
+   "x": "They won [against the odds].",
+   "i": "when nobody expected it",
+   "c": [
+    49.64,
+    53.24
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you like taking selfies?",
+  "who": "Stacy, de Australia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-007-STACY-AUSTRALIA-TAKING-SELFIES.htm",
+  "embed": "https://player.vimeo.com/video/1058144656?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often does Stacy take selfies?",
+    "o": [
+     "Sometimes",
+     "All the time",
+     "Never",
+     "Every morning"
+    ],
+    "w": "A veces, si el momento lo pide."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who does Stacy often take them with?",
+    "o": [
+     "Family",
+     "Classmates",
+     "Famous people",
+     "Strangers"
+    ],
+    "w": "Con su familia."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why doesn't Stacy take them everywhere?",
+    "o": [
+     "To enjoy what is happening",
+     "To save battery",
+     "Because they are forbidden",
+     "Because the camera is bad"
+    ],
+    "w": "Prefiere vivir el momento."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Stacy feel uncomfortable about it?",
+    "o": [
+     "When there are a lot of people around",
+     "When the weather is bad",
+     "When the place is very beautiful",
+     "When nobody is there"
+    ],
+    "w": "Le da vergüenza si hay mucha gente."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If you “capture the moment”, you…",
+    "o": [
+     "keep it in a photo or a memory",
+     "forget it quickly",
+     "wait for a better one",
+     "describe it badly"
+    ],
+    "w": "Capture the moment = captar el momento."
+   }
+  ]
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "id": "u90",
+ "title": "Unthinkable",
+ "topic": "Formación de palabras",
+ "theory": [
+  {
+   "t": "Palabras con dos o más piezas",
+   "p": "En C1 suele hacer falta prefijo y sufijo: think → unthinkable; rely → unreliable; success → unsuccessfully; agree → disagreement. Decide primero la categoría y después el sentido, positivo o negativo.",
+   "x": [
+    "It was an unforgettable performance.",
+    "They tried unsuccessfully to stop him."
+   ],
+   "w": "an unreliability witness ✗. Falta un adjetivo: an unreliable witness."
+  },
+  {
+   "t": "Cambios en la raíz",
+   "p": "Muchas familias cambian por dentro: long, length, lengthen; deep, depth; broad, breadth; prove, proof; destroy, destruction; receive, receipt o reception; maintain, maintenance; pronounce, pronunciation.",
+   "x": [
+    "The breadth of her knowledge is astonishing."
+   ],
+   "w": "her pronounciation ✗. Se escribe pronunciation."
+  },
+  {
+   "t": "Prefijos con matiz",
+   "p": "Out- (superar): outnumber, outlive. Over- (demasiado) y under- (de menos): overestimate, underestimate. Mis- (mal): misinterpret. Fore- (antes): foresee. Counter- (contra): counterproductive.",
+   "x": [
+    "Girls outnumber boys in the class.",
+    "The effect was counterproductive."
+   ],
+   "w": "He misestimated his rival (= lo valoró de menos) ✗. Se dice: underestimated."
+  },
+  {
+   "t": "Misma raíz, distinto sentido",
+   "p": "Economic (de la economía) y economical (que gasta poco); historic (memorable) e historical (del pasado); sensible (sensato) y sensitive (sensible); considerable y considerate.",
+   "x": [
+    "It was a historic victory.",
+    "She's considerate to her neighbours."
+   ],
+   "w": "He's very sensible: he cries at films ✗. Se dice: sensitive."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "A few years ago the idea would have been ___.",
+   "o": [
+    "unthinkable",
+    "unthinking",
+    "thoughtless",
+    "unthought"
+   ],
+   "w": "Imposible de imaginar: unthinkable.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The ___ of the ozone layer alarmed scientists.",
+   "o": [
+    "destruction",
+    "destroying",
+    "destroyment",
+    "destructive"
+   ],
+   "w": "Destroy → destruction.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We were ___ by three to one, but we won.",
+   "o": [
+    "outnumbered",
+    "overnumbered",
+    "misnumbered",
+    "undernumbered"
+   ],
+   "w": "Out- = superar en número.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's a very ___ car: it hardly uses any petrol.",
+   "o": [
+    "economical",
+    "economic",
+    "economist",
+    "economy"
+   ],
+   "w": "Que gasta poco: economical.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "They tried ___ (success) to rescue the ship, which sank an hour later.",
+   "a": [
+    "unsuccessfully"
+   ],
+   "w": "Adverbio y en negativo: se hundió.",
+   "h": "Prefijo un- y final -fully.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The building needs constant ___ (maintain).",
+   "a": [
+    "maintenance"
+   ],
+   "w": "Maintain → maintenance.",
+   "h": "Cambia ai por e.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Punishing them would be ___: they'd only behave worse.",
+   "o": [
+    "counterproductive",
+    "underproductive",
+    "misproductive",
+    "foreproductive"
+   ],
+   "w": "Counter- = efecto contrario.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It was ___ (consider) of you to lend me your coat. Thank you!",
+   "a": [
+    "considerate"
+   ],
+   "w": "Amable: considerate; considerable = grande.",
+   "h": "No es considerable.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Nobody could have predicted the result. (predictable)",
+   "st": "The result",
+   "a": [
+    "was unpredictable",
+    "was totally unpredictable",
+    "was completely unpredictable"
+   ],
+   "w": "Un- + predict + -able.",
+   "h": "Usa was y el prefijo un-.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We need to make the runway longer. (length)",
+   "st": "We need",
+   "a": [
+    "to lengthen the runway"
+   ],
+   "w": "Long → length → lengthen.",
+   "h": "Verbo en -en.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He thought the task was easier than it was. (estimate)",
+   "st": "He",
+   "a": [
+    "underestimated the task",
+    "underestimated the difficulty of the task",
+    "had underestimated the task"
+   ],
+   "w": "Under- = valorar de menos.",
+   "h": "Prefijo under-.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They can't prove that he was there. (proof)",
+   "st": "They have",
+   "a": [
+    "no proof that he was there"
+   ],
+   "w": "Prove → proof.",
+   "h": "Usa no proof that.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The dictionary of the impossible",
+  "text": [
+   "In 1901, a professor of physics, whose name posterity has mercifully mislaid, assured his students that flying machines were an impossibility. Two years later the first of them left the ground. Such stories are irresistible, and there is a small industry devoted to collecting them: the doctor who laughed at handwashing, the publisher who turned down the bestseller, the expert who foresaw a worldwide demand for five computers. The moral is always the same. Never trust anyone who says “unthinkable”.",
+   "Leonie Marchetti, a linguist, has spent six years building an archive of the word, and she has come to a rather less comfortable conclusion. She has gathered more than eleven thousand uses of “unthinkable” in newspapers since 1850 and followed up each one to see what happened next. In roughly a third of cases, the unthinkable thing took place within a decade. But the direction is by no means uniform. Votes for women were unthinkable; so were certain wars. “We remember the word as an obstacle to progress,” she says. “It was just as often a fence round a cliff.”",
+   "What intrigues her most is the moment of disappearance. A thing is called unthinkable with growing frequency for some years, and then, abruptly, it isn't. For a brief period it is “controversial”. Then it is “sensible”, and finally nobody calls it anything at all. The noisiest phase, in other words, comes just before the change. A word which appears to announce that a door is locked turns out to be the sound of someone trying the handle.",
+   "Can the archive be used for forecasting? Marchetti has been asked, repeatedly, by banks. She refuses, pointing out that two thirds of unthinkable things remain, reassuringly or otherwise, undone. She will, however, disclose which example gives her most pleasure. In 1911, a columnist described as unthinkable the notion that a gentleman might one day go out without a hat. He was still writing in 1950. He had moved on, by then, to gloves."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the usual lesson of the stories in the first paragraph?",
+    "o": [
+     "Experts are often wrong about what can't happen.",
+     "Scientists should never speak to journalists.",
+     "Inventors need the support of their professors.",
+     "Most great inventions were made by accident."
+    ],
+    "w": "“Never trust anyone who says “unthinkable”.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does Marchetti's research complicate that lesson?",
+    "o": [
+     "Some of the unthinkable things were terrible.",
+     "Most unthinkable things happened very quickly.",
+     "The word was hardly ever used before 1900.",
+     "Newspapers have always been unreliable."
+    ],
+    "w": "También eran impensables “certain wars”: a veces era “a fence round a cliff”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “suddenly and unexpectedly”.",
+    "a": [
+     "abruptly"
+    ],
+    "w": "Abruptly = de repente: “and then, abruptly, it isn't”.",
+    "h": "Acaba en -ly."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the image of the door handle suggest?",
+    "o": [
+     "Insisting that something can't happen shows that it's close.",
+     "People who are locked out will always find a way in.",
+     "Newspapers prevent changes by refusing to discuss them.",
+     "A change is only real when nobody talks about it."
+    ],
+    "w": "La fase más ruidosa llega “just before the change”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the last example amuse Marchetti?",
+    "o": [
+     "The columnist went on making the same mistake.",
+     "Gentlemen have started to wear hats once again.",
+     "The columnist finally admitted that he was wrong.",
+     "Gloves went out of fashion before hats did."
+    ],
+    "w": "Pasó de los sombreros a “gloves”: no había aprendido nada."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Banned words",
+  "lines": [
+   [
+    "f",
+    "Professor Adeleke, your university has just published its annual list of words it would like to abolish. Isn't that a little undemocratic?"
+   ],
+   [
+    "m",
+    "Entirely. That's the pleasure of it."
+   ],
+   [
+    "f",
+    "What's number one this year?"
+   ],
+   [
+    "m",
+    "“Unprecedented”. It's been used so often that it now means “the third time this month”."
+   ],
+   [
+    "f",
+    "And how do you choose?"
+   ],
+   [
+    "m",
+    "Members of the public send in their dislikes. We had fourteen thousand submissions. Most were from people whose managers say “reach out”."
+   ],
+   [
+    "f",
+    "Has any word ever actually disappeared because of you?"
+   ],
+   [
+    "m",
+    "Quite the reverse. We banned “selfie” in 2014. You may have noticed how that went."
+   ],
+   [
+    "f",
+    "So the list is counterproductive."
+   ],
+   [
+    "m",
+    "Wonderfully so. Condemn a word and you give it another ten years."
+   ],
+   [
+    "f",
+    "Is there one you secretly like?"
+   ],
+   [
+    "m",
+    "Between ourselves? “Literally”. I'm supposed to be horrified when people use it to mean “not literally”. But exaggeration's as old as language."
+   ],
+   [
+    "f",
+    "And what would you say to listeners who are furious about grammar?"
+   ],
+   [
+    "m",
+    "That their great-grandparents were furious too, about words those same listeners now use to complain."
+   ],
+   [
+    "f",
+    "Professor, thank you. That was…"
+   ],
+   [
+    "m",
+    "Please don't say it."
+   ],
+   [
+    "f",
+    "…unprecedented."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Professor Adeleke's university publish every year?",
+    "o": [
+     "A list of words that it dislikes",
+     "A dictionary of brand-new words",
+     "A guide to correct grammar",
+     "A collection of old speeches"
+    ],
+    "w": "“Its annual list of words it would like to abolish.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is “unprecedented” on the list?",
+    "o": [
+     "It has lost its meaning through overuse.",
+     "It is almost impossible to pronounce.",
+     "It was invented by company managers.",
+     "It offends the older members of the public."
+    ],
+    "w": "De tanto usarse significa “the third time this month”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The university received fourteen ___ suggestions.",
+    "a": [
+     "thousand"
+    ],
+    "w": "“We had fourteen thousand submissions.”",
+    "h": "Es parte de una cifra."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What usually happens when a word is condemned?",
+    "o": [
+     "It lives longer.",
+     "It is quickly forgotten.",
+     "It changes its spelling.",
+     "It becomes more formal."
+    ],
+    "w": "“Condemn a word and you give it another ten years.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the professor's attitude to people who worry about grammar?",
+    "o": [
+     "Gentle mockery: language has always changed",
+     "Sincere support: standards are clearly falling",
+     "Open hostility: they should be ignored",
+     "Total indifference: he has no opinion on it"
+    ],
+    "w": "Sus bisabuelos ya se enfadaban por palabras que ellos usan hoy."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be out of the question",
+   "p": "bi ˌaʊt əv ðə ˈkwestʃən",
+   "m": "ser impensable, quedar descartado",
+   "x": "Hiring more people may [be out of the question].",
+   "i": "be impossible",
+   "c": [
+    0.2,
+    4.11
+   ]
+  },
+  {
+   "e": "defy belief",
+   "p": "dɪˌfaɪ bɪˈliːf",
+   "m": "resultar increíble",
+   "x": "Her recovery seems to [defy belief].",
+   "i": "be too amazing to be true",
+   "c": [
+    4.56,
+    8.39
+   ]
+  },
+  {
+   "e": "a tall order",
+   "p": "ə ˌtɔːl ˈɔːdə",
+   "m": "algo muy difícil de cumplir",
+   "x": "Finishing by Friday is [a tall order].",
+   "i": "asking a lot",
+   "c": [
+    8.84,
+    12.22
+   ]
+  },
+  {
+   "e": "eat your words",
+   "p": "ˌiːt jɔː ˈwɜːdz",
+   "m": "tragarse sus palabras",
+   "x": "He said we'd lose, and now he has to [eat his words].",
+   "i": "admit that he was wrong",
+   "a": [
+    "eat his words"
+   ],
+   "c": [
+    12.67,
+    17.49
+   ]
+  },
+  {
+   "e": "overstep the mark",
+   "p": "ˌəʊvəˌstep ðə ˈmɑːk",
+   "m": "pasarse de la raya",
+   "x": "Jokes are fine, but don't [overstep the mark].",
+   "i": "go too far",
+   "c": [
+    17.94,
+    22.2
+   ]
+  },
+  {
+   "e": "fly by the seat of your pants",
+   "p": "ˌflaɪ baɪ ðə ˌsiːt əv jɔː ˈpænts",
+   "m": "improvisar sobre la marcha",
+   "x": "We had no script, so we had to [fly by the seat of our pants].",
+   "i": "improvise everything",
+   "a": [
+    "fly by the seat of our pants"
+   ],
+   "c": [
+    22.65,
+    28.6
+   ]
+  },
+  {
+   "e": "move the goalposts",
+   "p": "ˌmuːv ðə ˈɡəʊlpəʊsts",
+   "m": "cambiar las reglas a mitad de juego",
+   "x": "We'd nearly finished when they decided to [move the goalposts].",
+   "i": "change what they were asking for",
+   "c": [
+    29.05,
+    33.59
+   ]
+  },
+  {
+   "e": "unheard of",
+   "p": "ʌnˈhɜːd ɒv",
+   "m": "insólito, inaudito",
+   "x": "Snow in May is almost [unheard of] here.",
+   "i": "something that has never happened",
+   "c": [
+    34.04,
+    37.8
+   ]
+  },
+  {
+   "e": "push the envelope",
+   "p": "ˌpʊʃ ði ˈenvələʊp",
+   "m": "ir más allá de los límites",
+   "x": "Good designers like to [push the envelope].",
+   "i": "go beyond what's been done before",
+   "c": [
+    38.25,
+    41.8
+   ]
+  },
+  {
+   "e": "a pipe dream",
+   "p": "ə ˈpaɪp driːm",
+   "m": "un sueño imposible",
+   "x": "Living on the moon is still [a pipe dream].",
+   "i": "a hope that won't come true",
+   "c": [
+    42.25,
+    46.13
+   ]
+  },
+  {
+   "e": "raise eyebrows",
+   "p": "ˌreɪz ˈaɪbraʊz",
+   "m": "causar sorpresa o desaprobación",
+   "x": "His shorts will [raise eyebrows] at the opera.",
+   "i": "shock a few people",
+   "c": [
+    46.58,
+    50.43
+   ]
+  },
+  {
+   "e": "be set in stone",
+   "p": "bi ˌset ɪn ˈstəʊn",
+   "m": "ser inamovible",
+   "x": "The date may not [be set in stone].",
+   "i": "be final",
+   "c": [
+    50.88,
+    54.71
+   ]
+  }
+ ],
+ "video": {
+  "title": "What would you change about the educational system in your country?",
+  "who": "Victoria, de Surinam, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-009-VICTORIA-WHAT-CHANGE-EDUCATIONAL-SYSTEM.htm",
+  "embed": "https://player.vimeo.com/video/1043179015?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the first thing Victoria would change?",
+    "o": [
+     "Teachers' pay",
+     "The length of the school day",
+     "The number of exams",
+     "The age for starting school"
+    ],
+    "w": "El sueldo del profesorado."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What happens because of the current situation?",
+    "o": [
+     "Teachers leave the country or take a second job.",
+     "Students stop going to class at an early age.",
+     "Schools have to close for part of the year.",
+     "Parents decide to teach their children at home."
+    ],
+    "w": "Se van o buscan otros ingresos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Victoria mention technology?",
+    "o": [
+     "Limited access affects both teaching and learning.",
+     "Too much technology distracts the students.",
+     "Teachers refuse to use computers in class.",
+     "It is cheaper than paying good salaries."
+    ],
+    "w": "El acceso es limitado y afecta a cómo se enseña y se aprende."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How do salaries there compare with the rest of the Caribbean?",
+    "o": [
+     "They're among the lowest.",
+     "They're the highest.",
+     "They're about average.",
+     "They're rising quickly."
+    ],
+    "w": "Son los segundos más bajos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Two things that “go hand in hand”…",
+    "o": [
+     "are closely connected",
+     "are completely opposed",
+     "are equally expensive",
+     "are easy to confuse"
+    ],
+    "w": "Go hand in hand = ir de la mano."
+   }
+  ]
+ }
+}

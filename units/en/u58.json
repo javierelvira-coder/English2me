@@ -1,0 +1,100 @@
+{
+ "id": "u58",
+ "topic": "Must, have to, should and can",
+ "who": "Lesya, from Ukraine, less than 1 minute",
+ "theory": [
+  {
+   "t": "Can and can't: permission",
+   "p": "Can: it is allowed. Can't: it is not allowed. In questions, Can I…? The next verb has no to.",
+   "w": "Can I to play? ✗. No to: Can I play?"
+  },
+  {
+   "t": "Must and mustn't: clear rules",
+   "p": "Must: obligatory. Mustn't: not allowed. They are the same for every person and have no to.",
+   "w": "He musts wear it ✗. No -s: He must wear it."
+  },
+  {
+   "t": "Have to and don't have to",
+   "p": "Have to: it is necessary; with he or she, has to. Don't have to: not necessary, but you can. It is not the same as mustn't.",
+   "w": "You mustn't bring water, we've got some ✗. It is not forbidden: You don't have to bring water."
+  },
+  {
+   "t": "Should and shouldn't: good advice",
+   "p": "They give advice, not an order. To ask for it: What should I do? I think you should…, I don't think you should…",
+   "w": "I think you should to rest ✗. No to: you should rest."
+  }
+ ],
+ "grammar": [
+  "Only the goalkeeper is allowed: can.",
+  "With she: has to.",
+  "Forbidden: mustn't.",
+  "Negative advice: shouldn't.",
+  "Not necessary: don't have to.",
+  [
+   "To ask for advice: What should I do?",
+   "It asks for advice."
+  ],
+  [
+   "The answer with do shows Do you have to…?",
+   "Begin with do."
+  ],
+  "It asks for permission: Can I…?",
+  [
+   "Forbidden: mustn't.",
+   "Use mustn't use."
+  ],
+  [
+   "Not necessary: don't have to.",
+   "Continue with have to."
+  ],
+  [
+   "Advice: should.",
+   "Use should."
+  ],
+  [
+   "With he: has to.",
+   "Use has to."
+  ]
+ ],
+ "reading": [
+  "The teacher gave them the chicken and said “Invent a sport”.",
+  "“You can only hop!”",
+  "You make the noise of a chicken, and “the other team gets it”.",
+  [
+   "Bench: “wait on the bench”.",
+   "Milo waited there."
+  ],
+  "Now they don't stop: “I have to stop them”."
+ ],
+ "listening": [
+  "“You don't have to bring anything.”",
+  "“Twelve metres.”",
+  [
+   "“You must check your rope.”",
+   "It holds you if you fall."
+  ],
+  "“It helps you to be careful.”",
+  "When you ring the bell, “everybody has to clap”."
+ ],
+ "video": [
+  "Lesya starts with boxing.",
+  "In baseball, players use only one glove.",
+  "Gloves protect their hands.",
+  "They hold the stick.",
+  "Catch = take something that is moving in the air."
+ ],
+ "vocab": [
+  "get more points than the other team",
+  "do something that isn't allowed",
+  "first one person, then another",
+  "jumpers and coats for cold days",
+  "not break something or not get hurt by it",
+  "become a member of a group of players",
+  "try as hard as you can",
+  "a place with water where you swim",
+  "not everybody gets the same",
+  "hurt a bone between your foot and your body",
+  "not get ill",
+  "stop and relax"
+ ]
+}

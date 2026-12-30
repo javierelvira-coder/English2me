@@ -1,0 +1,103 @@
+{
+ "id": "u101",
+ "topic": "Challenge: a case that mixes the tenses",
+ "who": "Nerry, from Belize, about 1 minute",
+ "theory": [
+  {
+   "t": "Present: everyday clues",
+   "p": "Present simple for habits: He always eats at one. Present continuous for what you see now: He's hiding something! Third person takes -s.",
+   "w": "He always hide the key ✗. With he, -s: He always hides the key."
+  },
+  {
+   "t": "Past simple: what happened",
+   "p": "Finished actions: The cup disappeared on Monday. Irregular: take, took; see, saw; find, found. Questions: What did you see?",
+   "w": "Did you saw him? ✗. After did, the normal verb: Did you see him?"
+  },
+  {
+   "t": "Past continuous: what was happening",
+   "p": "Was or were + -ing for an action in progress: What were you doing at ten? When something interrupts it: I was reading when the light went out.",
+   "w": "I reading when… ✗. Was is missing: I was reading when…"
+  },
+  {
+   "t": "Future: the detective's plan",
+   "p": "Be going to for a plan: I'm going to wait here. Will to predict or promise: He'll come back. If + present, will: If he comes back, we'll see him.",
+   "w": "If he will come, we'll see him ✗. After if, use the present: If he comes."
+  }
+ ],
+ "grammar": [
+  "Quiet! = now: is listening.",
+  "Yesterday: was.",
+  "An action in progress in the past.",
+  "If + present, will.",
+  [
+   "A habit: with she or he, -es.",
+   "Add -es."
+  ],
+  [
+   "Find is irregular: found.",
+   "It rhymes with sound."
+  ],
+  [
+   "Were + -ing for the action in progress.",
+   "Use were."
+  ],
+  "A plan: am going to.",
+  [
+   "Did + she + see.",
+   "Use did."
+  ],
+  [
+   "When + past simple.",
+   "Start with when."
+  ],
+  [
+   "If + present, won't.",
+   "In the negative."
+  ],
+  [
+   "Now: am + -ing.",
+   "Use eating."
+  ]
+ ],
+ "reading": [
+  "“There was a carrot.”",
+  "“The caretaker was painting a door.”",
+  "“They sleep better with music.”",
+  [
+   "Torch: “She always carries a torch”.",
+   "Detectives use it."
+  ],
+  "Leo is nervous in front of people, but not with the rabbits."
+ ],
+ "listening": [
+  "He says it is “paint”, but it is from the cake.",
+  "“You have Science.”",
+  [
+   "“Olga is ill.”",
+   "She isn't well."
+  ],
+  "“I'm going to make you a new one.”",
+  "There is no Art that day, and Olga is at home."
+ ],
+ "video": [
+  "To the gym.",
+  "Nerry is on holiday.",
+  "Nerry doesn't have to work very hard.",
+  "Nerry cleaned the house.",
+  "Nerry is doing some work on a computer."
+ ],
+ "vocab": [
+  "try to find things that help you",
+  "caught by the police",
+  "not say what really happened",
+  "take cash that isn't yours",
+  "stop a person who takes things",
+  "a question about the owner",
+  "not be where it should be",
+  "close it with a key",
+  "try to get information from people",
+  "be the person who did it",
+  "think of something new",
+  "come behind the person who is speaking"
+ ]
+}

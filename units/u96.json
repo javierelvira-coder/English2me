@@ -1,0 +1,608 @@
+{
+ "id": "u96",
+ "title": "Something's gone wrong",
+ "topic": "Situación: perder la cartera, ir al médico y reclamar",
+ "theory": [
+  {
+   "t": "Explicar qué ha pasado",
+   "p": "Present perfect para la noticia: I've lost my wallet. Past simple para los detalles: I left it on the bus this morning. Past continuous para la situación: I was sitting at the back.",
+   "x": [
+    "I've hurt my ankle. I fell while I was running."
+   ],
+   "w": "I have lost it yesterday ✗. Con yesterday: I lost it yesterday."
+  },
+  {
+   "t": "En el médico",
+   "p": "I've got a pain in my… My… hurts. I feel sick, dizzy, tired. How long? → I've had it for two days, since Monday. Con partes del cuerpo se usa my, no the.",
+   "x": [
+    "I've had a headache since Monday.",
+    "My back hurts when I sit."
+   ],
+   "w": "Me hurts the back ✗. Se dice: My back hurts."
+  },
+  {
+   "t": "Describir un objeto perdido",
+   "p": "It's made of leather. It's got a zip. It's about this big. There was some money in it. Orden de los adjetivos: tamaño, color, material: a small black leather wallet.",
+   "x": [
+    "a big blue plastic bag",
+    "an old brown leather suitcase"
+   ],
+   "w": "a leather black small wallet ✗. Orden: a small black leather wallet."
+  },
+  {
+   "t": "Reclamar sin enfadarse",
+   "p": "I'm sorry, but there's a problem with… I bought this… and it doesn't… I'd like a refund (dinero) o I'd like to exchange it (cambio). Is there anything you can do?",
+   "x": [
+    "I bought this kettle last week and it's already broken. I'd like a refund, please."
+   ],
+   "w": "Give me my money! ✗. Mejor: I'd like a refund, please."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Oh no! I ___ my wallet! It isn't in my bag.",
+   "o": [
+    "'ve lost",
+    "lose",
+    "'m losing",
+    "was losing"
+   ],
+   "w": "La noticia, sin fecha: present perfect.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I've had this cough ___ two weeks.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "during"
+   ],
+   "w": "For + duración.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's a ___ bag.",
+   "o": [
+    "small red leather",
+    "leather red small",
+    "red small leather",
+    "leather small red"
+   ],
+   "w": "Tamaño, color, material.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'd like ___ these shoes. They're too small.",
+   "o": [
+    "to exchange",
+    "exchanging",
+    "exchange",
+    "to exchanging"
+   ],
+   "w": "I'd like + to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I ___ (leave) my phone in a taxi last night.",
+   "a": [
+    "left"
+   ],
+   "w": "Con last night, pasado simple.",
+   "h": "Leave es irregular.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "How long ___ (you, have) this pain?",
+   "a": [
+    "have you had"
+   ],
+   "w": "How long + present perfect.",
+   "h": "El participio de have es had.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'd like a ___, please. Here's the receipt.",
+   "o": [
+    "refund",
+    "return money",
+    "payback",
+    "recipe"
+   ],
+   "w": "Refund = devolución del dinero.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The bag is made ___ blue cotton.",
+   "a": [
+    "of"
+   ],
+   "w": "Made of + material.",
+   "h": "Una preposición.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I have a pain in my knee. (hurts)",
+   "st": "My",
+   "a": [
+    "knee hurts"
+   ],
+   "w": "My + parte del cuerpo + hurts.",
+   "h": "Usa hurts.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I got ill on Friday, and I'm still ill. (since)",
+   "st": "I've",
+   "a": [
+    "been ill since friday"
+   ],
+   "w": "Present perfect + since.",
+   "h": "Usa been.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Give me another one, please. (exchange)",
+   "st": "I'd like",
+   "a": [
+    "to exchange it, please",
+    "to exchange it",
+    "to exchange this",
+    "to exchange this, please"
+   ],
+   "w": "I'd like to exchange it.",
+   "h": "Usa to exchange.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody stole my bike. (been)",
+   "st": "My bike",
+   "a": [
+    "has been stolen",
+    "'s been stolen"
+   ],
+   "w": "Pasiva: has been + participio.",
+   "h": "Steal, stolen.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "A bad day with a good end",
+  "text": [
+   "By ten in the morning, Oskar had already lost his wallet, his bus and most of his patience. He was on holiday in Bristol. He had left the hotel without breakfast, and it was raining the way it only rains when your umbrella is in another country.",
+   "He went to the police station. “What does the wallet look like?” asked the officer. “It's small, brown and very old,” said Oskar, “and there's a photo of a goat in it.” The officer stopped writing. “A goat?” “She's called Greta,” he explained. “She won a prize.” On the way out, he slipped on the wet steps and hurt his wrist.",
+   "At the hospital, he waited for three hours. The doctor told him that it wasn't broken, but that he shouldn't carry anything heavy for a week. “I can't,” said Oskar sadly. “I haven't got anything left to carry.” A nurse who was walking past turned round. “Excuse me,” she said, “but are you the man with the goat?”",
+   "She had found his wallet at the bus stop that morning. There was no address in it, only forty pounds and the photograph, so she had put the picture on the hospital's noticeboard with a note: DO YOU KNOW THIS GOAT? Everybody had been talking about it all day. Oskar got back his money, a cup of tea and three offers of lunch. The hospital asked if they could keep the photo. It's still there, next to the lift. It makes people smile, and they need it."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in Oskar's wallet?",
+    "o": [
+     "Money and a photo",
+     "A passport and a key",
+     "His hotel's address",
+     "A prize and a card"
+    ],
+    "w": "“Only forty pounds and the photograph.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did he hurt his wrist?",
+    "o": [
+     "He fell on some steps.",
+     "He carried a heavy bag.",
+     "He ran for the bus.",
+     "A goat pushed him."
+    ],
+    "w": "“He slipped on the wet steps.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why couldn't the nurse phone Oskar?",
+    "o": [
+     "There was no information about him in the wallet.",
+     "She didn't have time because of her work.",
+     "She thought that the wallet belonged to a doctor.",
+     "She had lost the note with his number."
+    ],
+    "w": "“There was no address in it.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “fell or nearly fell because the ground was wet”.",
+    "a": [
+     "slipped"
+    ],
+    "w": "Slip = resbalar: “he slipped on the wet steps”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the hospital want the photo?",
+    "o": [
+     "It makes patients feel better.",
+     "It helps to find lost goats.",
+     "It's worth forty pounds.",
+     "It was taken by a nurse."
+    ],
+    "w": "“It makes people smile, and they need it.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The talking kettle",
+  "lines": [
+   [
+    "m",
+    "Good afternoon. Can I help you?"
+   ],
+   [
+    "f",
+    "Yes, please. I bought this kettle here last Friday, and there's something wrong with it."
+   ],
+   [
+    "m",
+    "Doesn't it boil the water?"
+   ],
+   [
+    "f",
+    "Oh, it boils perfectly. The problem is that it talks."
+   ],
+   [
+    "m",
+    "I'm sorry?"
+   ],
+   [
+    "f",
+    "Every morning it says, “Your water is ready, beautiful.”"
+   ],
+   [
+    "m",
+    "Ah. That's the Smart Kettle, madam. It's supposed to do that."
+   ],
+   [
+    "f",
+    "Well, I live alone. The first time, I threw a slipper at it."
+   ],
+   [
+    "m",
+    "Have you tried turning the voice off?"
+   ],
+   [
+    "f",
+    "I've tried everything. Now it speaks German."
+   ],
+   [
+    "m",
+    "I see. Have you got the receipt?"
+   ],
+   [
+    "f",
+    "Here it is. I'd like to exchange it for a normal one."
+   ],
+   [
+    "m",
+    "No problem. This one's ten pounds cheaper, so I'll give you a refund for the difference."
+   ],
+   [
+    "f",
+    "Does it say anything?"
+   ],
+   [
+    "m",
+    "It whistles."
+   ],
+   [
+    "f",
+    "Perfect. I can live with that. Although…"
+   ],
+   [
+    "m",
+    "Yes?"
+   ],
+   [
+    "f",
+    "Nobody will call me beautiful any more."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What's wrong with the kettle, in the woman's opinion?",
+    "o": [
+     "It speaks.",
+     "It doesn't boil.",
+     "It's too small.",
+     "It whistles."
+    ],
+    "w": "“The problem is that it talks.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did she buy it?",
+    "o": [
+     "Last Friday",
+     "This morning",
+     "A month ago",
+     "Yesterday"
+    ],
+    "w": "“I bought this kettle here last Friday.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The new kettle is ___ pounds cheaper.",
+    "a": [
+     "ten",
+     "10"
+    ],
+    "w": "“This one's ten pounds cheaper.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the shop assistant agree to do?",
+    "o": [
+     "Change the kettle and return some money",
+     "Repair the voice of the kettle",
+     "Give her all her money back",
+     "Teach her how to use it"
+    ],
+    "w": "“I'll give you a refund for the difference.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the woman feel at the end?",
+    "o": [
+     "Happy, but she'll miss the compliment",
+     "Angry with the shop assistant",
+     "Sorry that she has spent so much",
+     "Afraid of the new kettle too"
+    ],
+    "w": "Bromea: ya nadie la llamará “beautiful”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "lost property office",
+   "p": "ˌlɒst ˈprɒpəti ˌɒfɪs",
+   "m": "oficina de objetos perdidos",
+   "x": "Ask at the [lost property office].",
+   "i": "place where they keep things people forget",
+   "c": [
+    0.2,
+    4.33
+   ]
+  },
+  {
+   "e": "cancel my card",
+   "p": "ˌkænsl maɪ ˈkɑːd",
+   "m": "anular mi tarjeta",
+   "x": "I've lost my wallet: I must [cancel my card].",
+   "i": "phone the bank to stop it",
+   "c": [
+    4.78,
+    9.95
+   ]
+  },
+  {
+   "e": "have a temperature",
+   "p": "ˌhæv ə ˈtemprətʃə",
+   "m": "tener fiebre",
+   "x": "Do you [have a temperature]?",
+   "i": "feel hotter than normal",
+   "c": [
+    10.4,
+    13.33
+   ]
+  },
+  {
+   "e": "make a complaint",
+   "p": "ˌmeɪk ə kəmˈpleɪnt",
+   "m": "poner una queja",
+   "x": "I'd like to [make a complaint] about my room.",
+   "i": "tell somebody I'm not happy",
+   "c": [
+    13.78,
+    18.4
+   ]
+  },
+  {
+   "e": "there's something wrong with",
+   "p": "ðeəz ˌsʌmθɪŋ ˈrɒŋ wɪð",
+   "m": "algo le pasa a",
+   "x": "[There's something wrong with] this phone.",
+   "i": "I'm having a problem with",
+   "a": [
+    "there is something wrong with"
+   ],
+   "c": [
+    18.85,
+    23.03
+   ]
+  },
+  {
+   "e": "get my money back",
+   "p": "ˌɡet maɪ ˌmʌni ˈbæk",
+   "m": "que me devuelvan el dinero",
+   "x": "Can I [get my money back]?",
+   "i": "receive what I paid",
+   "c": [
+    23.48,
+    27.19
+   ]
+  },
+  {
+   "e": "twist your ankle",
+   "p": "ˌtwɪst jɔːr ˈæŋkl",
+   "m": "torcerse el tobillo",
+   "x": "Be careful, or you'll [twist your ankle].",
+   "i": "hurt your foot",
+   "c": [
+    27.64,
+    32.08
+   ]
+  },
+  {
+   "e": "see a doctor",
+   "p": "ˌsiː ə ˈdɒktə",
+   "m": "ir al médico",
+   "x": "You should [see a doctor] about that cough.",
+   "i": "get medical help",
+   "c": [
+    32.53,
+    37.13
+   ]
+  },
+  {
+   "e": "report a theft",
+   "p": "rɪˌpɔːt ə ˈθeft",
+   "m": "denunciar un robo",
+   "x": "I'm here to [report a theft].",
+   "i": "tell you that somebody stole my bag",
+   "c": [
+    37.58,
+    40.62
+   ]
+  },
+  {
+   "e": "it's not my day",
+   "p": "ɪts ˌnɒt maɪ ˈdeɪ",
+   "m": "hoy no es mi día",
+   "x": "First the bus, now this. [It's not my day]!",
+   "i": "Today everything goes badly for me!",
+   "a": [
+    "it is not my day"
+   ],
+   "c": [
+    41.07,
+    46.73
+   ]
+  },
+  {
+   "e": "sort it out",
+   "p": "ˌsɔːt ɪt ˈaʊt",
+   "m": "solucionarlo",
+   "x": "Don't worry, we'll [sort it out].",
+   "i": "find a solution",
+   "c": [
+    47.18,
+    50.91
+   ]
+  },
+  {
+   "e": "look on the bright side",
+   "p": "ˌlʊk ɒn ðə ˈbraɪt saɪd",
+   "m": "ver el lado bueno",
+   "x": "[Look on the bright side]: nobody was hurt.",
+   "i": "Think of the good part",
+   "c": [
+    51.36,
+    56.47
+   ]
+  }
+ ],
+ "video": {
+  "title": "How often do you use public transportation?",
+  "who": "Doron, que vive en Nueva Orleans, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-041-Doron-Public-Transportation.html",
+  "embed": "https://player.vimeo.com/video/365177010?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often does Doron use public transport now?",
+    "o": [
+     "Almost never",
+     "Every day",
+     "Twice a week",
+     "Only at night"
+    ],
+    "w": "Casi nunca."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Doron buy a car?",
+    "o": [
+     "Things are far away, and there's a new baby.",
+     "Doron doesn't like walking.",
+     "The tram is too expensive.",
+     "It was a present for a friend."
+    ],
+    "w": "Acaba de tener un bebé y todo queda lejos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Doron prefer when things are close?",
+    "o": [
+     "Walking",
+     "Cycling",
+     "Driving",
+     "Taking the tram"
+    ],
+    "w": "Ir a pie."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did Doron last drive before this?",
+    "o": [
+     "About 10 years ago",
+     "Last month",
+     "Two years ago",
+     "Doron had never driven before"
+    ],
+    "w": "Hace unos 10 años, en Japón."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A car is “essential” there. That means it's…",
+    "o": [
+     "really necessary",
+     "very expensive",
+     "not allowed",
+     "quite unusual"
+    ],
+    "w": "Essential = imprescindible."
+   }
+  ]
+ }
+}

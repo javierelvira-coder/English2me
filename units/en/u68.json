@@ -1,0 +1,100 @@
+{
+ "id": "u68",
+ "topic": "Reported speech",
+ "who": "Doron, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Reporting with a tense change",
+   "p": "Present → past; present perfect and past simple → past perfect; will → would; can → could; must → had to.",
+   "w": "She said she has seen it ✗. Move back: she had seen it."
+  },
+  {
+   "t": "Time and place change too",
+   "p": "Today → that day; yesterday → the day before; tomorrow → the next day; here → there; this → that; now → then.",
+   "w": "He said he had arrived yesterday ✗ if you report it on another day: the day before."
+  },
+  {
+   "t": "Reported questions",
+   "p": "Asked + question word + normal word order: He asked where she was. With no question word: if. Do, did and the question mark disappear.",
+   "w": "They asked where was he ✗. Normal word order: where he was."
+  },
+  {
+   "t": "Orders and requests",
+   "p": "Told or asked + person + to + verb; negative, not to. “Stay inside” → They told us to stay inside.",
+   "w": "They told us stay ✗. To is missing: They told us to stay."
+  }
+ ],
+ "grammar": [
+  "Present → past: lived.",
+  "Tomorrow → the next day.",
+  "Normal word order and past perfect.",
+  "Told us + to + verb.",
+  [
+   "Present perfect → past perfect: had won.",
+   "Have changes to had."
+  ],
+  [
+   "Yes or no question: if.",
+   "It has two letters."
+  ],
+  "Yesterday → the day before.",
+  "Negative: not to.",
+  [
+   "Can't → couldn't.",
+   "Change can't."
+  ],
+  [
+   "No do, and in the past: where I worked.",
+   "Take away do."
+  ],
+  [
+   "Asked us + to; your → our.",
+   "Your changes to our."
+  ],
+  [
+   "Are → were; today → that day.",
+   "Change today too."
+  ]
+ ],
+ "reading": [
+  "“There was a cow on the roof of the shopping centre.”",
+  "The guard told him to take “the lift”: that is how the cow went up.",
+  "“They were filming an advertisement for yoghurt.”",
+  [
+   "Obvious: “the obvious question”.",
+   "It describes the question."
+  ],
+  "He had been there, but she tells him not to believe “everything I saw”."
+ ],
+ "listening": [
+  "“He's painting the sunset.”",
+  "“He had brought a blanket and some soup.”",
+  [
+   "“For five hours.”",
+   "It is a number."
+  ],
+  "“When the light changed.”",
+  "Some were angry, but in the end they are all looking at the sunset."
+ ],
+ "video": [
+  "Doron chooses New York.",
+  "Doron was a tour guide.",
+  "Doron took them there for a few minutes and told them to avoid it.",
+  "Doron prefers small cities.",
+  "Rush hour = the busiest time for traffic."
+ ],
+ "vocab": [
+  "the main titles of the news",
+  "in the first and most visible place of a newspaper",
+  "tell many people something that may be false",
+  "as somebody says",
+  "show something from social media to others",
+  "tell somebody something important and new",
+  "with the latest information",
+  "stop people from passing or working",
+  "see a crash happen",
+  "I think it's true, but I'm not certain",
+  "not be expected",
+  "a programme you see while it happens"
+ ]
+}

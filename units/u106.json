@@ -1,0 +1,610 @@
+{
+ "id": "u106",
+ "title": "A summer abroad",
+ "topic": "Situación: solicitar un campamento y organizar el viaje",
+ "theory": [
+  {
+   "t": "El correo de solicitud",
+   "p": "Empieza con el motivo: I am writing to apply for… Presenta tus puntos fuertes con present perfect: I have worked with children. Cierra: I look forward to hearing from you. Sin contracciones si es formal.",
+   "x": [
+    "I am writing to apply for the job of camp assistant. I attach my CV."
+   ],
+   "w": "I look forward to hear from you ✗. Con -ing: to hearing."
+  },
+  {
+   "t": "Pedir información con cortesía",
+   "p": "Could you tell me whether…? I would be grateful if you could… I was wondering if… Orden afirmativo detrás.",
+   "x": [
+    "I was wondering if there was a bus from the airport.",
+    "Could you tell me how much it costs?"
+   ],
+   "w": "Could you tell me how much does it cost? ✗. Sin does: how much it costs."
+  },
+  {
+   "t": "Planes, horarios y previsiones",
+   "p": "Horarios: present simple (The train leaves at six). Citas cerradas: present continuous (I'm flying on Monday). Intención: going to. Detrás de when, as soon as y until, presente.",
+   "x": [
+    "I'll text you as soon as I land.",
+    "My flight arrives at ten."
+   ],
+   "w": "I'll call when I will arrive ✗. En presente: when I arrive."
+  },
+  {
+   "t": "Condiciones y precauciones",
+   "p": "In case + presente = por si: Take a coat in case it rains. If = si. As long as, provided that = siempre que. Need + -ing o to be + participio: My passport needs renewing.",
+   "x": [
+    "Take some cash in case the card doesn't work."
+   ],
+   "w": "Take a coat if it rains (= por si llueve) ✗. Se dice: in case it rains."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I am writing ___ for the summer camp.",
+   "o": [
+    "to apply",
+    "for apply",
+    "applying to",
+    "that I apply"
+   ],
+   "w": "To + verbo para el motivo.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Take your phone charger in case the battery ___.",
+   "o": [
+    "runs out",
+    "will run out",
+    "would run out",
+    "running out"
+   ],
+   "w": "In case + presente.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I was wondering ___ you had any places left.",
+   "o": [
+    "if",
+    "that",
+    "what",
+    "do"
+   ],
+   "w": "I was wondering if…",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'll send you a photo as soon as we ___ there.",
+   "o": [
+    "get",
+    "will get",
+    "got",
+    "are getting"
+   ],
+   "w": "As soon as + presente.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I look forward to ___ (meet) you all in July.",
+   "a": [
+    "meeting"
+   ],
+   "w": "Look forward to + -ing.",
+   "h": "To es preposición.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "My passport needs ___ (renew) before the trip.",
+   "a": [
+    "renewing",
+    "to be renewed"
+   ],
+   "w": "Need + -ing o to be + participio.",
+   "h": "Usa -ing.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The ferry ___ at 7.15 every day in summer.",
+   "o": [
+    "leaves",
+    "is leaving",
+    "will leaving",
+    "leave"
+   ],
+   "w": "Horario: present simple.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You can go, ___ you phone us every evening.",
+   "o": [
+    "as long as",
+    "in case",
+    "unless",
+    "so that"
+   ],
+   "w": "Siempre que = as long as.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "How long does the journey take?",
+   "st": "Could you tell me",
+   "a": [
+    "how long the journey takes"
+   ],
+   "w": "Sin does: how long the journey takes.",
+   "h": "Takes con -s.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Maybe you'll get lost, so take a map. (case)",
+   "st": "Take a map",
+   "a": [
+    "in case you get lost"
+   ],
+   "w": "In case + presente.",
+   "h": "Usa in case.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Please send me more information. (grateful)",
+   "st": "I would be",
+   "a": [
+    "grateful if you could send me more information",
+    "grateful if you sent me more information"
+   ],
+   "w": "Grateful if you could.",
+   "h": "Usa grateful if.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You can't go if you don't have insurance. (unless)",
+   "st": "You can't",
+   "a": [
+    "go unless you have insurance",
+    "go unless you've got insurance"
+   ],
+   "w": "Unless = if not.",
+   "h": "Sigue con go unless.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The camp that wanted one weakness",
+  "text": [
+   "The application form for Skerry Island Summer Camp has only three questions, and two of them are easy: your name and your age. The third takes most people a week. “What are you hopelessly bad at?” it says. “Please be specific.” Last year more than six hundred teenagers applied for forty places as junior helpers. According to the camp's director, Morag Tait, about half of them were rejected for the same reason. They had answered, “I'm too much of a perfectionist.”",
+   "“If I believed them, I'd have an island full of liars,” she says. Skerry has no shops, no phone signal and one shower. The helpers look after eighty younger children for a month, and in such conditions, she explains, nobody can hide a weakness for longer than a day and a half. She prefers to know in advance. Then she puts people together, like pieces of a puzzle: someone who can't wake up with someone who can't sleep.",
+   "Tariq, seventeen, got a place last summer after writing that he was afraid of cows. He thought he had thrown away his chance. Instead, he was given a room with Emil, a farmer's son from Denmark, who was afraid of speaking English. For four weeks Tariq did the talking and Emil did the cows. By the end of the month, each of them could manage a little of both. “I touched one,” says Tariq proudly. “On the last day. She wasn't impressed.”",
+   "The method isn't scientific, and Tait would be the first to admit it. Parents sometimes ring to complain that their children, who have excellent marks, haven't been chosen. She listens politely, and then she asks them what their son or daughter is hopelessly bad at. There is usually a long silence. “If they can't tell me,” she says, “I suggest that they ask at dinner. It's the best conversation many of them have had in years.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why were so many applications rejected?",
+    "o": [
+     "They didn't give an honest answer.",
+     "They arrived after the last day.",
+     "They were written by the parents.",
+     "They came from people who were too young."
+    ],
+    "w": "Decían ser demasiado perfeccionistas: para ella, “liars”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is life on the island like?",
+    "o": [
+     "Simple, with few comforts",
+     "Luxurious and relaxing",
+     "Dangerous for children",
+     "Noisy and full of shops"
+    ],
+    "w": "“No shops, no phone signal and one shower.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does Morag Tait organise the helpers?",
+    "o": [
+     "She joins people whose weaknesses balance each other.",
+     "She puts together people who have the same problem.",
+     "She lets the children choose their favourite helpers.",
+     "She gives the best rooms to those with good marks."
+    ],
+    "w": "“Someone who can't wake up with someone who can't sleep.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “not accepted”.",
+    "a": [
+     "rejected"
+    ],
+    "w": "Rejected = rechazado: “were rejected for the same reason”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does she suggest talking about it at dinner?",
+    "o": [
+     "Families often don't know each other's weak points.",
+     "Families should eat together more often in summer.",
+     "Parents ought to help with the application form.",
+     "Children don't like to talk on the phone at night."
+    ],
+    "w": "Tras la pregunta hay “a long silence”: no lo saben."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The packing list",
+  "lines": [
+   [
+    "m",
+    "Right, Inés, your flight's at seven tomorrow. Shall we check the list?"
+   ],
+   [
+    "f",
+    "Dad, I've checked it four times."
+   ],
+   [
+    "m",
+    "Passport?"
+   ],
+   [
+    "f",
+    "In my jacket. It needed renewing, but it arrived last week."
+   ],
+   [
+    "m",
+    "Insurance card?"
+   ],
+   [
+    "f",
+    "Next to the passport. And a copy in my rucksack, in case I lose it."
+   ],
+   [
+    "m",
+    "Good girl. What time do you land?"
+   ],
+   [
+    "f",
+    "Nine fifteen, their time. Someone from the camp is meeting me with a yellow flag."
+   ],
+   [
+    "m",
+    "And what if there's nobody there?"
+   ],
+   [
+    "f",
+    "Then I'll wait ten minutes, and I'll ring the number on the form. We've been through this!"
+   ],
+   [
+    "m",
+    "I know, I know. Have you packed something warm?"
+   ],
+   [
+    "f",
+    "It's July."
+   ],
+   [
+    "m",
+    "It's Scotland."
+   ],
+   [
+    "f",
+    "Fine. Two jumpers. Are you going to be all right without me for a month?"
+   ],
+   [
+    "m",
+    "Me? Of course! I've got plans. I'm going to tidy the garage."
+   ],
+   [
+    "f",
+    "You said that last year."
+   ],
+   [
+    "m",
+    "As soon as you're on that plane, I'll start."
+   ],
+   [
+    "f",
+    "Dad, what's this in the side pocket?"
+   ],
+   [
+    "m",
+    "Nothing. It's just… some ham. In case you get hungry."
+   ],
+   [
+    "f",
+    "There's a whole leg in here!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time does Inés arrive in Scotland?",
+    "o": [
+     "At 9.15",
+     "At 7.00",
+     "At 9.50",
+     "At 10.00"
+    ],
+    "w": "“Nine fifteen, their time.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How will she recognise the person from the camp?",
+    "o": [
+     "By a yellow flag",
+     "By a blue jacket",
+     "By a sign with her name",
+     "By the number on the form"
+    ],
+    "w": "“With a yellow flag.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Inés has packed two ___.",
+    "a": [
+     "jumpers"
+    ],
+    "w": "“Fine. Two jumpers.”",
+    "h": "Es ropa de abrigo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What will she do if nobody is waiting for her?",
+    "o": [
+     "Wait a little and then phone",
+     "Take a taxi to the camp",
+     "Call her father at once",
+     "Ask for help at the airport"
+    ],
+    "w": "“I'll wait ten minutes, and I'll ring the number on the form.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we understand about the father?",
+    "o": [
+     "He's more worried than he admits.",
+     "He's looking forward to being alone.",
+     "He thinks Inés has packed badly.",
+     "He's going to travel to Scotland too."
+    ],
+    "w": "Dice que está bien, pero repasa todo y le mete un jamón."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "fill out an application",
+   "p": "ˌfɪl ˌaʊt ən ˌæplɪˈkeɪʃn",
+   "m": "rellenar una solicitud",
+   "x": "You have to [fill out an application] online.",
+   "i": "write your details in a form",
+   "c": [
+    0.2,
+    4.3
+   ]
+  },
+  {
+   "e": "meet new people",
+   "p": "ˌmiːt ˌnjuː ˈpiːpl",
+   "m": "conocer gente",
+   "x": "Camps are great to [meet new people].",
+   "i": "make friends",
+   "c": [
+    4.75,
+    8.73
+   ]
+  },
+  {
+   "e": "travel insurance",
+   "p": "ˈtrævl ɪnˌʃʊərəns",
+   "m": "seguro de viaje",
+   "x": "Have you got [travel insurance]?",
+   "i": "any protection if you get ill there",
+   "c": [
+    9.18,
+    12.7
+   ]
+  },
+  {
+   "e": "in case of emergency",
+   "p": "ɪn ˌkeɪs əv ɪˈmɜːdʒənsi",
+   "m": "en caso de emergencia",
+   "x": "Call this number [in case of emergency].",
+   "i": "if something serious happens",
+   "c": [
+    13.15,
+    17.82
+   ]
+  },
+  {
+   "e": "be responsible for",
+   "p": "bi rɪˈspɒnsəbl fə",
+   "m": "ser responsable de, encargarse de",
+   "x": "You'll [be responsible for] ten children.",
+   "i": "have to look after",
+   "c": [
+    18.27,
+    21.98
+   ]
+  },
+  {
+   "e": "gain confidence",
+   "p": "ˌɡeɪn ˈkɒnfɪdəns",
+   "m": "ganar confianza",
+   "x": "Speaking every day helps you to [gain confidence].",
+   "i": "feel more sure about yourself",
+   "c": [
+    22.43,
+    27.19
+   ]
+  },
+  {
+   "e": "get by in",
+   "p": "ˌɡet ˈbaɪ ɪn",
+   "m": "defenderse en (un idioma)",
+   "x": "I can [get by in] French.",
+   "i": "say what I need in",
+   "c": [
+    27.64,
+    30.34
+   ]
+  },
+  {
+   "e": "check-in desk",
+   "p": "ˈtʃek ɪn ˌdesk",
+   "m": "mostrador de facturación",
+   "x": "The [check-in desk] closes at six.",
+   "i": "place where you leave your suitcases",
+   "c": [
+    30.79,
+    34.53
+   ]
+  },
+  {
+   "e": "be up for",
+   "p": "bi ˈʌp fə",
+   "m": "apuntarse a, tener ganas de",
+   "x": "Who's going to [be up for] a swim at six in the morning?",
+   "i": "want to come for",
+   "c": [
+    34.98,
+    38.96
+   ]
+  },
+  {
+   "e": "step out of your comfort zone",
+   "p": "ˌstep ˌaʊt əv jɔː ˈkʌmfət ˌzəʊn",
+   "m": "salir de tu zona de confort",
+   "x": "Living abroad makes you [step out of your comfort zone].",
+   "i": "do things that scare you a bit",
+   "c": [
+    39.41,
+    44.9
+   ]
+  },
+  {
+   "e": "a packing list",
+   "p": "ə ˈpækɪŋ ˌlɪst",
+   "m": "una lista de equipaje",
+   "x": "Have you made [a packing list]?",
+   "i": "notes on what to put in your suitcase",
+   "c": [
+    45.35,
+    48.54
+   ]
+  },
+  {
+   "e": "at your own risk",
+   "p": "ət jɔːr ˌəʊn ˈrɪsk",
+   "m": "bajo tu responsabilidad",
+   "x": "Swim here [at your own risk].",
+   "i": "but don't blame us if something happens",
+   "c": [
+    48.99,
+    52.75
+   ]
+  }
+ ],
+ "video": {
+  "title": "What was your first job?",
+  "who": "Stacy, de Australia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-001-STACY-AUSTRALIA-FIRST-JOB.htm",
+  "embed": "https://player.vimeo.com/video/1058145828?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Stacy work first?",
+    "o": [
+     "In a fast-food restaurant",
+     "In a clothes shop",
+     "In a summer camp",
+     "In a library"
+    ],
+    "w": "En un restaurante de comida rápida."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How old was Stacy?",
+    "o": [
+     "18",
+     "15",
+     "21",
+     "25"
+    ],
+    "w": "Tenía 18 años y acababa de terminar los estudios."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What was the disadvantage of the job?",
+    "o": [
+     "Going home smelling of chips",
+     "Working with very old people",
+     "Starting at five in the morning",
+     "Not learning anything new"
+    ],
+    "w": "Volvía a casa oliendo a patatas fritas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long did Stacy work there?",
+    "o": [
+     "A year and a half",
+     "Six months",
+     "One summer",
+     "Five years"
+    ],
+    "w": "Un año y medio, mientras estudiaba en la universidad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does “a change of pace” mean?",
+    "o": [
+     "something different from what you usually do",
+     "a faster way of walking",
+     "a new pair of shoes",
+     "a better salary"
+    ],
+    "w": "A change of pace = un cambio de ritmo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,602 @@
+{
+ "id": "u81",
+ "title": "The next step",
+ "topic": "Transformaciones y formación de palabras",
+ "theory": [
+  {
+   "t": "Transformaciones con el tiempo: before, after, since, when",
+   "p": "It took + persona + tiempo + to: I spent two hours cooking = It took me two hours to cook. The last time… was = I haven't… since. After + -ing o having + participio.",
+   "x": [
+    "It took her a year to finish. = She spent a year finishing it."
+   ],
+   "w": "I took two hours to cook it (posible, pero en el examen piden) → It took me two hours to cook it."
+  },
+  {
+   "t": "Too, enough, so y such",
+   "p": "Too + adjetivo + to = not + adjetivo contrario + enough + to = so + adjetivo + that + can't. He's too young to vote = He isn't old enough to vote = He's so young that he can't vote.",
+   "x": [
+    "It was such a heavy box that I couldn't lift it. = The box was too heavy for me to lift."
+   ],
+   "w": "He isn't enough old ✗. Adjetivo + enough: old enough."
+  },
+  {
+   "t": "Comparativos y superlativos equivalentes",
+   "p": "Ana is taller than Leo = Leo isn't as tall as Ana. It's the best film I've ever seen = I've never seen a better film. As… twice as… The more… the more…",
+   "x": [
+    "No other city is as expensive as this. = This is the most expensive city."
+   ],
+   "w": "I've never seen a best film ✗. Comparativo: a better film."
+  },
+  {
+   "t": "Formación de palabras: tres preguntas",
+   "p": "1. ¿Qué falta: nombre, adjetivo, verbo o adverbio? 2. ¿Positivo o negativo? 3. ¿Singular o plural? Verbos: -en, -ise, en-: wide, widen; modern, modernise; able, enable.",
+   "x": [
+    "strong → strength (noun), strongly (adverb), strengthen (verb)."
+   ],
+   "w": "His strongness ✗. El nombre es irregular: his strength."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The town is going to ___ the road, because it's too narrow.",
+   "o": [
+    "widen",
+    "wide",
+    "width",
+    "widely"
+   ],
+   "w": "Verbo de wide: widen.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He isn't ___ to drive.",
+   "o": [
+    "old enough",
+    "enough old",
+    "too old",
+    "so old"
+   ],
+   "w": "Adjetivo + enough.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I've never read ___ book than this one.",
+   "o": [
+    "a better",
+    "the best",
+    "a best",
+    "as good"
+   ],
+   "w": "Never + comparativo + than.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It ___ me three hours to do the exercise.",
+   "o": [
+    "took",
+    "spent",
+    "passed",
+    "lasted"
+   ],
+   "w": "It takes + persona + tiempo + to.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I spent ten minutes finding my glasses.",
+   "st": "It took",
+   "a": [
+    "me ten minutes to find my glasses",
+    "me 10 minutes to find my glasses"
+   ],
+   "w": "It took + persona + tiempo + to.",
+   "h": "Sigue con me.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "The soup is too hot to eat.",
+   "st": "The soup is so hot",
+   "a": [
+    "that i can't eat it",
+    "that you can't eat it",
+    "that we can't eat it",
+    "that nobody can eat it",
+    "that it can't be eaten"
+   ],
+   "w": "So + adjetivo + that + can't.",
+   "h": "Sigue con that.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "This is the funniest book I've ever read.",
+   "st": "I've never",
+   "a": [
+    "read a funnier book",
+    "read such a funny book",
+    "read a funnier book than this",
+    "read a funnier book than this one"
+   ],
+   "w": "Never + comparativo.",
+   "h": "Funny, funnier.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Exercise will ___ (strong) your back.",
+   "a": [
+    "strengthen"
+   ],
+   "w": "Strong → strengthen (verbo).",
+   "h": "Falta un verbo en -en.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The train is faster than the bus.",
+   "st": "The bus isn't",
+   "a": [
+    "as fast as the train",
+    "so fast as the train"
+   ],
+   "w": "Not as… as.",
+   "h": "Usa as… as.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She isn't tall enough to reach the shelf.",
+   "st": "She is too",
+   "a": [
+    "short to reach the shelf"
+   ],
+   "w": "Not + tall + enough = too + short.",
+   "h": "Usa el adjetivo contrario.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "If you practise more, you'll feel more confident.",
+   "st": "The more you practise,",
+   "a": [
+    "the more confident you'll feel",
+    "the more confident you will feel"
+   ],
+   "w": "The more…, the more…",
+   "h": "Sigue con the more.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "First he saved some money and then he opened a shop.",
+   "st": "After",
+   "a": [
+    "saving some money, he opened a shop",
+    "having saved some money, he opened a shop",
+    "he had saved some money, he opened a shop",
+    "he saved some money, he opened a shop"
+   ],
+   "w": "After + -ing o frase.",
+   "h": "Empieza por saving.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The apprentice who came late",
+  "text": [
+   "At fifty-three, Henrike Vos became the oldest first-year apprentice in the history of the Harlingen shipyard. She had been a lawyer for twenty-six years and had never held a saw. On her first morning, the foreman looked at her smooth hands and asked whether she had come to inspect something. “I've come to be bad at it,” she answered. It was not what he expected to hear, and he gave her a broom.",
+   "We tend to picture careers as staircases, on which each step leads to a higher one. Yet a growing number of people treat them more like stepping stones, and some of them, like Vos, jump back towards the bank they started from. Employment experts have even found a name for the phenomenon: “downshifting”. Vos dislikes the word intensely. “Down from where?” she asks. “In my office I could write forty letters a day, and I couldn't have told you what any of them was for.”",
+   "The transition was anything but smooth. The strength required surprised her less than the humility. Her instructor was twenty-four, and her fellow apprentices, who were seventeen, taught her their music and laughed at her sandwiches. It took her eight months to make a joint that didn't leak. When she finally managed it, nobody applauded. The foreman simply put it in the boat, which was, she later understood, the highest praise available.",
+   "She now earns a third of her former salary and sleeps, she claims, three times as well. Her advice to school leavers is not what their parents would hope for. She doesn't tell them to follow their dreams, because she never had one. “Choose something interesting enough to be bad at for a year,” she says. “If you still like it by the end, you've probably found your next step. Not your last one. I'm thinking of learning to sail.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Henrike Vos had worked with wood before she joined the shipyard.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“Had never held a saw.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why does she object to the word “downshifting”?",
+    "o": [
+     "It suggests that her new job is worth less.",
+     "It was invented by lawyers in her old office.",
+     "It doesn't exist in the dictionaries she uses.",
+     "It describes people who are too lazy to work."
+    ],
+    "w": "“Down from where?”: no cree haber bajado."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that is a SYNONYM of “previous”.",
+    "a": [
+     "former"
+    ],
+    "w": "Former = anterior: “her former salary”.",
+    "h": "Es un adjetivo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means the OPPOSITE of “pride”.",
+    "a": [
+     "humility"
+    ],
+    "w": "Humility = humildad: “less than the humility”.",
+    "h": "Acaba en -ity."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What showed that the foreman was satisfied with her work?",
+    "o": [
+     "He used the piece that she had made.",
+     "He gave her a much higher salary.",
+     "He asked everybody to applaud her.",
+     "He let her teach the other apprentices."
+    ],
+    "w": "“The foreman simply put it in the boat.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The careers office",
+  "lines": [
+   [
+    "f",
+    "Come in, Bilal. So, what's the next step after your exams?"
+   ],
+   [
+    "m",
+    "I haven't the faintest idea. Everyone else seems to have had a plan since birth."
+   ],
+   [
+    "f",
+    "They haven't. They're just better at pretending. What do you enjoy?"
+   ],
+   [
+    "m",
+    "Nothing useful. I like taking things apart. Radios, clocks, my sister's hairdryer."
+   ],
+   [
+    "f",
+    "And do you put them back together?"
+   ],
+   [
+    "m",
+    "Usually. The hairdryer is stronger now. It can move a chair."
+   ],
+   [
+    "f",
+    "Bilal, that's engineering."
+   ],
+   [
+    "m",
+    "Isn't engineering all maths? I'm not good enough at maths."
+   ],
+   [
+    "f",
+    "What was your last mark?"
+   ],
+   [
+    "m",
+    "Seven and a half."
+   ],
+   [
+    "f",
+    "That's not a weakness. Have you thought about vocational training? There's a two-year course in electronics, and half of it takes place in a company."
+   ],
+   [
+    "m",
+    "My parents think that university is the only option."
+   ],
+   [
+    "f",
+    "You can still go afterwards. It's not one door or the other; one opens onto the other."
+   ],
+   [
+    "m",
+    "So it would take longer."
+   ],
+   [
+    "f",
+    "Two years longer. And you'd arrive with experience, which most students can't say."
+   ],
+   [
+    "m",
+    "Could you explain that to my parents?"
+   ],
+   [
+    "f",
+    "I could, but I have a better idea. Invite them to a demonstration. Just not with the hairdryer."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Bilal like doing?",
+    "o": [
+     "Taking machines to pieces",
+     "Studying mathematics",
+     "Designing furniture",
+     "Cutting people's hair"
+    ],
+    "w": "“I like taking things apart.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was his last mark in maths?",
+    "o": [
+     "7.5",
+     "5.5",
+     "6.5",
+     "9.5"
+    ],
+    "w": "“Seven and a half.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The course lasts ___ years.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "w": "“A two-year course in electronics.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What advantage of the course does the adviser mention?",
+    "o": [
+     "He would get work experience.",
+     "It is much cheaper than university.",
+     "There is no maths in the course.",
+     "He could finish his studies sooner."
+    ],
+    "w": "“You'd arrive with experience.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the adviser want Bilal's parents to do?",
+    "o": [
+     "To see for themselves what he can do",
+     "To visit the university with their son",
+     "To sign the documents for the course",
+     "To buy a new hairdryer for his sister"
+    ],
+    "w": "“Invite them to a demonstration.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "the next step",
+   "p": "ðə ˌnekst ˈstep",
+   "m": "el siguiente paso",
+   "x": "What's [the next step] after your exams?",
+   "i": "the thing to do",
+   "c": [
+    0.2,
+    3.89
+   ]
+  },
+  {
+   "e": "vocational training",
+   "p": "vəʊˌkeɪʃənl ˈtreɪnɪŋ",
+   "m": "formación profesional",
+   "x": "[Vocational training] includes work in a company.",
+   "i": "A course that teaches you a job",
+   "c": [
+    4.34,
+    9.38
+   ]
+  },
+  {
+   "e": "not have the faintest idea",
+   "p": "nɒt ˌhæv ðə ˌfeɪntɪst aɪˈdɪə",
+   "m": "no tener la más remota idea",
+   "x": "You may [not have the faintest idea] now, and that's fine.",
+   "i": "know nothing about it",
+   "c": [
+    9.83,
+    15.01
+   ]
+  },
+  {
+   "e": "gain experience",
+   "p": "ˌɡeɪn ɪkˈspɪəriəns",
+   "m": "adquirir experiencia",
+   "x": "I want to [gain experience] abroad.",
+   "i": "learn by working",
+   "c": [
+    15.46,
+    19.56
+   ]
+  },
+  {
+   "e": "drop a subject",
+   "p": "ˌdrɒp ə ˈsʌbdʒɪkt",
+   "m": "dejar una asignatura",
+   "x": "You can [drop a subject] next year.",
+   "i": "stop studying one of these",
+   "c": [
+    20.01,
+    23.57
+   ]
+  },
+  {
+   "e": "take the plunge",
+   "p": "ˌteɪk ðə ˈplʌndʒ",
+   "m": "lanzarse, dar el paso",
+   "x": "She finally decided to [take the plunge] and open a shop.",
+   "i": "be brave",
+   "c": [
+    24.02,
+    28.97
+   ]
+  },
+  {
+   "e": "anything but",
+   "p": "ˈeniθɪŋ bət",
+   "m": "todo menos",
+   "x": "The exam was [anything but] easy.",
+   "i": "not at all",
+   "c": [
+    29.42,
+    32.84
+   ]
+  },
+  {
+   "e": "start from the bottom",
+   "p": "ˌstɑːt frəm ðə ˈbɒtəm",
+   "m": "empezar desde abajo",
+   "x": "Everyone here has to [start from the bottom].",
+   "i": "begin in the lowest position",
+   "c": [
+    33.29,
+    37.64
+   ]
+  },
+  {
+   "e": "be cut out for",
+   "p": "bi ˌkʌt ˈaʊt fə",
+   "m": "estar hecho para",
+   "x": "I may not [be cut out for] teaching.",
+   "i": "have the right qualities for",
+   "c": [
+    38.09,
+    41.09
+   ]
+  },
+  {
+   "e": "keep up with",
+   "p": "ˌkiːp ˈʌp wɪð",
+   "m": "seguir el ritmo de",
+   "x": "I can't [keep up with] you!",
+   "i": "go as fast as",
+   "c": [
+    41.54,
+    44.79
+   ]
+  },
+  {
+   "e": "hand in",
+   "p": "ˌhænd ˈɪn",
+   "m": "entregar",
+   "x": "[Hand in] your essay on Monday.",
+   "i": "give me",
+   "c": [
+    45.24,
+    48.5
+   ]
+  },
+  {
+   "e": "make a name for yourself",
+   "p": "ˌmeɪk ə ˈneɪm fə jɔːˌself",
+   "m": "hacerse un nombre",
+   "x": "It takes years to [make a name for yourself].",
+   "i": "become known for your work",
+   "c": [
+    48.95,
+    54.0
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a job you would love to have?",
+  "who": "Gian, de Brasil, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-035-Gian-Dream-Job.htm",
+  "embed": "https://player.vimeo.com/video/744883205?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Gian do now?",
+    "o": [
+     "He works in the music business.",
+     "He works with bees.",
+     "He works in a restaurant.",
+     "He works in a bank."
+    ],
+    "w": "Es productor musical y compone para el cine."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What job would Gian like to have?",
+    "o": [
+     "Beekeeper",
+     "Film actor",
+     "Farmer",
+     "Music teacher"
+    ],
+    "w": "Le gustaría ser apicultor."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "When would Gian change jobs?",
+    "o": [
+     "If he ever left the music business",
+     "As soon as he finishes his next film",
+     "When his grandfather retires",
+     "If he moved to another country"
+    ],
+    "w": "Solo si algún día dejara la música."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who else in the family loved honey?",
+    "o": [
+     "His grandfather",
+     "His mother",
+     "His brother",
+     "His daughter"
+    ],
+    "w": "A su abuelo también le encantaba."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A “record label” is…",
+    "o": [
+     "a company that produces music",
+     "a list of sports results",
+     "a piece of paper on a bottle",
+     "a shop that sells old discs"
+    ],
+    "w": "Record label = sello discográfico."
+   }
+  ]
+ }
+}

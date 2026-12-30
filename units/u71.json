@@ -1,0 +1,595 @@
+{
+ "id": "u71",
+ "title": "Do you mind if I ask?",
+ "topic": "Preguntas indirectas, question tags y respuestas cortas",
+ "theory": [
+  {
+   "t": "Preguntas indirectas",
+   "p": "Can you tell me…?, Do you know…?, I'd like to know… + orden de frase afirmativa. Desaparece do, does o did. Sin palabra interrogativa: if o whether.",
+   "x": [
+    "Do you know what time it opens?",
+    "Can you tell me if this seat is free?"
+   ],
+   "w": "Do you know what time does it open? ✗. Sin does: what time it opens."
+  },
+  {
+   "t": "Question tags: ¿verdad?",
+   "p": "Frase afirmativa, tag negativo; frase negativa, tag afirmativo. Se repite el auxiliar: You like it, don't you? She can't swim, can she? Con I am: aren't I? Con let's: shall we?",
+   "x": [
+    "It's cold, isn't it?",
+    "You've met Leo, haven't you?"
+   ],
+   "w": "You like it, isn't it? ✗. Con like: don't you?"
+  },
+  {
+   "t": "Respuestas cortas y So do I, Neither do I",
+   "p": "Yes, I do. No, she hasn't. Para decir «yo también»: So + auxiliar + yo. Para «yo tampoco»: Neither + auxiliar + yo. “I'm tired.” “So am I.”",
+   "x": [
+    "“I love it.” “So do I.”",
+    "“I can't sing.” “Neither can I.”"
+   ],
+   "w": "“I'm hungry.” “So do I.” ✗. Con be: So am I."
+  },
+  {
+   "t": "Preguntas de sujeto y Do you mind if…?",
+   "p": "Si who o what es el sujeto, no hay do: Who called you? Do you mind if I + presente? pide permiso; para decir que sí se contesta No, not at all.",
+   "x": [
+    "What happened?",
+    "“Do you mind if I sit here?” “Not at all.”"
+   ],
+   "w": "Who did call you? ✗. Who es el sujeto: Who called you?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Can you tell me where ___?",
+   "o": [
+    "the toilets are",
+    "are the toilets",
+    "the toilets is",
+    "do the toilets are"
+   ],
+   "w": "Orden de frase afirmativa.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You've been here before, ___ you?",
+   "o": [
+    "haven't",
+    "have",
+    "didn't",
+    "aren't"
+   ],
+   "w": "Afirmativa con have: haven't you?",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I don't like horror films.” “___”",
+   "o": [
+    "Neither do I.",
+    "So do I.",
+    "Neither am I.",
+    "I don't neither."
+   ],
+   "w": "Yo tampoco: Neither do I.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Who ___ this photo? It's great!",
+   "o": [
+    "took",
+    "did take",
+    "did took",
+    "does take"
+   ],
+   "w": "Who es el sujeto: sin did.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She doesn't eat meat, ___ she?",
+   "a": [
+    "does"
+   ],
+   "w": "Negativa: tag afirmativo con does.",
+   "h": "Repite el auxiliar, en afirmativo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“I've got a cold.” “So ___ I.”",
+   "a": [
+    "have"
+   ],
+   "w": "Repite el auxiliar have.",
+   "h": "Mira I've.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I'd like to know ___ the course is full.",
+   "o": [
+    "whether",
+    "that",
+    "what",
+    "does"
+   ],
+   "w": "Pregunta de sí o no: whether o if.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Do you mind if I open the window?” “___ It's hot in here.”",
+   "o": [
+    "Not at all.",
+    "Yes, I do.",
+    "Yes, of course I mind.",
+    "No, you can't."
+   ],
+   "w": "Not at all = no me importa, adelante.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Where does she work?",
+   "st": "Do you know",
+   "a": [
+    "where she works"
+   ],
+   "w": "Sin does, y el verbo recupera la -s.",
+   "h": "El verbo lleva -s.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Did they win the match?",
+   "st": "Can you tell me",
+   "a": [
+    "if they won the match",
+    "whether they won the match"
+   ],
+   "w": "If + orden afirmativo en pasado.",
+   "h": "Win, won.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I think you speak French. Is that right? (tag)",
+   "st": "You speak French,",
+   "a": [
+    "don't you"
+   ],
+   "w": "Afirmativa en present simple: don't you?",
+   "h": "El auxiliar de speak es do.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Ana can drive. I can drive too. (so)",
+   "st": "Ana can drive and",
+   "a": [
+    "so can i"
+   ],
+   "w": "So + auxiliar + sujeto.",
+   "h": "Usa so can.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The art of the second question",
+  "text": [
+   "Do you remember the last time somebody asked you a really good question? Not “How are you?”, which hardly anyone answers honestly, but one that made you stop and think. According to journalist Nell Abara, who has interviewed more than two thousand people, most of us ask far too few. “We're waiting for our turn to talk, aren't we?” she says. “A conversation isn't a queue.”",
+   "Abara runs workshops for doctors, teachers and, lately, teenagers. In the first exercise, two people talk for five minutes, but one of them is only allowed to ask questions. It sounds easy. It isn't. After ninety seconds, most people run out. “They ask where you live, what you do and whether you like it,” she explains. “Then they panic.” Her solution is what she calls the second question: one that grows from the answer you have just heard. If someone says he moved to Oslo in winter, don't ask how long he has lived there. Ask him what he thought when he opened the curtains on the first morning.",
+   "Of course, there is a line between interest and interrogation. Abara suggests asking for permission: “Do you mind if I ask you something personal?” Few people say no, and the ones who do are grateful to have been given the choice.",
+   "Her own favourite question came from a six-year-old at a school visit. The girl raised her hand and said, “Can you tell me who asks you things?” Abara opened her mouth to answer, and nothing came out. “Nobody had ever wanted to know that before,” she admits. “So I sat on the floor, and she interviewed me for half an hour. She was much better than me.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the usual problem in conversations, according to Abara?",
+    "o": [
+     "People think about what they'll say next.",
+     "People ask questions that are too personal.",
+     "People prefer writing to speaking.",
+     "People talk too slowly to each other."
+    ],
+    "w": "“We're waiting for our turn to talk.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happens after ninety seconds of the exercise?",
+    "o": [
+     "Most people have no more questions.",
+     "Most people start to laugh.",
+     "They change partners.",
+     "They begin to talk about themselves."
+    ],
+    "w": "“Most people run out.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is a “second question”?",
+    "o": [
+     "One that is based on the previous answer",
+     "One that you repeat to be sure",
+     "One that you prepare at home",
+     "One that is asked by another person"
+    ],
+    "w": "“One that grows from the answer you have just heard.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “feeling that you want to say thank you”.",
+    "a": [
+     "grateful"
+    ],
+    "w": "Grateful = agradecido: “grateful to have been given the choice”.",
+    "h": "Acaba en -ful."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why couldn't Abara answer the girl at first?",
+    "o": [
+     "She wasn't used to being the one who is asked.",
+     "She didn't understand what the girl had said.",
+     "She thought that the question was rude.",
+     "She was tired after so many interviews."
+    ],
+    "w": "Siempre pregunta ella: “Nobody had ever wanted to know that before”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The lost tourist",
+  "lines": [
+   [
+    "m",
+    "Excuse me, do you mind if I ask you something?"
+   ],
+   [
+    "f",
+    "Not at all. You're lost, aren't you?"
+   ],
+   [
+    "m",
+    "Is it that obvious? Could you tell me where the Roman theatre is?"
+   ],
+   [
+    "f",
+    "You've just walked past it. It's under the car park."
+   ],
+   [
+    "m",
+    "Under the car park? You're joking, aren't you?"
+   ],
+   [
+    "f",
+    "No, I'm not. They found it when they were building the second floor. You haven't bought a ticket, have you?"
+   ],
+   [
+    "m",
+    "No. Do you know how much it costs?"
+   ],
+   [
+    "f",
+    "It's free if you were born in the city."
+   ],
+   [
+    "m",
+    "I wasn't, I'm afraid."
+   ],
+   [
+    "f",
+    "Neither was I. Then it's six euros. But I wouldn't go now. There's a school group inside."
+   ],
+   [
+    "m",
+    "Oh. Do you know what time they usually leave?"
+   ],
+   [
+    "f",
+    "At one. You could have lunch first. You like fish, don't you?"
+   ],
+   [
+    "m",
+    "I do. How did you know?"
+   ],
+   [
+    "f",
+    "Everybody who comes here likes fish. My cousin's restaurant is on that corner."
+   ],
+   [
+    "m",
+    "Ah! So that's why you're so helpful."
+   ],
+   [
+    "f",
+    "Well, it helps, doesn't it?"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is the Roman theatre?",
+    "o": [
+     "Under a car park",
+     "Behind a school",
+     "Next to a restaurant",
+     "Outside the city"
+    ],
+    "w": "“It's under the car park.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much will the man pay?",
+    "o": [
+     "Six euros",
+     "Nothing",
+     "One euro",
+     "Sixteen euros"
+    ],
+    "w": "Es gratis solo para los nacidos allí: “Then it's six euros”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The school group leaves at ___ o'clock.",
+    "a": [
+     "one",
+     "1"
+    ],
+    "w": "“At one.”",
+    "h": "Es la hora de comer."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do the two speakers have in common?",
+    "o": [
+     "Neither of them was born in the city.",
+     "Both of them have a cousin there.",
+     "Neither of them likes fish.",
+     "Both of them are tourists."
+    ],
+    "w": "“Neither was I.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the man realise at the end?",
+    "o": [
+     "She has an interest in sending him to the restaurant.",
+     "She has never visited the Roman theatre.",
+     "She works for the tourist office.",
+     "She has given him the wrong information."
+    ],
+    "w": "Es el restaurante de su primo: “So that's why you're so helpful”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "do you mind if",
+   "p": "də ju ˈmaɪnd ɪf",
+   "m": "¿te importa si…?",
+   "x": "[Do you mind if] I turn off the music?",
+   "i": "is it a problem for you when",
+   "c": [
+    0.2,
+    3.28
+   ]
+  },
+  {
+   "e": "go ahead",
+   "p": "ˌɡəʊ əˈhed",
+   "m": "adelante",
+   "x": "“Can I ask you something?” “[Go ahead].”",
+   "i": "Yes, please do it",
+   "c": [
+    3.73,
+    7.93
+   ]
+  },
+  {
+   "e": "strike up a conversation",
+   "p": "ˌstraɪk ʌp ə ˌkɒnvəˈseɪʃn",
+   "m": "entablar conversación",
+   "x": "It's easy to [strike up a conversation] on a train.",
+   "i": "start talking to a stranger",
+   "c": [
+    8.38,
+    13.41
+   ]
+  },
+  {
+   "e": "be nosy",
+   "p": "bi ˈnəʊzi",
+   "m": "ser cotilla",
+   "x": "I don't want to [be nosy], but are you getting married?",
+   "i": "ask too much about other people's lives",
+   "c": [
+    13.86,
+    18.57
+   ]
+  },
+  {
+   "e": "speak your mind",
+   "p": "ˌspiːk jɔː ˈmaɪnd",
+   "m": "decir lo que piensas",
+   "x": "Don't be shy: [speak your mind].",
+   "i": "say exactly what you think",
+   "c": [
+    19.02,
+    22.34
+   ]
+  },
+  {
+   "e": "get the wrong end of the stick",
+   "p": "ɡet ðə ˌrɒŋ end əv ðə ˈstɪk",
+   "m": "entenderlo al revés",
+   "x": "I'm not angry! You always [get the wrong end of the stick].",
+   "i": "misunderstand completely",
+   "c": [
+    22.79,
+    28.71
+   ]
+  },
+  {
+   "e": "lost for words",
+   "p": "ˌlɒst fə ˈwɜːdz",
+   "m": "sin palabras",
+   "x": "When she won, she was [lost for words].",
+   "i": "so surprised that you can't speak",
+   "c": [
+    29.16,
+    33.68
+   ]
+  },
+  {
+   "e": "have a chat",
+   "p": "ˌhæv ə ˈtʃæt",
+   "m": "charlar un rato",
+   "x": "Let's [have a chat] after class.",
+   "i": "talk for a while in a friendly way",
+   "c": [
+    34.13,
+    37.87
+   ]
+  },
+  {
+   "e": "small talk",
+   "p": "ˈsmɔːl tɔːk",
+   "m": "conversación trivial",
+   "x": "I'm not good at [small talk].",
+   "i": "polite conversation about the weather",
+   "c": [
+    38.32,
+    41.27
+   ]
+  },
+  {
+   "e": "mean to do",
+   "p": "ˈmiːn tə ˌduː",
+   "m": "hacer a propósito, querer hacer",
+   "x": "Sorry! I didn't [mean to do] that.",
+   "i": "want to do, on purpose",
+   "c": [
+    41.72,
+    46.36
+   ]
+  },
+  {
+   "e": "change the subject",
+   "p": "ˌtʃeɪndʒ ðə ˈsʌbdʒɪkt",
+   "m": "cambiar de tema",
+   "x": "Don't [change the subject]! Answer me.",
+   "i": "start talking about something else",
+   "c": [
+    46.81,
+    51.44
+   ]
+  },
+  {
+   "e": "that reminds me",
+   "p": "ˌðæt rɪˈmaɪndz mi",
+   "m": "eso me recuerda",
+   "x": "[That reminds me]: I have to call my aunt.",
+   "i": "I've just remembered something because of that",
+   "c": [
+    51.89,
+    56.54
+   ]
+  }
+ ],
+ "video": {
+  "title": "Would you like to travel more with your family?",
+  "who": "Nev, de Canadá, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-028-Nevena-Family-Traveling.htm",
+  "embed": "https://player.vimeo.com/video/744902970?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where are Nev's parents at the moment?",
+    "o": [
+     "In Serbia",
+     "In Toronto",
+     "In Germany",
+     "In Mexico"
+    ],
+    "w": "Están en Serbia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is difficult for Nev's family?",
+    "o": [
+     "Getting together",
+     "Speaking on the phone",
+     "Finding work abroad",
+     "Learning languages"
+    ],
+    "w": "Viven en 3 o 4 países y cuesta reunirse."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do Nev and the family have in common?",
+    "o": [
+     "They all enjoy travelling.",
+     "They all live in China.",
+     "They all work as teachers.",
+     "They all miss Canada."
+    ],
+    "w": "A Nev le encanta viajar, y a su familia también."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where did Nev's sister use to live?",
+    "o": [
+     "In Germany",
+     "In Turkey",
+     "In Bosnia",
+     "In China"
+    ],
+    "w": "Vivió en Alemania antes de volver a Canadá."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Needless to say” introduces something that is…",
+    "o": [
+     "obvious",
+     "secret",
+     "doubtful",
+     "unpleasant"
+    ],
+    "w": "Needless to say = huelga decir, por supuesto."
+   }
+  ]
+ }
+}

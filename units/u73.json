@@ -1,0 +1,600 @@
+{
+ "id": "u73",
+ "title": "So they claim",
+ "topic": "Estilo indirecto y verbos para citar",
+ "theory": [
+  {
+   "t": "Estilo indirecto: cambios y excepciones",
+   "p": "Con verbo introductor en pasado, el tiempo retrocede: “I've lost it” → He said he had lost it. No es obligatorio si sigue siendo verdad: She said she lives in Rome. Would, could, might y should no cambian.",
+   "x": [
+    "They said they might be late.",
+    "He explained that he had never seen the lake."
+   ],
+   "w": "She said me that she was tired ✗. Say sin persona o told me: She told me that she was tired."
+  },
+  {
+   "t": "Verbo + to, o verbo + persona + to",
+   "p": "Offer, refuse, promise, agree, threaten y claim + to + verbo. Advise, warn, remind, encourage, invite y persuade + persona + to + verbo; en negativa, not to.",
+   "x": [
+    "He claims to be a doctor.",
+    "She warned us not to swim there."
+   ],
+   "w": "He refused helping me ✗. Refuse + to: He refused to help me."
+  },
+  {
+   "t": "Verbo + -ing, con o sin preposición",
+   "p": "Deny, admit, suggest y recommend + -ing. Con preposición: apologise for, insist on, accuse somebody of, blame somebody for, congratulate somebody on + -ing.",
+   "x": [
+    "They accused him of lying.",
+    "She apologised for arriving late."
+   ],
+   "w": "He accused me to steal it ✗. Accuse of + -ing: He accused me of stealing it."
+  },
+  {
+   "t": "Citar sin decir quién: It is said that…",
+   "p": "It + is said, claimed o believed + that + frase. O con el sujeto delante: The lake is said to be bottomless. Para el pasado, to have + participio.",
+   "x": [
+    "It is claimed that the train sank.",
+    "She is believed to have left the country."
+   ],
+   "w": "He is said that he is rich ✗. Se dice: He is said to be rich."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I've never seen a monster.” He said that he ___ a monster.",
+   "o": [
+    "had never seen",
+    "has ever seen",
+    "never saw",
+    "didn't never see"
+   ],
+   "w": "Present perfect → past perfect.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She refused ___ the question.",
+   "o": [
+    "to answer",
+    "answering",
+    "answer",
+    "that answered"
+   ],
+   "w": "Refuse + to + verbo.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The guide apologised ___ us the wrong way.",
+   "o": [
+    "for sending",
+    "to send",
+    "of sending",
+    "that sent"
+   ],
+   "w": "Apologise for + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It ___ that the castle is haunted.",
+   "o": [
+    "is claimed",
+    "claims",
+    "is claiming",
+    "claimed"
+   ],
+   "w": "It + pasiva + that.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The police warned them ___ (not, go) near the water.",
+   "a": [
+    "not to go"
+   ],
+   "w": "Warn + persona + not to.",
+   "h": "Not va delante de to.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He denied ___ (take) the money.",
+   "a": [
+    "taking",
+    "having taken"
+   ],
+   "w": "Deny + -ing.",
+   "h": "Deny no lleva to.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "She ___ me that the shop was closed.",
+   "o": [
+    "told",
+    "said",
+    "explained",
+    "claimed"
+   ],
+   "w": "Con persona sin to delante: told me.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The lake is said ___ (have) no bottom.",
+   "a": [
+    "to have"
+   ],
+   "w": "Is said + to + verbo.",
+   "h": "Habla del presente.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“I'll call you tonight,” he said. (promised)",
+   "st": "He promised",
+   "a": [
+    "to call me that night",
+    "to call me tonight"
+   ],
+   "w": "Promise + to; you → me.",
+   "h": "You cambia a me.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“You broke the window!” she said to Tom.",
+   "st": "She accused Tom",
+   "a": [
+    "of breaking the window",
+    "of having broken the window"
+   ],
+   "w": "Accuse + persona + of + -ing.",
+   "h": "Usa of y -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Where did you hear that?” she asked him.",
+   "st": "She asked him",
+   "a": [
+    "where he had heard that",
+    "where he'd heard that"
+   ],
+   "w": "Orden afirmativo y past perfect.",
+   "h": "Did desaparece.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People believe that the thieves escaped by boat.",
+   "st": "The thieves are believed",
+   "a": [
+    "to have escaped by boat"
+   ],
+   "w": "Pasado: to have + participio.",
+   "h": "Usa to have.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The lake that kept its secret",
+  "text": [
+   "Lake Morren is said to have no bottom. It is also said to contain a church, a train and, depending on who is telling the story, between one and three monsters. For two hundred years, none of these claims was checked, mostly because the people who lived nearby didn't want them to be. “A lake with a monster has a restaurant,” explains local historian Aileen Birch. “A lake without one has a bench.”",
+   "The legend of the train is the most detailed. One foggy evening in 1887, it is claimed, a train left the station at Morren Bridge with six passengers and was never seen again. The driver is supposed to have taken a wrong turning onto a track that had not been finished. It was reported at the time that a whistle could be heard under the water on quiet nights. Birch has read every newspaper from that year. She has found an advertisement for the whistle, which was sold in the station shop for two pence.",
+   "Last spring, the town council finally had the lake measured. A small team spent four days sending sound waves to the bottom, which turned out to exist, at a rather disappointing depth of forty-one metres. There was no church. There was no monster, although there was a very large quantity of bicycles. And on the third day, near the old bridge, the screen showed something long, straight and made of metal.",
+   "It has not been brought to the surface. It is thought to be a pipe. An engineer who saw the images has been quoted as saying that it is “almost certainly a pipe”. The restaurant, which had been losing customers since the first results were published, immediately had its menus reprinted. The new dessert is called Almost Certainly. Birch orders it every Sunday, by the window, from where, she says, you can hear the whistle perfectly well if you have paid two pence for one."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why had nobody checked the stories before?",
+    "o": [
+     "The legends were good for local business.",
+     "The lake was too dangerous for boats.",
+     "The council didn't have any engineers.",
+     "The historian had asked them not to."
+    ],
+    "w": "“A lake with a monster has a restaurant.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Birch discover about the whistle?",
+    "o": [
+     "It was a souvenir from the station.",
+     "It belonged to the driver of the train.",
+     "It can only be heard in foggy weather.",
+     "It was found at the bottom of the lake."
+    ],
+    "w": "Se vendía “in the station shop”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does the writer feel about the depth of the lake?",
+    "o": [
+     "Amused that it's quite ordinary",
+     "Shocked that it's so deep",
+     "Angry that it was measured badly",
+     "Worried about the bicycles"
+    ],
+    "w": "Dice con ironía que era “rather disappointing”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “how deep something is”.",
+    "a": [
+     "depth"
+    ],
+    "w": "Deep → depth: “depth of forty-one metres”.",
+    "h": "Es el nombre de deep."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the name of the dessert tell us about the restaurant?",
+    "o": [
+     "It wants to keep the mystery alive.",
+     "It isn't sure about its own recipes.",
+     "It agrees completely with the engineer.",
+     "It is planning to close down soon."
+    ],
+    "w": "Aprovecha la duda del ingeniero para que la leyenda siga."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The haunted flat",
+  "lines": [
+   [
+    "f",
+    "So, Mr Dale, you're selling the flat, and I have to ask. Is it true that it's haunted?"
+   ],
+   [
+    "m",
+    "It's said to be haunted. That's not the same thing."
+   ],
+   [
+    "f",
+    "Who says so?"
+   ],
+   [
+    "m",
+    "The previous owner. He claimed that somebody moved the chairs at night."
+   ],
+   [
+    "f",
+    "And have you ever seen anything?"
+   ],
+   [
+    "m",
+    "In six years? No. I had the locks changed when I moved in, and the floors done, and the wiring checked. The ghost never complained."
+   ],
+   [
+    "f",
+    "It's just that my clients are a bit nervous. One of them had her last flat flooded, twice."
+   ],
+   [
+    "m",
+    "Then she'll love it here. We're on the seventh floor."
+   ],
+   [
+    "f",
+    "The price is surprisingly low, though."
+   ],
+   [
+    "m",
+    "Ah. Well, it's believed that the lift is haunted too."
+   ],
+   [
+    "f",
+    "The lift?"
+   ],
+   [
+    "m",
+    "It stops at the fourth floor every time, and there's nobody there."
+   ],
+   [
+    "f",
+    "Have you had it looked at?"
+   ],
+   [
+    "m",
+    "Three times. The engineer says it's perfect. He's also said to have resigned."
+   ],
+   [
+    "f",
+    "I see. And who lives on the fourth floor?"
+   ],
+   [
+    "m",
+    "The previous owner."
+   ],
+   [
+    "f",
+    "Mr Dale, I think I've just solved your mystery."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the previous owner claim?",
+    "o": [
+     "That the chairs moved at night",
+     "That the lights went out",
+     "That the walls were wet",
+     "That the doors were locked"
+    ],
+    "w": "“Somebody moved the chairs at night.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Mr Dale NOT have done when he moved in?",
+    "o": [
+     "The kitchen painted",
+     "The locks changed",
+     "The floors done",
+     "The wiring checked"
+    ],
+    "w": "Menciona “the locks”, “the floors” y “the wiring”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The lift always stops at the ___ floor.",
+    "a": [
+     "fourth",
+     "4th"
+    ],
+    "w": "“It stops at the fourth floor every time.”",
+    "h": "Es un número ordinal."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why might the nervous client like the flat?",
+    "o": [
+     "It is unlikely to be flooded.",
+     "It's the cheapest in the city.",
+     "It has a completely new lift.",
+     "It is close to her old flat."
+    ],
+    "w": "Sufrió dos inundaciones y esto es un séptimo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What has the woman probably realised?",
+    "o": [
+     "The previous owner is behind the strange events.",
+     "The engineer has damaged the lift on purpose.",
+     "Mr Dale has invented the whole story himself.",
+     "The ghost has moved to a different building."
+    ],
+    "w": "El antiguo dueño vive justo donde se para el ascensor."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "straight from the horse's mouth",
+   "p": "ˌstreɪt frəm ðə ˌhɔːsɪz ˈmaʊθ",
+   "m": "de primera mano, de buena fuente",
+   "x": "I heard it [straight from the horse's mouth]: she's leaving.",
+   "i": "directly from her",
+   "c": [
+    0.2,
+    5.39
+   ]
+  },
+  {
+   "e": "word has it that",
+   "p": "ˌwɜːd ˈhæz ɪt ðət",
+   "m": "se rumorea que",
+   "x": "[Word has it that] they're getting married.",
+   "i": "people are saying that",
+   "c": [
+    5.84,
+    9.55
+   ]
+  },
+  {
+   "e": "rumour has it",
+   "p": "ˌruːmə ˈhæz ɪt",
+   "m": "corre el rumor de que",
+   "x": "[Rumour has it] the shop is closing.",
+   "i": "there's an unofficial story that",
+   "c": [
+    10.0,
+    13.58
+   ]
+  },
+  {
+   "e": "an urban myth",
+   "p": "ən ˌɜːbən ˈmɪθ",
+   "m": "una leyenda urbana",
+   "x": "The alligators in the sewers are [an urban myth].",
+   "i": "a modern story that isn't true",
+   "c": [
+    14.03,
+    18.6
+   ]
+  },
+  {
+   "e": "hard evidence",
+   "p": "ˌhɑːd ˈevɪdəns",
+   "m": "pruebas sólidas",
+   "x": "There's no [hard evidence] for that.",
+   "i": "clear proof",
+   "c": [
+    19.05,
+    22.66
+   ]
+  },
+  {
+   "e": "make a claim",
+   "p": "ˌmeɪk ə ˈkleɪm",
+   "m": "hacer una afirmación",
+   "x": "You can't [make a claim] like that without proof.",
+   "i": "say something is true",
+   "c": [
+    23.11,
+    27.34
+   ]
+  },
+  {
+   "e": "set the record straight",
+   "p": "ˌset ðə ˌrekɔːd ˈstreɪt",
+   "m": "aclarar las cosas, desmentir",
+   "x": "The actor wants to [set the record straight].",
+   "i": "give the true version of the facts",
+   "c": [
+    27.79,
+    31.89
+   ]
+  },
+  {
+   "e": "go back on your word",
+   "p": "ɡəʊ ˌbæk ɒn jɔː ˈwɜːd",
+   "m": "faltar a tu palabra",
+   "x": "You promised, so don't [go back on your word].",
+   "i": "break your promise",
+   "c": [
+    32.34,
+    37.33
+   ]
+  },
+  {
+   "e": "debunk a myth",
+   "p": "diːˌbʌŋk ə ˈmɪθ",
+   "m": "desmontar un mito",
+   "x": "Scientists often have to [debunk a myth].",
+   "i": "show that a popular belief is false",
+   "c": [
+    37.78,
+    41.69
+   ]
+  },
+  {
+   "e": "point the finger at",
+   "p": "ˌpɔɪnt ðə ˈfɪŋɡər ət",
+   "m": "señalar, culpar a",
+   "x": "It's easy to [point the finger at] others.",
+   "i": "blame",
+   "c": [
+    42.14,
+    46.5
+   ]
+  },
+  {
+   "e": "hearsay",
+   "p": "ˈhɪəseɪ",
+   "m": "habladurías",
+   "x": "That's just [hearsay]: nobody saw it.",
+   "i": "things people repeat without proof",
+   "c": [
+    46.95,
+    50.09
+   ]
+  },
+  {
+   "e": "be open to question",
+   "p": "bi ˌəʊpən tə ˈkwestʃən",
+   "m": "ser cuestionable",
+   "x": "His version may [be open to question].",
+   "i": "not be completely reliable",
+   "c": [
+    50.54,
+    54.89
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you follow astrology?",
+  "who": "Elaine, de Inglaterra, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-026-Elaine-Atrology.htm",
+  "embed": "https://player.vimeo.com/video/782005325?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How often does Elaine read her horoscope?",
+    "o": [
+     "Once or twice a week",
+     "Every morning",
+     "Once a month",
+     "Never"
+    ],
+    "w": "Una o dos veces por semana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When does she pay more attention to it?",
+    "o": [
+     "When she has a decision to make",
+     "When she is bored at work",
+     "When it is her birthday",
+     "When her mother asks her to"
+    ],
+    "w": "Cuando duda o tiene que decidir algo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How seriously does she take astrology?",
+    "o": [
+     "Not too seriously, though it interests her",
+     "Very seriously: it guides her whole life",
+     "Not at all: she thinks it's dangerous",
+     "More seriously than her religion"
+    ],
+    "w": "Le aporta algo, pero no se lo toma muy en serio."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does she compare astrology with?",
+    "o": [
+     "Religion",
+     "Science",
+     "Sport",
+     "Politics"
+    ],
+    "w": "Dice que hay quien la usa como la religión."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Astrology can give “insight” into people's character. Insight is…",
+    "o": [
+     "a better understanding",
+     "a secret message",
+     "a wrong idea",
+     "a kind of advice"
+    ],
+    "w": "Insight = comprensión más profunda."
+   }
+  ]
+ }
+}

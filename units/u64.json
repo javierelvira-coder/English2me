@@ -1,0 +1,598 @@
+{
+ "id": "u64",
+ "title": "She said what?",
+ "topic": "Estilo indirecto básico y phrasal verbs",
+ "theory": [
+  {
+   "t": "Contar lo que dijo otro: el tiempo retrocede",
+   "p": "Is pasa a was; have, a had; will, a would; can, a could. También cambian los pronombres: “I'm tired” → He said he was tired.",
+   "x": [
+    "“I can't come.” → She said she couldn't come.",
+    "“I'll call.” → He said he would call."
+   ],
+   "w": "He said that he is tired yesterday ✗. Retrocede: he was tired."
+  },
+  {
+   "t": "Say y tell",
+   "p": "Tell necesita la persona: She told me. Say no lleva persona detrás: She said that… Si se nombra, say to me.",
+   "x": [
+    "He told us a joke.",
+    "He said that he was hungry."
+   ],
+   "w": "She said me ✗. Con persona: She told me."
+  },
+  {
+   "t": "Pedir y ordenar: ask, tell + to",
+   "p": "Tell o ask + persona + to + verbo. En negativa, not to: She told me not to worry.",
+   "x": [
+    "“Sit down.” → He told me to sit down.",
+    "She asked us not to shout."
+   ],
+   "w": "He told me don't go ✗. Se dice: He told me not to go."
+  },
+  {
+   "t": "Phrasal verbs para hablar de amigos",
+   "p": "Un phrasal verb es verbo + partícula, y el significado cambia. Con pronombre, este va en medio: call me back, no call back me.",
+   "x": [
+    "We fell out last week, but we made up.",
+    "I'll call you back."
+   ],
+   "w": "Call back me ✗. El pronombre va en medio: Call me back."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I'm bored,” said Ali. = Ali said he ___ bored.",
+   "o": [
+    "was",
+    "is",
+    "has been",
+    "will be"
+   ],
+   "w": "Am pasa a was.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Eva ___ me that she had a new job.",
+   "o": [
+    "told",
+    "said",
+    "asked",
+    "spoke"
+   ],
+   "w": "Hay persona (me): told.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My mum told me ___ my room.",
+   "o": [
+    "to tidy",
+    "tidy",
+    "that tidy",
+    "tidying"
+   ],
+   "w": "Told me + to + verbo.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm busy now. Can I ___?",
+   "o": [
+    "call you back",
+    "call back you",
+    "call you behind",
+    "back call you"
+   ],
+   "w": "El pronombre va en medio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“I'll help you.” = She said she ___ help me.",
+   "a": [
+    "would",
+    "'d"
+   ],
+   "w": "Will pasa a would.",
+   "h": "Will cambia.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The teacher asked us ___ (not talk).",
+   "a": [
+    "not to talk"
+   ],
+   "w": "Negativa: not to + verbo.",
+   "h": "Son tres palabras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "He ___ that he couldn't swim.",
+   "o": [
+    "said",
+    "told",
+    "said me",
+    "told to"
+   ],
+   "w": "No hay persona: said.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "They had an argument, but they ___ the next day.",
+   "o": [
+    "made up",
+    "made out",
+    "fell out",
+    "gave up"
+   ],
+   "w": "Make up = hacer las paces.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“I have a surprise,” Dana said.",
+   "st": "Dana said she",
+   "a": [
+    "had a surprise"
+   ],
+   "w": "Have pasa a had.",
+   "h": "Cambia have.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“We can't find the dog,” they said.",
+   "st": "They said they",
+   "a": [
+    "couldn't find the dog",
+    "could not find the dog"
+   ],
+   "w": "Can't pasa a couldn't.",
+   "h": "Cambia can't.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Don't open the box,” he said to me.",
+   "st": "He told me",
+   "a": [
+    "not to open the box"
+   ],
+   "w": "Orden negativa: told me not to.",
+   "h": "Usa not to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Leila said to me that she was happy. (tell)",
+   "st": "Leila",
+   "a": [
+    "told me that she was happy",
+    "told me she was happy"
+   ],
+   "w": "Con persona: told me.",
+   "h": "Usa told me.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The rumour that built a playground",
+  "text": [
+   "It all started with a sentence on a bus. Mrs Dunne told her friend that the council was going to sell the old football ground. In fact, she had said that they were going to seed it, with grass. But the bus was noisy.",
+   "By lunchtime, half of the village had heard the news. The butcher said that a supermarket would be built there. The hairdresser said it was a hotel. A boy called Finn told his class that he had seen a helicopter, and his teacher told him not to invent things. “But everybody else was doing it,” he says.",
+   "On Thursday, two hundred angry people arrived at the town hall. The mayor came out in his slippers. He told them there was no hotel, no supermarket and no helicopter. “We only want to plant some grass,” he said. There was a long silence. Then someone at the back asked whether, now that they were all there, they could talk about a playground.",
+   "It was opened last Saturday. The money was raised by the same people who had come to shout. At the entrance there is a small sign, and Mrs Dunne was asked to choose the words. It says: “Please don't believe everything you hear. But come anyway.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the council's real plan?",
+    "o": [
+     "To plant grass",
+     "To build a hotel",
+     "To sell the ground",
+     "To buy a helicopter"
+    ],
+    "w": "“We only want to plant some grass.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the friend misunderstand Mrs Dunne?",
+    "o": [
+     "There was a lot of noise.",
+     "She wasn't listening.",
+     "Mrs Dunne was joking.",
+     "They spoke different languages."
+    ],
+    "w": "Sell y seed se confundieron: “the bus was noisy”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Finn say?",
+    "o": [
+     "That he had seen a helicopter",
+     "That a hotel would open",
+     "That the mayor was asleep",
+     "That he wanted a playground"
+    ],
+    "w": "“He had seen a helicopter.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “soft shoes that you wear at home”.",
+    "a": [
+     "slippers"
+    ],
+    "w": "Slippers = zapatillas de casa: “came out in his slippers”.",
+    "h": "Las llevaba el alcalde."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What good result did the rumour have?",
+    "o": [
+     "People came together and got something useful.",
+     "The village got a new supermarket at last.",
+     "The mayor lost his job at the town hall.",
+     "Mrs Dunne learned to speak more clearly."
+    ],
+    "w": "Fueron a protestar y acabaron creando un parque infantil."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Call me back",
+  "lines": [
+   [
+    "f",
+    "Hi, Josh. You asked me to call you back. What's going on?"
+   ],
+   [
+    "m",
+    "It's about Amir. He told Sara that he didn't want to come on the trip."
+   ],
+   [
+    "f",
+    "What? Yesterday he told me he couldn't wait!"
+   ],
+   [
+    "m",
+    "I know. Sara said that he sounded strange."
+   ],
+   [
+    "f",
+    "Did he say why?"
+   ],
+   [
+    "m",
+    "He said he was busy. But I think it's about money. The trip costs eighty pounds."
+   ],
+   [
+    "f",
+    "Oh. Poor Amir. Have you spoken to him?"
+   ],
+   [
+    "m",
+    "I asked him to meet me after school, and he said he had a dentist's appointment."
+   ],
+   [
+    "f",
+    "Again? He told me that last week!"
+   ],
+   [
+    "m",
+    "So, what do we do? I don't want him to feel bad."
+   ],
+   [
+    "f",
+    "I've got an idea. My uncle's café needs help on Saturday. He said he would pay forty pounds a day."
+   ],
+   [
+    "m",
+    "That's perfect. Two Saturdays, and it's done!"
+   ],
+   [
+    "f",
+    "Exactly. I'll tell Amir that my uncle asked for him."
+   ],
+   [
+    "m",
+    "Did he?"
+   ],
+   [
+    "f",
+    "He will in five minutes."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Amir tell Sara?",
+    "o": [
+     "He didn't want to go on the trip.",
+     "He was going to work in a café.",
+     "He had lost eighty pounds.",
+     "He was angry with Josh."
+    ],
+    "w": "“He didn't want to come on the trip.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much does the trip cost?",
+    "o": [
+     "80 pounds",
+     "40 pounds",
+     "18 pounds",
+     "14 pounds"
+    ],
+    "w": "“The trip costs eighty pounds.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Amir said he had an appointment with the ___.",
+    "a": [
+     "dentist"
+    ],
+    "w": "“A dentist's appointment.”",
+    "h": "Cuida los dientes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How long would Amir need to work to pay for the trip?",
+    "o": [
+     "Two days",
+     "One day",
+     "Four days",
+     "A week"
+    ],
+    "w": "Son cuarenta libras al día: “Two Saturdays, and it's done!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the girl going to do next?",
+    "o": [
+     "Ask her uncle to offer Amir the job",
+     "Tell Amir that they know his secret",
+     "Lend Amir the money for the trip",
+     "Cancel the trip for everybody"
+    ],
+    "w": "Su tío aún no lo ha pedido: “He will in five minutes”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "fall out with",
+   "p": "ˌfɔːl ˈaʊt wɪð",
+   "m": "enfadarse, pelearse con",
+   "x": "I don't want to [fall out with] you.",
+   "i": "stop being friends with",
+   "c": [
+    0.2,
+    3.14
+   ]
+  },
+  {
+   "e": "make up with",
+   "p": "ˌmeɪk ˈʌp wɪð",
+   "m": "hacer las paces con",
+   "x": "Did you [make up with] your sister?",
+   "i": "become friends again with",
+   "c": [
+    3.59,
+    7.38
+   ]
+  },
+  {
+   "e": "tell the difference",
+   "p": "ˌtel ðə ˈdɪfrəns",
+   "m": "notar la diferencia",
+   "x": "They're twins and I can't [tell the difference].",
+   "i": "see which one is which",
+   "c": [
+    7.83,
+    12.27
+   ]
+  },
+  {
+   "e": "find out about",
+   "p": "ˌfaɪnd ˈaʊt əˌbaʊt",
+   "m": "enterarse de",
+   "x": "How did you [find out about] the party?",
+   "i": "get the information about",
+   "c": [
+    12.72,
+    16.71
+   ]
+  },
+  {
+   "e": "pass on",
+   "p": "ˌpɑːs ˈɒn",
+   "m": "transmitir (un mensaje)",
+   "x": "Can you [pass on] a message to Ben?",
+   "i": "give to another person",
+   "c": [
+    17.16,
+    20.25
+   ]
+  },
+  {
+   "e": "hang on",
+   "p": "ˌhæŋ ˈɒn",
+   "m": "espera un momento",
+   "x": "[Hang on], I can't hear you.",
+   "i": "wait a second",
+   "c": [
+    20.7,
+    24.14
+   ]
+  },
+  {
+   "e": "to be honest",
+   "p": "tə bi ˈɒnɪst",
+   "m": "para ser sincero",
+   "x": "[To be honest], I didn't like the film.",
+   "i": "if I tell you what I really think",
+   "c": [
+    24.59,
+    28.55
+   ]
+  },
+  {
+   "e": "behind my back",
+   "p": "bɪˌhaɪnd maɪ ˈbæk",
+   "m": "a mis espaldas",
+   "x": "They were laughing at me [behind my back].",
+   "i": "when I wasn't there, without telling me",
+   "c": [
+    29.0,
+    33.11
+   ]
+  },
+  {
+   "e": "get to know",
+   "p": "ˌɡet tə ˈnəʊ",
+   "m": "llegar a conocer",
+   "x": "I'd like to [get to know] your friends.",
+   "i": "learn more about",
+   "c": [
+    33.56,
+    37.15
+   ]
+  },
+  {
+   "e": "be on good terms",
+   "p": "bi ɒn ˌɡʊd ˈtɜːmz",
+   "m": "tener buena relación",
+   "x": "They don't work together now, but they [are on good terms].",
+   "i": "have a friendly relationship",
+   "a": [
+    "'re on good terms"
+   ],
+   "c": [
+    37.6,
+    43.15
+   ]
+  },
+  {
+   "e": "speak up",
+   "p": "ˌspiːk ˈʌp",
+   "m": "hablar más alto",
+   "x": "Can you [speak up]? It's noisy here.",
+   "i": "talk louder",
+   "c": [
+    43.6,
+    47.27
+   ]
+  },
+  {
+   "e": "what's going on?",
+   "p": "ˌwɒts ˌɡəʊɪŋ ˈɒn",
+   "m": "¿qué pasa?",
+   "x": "Everybody's running! [What's going on]?",
+   "i": "What is happening here?",
+   "a": [
+    "what is going on"
+   ],
+   "c": [
+    47.72,
+    52.26
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a fun party that you attended?",
+  "who": "Lilit, de Armenia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-031-Lilit-Fun-Party.htm",
+  "embed": "https://player.vimeo.com/video/744902663?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why was there a party?",
+    "o": [
+     "It was a friend's birthday.",
+     "It was a wedding.",
+     "It was New Year's Eve.",
+     "It was the end of the course."
+    ],
+    "w": "Una amiga cumplía 25 años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Where was the party?",
+    "o": [
+     "In a house in the countryside",
+     "In a restaurant in the city",
+     "On a beach",
+     "In Lilit's flat"
+    ],
+    "w": "Alquilaron una casa en el campo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why could they play loud music?",
+    "o": [
+     "There weren't any neighbours near.",
+     "It was still the morning.",
+     "The neighbours were at the party.",
+     "They asked for permission first."
+    ],
+    "w": "No había vecinos cerca que se quejaran."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did they do in the evening?",
+    "o": [
+     "They played games.",
+     "They went to the cinema.",
+     "They cooked soup.",
+     "They went to bed early."
+    ],
+    "w": "Jugaron a las cartas y a juegos de mesa."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "They didn't “stay the night”. What did they do?",
+    "o": [
+     "They went home on the same day.",
+     "They slept in the garden.",
+     "They danced until morning.",
+     "They found a hotel."
+    ],
+    "w": "Stay the night = quedarse a dormir."
+   }
+  ]
+ }
+}

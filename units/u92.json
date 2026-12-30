@@ -1,0 +1,621 @@
+{
+ "id": "u92",
+ "title": "Choose your words",
+ "topic": "Registro, matices e idioms",
+ "theory": [
+  {
+   "t": "Tres registros para una misma idea",
+   "p": "Informal: phrasal verbs, contracciones y elipsis (Can't make it, sorry). Neutro: I'm afraid I can't come. Formal: verbos de origen latino y nominalización (I regret to inform you that I am unable to attend).",
+   "x": [
+    "put off",
+    "postpone; find out",
+    "ascertain; get in touch with",
+    "contact; ask for",
+    "request."
+   ],
+   "w": "Dear Sir, I wanna ask for… ✗. Mezcla registros: I would like to request…"
+  },
+  {
+   "t": "Matices entre casi sinónimos",
+   "p": "Thrifty (ahorrador, bien visto), frugal (neutro), stingy (tacaño). Assertive y aggressive; curious y nosy; slim y skinny; childlike y childish. La connotación cambia la frase.",
+   "x": [
+    "She has a childlike sense of wonder. (positivo)",
+    "Don't be so childish. (negativo)"
+   ],
+   "w": "You look very skinny! ✗ (como cumplido). Mejor: You look great."
+  },
+  {
+   "t": "Rebajar y subrayar",
+   "p": "Rebajar (litotes): not bad, not entirely unexpected, not without its problems. Subrayar: utterly, downright, by far, nothing short of. Adjetivos extremos con absolutely o utterly, no con very.",
+   "x": [
+    "It was nothing short of a miracle.",
+    "The film is not without its charms."
+   ],
+   "w": "very exhausted, very furious ✗. Se dice: absolutely exhausted, furious."
+  },
+  {
+   "t": "Idioms: cuándo sí y cuándo no",
+   "p": "Son fijos: no se cambian las palabras. Quedan bien en la conversación y en un artículo; sobran en un informe. Un solo idioma, en el momento justo, vale más que tres.",
+   "x": [
+    "That's the last straw.",
+    "Let's call it a day."
+   ],
+   "w": "It's raining cats and dogs en un informe meteorológico ✗. Heavy rain is expected."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "In a formal email: “We regret to ___ you that the event has been cancelled.”",
+   "o": [
+    "inform",
+    "announce",
+    "let",
+    "say"
+   ],
+   "w": "Formal: regret to inform.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "He never spends a penny on his friends. He's really ___.",
+   "o": [
+    "stingy",
+    "thrifty",
+    "frugal",
+    "economical"
+   ],
+   "w": "Connotación negativa: stingy.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I was ___ furious when I saw the bill.",
+   "o": [
+    "absolutely",
+    "very",
+    "fairly",
+    "a bit"
+   ],
+   "w": "Adjetivo extremo: absolutely.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "His recovery was nothing ___ of miraculous.",
+   "o": [
+    "short",
+    "less",
+    "far",
+    "near"
+   ],
+   "w": "Nothing short of.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which sentence belongs in a formal report? “___”",
+   "o": [
+    "The meeting was postponed.",
+    "They put the meeting off.",
+    "We've pushed the meeting back.",
+    "The meeting got moved."
+   ],
+   "w": "Postpone, el verbo más formal.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“She's so ___: at seventy she still marvels at snow.” (positivo)",
+   "o": [
+    "childlike",
+    "childish",
+    "immature",
+    "infantile"
+   ],
+   "w": "Childlike es positivo; childish, negativo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“The plan is not ___ its problems.” (= tiene problemas)",
+   "a": [
+    "without"
+   ],
+   "w": "Litotes: not without = con.",
+   "h": "Lo contrario de with.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The result was ___ far the worst in the club's history.",
+   "a": [
+    "by"
+   ],
+   "w": "By far + superlativo.",
+   "h": "Es una preposición de dos letras.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Sorry, I can't come. (formal: unable)",
+   "st": "I regret to inform you that I",
+   "a": [
+    "am unable to attend",
+    "will be unable to attend",
+    "am unable to come"
+   ],
+   "w": "Unable to attend.",
+   "h": "Usa unable to.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We need to find out what caused it. (formal: cause)",
+   "st": "It is necessary",
+   "a": [
+    "to determine the cause",
+    "to establish the cause",
+    "to ascertain the cause",
+    "to identify the cause"
+   ],
+   "w": "Find out → determine; what caused it → the cause.",
+   "h": "Usa determine.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I would be grateful if you could contact me. (informal: touch)",
+   "st": "Get",
+   "a": [
+    "in touch",
+    "in touch with me",
+    "in touch, please"
+   ],
+   "w": "Contact → get in touch.",
+   "h": "Sigue con in touch.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It was a bit unexpected, but not much. (entirely)",
+   "st": "It was not",
+   "a": [
+    "entirely unexpected"
+   ],
+   "w": "Litotes: not entirely + adjetivo negativo.",
+   "h": "Usa unexpected.",
+   "n": 2
+  }
+ ],
+ "reading": {
+  "title": "The man who wrote other people's letters",
+  "text": [
+   "Outside the central post office of a city I used to live in, there sat, under a striped umbrella, a man called Anselm who would write your letter for you. This was not, as visitors assumed, because his clients couldn't write. Most of them could. They came because they had something to say to a landlord, a ministry or a former husband, and knew that, left to themselves, they would say it in the wrong voice.",
+   "Anselm had three pens, which he claimed were for three kinds of anger. The black one was for institutions. With it he produced sentences of such icy courtesy that officials had been known to telephone in person. “I am at a loss to understand” was, he told me, worth ten insults, and cheaper to post. The blue pen was for families, and wrote short words. The third, a pencil, was for people who had not yet decided whether to send the letter at all. It accounted for half his business.",
+   "I once asked him to help me with a letter of complaint about a boiler. He read my draft, which I had thought rather fine, with the expression of a doctor looking at a tongue. “You're furious in the first line,” he said, “so where are you going to go?” He crossed out “outrageous”, “utterly” and “disgraceful”, and left a single adjective, “disappointing”, standing alone at the end like a man in an empty square. The boiler was replaced within the week.",
+   "He retired some years ago, and the umbrella has gone. People have programs now that will adjust the tone of a message at the touch of a button, from “friendly” to “firm”. I use one myself, and it's perfectly good. But it has never yet asked me the question with which Anselm began every consultation, pen in the air, before he would write so much as the date. “When they've finished reading,” he used to say, “what would you like them to do with their face?”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did people really go to Anselm?",
+    "o": [
+     "They wanted help to find the right tone.",
+     "They had never learned to read or write.",
+     "They didn't know the address of the ministry.",
+     "They couldn't afford to pay for a lawyer."
+    ],
+    "w": "Por sí solos lo dirían “in the wrong voice”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the pencil used for?",
+    "o": [
+     "Letters that might never be sent",
+     "Letters to members of the family",
+     "Letters to official institutions",
+     "Letters that had to be written twice"
+    ],
+    "w": "Para quien “had not yet decided whether to send the letter at all”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “politeness”.",
+    "a": [
+     "courtesy"
+    ],
+    "w": "Courtesy = cortesía: “icy courtesy”.",
+    "h": "Va detrás de icy."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did Anselm teach the writer about complaints?",
+    "o": [
+     "Restraint is more powerful than exaggeration.",
+     "Strong adjectives should be used at the start.",
+     "A long letter is more convincing than a short one.",
+     "Officials only react when you insult them."
+    ],
+    "w": "Dejó un solo adjetivo, “disappointing”, y funcionó."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the writer feel that modern programs lack?",
+    "o": [
+     "Concern for the effect on the reader",
+     "The ability to correct spelling mistakes",
+     "A sufficiently wide choice of tones",
+     "The speed of a professional writer"
+    ],
+    "w": "Ninguno pregunta “what would you like them to do with their face?”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "The apology",
+  "lines": [
+   [
+    "f",
+    "Read it to me again, Rupert. Slowly."
+   ],
+   [
+    "m",
+    "“We are sorry if anyone was offended by our advertisement.”"
+   ],
+   [
+    "f",
+    "“If”. There's your problem. Eleven thousand people have written in. I think we can drop the “if”."
+   ],
+   [
+    "m",
+    "“We are sorry that anyone was offended.”"
+   ],
+   [
+    "f",
+    "Better, but now it sounds as though being offended was their mistake."
+   ],
+   [
+    "m",
+    "You're hard to please."
+   ],
+   [
+    "f",
+    "I'm paid to be. What are we actually sorry for?"
+   ],
+   [
+    "m",
+    "For… making a joke about pensioners."
+   ],
+   [
+    "f",
+    "Then say so. In those words."
+   ],
+   [
+    "m",
+    "Legal won't like it. They suggested “an unfortunate choice of imagery”."
+   ],
+   [
+    "f",
+    "That's a phrase for a broken vase. Try again, as if you were talking to your grandmother."
+   ],
+   [
+    "m",
+    "My grandmother was one of the eleven thousand."
+   ],
+   [
+    "f",
+    "Was she? What did she write?"
+   ],
+   [
+    "m",
+    "She said it wasn't cruel, just lazy. That she'd expected better jokes from people half her age."
+   ],
+   [
+    "f",
+    "Rupert, that's it. Use that."
+   ],
+   [
+    "m",
+    "“The joke wasn't cruel, it was lazy, and you deserved a better one. We're sorry.”"
+   ],
+   [
+    "f",
+    "Fifteen words or so. No “if”, no “unfortunate”, no lawyers."
+   ],
+   [
+    "m",
+    "Shall I sign it?"
+   ],
+   [
+    "f",
+    "Ask your grandmother to. She wrote it."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is wrong with “if” in the first version?",
+    "o": [
+     "It suggests that perhaps nobody was offended.",
+     "It makes the sentence grammatically incorrect.",
+     "It is too informal for a public statement.",
+     "It shows that the company is afraid of lawyers."
+    ],
+    "w": "Han escrito “eleven thousand people”: el “if” pone en duda algo evidente."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the advertisement about?",
+    "o": [
+     "It made fun of older people.",
+     "It showed a broken vase.",
+     "It criticised lawyers.",
+     "It used a photo without permission."
+    ],
+    "w": "“Making a joke about pensioners.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Rupert's grandmother thought that the joke was not cruel but ___.",
+    "a": [
+     "lazy"
+    ],
+    "w": "“It wasn't cruel, just lazy.”",
+    "h": "Se dice de quien no se esfuerza."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the woman think of “an unfortunate choice of imagery”?",
+    "o": [
+     "It avoids saying what really happened.",
+     "It is the perfect phrase for this case.",
+     "It would offend Rupert's grandmother.",
+     "It is too short to be taken seriously."
+    ],
+    "w": "Le parece una evasiva: “That's a phrase for a broken vase”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What makes the final version effective?",
+    "o": [
+     "It's plain, specific and takes responsibility.",
+     "It's formal, detailed and legally correct.",
+     "It's funny, so that people forget the offence.",
+     "It's long enough to explain every circumstance."
+    ],
+    "w": "Nombra el error, sin “if” ni eufemismos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "mince your words",
+   "p": "ˌmɪns jɔː ˈwɜːdz",
+   "m": "tener pelos en la lengua",
+   "x": "She'll tell you the truth: she doesn't [mince her words].",
+   "i": "speak too carefully",
+   "a": [
+    "mince her words"
+   ],
+   "c": [
+    0.2,
+    4.36
+   ]
+  },
+  {
+   "e": "put it mildly",
+   "p": "ˌpʊt ɪt ˈmaɪldli",
+   "m": "decirlo suavemente",
+   "x": "He was annoyed, to [put it mildly].",
+   "i": "say the least",
+   "c": [
+    4.81,
+    8.71
+   ]
+  },
+  {
+   "e": "hit the nail on the head",
+   "p": "ˌhɪt ðə ˈneɪl ɒn ðə ˌhed",
+   "m": "dar en el clavo",
+   "x": "Your comment managed to [hit the nail on the head].",
+   "i": "say exactly what was wrong",
+   "c": [
+    9.16,
+    13.5
+   ]
+  },
+  {
+   "e": "a slip of the tongue",
+   "p": "ə ˌslɪp əv ðə ˈtʌŋ",
+   "m": "un lapsus",
+   "x": "I called him “Dad”: it was just [a slip of the tongue].",
+   "i": "something I said by mistake",
+   "c": [
+    13.95,
+    18.56
+   ]
+  },
+  {
+   "e": "get your wires crossed",
+   "p": "ˌɡet jɔː ˌwaɪəz ˈkrɒst",
+   "m": "entenderse mal",
+   "x": "Are you at the station? We must [have got our wires crossed].",
+   "i": "have misunderstood each other",
+   "a": [
+    "have got our wires crossed"
+   ],
+   "c": [
+    19.01,
+    23.85
+   ]
+  },
+  {
+   "e": "a play on words",
+   "p": "ə ˌpleɪ ɒn ˈwɜːdz",
+   "m": "un juego de palabras",
+   "x": "The title is [a play on words].",
+   "i": "a joke with two meanings",
+   "c": [
+    24.3,
+    28.15
+   ]
+  },
+  {
+   "e": "add insult to injury",
+   "p": "ˌæd ˌɪnsʌlt tu ˈɪndʒəri",
+   "m": "para colmo de males",
+   "x": "They lost my case and, to [add insult to injury], charged me for it.",
+   "i": "make things even worse",
+   "c": [
+    28.6,
+    35.01
+   ]
+  },
+  {
+   "e": "tongue in cheek",
+   "p": "ˌtʌŋ ɪn ˈtʃiːk",
+   "m": "en broma, con ironía",
+   "x": "His remark was [tongue in cheek].",
+   "i": "not meant to be taken seriously",
+   "c": [
+    35.46,
+    38.67
+   ]
+  },
+  {
+   "e": "call a spade a spade",
+   "p": "ˌkɔːl ə ˈspeɪd ə ˌspeɪd",
+   "m": "llamar a las cosas por su nombre",
+   "x": "Let's [call a spade a spade]: it was a failure.",
+   "i": "be honest about it",
+   "c": [
+    39.12,
+    43.21
+   ]
+  },
+  {
+   "e": "for want of a better word",
+   "p": "fə ˌwɒnt əv ə ˌbetə ˈwɜːd",
+   "m": "por decirlo de alguna manera",
+   "x": "The place was, [for want of a better word], odd.",
+   "i": "if I can use that term,",
+   "c": [
+    43.66,
+    48.28
+   ]
+  },
+  {
+   "e": "get a word in edgeways",
+   "p": "ˌɡet ə ˌwɜːd ɪn ˈedʒweɪz",
+   "m": "meter baza",
+   "x": "He talks so much that I can't [get a word in edgeways].",
+   "i": "find a moment to say anything",
+   "c": [
+    48.73,
+    53.62
+   ]
+  },
+  {
+   "e": "the unvarnished truth",
+   "p": "ði ʌnˌvɑːnɪʃt ˈtruːθ",
+   "m": "la verdad pura y dura",
+   "x": "Give me [the unvarnished truth].",
+   "i": "what really happened, however bad",
+   "c": [
+    54.07,
+    57.65
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do we live in a dog-eat-dog world?",
+  "who": "Billy, de Sudáfrica, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-007-BILLIE-DOG-EAT-DOG.htm",
+  "embed": "https://player.vimeo.com/video/1043178878?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is a “dog-eat-dog” world?",
+    "o": [
+     "One where people hurt others to succeed",
+     "One where animals are treated badly",
+     "One where nobody has enough to eat",
+     "One where everybody helps each other"
+    ],
+    "w": "Un mundo en el que se hace lo que sea por triunfar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do people do to get “30 seconds of fame”, according to Billy?",
+    "o": [
+     "Reveal embarrassing things about others",
+     "Pay a lot of money to journalists",
+     "Learn a new and difficult skill",
+     "Pretend to be somebody else"
+    ],
+    "w": "Cuentan cosas vergonzosas de personas cercanas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Billy's conclusion?",
+    "o": [
+     "We still live in that kind of world, although some help others.",
+     "That world disappeared a long time ago, thanks to technology.",
+     "Fame is worth more than any friendship.",
+     "Nothing can be done, so it's better to join in."
+    ],
+    "w": "Hay quien ayuda, pero seguimos en ese mundo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What gets broken because of this behaviour?",
+    "o": [
+     "Friendships and trust",
+     "Phones and cameras",
+     "Laws and contracts",
+     "Records and prizes"
+    ],
+    "w": "Amistades, relaciones y confianza."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If something is “an indication” that things are bad, it is…",
+    "o": [
+     "a sign of it",
+     "the cause of it",
+     "a solution to it",
+     "a joke about it"
+    ],
+    "w": "Indication = señal, indicio."
+   }
+  ]
+ }
+}

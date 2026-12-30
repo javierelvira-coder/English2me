@@ -1,0 +1,593 @@
+{
+ "id": "u98",
+ "title": "Flat hunting",
+ "topic": "Situación: buscar piso, negociar y convivir",
+ "theory": [
+  {
+   "t": "El anuncio y la visita",
+   "p": "Rent (alquiler), deposit (fianza), bills (facturas), furnished (amueblado). Preguntas indirectas: Could you tell me if the bills are included? I was wondering how old the boiler is.",
+   "x": [
+    "Is the deposit refundable?",
+    "Do you know whether pets are allowed?"
+   ],
+   "w": "Do you know if are pets allowed? ✗. Orden afirmativo: if pets are allowed."
+  },
+  {
+   "t": "Negociar el alquiler",
+   "p": "If + pasado, would: tantear. Would you consider + -ing? We'd be prepared to sign for two years if you lowered the rent.",
+   "x": [
+    "Would you consider including the bills?",
+    "If we painted it ourselves, would you reduce the deposit?"
+   ],
+   "w": "Would you consider to lower the rent? ✗. Con -ing: consider lowering."
+  },
+  {
+   "t": "Pedir reparaciones",
+   "p": "Need + -ing: The tap needs fixing. Have + objeto + participio: Could you have it repaired? Get + objeto + participio, más informal. Plazo: by Friday.",
+   "x": [
+    "The walls need painting.",
+    "We had the lock changed."
+   ],
+   "w": "The tap needs to fix ✗. Se dice: needs fixing, o needs to be fixed."
+  },
+  {
+   "t": "Convivir sin guerras",
+   "p": "Quejas suaves: I wish you wouldn't… Would you mind not + -ing? You were supposed to… Acuerdos: How about taking turns? Whoever cooks doesn't wash up.",
+   "x": [
+    "Would you mind not playing the drums after ten?"
+   ],
+   "w": "Would you mind to not smoke? ✗. Se dice: Would you mind not smoking?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you tell me whether the bills ___?",
+   "o": [
+    "are included",
+    "included",
+    "are they included",
+    "do include"
+   ],
+   "w": "Orden afirmativo: the bills are included.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you consider ___ the rent a little?",
+   "o": [
+    "lowering",
+    "to lower",
+    "lower",
+    "lowered"
+   ],
+   "w": "Consider + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The bathroom ceiling needs ___.",
+   "o": [
+    "painting",
+    "to paint",
+    "paint",
+    "be painted"
+   ],
+   "w": "Need + -ing con sentido pasivo.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Would you mind ___ your bike in the hall?",
+   "o": [
+    "not leaving",
+    "to not leave",
+    "not to leave",
+    "don't leave"
+   ],
+   "w": "Would you mind not + -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We had the locks ___ (change) when we moved in.",
+   "a": [
+    "changed"
+   ],
+   "w": "Have + objeto + participio.",
+   "h": "Es un participio.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If we signed for two years, ___ (you, reduce) the deposit?",
+   "a": [
+    "would you reduce"
+   ],
+   "w": "If + pasado, would.",
+   "h": "Usa would.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I wish you ___ (not, leave) your dishes in the sink every night.",
+   "a": [
+    "wouldn't leave",
+    "didn't leave"
+   ],
+   "w": "Wish + would para una costumbre molesta.",
+   "h": "Usa wouldn't.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You were supposed ___ the rent on Monday.",
+   "o": [
+    "to pay",
+    "paying",
+    "pay",
+    "that you paid"
+   ],
+   "w": "Be supposed to + verbo.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Is there a lift? (know)",
+   "st": "Do you",
+   "a": [
+    "know if there is a lift",
+    "know if there's a lift",
+    "know whether there is a lift",
+    "know whether there's a lift"
+   ],
+   "w": "Know if + orden afirmativo.",
+   "h": "Usa know if.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody must repair the heating. (needs)",
+   "st": "The heating",
+   "a": [
+    "needs repairing",
+    "needs to be repaired"
+   ],
+   "w": "Need + -ing.",
+   "h": "Usa needs + -ing.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "A plumber is going to fix our tap tomorrow. (having)",
+   "st": "We're",
+   "a": [
+    "having our tap fixed tomorrow",
+    "having our tap fixed by a plumber tomorrow"
+   ],
+   "w": "Have + objeto + participio.",
+   "h": "Sigue con having our tap.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Please don't sing at night. (mind)",
+   "st": "Would you",
+   "a": [
+    "mind not singing at night"
+   ],
+   "w": "Mind not + -ing.",
+   "h": "Usa mind not.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Viewing number twenty-three",
+  "text": [
+   "By the time Kemi and Jonas reached 14 Orchard Row, they had seen twenty-two flats, and they had developed a private dictionary. “Cosy” meant that you could cook without getting out of bed. “Full of character” meant that the character was a smell. “Would suit a couple who are handy” meant that there was no floor. So when the advert for number twenty-three said, simply, “Honest flat, noisy pipes”, they thought it must be a trap.",
+   "The landlady, Mrs Dragomir, showed them the pipes first. She turned on the hot tap, and the building began to groan like a ship. “It lasts four minutes,” she said. “I've had it looked at by three plumbers. One of them recorded it.” Then she showed them a crack in the ceiling, explained which stair to avoid, and told them what the previous tenants had disliked about her, in alphabetical order. Kemi asked, laughing, whether there was anything good about the place. “The rent,” said Mrs Dragomir. “And you've already heard the worst.”",
+   "They would have signed on the spot if it hadn't been for the last condition. Mrs Dragomir, who lived downstairs, wanted the new tenants to have dinner with her once a month. Jonas wondered aloud whether that was legal. “I don't know,” she said. “But people who have eaten together find it harder to send each other letters.”",
+   "That was six years ago. Kemi and Jonas have had the crack repaired, and they no longer hear the pipes, although their guests occasionally run out of the bathroom. There have been seventy-one dinners. There has not been a single letter. Last month the couple told her that they were expecting a baby and might need more space. Mrs Dragomir was silent for a moment. Then she stood up, knocked on the kitchen wall and listened. “I've always thought,” she said, “that this one could come down.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had the couple learned from the other viewings?",
+    "o": [
+     "Adverts hide the truth behind nice words.",
+     "Small flats are better than large ones.",
+     "Landlords never lower the rent of a flat.",
+     "Couples can find a flat more easily."
+    ],
+    "w": "Tenían un “private dictionary” para traducir los anuncios."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was unusual about Mrs Dragomir's viewing?",
+    "o": [
+     "She pointed out everything that was wrong.",
+     "She asked them to repair the pipes at once.",
+     "She refused to show them the kitchen.",
+     "She spoke badly of the people downstairs."
+    ],
+    "w": "Enseñó primero las tuberías, la grieta y el escalón peligroso."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did she insist on the monthly dinner?",
+    "o": [
+     "It helps to prevent conflicts between them.",
+     "It allows her to check the state of the flat.",
+     "It is a way to save money on her food.",
+     "It was required by the rental contract."
+    ],
+    "w": "Quien ha comido junto tarda más en mandarse cartas de queja."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “people who pay to live in a flat”.",
+    "a": [
+     "tenants"
+    ],
+    "w": "Tenant = inquilino: “the previous tenants”.",
+    "h": "Va en plural."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Mrs Dragomir offering at the end?",
+    "o": [
+     "To join her home to theirs so that they can stay",
+     "To sell them the building for a very good price",
+     "To look for a bigger flat on the same street",
+     "To repair the crack that is in their kitchen wall"
+    ],
+    "w": "Propone tirar la pared: “this one could come down”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The house meeting",
+  "lines": [
+   [
+    "m",
+    "OK, house meeting. Item one: the fridge. Somebody has been labelling the milk."
+   ],
+   [
+    "f",
+    "That was me. I wrote “mine” on it."
+   ],
+   [
+    "m",
+    "And now everyone's written “mine” on everything. There's an egg with three names on it."
+   ],
+   [
+    "f",
+    "Fine. How about sharing the basics? Milk, eggs, bread. We each put in ten pounds a month."
+   ],
+   [
+    "m",
+    "I could live with that. Item two: noise. Alisha, I wish you wouldn't vacuum at seven in the morning."
+   ],
+   [
+    "f",
+    "I wish you wouldn't come home at four in the morning, Theo. You sing on the stairs."
+   ],
+   [
+    "m",
+    "Do I? What do I sing?"
+   ],
+   [
+    "f",
+    "Opera. Badly."
+   ],
+   [
+    "m",
+    "All right. No vacuuming before nine, no opera after midnight. Agreed?"
+   ],
+   [
+    "f",
+    "Agreed. Item three: the landlord. He was supposed to have the window repaired by last Friday."
+   ],
+   [
+    "m",
+    "I rang him. He said it needs measuring first."
+   ],
+   [
+    "f",
+    "It's a window, not a wedding dress! Tell him that if it isn't done by Monday, we'll have it done ourselves and take it off the rent."
+   ],
+   [
+    "m",
+    "Can we do that?"
+   ],
+   [
+    "f",
+    "I don't know, but it's worth saying. Any other business?"
+   ],
+   [
+    "m",
+    "Yes. Whose is the snake?"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do they decide about food?",
+    "o": [
+     "They'll pay for the basic things together.",
+     "They'll write their names on everything.",
+     "They'll buy a second fridge for the milk.",
+     "They'll stop buying milk, eggs and bread."
+    ],
+    "w": "“How about sharing the basics?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Theo do when he gets home late?",
+    "o": [
+     "He sings.",
+     "He vacuums.",
+     "He cooks eggs.",
+     "He rings the landlord."
+    ],
+    "w": "“You sing on the stairs.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Nobody can vacuum before ___ o'clock.",
+    "a": [
+     "nine",
+     "9"
+    ],
+    "w": "“No vacuuming before nine.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What excuse does the landlord give?",
+    "o": [
+     "Somebody has to measure the window.",
+     "The window isn't really broken.",
+     "The tenants haven't paid the rent.",
+     "He's too busy with a wedding."
+    ],
+    "w": "“He said it needs measuring first.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is surprising about the last item?",
+    "o": [
+     "There is an animal that nobody has mentioned.",
+     "Alisha has decided to leave the flat.",
+     "Theo wants to have another meeting soon.",
+     "The landlord is going to visit them."
+    ],
+    "w": "“Whose is the snake?”: alguien tiene una serpiente en casa."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "move in",
+   "p": "ˌmuːv ˈɪn",
+   "m": "mudarse, instalarse",
+   "x": "When can we [move in]?",
+   "i": "start living here",
+   "c": [
+    0.2,
+    2.78
+   ]
+  },
+  {
+   "e": "pay a deposit",
+   "p": "ˌpeɪ ə dɪˈpɒzɪt",
+   "m": "pagar una fianza",
+   "x": "You have to [pay a deposit] of 600 euros.",
+   "i": "leave, as a guarantee, the sum",
+   "c": [
+    3.23,
+    7.65
+   ]
+  },
+  {
+   "e": "within walking distance",
+   "p": "wɪˌðɪn ˈwɔːkɪŋ ˌdɪstəns",
+   "m": "a un paseo, se puede ir a pie",
+   "x": "The station is [within walking distance].",
+   "i": "near enough to go on foot",
+   "c": [
+    8.1,
+    12.24
+   ]
+  },
+  {
+   "e": "fully furnished",
+   "p": "ˌfʊli ˈfɜːnɪʃt",
+   "m": "totalmente amueblado",
+   "x": "The flat is [fully furnished].",
+   "i": "ready, with beds, tables and a sofa",
+   "c": [
+    12.69,
+    16.21
+   ]
+  },
+  {
+   "e": "do the chores",
+   "p": "ˌduː ðə ˈtʃɔːz",
+   "m": "hacer las tareas domésticas",
+   "x": "We take turns to [do the chores].",
+   "i": "clean and tidy the flat",
+   "c": [
+    16.66,
+    20.02
+   ]
+  },
+  {
+   "e": "be behind with the rent",
+   "p": "bi bɪˌhaɪnd wɪð ðə ˈrent",
+   "m": "ir atrasado con el alquiler",
+   "x": "He tends to [be behind with the rent].",
+   "i": "pay the landlord late",
+   "c": [
+    20.47,
+    24.59
+   ]
+  },
+  {
+   "e": "give notice",
+   "p": "ˌɡɪv ˈnəʊtɪs",
+   "m": "avisar con antelación de que te vas",
+   "x": "You have to [give notice] a month before.",
+   "i": "tell the landlord you're leaving",
+   "c": [
+    25.04,
+    28.31
+   ]
+  },
+  {
+   "e": "a leaky tap",
+   "p": "ə ˌliːki ˈtæp",
+   "m": "un grifo que gotea",
+   "x": "There's [a leaky tap] in the kitchen.",
+   "i": "water dripping all night",
+   "c": [
+    28.76,
+    32.51
+   ]
+  },
+  {
+   "e": "get on somebody's nerves",
+   "p": "ɡet ɒn ˌsʌmbədiz ˈnɜːvz",
+   "m": "poner de los nervios a alguien",
+   "x": "That noise would [get on somebody's nerves] in five minutes.",
+   "i": "drive any person mad",
+   "c": [
+    32.96,
+    37.82
+   ]
+  },
+  {
+   "e": "house-proud",
+   "p": "ˈhaʊs ˌpraʊd",
+   "m": "muy pendiente de tener la casa impecable",
+   "x": "My flatmate is very [house-proud].",
+   "i": "worried about keeping everything perfect",
+   "c": [
+    38.27,
+    42.0
+   ]
+  },
+  {
+   "e": "a clean slate",
+   "p": "ə ˌkliːn ˈsleɪt",
+   "m": "borrón y cuenta nueva",
+   "x": "Let's forget the argument and start with [a clean slate].",
+   "i": "no bad feelings",
+   "c": [
+    42.45,
+    47.47
+   ]
+  },
+  {
+   "e": "be on the lookout for",
+   "p": "bi ɒn ðə ˈlʊkaʊt fə",
+   "m": "estar pendiente de encontrar",
+   "x": "If you need a sofa, I'll [be on the lookout for] one.",
+   "i": "keep watching until I find",
+   "c": [
+    47.92,
+    52.52
+   ]
+  }
+ ],
+ "video": {
+  "title": "Are you part of a group or community?",
+  "who": "Arthur, de Australia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-046-Arthur-Community.htm",
+  "embed": "https://player.vimeo.com/video/782006857?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who are the members of Arthur's group?",
+    "o": [
+     "People who own businesses",
+     "People who share a flat",
+     "People who love coffee",
+     "People who play music"
+    ],
+    "w": "Dueños de negocios."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How often do they meet?",
+    "o": [
+     "Once a month or once a fortnight",
+     "Every day after work",
+     "Twice a year",
+     "Whenever somebody has a birthday"
+    ],
+    "w": "Una vez al mes, o cada 15 días."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Which of these is NOT mentioned as something they do?",
+    "o": [
+     "Lending each other money",
+     "Sharing useful websites",
+     "Encouraging each other",
+     "Celebrating success"
+    ],
+    "w": "No habla de prestarse dinero."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where do they meet?",
+    "o": [
+     "In a café",
+     "In an office",
+     "In Arthur's house",
+     "In a park"
+    ],
+    "w": "En una cafetería."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "If you know what somebody is “going through”, you understand…",
+    "o": [
+     "the difficult situation they're in",
+     "the road that they're taking",
+     "the documents they're reading",
+     "the plan they've written"
+    ],
+    "w": "Go through = pasar por una situación difícil."
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "u109",
+ "topic": "Challenge: manage a serious incident",
+ "who": "Olivia, from the USA, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "The first 10 minutes: facts",
+   "p": "Separate what is known from what is assumed: What we know is… What we don't know yet is… It appears that… As far as we can tell… Give the time of each fact: as of nine o'clock.",
+   "w": "The cause is a power cut, I think ✗. If you aren't sure: The cause appears to be…"
+  },
+  {
+   "t": "Giving clear orders with no shouting",
+   "p": "Person + task + time: Anna, could you call the client by eleven? Priority: First of all…, Hold off on + -ing until… In a crisis, the imperative with please is fine.",
+   "w": "Somebody should call the client ✗ (nobody will). Name a person."
+  },
+  {
+   "t": "Communicating outside",
+   "p": "What happened, who is affected, what you're doing, when there will be news. We're aware of… We're working to… We'll provide an update by… Don't blame anyone or promise what you can't control.",
+   "w": "We'll fix it in an hour, guaranteed ✗. Better: We expect to… We'll update you by…"
+  },
+  {
+   "t": "Afterwards: learning with no blame",
+   "p": "Third conditional and should have, about the system, not the person: If the alarm had worked, we'd have known earlier. What could have prevented this? Next time, let's…",
+   "w": "You should have tested it! ✗ (it blames a person). Better: The backup should have been tested."
+  }
+ ],
+ "grammar": [
+  "As of + time = according to the latest information at that time.",
+  "Hold off on + -ing.",
+  "Limit: by.",
+  "Appear to be: caution.",
+  [
+   "Third conditional: if + had.",
+   "Use had."
+  ],
+  [
+   "Passive: should have been + participle.",
+   "Use been."
+  ],
+  "It recognises and acts, with no blame and no playing down.",
+  "As far as we can tell = from what we know.",
+  [
+   "What we don't know yet is…",
+   "Continue with don't know yet is."
+  ],
+  [
+   "Third conditional.",
+   "Use wouldn't have."
+  ],
+  [
+   "Passive: it names nobody.",
+   "Use should have been."
+  ],
+  [
+   "Hold off on + -ing + until.",
+   "Use publishing and until."
+  ]
+ ],
+ "reading": [
+  "“The maintenance manager had retired in June.”",
+  "“Know”, “Think” and “Fear”: facts, guesses and fears.",
+  "They rang “whether we know or not”: they kept their word.",
+  [
+   "Chiefly: “chiefly because of”.",
+   "It ends in -ly."
+  ],
+  "The telephone appears on page nine, and only to look for similar faults."
+ ],
+ "listening": [
+  "“Down for forty minutes.”",
+  "“It should have been tested on Friday.”",
+  [
+   "“For a quarter of an hour.”",
+   "It is 15 minutes."
+  ],
+  "Most people book “from half past eight”.",
+  "She had already helped the bride while he was checking who was on the line."
+ ],
+ "video": [
+  "Olivia plans and plans ahead.",
+  "When people don't adhere to the plan in Olivia's head.",
+  "Olivia assumes everyone is on the same page and doesn't communicate it.",
+  "Communicating, and not getting anxious when plans change.",
+  "Adhere to = follow exactly."
+ ],
+ "vocab": [
+  "action to limit the bad effects",
+  "deal with urgent problems all the time",
+  "the most serious thing that could happen",
+  "become impossible to control",
+  "stop a problem before it grows",
+  "admit that you did something wrong",
+  "a situation that almost ended very badly",
+  "survive a difficult period",
+  "follow all the rules exactly",
+  "the real origin of a problem",
+  "everybody must help now",
+  "at the beginning again, with nothing gained"
+ ]
+}

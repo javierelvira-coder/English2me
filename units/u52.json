@@ -1,0 +1,580 @@
+{
+ "id": "u52",
+ "title": "Bigger and better",
+ "topic": "Comparativos y superlativos",
+ "theory": [
+  {
+   "t": "Comparativos cortos: -er than",
+   "p": "Con adjetivos cortos, -er + than: small, smaller than. Se dobla la consonante en big, bigger, y la y cambia a i: easy, easier.",
+   "x": [
+    "Lisbon is smaller than Madrid.",
+    "Today is hotter than yesterday."
+   ],
+   "w": "She is more tall ✗. Es corto: She is taller."
+  },
+  {
+   "t": "Comparativos largos: more… than",
+   "p": "Con adjetivos de dos o más sílabas, more delante: more expensive than. El adjetivo no cambia.",
+   "x": [
+    "Trains are more comfortable than buses.",
+    "This book is more interesting."
+   ],
+   "w": "More cheaper ✗. Solo una marca: cheaper."
+  },
+  {
+   "t": "Superlativos: the -est, the most",
+   "p": "El más de todos: the + -est con los cortos, the most con los largos. Detrás de un lugar se usa in, no of.",
+   "x": [
+    "It's the oldest house in the street.",
+    "The most famous museum in the city."
+   ],
+   "w": "The highest mountain of the world ✗. Con lugares, in: in the world."
+  },
+  {
+   "t": "Good, bad y far; as… as",
+   "p": "Irregulares: good, better, the best; bad, worse, the worst; far, further, the furthest. As + adjetivo + as: igual de. Not as… as: menos.",
+   "x": [
+    "My phone is better than yours.",
+    "I'm as tall as my dad."
+   ],
+   "w": "Gooder, the most good ✗. Son better y the best."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister is ___ than me.",
+   "o": [
+    "older",
+    "more old",
+    "oldest",
+    "old"
+   ],
+   "w": "Adjetivo corto: older than.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This hotel is ___ expensive than the other one.",
+   "o": [
+    "more",
+    "most",
+    "much",
+    "as"
+   ],
+   "w": "Adjetivo largo: more expensive than.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's the ___ river in the country.",
+   "o": [
+    "longest",
+    "longer",
+    "most long",
+    "long"
+   ],
+   "w": "El primero de todos: the longest.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Your English is ___ than mine!",
+   "o": [
+    "better",
+    "gooder",
+    "best",
+    "more good"
+   ],
+   "w": "Good, better.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "A bike is ___ (cheap) than a car.",
+   "a": [
+    "cheaper"
+   ],
+   "w": "Cheap es corto: cheaper.",
+   "h": "Añade -er.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "August is ___ (hot) than May.",
+   "a": [
+    "hotter"
+   ],
+   "w": "Se dobla la t: hotter.",
+   "h": "Se dobla una letra.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This is the ___ beautiful beach in the island.",
+   "o": [
+    "most",
+    "more",
+    "best",
+    "very"
+   ],
+   "w": "Superlativo largo: the most beautiful.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The bus isn't as fast ___ the train.",
+   "o": [
+    "as",
+    "than",
+    "that",
+    "like"
+   ],
+   "w": "Not as… as.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "London is bigger than Dublin. (small)",
+   "st": "Dublin is",
+   "a": [
+    "smaller than london"
+   ],
+   "w": "Small, smaller than.",
+   "h": "Usa smaller.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My car is worse than your car. (good)",
+   "st": "Your car is",
+   "a": [
+    "better than my car",
+    "better than mine"
+   ],
+   "w": "El contrario de worse es better.",
+   "h": "Usa better.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "No student in the class is taller than Ivan.",
+   "st": "Ivan is the",
+   "a": [
+    "tallest student in the class",
+    "tallest in the class"
+   ],
+   "w": "The + tallest.",
+   "h": "Usa tall con -est.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This chair is comfortable. That chair is very comfortable.",
+   "st": "That chair is",
+   "a": [
+    "more comfortable than this chair",
+    "more comfortable than this one",
+    "more comfortable"
+   ],
+   "w": "More comfortable than.",
+   "h": "Usa more… than.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The slowest race in the city",
+  "text": [
+   "Every spring, the city of Marlow has a strange race. The prize isn't for the fastest person. It's for the slowest! The rules are simple: you ride a bike for fifty metres, you can't stop, and your feet can't touch the ground.",
+   "“It's much more difficult than a normal race,” says Anna, a bus driver. “When you go fast, it's easier to stay on the bike.” Last year she was the best. She needed four minutes and nine seconds for the fifty metres.",
+   "The youngest person in this year's race is seven, and the oldest is eighty-three. Some people come with very expensive bikes, but old, heavy bikes are often better. A heavy bike isn't as nervous as a light one.",
+   "Why do they do it? Marlow is the busiest city in the region, and the cars are noisier every year. “For one day, nobody is in a hurry,” says Anna. “It's the quietest day of the year. And the funniest.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who wins the race?",
+    "o": [
+     "The slowest person",
+     "The fastest person",
+     "The youngest person",
+     "The oldest person"
+    ],
+    "w": "El premio es “for the slowest”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can't you do in the race?",
+    "o": [
+     "Touch the ground with your feet",
+     "Ride an old bike",
+     "Go slowly",
+     "Look at other people"
+    ],
+    "w": "“Your feet can't touch the ground.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which bikes are often better?",
+    "o": [
+     "Old, heavy ones",
+     "New, light ones",
+     "Expensive ones",
+     "Small ones"
+    ],
+    "w": "“Old, heavy bikes are often better.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “with more noise”.",
+    "a": [
+     "noisier"
+    ],
+    "w": "Noisy, noisier: “the cars are noisier every year”.",
+    "h": "Es un comparativo en -ier."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Anna like the day?",
+    "o": [
+     "The city is calm and people have fun.",
+     "She always wins a lot of money.",
+     "She doesn't have to drive her bus fast.",
+     "There are more cars in the street."
+    ],
+    "w": "“Nobody is in a hurry”: es un día tranquilo y divertido."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Which flat is better?",
+  "lines": [
+   [
+    "m",
+    "OK, we saw two flats today. Which one do you prefer?"
+   ],
+   [
+    "f",
+    "The first one is bigger. It's got three bedrooms."
+   ],
+   [
+    "m",
+    "Yes, but it's more expensive. It's nine hundred euros."
+   ],
+   [
+    "f",
+    "And the second one is seven hundred. It's smaller, but the kitchen is nicer."
+   ],
+   [
+    "m",
+    "The second one is further from the centre."
+   ],
+   [
+    "f",
+    "Only ten minutes. And it's quieter than the first one. Did you hear the traffic?"
+   ],
+   [
+    "m",
+    "That's true. It was the noisiest street in the city!"
+   ],
+   [
+    "f",
+    "And the neighbours in the second building were friendlier."
+   ],
+   [
+    "m",
+    "The old man with the biggest dog in the world?"
+   ],
+   [
+    "f",
+    "The dog was friendlier than you are in the morning!"
+   ],
+   [
+    "m",
+    "OK, OK. Let's take the second one."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many bedrooms has the first flat got?",
+    "o": [
+     "Three",
+     "Two",
+     "One",
+     "Four"
+    ],
+    "w": "“It's got three bedrooms.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much is the second flat?",
+    "o": [
+     "700 euros",
+     "900 euros",
+     "600 euros",
+     "1,000 euros"
+    ],
+    "w": "“The second one is seven hundred.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The second flat is ten ___ from the centre.",
+    "a": [
+     "minutes"
+    ],
+    "w": "“Only ten minutes.”",
+    "h": "Es una unidad de tiempo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the problem with the first flat?",
+    "o": [
+     "The street is very noisy.",
+     "The kitchen is old.",
+     "There is a big dog.",
+     "It's very small."
+    ],
+    "w": "“It was the noisiest street in the city!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the woman say about the man?",
+    "o": [
+     "He isn't friendly in the morning.",
+     "He doesn't like dogs.",
+     "He is older than the neighbour.",
+     "He always gets up early."
+    ],
+    "w": "Bromea: el perro es más simpático que él por la mañana."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "the same as",
+   "p": "ðə ˈseɪm əz",
+   "m": "igual que",
+   "x": "My bag is [the same as] yours.",
+   "i": "not different from",
+   "c": [
+    0.2,
+    4.16
+   ]
+  },
+  {
+   "e": "different from",
+   "p": "ˈdɪfrənt frəm",
+   "m": "diferente de",
+   "x": "My new school is very [different from] the old one.",
+   "i": "not equal to",
+   "c": [
+    4.61,
+    10.17
+   ]
+  },
+  {
+   "e": "by underground",
+   "p": "baɪ ˈʌndəɡraʊnd",
+   "m": "en metro",
+   "x": "I go to work [by underground].",
+   "i": "on the train under the city",
+   "c": [
+    10.62,
+    15.12
+   ]
+  },
+  {
+   "e": "in a hurry",
+   "p": "ɪn ə ˈhʌri",
+   "m": "con prisa",
+   "x": "Sorry, I can't stop. I'm [in a hurry].",
+   "i": "with no time to stop",
+   "c": [
+    15.57,
+    21.49
+   ]
+  },
+  {
+   "e": "high mountain",
+   "p": "ˌhaɪ ˈmaʊntən",
+   "m": "montaña alta",
+   "x": "There is snow on the [high mountain].",
+   "i": "a very big hill",
+   "c": [
+    21.94,
+    25.38
+   ]
+  },
+  {
+   "e": "be crowded",
+   "p": "bi ˈkraʊdɪd",
+   "m": "estar abarrotado",
+   "x": "The beach [is crowded] in August.",
+   "i": "have too many people",
+   "a": [
+    "'s crowded"
+   ],
+   "c": [
+    25.83,
+    29.8
+   ]
+  },
+  {
+   "e": "good weather",
+   "p": "ˌɡʊd ˈweðə",
+   "m": "buen tiempo",
+   "x": "We had [good weather] on our holiday.",
+   "i": "sun and not much rain",
+   "c": [
+    30.25,
+    33.49
+   ]
+  },
+  {
+   "e": "main square",
+   "p": "ˌmeɪn ˈskweə",
+   "m": "plaza mayor",
+   "x": "The market is in the [main square].",
+   "i": "the most important open place in a town",
+   "c": [
+    33.94,
+    38.49
+   ]
+  },
+  {
+   "e": "old building",
+   "p": "ˌəʊld ˈbɪldɪŋ",
+   "m": "edificio antiguo",
+   "x": "They live in an [old building].",
+   "i": "a house from many years ago",
+   "c": [
+    38.94,
+    42.19
+   ]
+  },
+  {
+   "e": "in the world",
+   "p": "ɪn ðə ˈwɜːld",
+   "m": "del mundo, en el mundo",
+   "x": "It's the longest river [in the world].",
+   "i": "on our planet",
+   "c": [
+    42.64,
+    47.22
+   ]
+  },
+  {
+   "e": "free entry",
+   "p": "ˌfriː ˈentri",
+   "m": "entrada gratuita",
+   "x": "The museum has [free entry] on Mondays.",
+   "i": "when you don't have to pay to go in",
+   "c": [
+    47.67,
+    51.84
+   ]
+  },
+  {
+   "e": "much better",
+   "p": "ˌmʌtʃ ˈbetə",
+   "m": "mucho mejor",
+   "x": "I feel [much better] today.",
+   "i": "a lot more good",
+   "c": [
+    52.29,
+    56.63
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you like the fall?",
+  "who": "Todd, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-041-TODD-COMPARATIVES-FALLWEATHER.htm",
+  "embed": "https://player.vimeo.com/video/1057707931?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where is Todd?",
+    "o": [
+     "At the beach",
+     "At home",
+     "In a park",
+     "At work"
+    ],
+    "w": "Está en la playa un domingo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does he like the beach on Sundays?",
+    "o": [
+     "It's quieter.",
+     "It's hotter.",
+     "It's cheaper.",
+     "It's bigger."
+    ],
+    "w": "Los domingos es más tranquila."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Todd think about the fall?",
+    "o": [
+     "It's a nice time of the year.",
+     "It's too cold for him.",
+     "It's worse than the summer.",
+     "It's boring."
+    ],
+    "w": "Le gusta porque no hace tanto calor y el paisaje es más bonito."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is happening to the weather?",
+    "o": [
+     "It's getting cooler.",
+     "It's getting hotter.",
+     "It's snowing.",
+     "It isn't changing."
+    ],
+    "w": "Es otoño y refresca."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Fall” is an American word. What do British people say?",
+    "o": [
+     "autumn",
+     "summer",
+     "winter",
+     "spring"
+    ],
+    "w": "Fall (americano) = autumn (británico)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "id": "u55",
+ "title": "Online, offline",
+ "topic": "Present simple y continuous",
+ "theory": [
+  {
+   "t": "Dos presentes, dos ideas",
+   "p": "Present simple: lo habitual y lo que siempre es verdad. Present continuous: lo que pasa ahora o solo durante estos días.",
+   "x": [
+    "She plays the piano every day.",
+    "She's playing the piano now.",
+    "I'm reading a great book this week."
+   ],
+   "w": "He is usually playing on Mondays ✗. Es un hábito: He usually plays on Mondays."
+  },
+  {
+   "t": "Palabras que te dan la pista",
+   "p": "Simple: always, usually, every day, on Mondays. Continuous: now, right now, at the moment, today, this week, Look!, Listen!",
+   "x": [
+    "Listen! Somebody is singing.",
+    "We always sing in the car."
+   ],
+   "w": "Look! It rains ✗. Pasa ahora: Look! It's raining."
+  },
+  {
+   "t": "Ortografía de -s y de -ing",
+   "p": "Con he, she, it: go, goes; watch, watches; carry, carries. Con -ing: write, writing; run, running; lie, lying; carry, carrying.",
+   "x": [
+    "He carries a laptop.",
+    "She's running.",
+    "You're lying!"
+   ],
+   "w": "She is writting ✗. Una sola t: writing."
+  },
+  {
+   "t": "Verbos de estado: know, like, want, need",
+   "p": "Hablan de lo que piensas, sientes o tienes. Van en present simple, aunque sea ahora: know, like, hate, want, need, believe, belong.",
+   "x": [
+    "I need the password now.",
+    "This phone belongs to Eva."
+   ],
+   "w": "Are you wanting a snack? ✗. Se dice: Do you want a snack?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My cousins ___ online games every Friday.",
+   "o": [
+    "play",
+    "are playing",
+    "plays",
+    "playing"
+   ],
+   "w": "Every Friday es un hábito: play.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Shh! I ___ to a podcast.",
+   "o": [
+    "'m listening",
+    "listen",
+    "listens",
+    "listening"
+   ],
+   "w": "Shh! indica que es ahora.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My sister ___ her laptop to school.",
+   "o": [
+    "carries",
+    "carrys",
+    "carry",
+    "is carry"
+   ],
+   "w": "Consonante + y cambia a -ies.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ the password. Do you?",
+   "o": [
+    "don't know",
+    "'m not knowing",
+    "not know",
+    "doesn't know"
+   ],
+   "w": "Know es un verbo de estado: present simple.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "They're ___ (sit) in front of a screen again.",
+   "a": [
+    "sitting"
+   ],
+   "w": "Se dobla la t: sitting.",
+   "h": "Se dobla una letra.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This month we ___ a project about robots.",
+   "o": [
+    "are doing",
+    "do",
+    "does",
+    "doing"
+   ],
+   "w": "Es temporal, solo este mes: are doing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What ___ (you, usually, do) after school?",
+   "a": [
+    "do you usually do"
+   ],
+   "w": "Usually marca un hábito: do you usually do.",
+   "h": "Pregunta por un hábito, con do.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Whose is this tablet?” “It ___ to my teacher.”",
+   "o": [
+    "belongs",
+    "is belonging",
+    "belong",
+    "belonging"
+   ],
+   "w": "Belong es un verbo de estado.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I normally walk to school. (today, take the bus)",
+   "st": "Today I",
+   "a": [
+    "'m taking the bus",
+    "am taking the bus",
+    "'m taking the bus to school",
+    "am taking the bus to school"
+   ],
+   "w": "Solo hoy: present continuous.",
+   "h": "Usa 'm y take en -ing.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I want a new phone. (pregunta, tú)",
+   "st": "Do",
+   "a": [
+    "you want a new phone"
+   ],
+   "w": "Want va en present simple.",
+   "h": "Sigue con you want.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Leo is chatting with a friend. (pregunta)",
+   "st": "Who",
+   "a": [
+    "is leo chatting with"
+   ],
+   "w": "Is va delante de Leo y with, al final.",
+   "h": "No olvides with al final.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She sends ten messages every day. (now, send a message)",
+   "st": "She",
+   "a": [
+    "is sending a message now",
+    "'s sending a message now"
+   ],
+   "w": "Ahora: is sending.",
+   "h": "Usa is y send en -ing.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "Phones in a shoebox",
+  "text": [
+   "Every Wednesday at five o'clock, something strange happens at the library in Elm Street. Twelve teenagers put their phones in an old shoebox, and the librarian closes it with a ribbon. The box opens again at seven. Welcome to the Offline Club.",
+   "Today it's raining, so everybody is inside. Two boys are building a tower with old encyclopaedias. A girl called Ximena is teaching three friends to knit, and she's laughing because their scarves look like spiders. Nobody is looking at the box. Well, almost nobody.",
+   "“I usually check my phone every five minutes,” says Oscar, 13. “I don't even want to, but my hand does it alone.” He comes here because his grades are getting worse, and because the biscuits are free. “At the moment I'm learning chess. I lose every week, but I'm losing more slowly now.”",
+   "At seven o'clock the box opens. There are forty-six new messages on Oscar's phone. He reads them all in two minutes. “Nothing important,” he says. “Three people are asking where I am.” Then he looks at the chess board. “Same time next week?”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where do the teenagers put their phones?",
+    "o": [
+     "In a box",
+     "In their bags",
+     "On a table",
+     "In a cupboard"
+    ],
+    "w": "“In an old shoebox.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Ximena doing today?",
+    "o": [
+     "Teaching her friends to knit",
+     "Building a tower",
+     "Playing chess",
+     "Reading an encyclopaedia"
+    ],
+    "w": "“Teaching three friends to knit.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Oscar come to the club?",
+    "o": [
+     "His marks are getting worse.",
+     "He hasn't got a phone.",
+     "He wants to be a librarian.",
+     "His friends are building a tower."
+    ],
+    "w": "“His grades are getting worse”, y además hay galletas."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “pieces of clothing for your neck”.",
+    "a": [
+     "scarves"
+    ],
+    "w": "Scarf, scarves = bufanda, bufandas.",
+    "h": "Es el plural de scarf."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Oscar learn at seven o'clock?",
+    "o": [
+     "He didn't miss anything important.",
+     "His friends are angry with him.",
+     "His phone isn't working.",
+     "The club is closing next week."
+    ],
+    "w": "Tenía 46 mensajes y “nothing important”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The video that never ends",
+  "lines": [
+   [
+    "f",
+    "Ben, what are you doing? Dinner's ready."
+   ],
+   [
+    "m",
+    "One minute, Mum. I'm uploading a video for my channel."
+   ],
+   [
+    "f",
+    "You say that every night. How many people watch your videos?"
+   ],
+   [
+    "m",
+    "About thirty. But this one's special. I'm interviewing Grandma's parrot."
+   ],
+   [
+    "f",
+    "The parrot? What does it say?"
+   ],
+   [
+    "m",
+    "It only knows three sentences. “Hello”, “Close the door” and “Where are my glasses?”"
+   ],
+   [
+    "f",
+    "Ha! That's Grandma. She always loses her glasses."
+   ],
+   [
+    "m",
+    "Exactly. And look, people are writing comments already. One man in Brazil is laughing!"
+   ],
+   [
+    "f",
+    "That's nice. Ben, your soup is getting cold."
+   ],
+   [
+    "m",
+    "I'm coming! Oh no. The internet isn't working."
+   ],
+   [
+    "f",
+    "That's strange."
+   ],
+   [
+    "m",
+    "Mum… are you holding the router?"
+   ],
+   [
+    "f",
+    "Yes, I am. It's having dinner with us tonight."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Ben doing at the beginning?",
+    "o": [
+     "Uploading a video",
+     "Eating his dinner",
+     "Talking to his grandma",
+     "Doing his homework"
+    ],
+    "w": "“I'm uploading a video for my channel.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many sentences does the parrot know?",
+    "o": [
+     "Three",
+     "One",
+     "Thirty",
+     "Two"
+    ],
+    "w": "“It only knows three sentences.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "His grandma always loses her ___.",
+    "a": [
+     "glasses"
+    ],
+    "w": "“She always loses her glasses.”",
+    "h": "Sirven para ver mejor."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do we know about Ben's channel?",
+    "o": [
+     "It hasn't got many viewers.",
+     "It's very famous in Brazil.",
+     "It's about cooking.",
+     "It's his grandma's channel."
+    ],
+    "w": "Lo ven “about thirty” personas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why isn't the internet working?",
+    "o": [
+     "His mum has got the router.",
+     "It's raining a lot.",
+     "The parrot broke it.",
+     "Ben didn't pay for it."
+    ],
+    "w": "La madre tiene el router en las manos: “It's having dinner with us”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "go online",
+   "p": "ˌɡəʊ ˌɒnˈlaɪn",
+   "m": "conectarse a internet",
+   "x": "I [go online] after dinner.",
+   "i": "start using the internet",
+   "c": [
+    0.2,
+    3.82
+   ]
+  },
+  {
+   "e": "screen time",
+   "p": "ˈskriːn taɪm",
+   "m": "tiempo de pantalla",
+   "x": "My parents limit my [screen time].",
+   "i": "the hours I use my phone and the TV",
+   "c": [
+    4.27,
+    9.05
+   ]
+  },
+  {
+   "e": "send a message",
+   "p": "ˌsend ə ˈmesɪdʒ",
+   "m": "enviar un mensaje",
+   "x": "[Send a message] when you get home.",
+   "i": "write to me with your phone",
+   "c": [
+    9.5,
+    14.38
+   ]
+  },
+  {
+   "e": "turn your phone off",
+   "p": "ˌtɜːn jɔː ˈfəʊn ɒf",
+   "m": "apagar el móvil",
+   "x": "Please [turn your phone off] in the cinema.",
+   "i": "stop your mobile, not only the sound",
+   "a": [
+    "turn off your phone",
+    "switch your phone off"
+   ],
+   "c": [
+    14.83,
+    19.68
+   ]
+  },
+  {
+   "e": "post a photo",
+   "p": "ˌpəʊst ə ˈfəʊtəʊ",
+   "m": "publicar una foto",
+   "x": "Ask me before you [post a photo] of me.",
+   "i": "put a picture on social media",
+   "c": [
+    20.13,
+    24.58
+   ]
+  },
+  {
+   "e": "make a video call",
+   "p": "ˌmeɪk ə ˈvɪdiəʊ kɔːl",
+   "m": "hacer una videollamada",
+   "x": "We [make a video call] to Grandma on Sundays.",
+   "i": "talk to someone and see their face on a screen",
+   "c": [
+    25.03,
+    30.83
+   ]
+  },
+  {
+   "e": "low battery",
+   "p": "ˌləʊ ˈbætri",
+   "m": "poca batería",
+   "x": "I can't talk now, I've got [low battery].",
+   "i": "not much energy left in my phone",
+   "c": [
+    31.28,
+    35.37
+   ]
+  },
+  {
+   "e": "face to face",
+   "p": "ˌfeɪs tə ˈfeɪs",
+   "m": "cara a cara",
+   "x": "I prefer talking [face to face].",
+   "i": "in the same room, not online",
+   "c": [
+    35.82,
+    40.83
+   ]
+  },
+  {
+   "e": "follow somebody",
+   "p": "ˈfɒləʊ ˌsʌmbədi",
+   "m": "seguir a alguien (en redes)",
+   "x": "Don't [follow somebody] you don't trust.",
+   "i": "see everything that a person posts",
+   "a": [
+    "follow someone"
+   ],
+   "c": [
+    41.28,
+    45.43
+   ]
+  },
+  {
+   "e": "a strong password",
+   "p": "ə ˌstrɒŋ ˈpɑːswɜːd",
+   "m": "una contraseña segura",
+   "x": "You need [a strong password] for your email.",
+   "i": "a secret word that nobody can guess",
+   "c": [
+    45.88,
+    51.23
+   ]
+  },
+  {
+   "e": "spend time with",
+   "p": "ˌspend ˈtaɪm wɪð",
+   "m": "pasar tiempo con",
+   "x": "I love to [spend time with] my cousins.",
+   "i": "be together with",
+   "c": [
+    51.68,
+    56.17
+   ]
+  },
+  {
+   "e": "keep a secret",
+   "p": "ˌkiːp ə ˈsiːkrət",
+   "m": "guardar un secreto",
+   "x": "Can you [keep a secret]?",
+   "i": "not tell anybody",
+   "c": [
+    56.62,
+    60.46
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you order food online?",
+  "who": "Miyu, de Japón, menos de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-043-MIYU-DO-YOU-ORDER-FOOD-ONLINE.html",
+  "embed": "https://player.vimeo.com/video/1056639096?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Miyu usually order?",
+    "o": [
+     "Pizza or kebab",
+     "Sushi",
+     "Hamburgers",
+     "Soup"
+    ],
+    "w": "Suele pedir pizza o kebab."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Miyu order food online?",
+    "o": [
+     "It's quick and easy.",
+     "It's cheaper than cooking.",
+     "There aren't any shops.",
+     "The food is healthier."
+    ],
+    "w": "Es sencillo y rápido, sobre todo si está cansada."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Miyu buy the supermarket shopping online too?",
+    "o": [
+     "The supermarket is far away.",
+     "The supermarket is always closed.",
+     "The supermarket is too big.",
+     "A friend works there."
+    ],
+    "w": "El supermercado está lejos y así ahorra tiempo."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long does the food take to arrive?",
+    "o": [
+     "30 minutes",
+     "1 hour",
+     "10 minutes",
+     "2 hours"
+    ],
+    "w": "Llega en media hora."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Miyu buys “groceries”. Which of these are groceries?",
+    "o": [
+     "Vegetables and meat",
+     "Shoes and hats",
+     "Books and pens",
+     "Phones and laptops"
+    ],
+    "w": "Groceries = la compra, los alimentos."
+   }
+  ]
+ }
+}

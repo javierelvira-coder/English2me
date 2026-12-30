@@ -1,0 +1,606 @@
+{
+ "id": "u77",
+ "title": "Word by word",
+ "topic": "Formación de palabras y colocaciones",
+ "theory": [
+  {
+   "t": "De un verbo a un nombre",
+   "p": "-ance o -ence: perform, performance; exist, existence. -al: arrive, arrival; refuse, refusal. -ure: fail, failure; press, pressure. Irregulares: choose, choice; succeed, success; grow, growth; lose, loss.",
+   "x": [
+    "The arrival of the train.",
+    "The growth of the city."
+   ],
+   "w": "The arrive of the train ✗. Nombre: the arrival."
+  },
+  {
+   "t": "Adjetivos y sus contrarios",
+   "p": "Fíjate en si la frase es positiva o negativa. Contrarios: un-, in-, im-, ir-, dis-. También -less. Prefijos útiles: over- (demasiado), under- (poco), mis- (mal), re- (otra vez).",
+   "x": [
+    "I misunderstood you.",
+    "The film is overrated."
+   ],
+   "w": "He's very unpatient ✗. Con p: impatient."
+  },
+  {
+   "t": "Colocaciones con make, do, take, have",
+   "p": "Make: a mistake, progress, an effort, a fuss. Do: harm, damage, research, business. Take: part, advantage, place, notice. Have: a go, a look, difficulty.",
+   "x": [
+    "You've made a lot of progress.",
+    "Smoking does harm to your health."
+   ],
+   "w": "You've done a lot of progress ✗. Se dice: made a lot of progress."
+  },
+  {
+   "t": "Colocaciones de adverbio y adjetivo",
+   "p": "Se dicen juntas por costumbre: heavy rain, strong coffee, a heavy smoker, deeply grateful, highly unlikely, bitterly cold, badly injured. Apréndelas en pareja.",
+   "x": [
+    "It's highly unlikely that he'll come.",
+    "We had heavy rain all week."
+   ],
+   "w": "We had strong rain ✗. Se dice: heavy rain."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Everybody was surprised by his ___ to answer.",
+   "o": [
+    "refusal",
+    "refuse",
+    "refusing",
+    "refusement"
+   ],
+   "w": "Refuse → refusal.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Don't be so ___! The bus will be here in a minute.",
+   "o": [
+    "impatient",
+    "unpatient",
+    "patient",
+    "patience"
+   ],
+   "w": "Contrario con im-: impatient.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You've ___ amazing progress this year.",
+   "o": [
+    "made",
+    "done",
+    "taken",
+    "had"
+   ],
+   "w": "Make progress.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It was ___ cold on the mountain.",
+   "o": [
+    "bitterly",
+    "heavily",
+    "strongly",
+    "highly"
+   ],
+   "w": "Bitterly cold = un frío intenso.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The company's ___ (grow) has been spectacular.",
+   "a": [
+    "growth"
+   ],
+   "w": "Grow → growth.",
+   "h": "Acaba en -th.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Sorry, I ___ (understand) the instructions and did the wrong page.",
+   "a": [
+    "misunderstood"
+   ],
+   "w": "Mis- = mal: misunderstood.",
+   "h": "Prefijo mis- y pasado.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The storm ___ a lot of damage to the harbour.",
+   "o": [
+    "did",
+    "made",
+    "took",
+    "had"
+   ],
+   "w": "Do damage.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "It's ___ unlikely that they'll change their minds.",
+   "o": [
+    "highly",
+    "deeply",
+    "heavily",
+    "strongly"
+   ],
+   "w": "Highly unlikely.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They failed because they didn't prepare. (failure)",
+   "st": "Their",
+   "a": [
+    "failure was due to a lack of preparation",
+    "failure was caused by a lack of preparation",
+    "failure was the result of a lack of preparation",
+    "failure was due to lack of preparation",
+    "failure was because of a lack of preparation",
+    "failure was caused by lack of preparation"
+   ],
+   "w": "Fail → failure; prepare → preparation.",
+   "h": "Usa due to a lack of.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't legal to park here. (illegal)",
+   "st": "It's",
+   "a": [
+    "illegal to park here"
+   ],
+   "w": "Il- delante de l: illegal.",
+   "h": "Usa el adjetivo negativo.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Four hundred people participated in the race. (part)",
+   "st": "Four hundred people",
+   "a": [
+    "took part in the race"
+   ],
+   "w": "Participate = take part in.",
+   "h": "Usa took.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People think the film is better than it really is. (overrated)",
+   "st": "The film",
+   "a": [
+    "is overrated"
+   ],
+   "w": "Over- = demasiado: overrated.",
+   "h": "Usa is y el adjetivo.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The unfit gym",
+  "text": [
+   "The first thing you notice about Slow Street Gym is the sofa. The second is the absence of mirrors. There is no loud music, no motivational slogan and, on the afternoon of my visit, no movement of any kind, apart from a man of about sixty who was lifting a teapot. “We have two hundred and ten members,” said the owner, Bettina Falk, with quiet satisfaction, “and until they came here, all of them had been failures.”",
+   "She means it kindly. Falk used to work for a large chain of gyms, whose success, she discovered, was based on disappearance. Roughly half of the people who joined in January were never seen again after March, but they went on paying. “The business was built on embarrassment,” she says. “People were too ashamed to cancel.” After making a careful study of the reasons they gave for their absence, she handed in her resignation and opened a place for them.",
+   "The rules are unconventional. New members must do as little as possible for the first fortnight. Nobody is allowed to mention weight, and overenthusiastic beginners are politely sent home. There is a rowing machine, but it faces the window, because Falk believes that boredom does more harm than laziness. The results are surprisingly hard to argue with: eight out of ten members are still attending after two years. An exercise scientist from a nearby university, initially dismissive, has now paid the place four visits and bought a cushion.",
+   "Is it exercise, though? I had a go on the rowing machine and, encouraged by the total indifference of everyone around me, carried on for twenty-five minutes. Falk made no comment. She simply poured me some tea. On my way out I asked the man with the teapot how long he had been coming. “Since it opened,” he said. “I walk here. It's six kilometres.” He looked over his shoulder, then lowered his voice. “Each way. Don't tell Bettina.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did Falk's old company make a lot of its money?",
+    "o": [
+     "From members who paid but didn't go",
+     "From members who came every single day",
+     "From selling mirrors and loud music",
+     "From people who joined in March"
+    ],
+    "w": "Muchos no volvían, “but they went on paying”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What are new members asked to do at first?",
+    "o": [
+     "Very little",
+     "As much as they can",
+     "Only the rowing machine",
+     "Six kilometres on foot"
+    ],
+    "w": "“As little as possible for the first fortnight.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do we understand about the exercise scientist?",
+    "o": [
+     "He or she has changed opinion.",
+     "He or she works for the big chain.",
+     "He or she thinks the gym is dangerous.",
+     "He or she has cancelled a membership."
+    ],
+    "w": "Al principio “dismissive”, pero ha vuelto cuatro veces y compró un cojín."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “two weeks”.",
+    "a": [
+     "fortnight"
+    ],
+    "w": "Fortnight = quincena, dos semanas.",
+    "h": "Es una palabra muy británica."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the man lower his voice?",
+    "o": [
+     "He does much more exercise than the gym “allows”.",
+     "He has never paid for his place at the gym.",
+     "He doesn't really like the tea that Bettina makes.",
+     "He is planning to join a different gym."
+    ],
+    "w": "Camina 12 km al día, y allí el exceso está mal visto."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The crossword champion",
+  "lines": [
+   [
+    "f",
+    "So, Denis, you're the national crossword champion at nineteen. That's unbelievable."
+   ],
+   [
+    "m",
+    "Technically, it's believable. It just hasn't got a synonym."
+   ],
+   [
+    "f",
+    "Ha! What's your secret?"
+   ],
+   [
+    "m",
+    "Pure laziness. I started when I was eight because the crossword was the only page my dad had finished with."
+   ],
+   [
+    "f",
+    "And how do you train?"
+   ],
+   [
+    "m",
+    "I collect pairs. Words that like each other. “Heavy” likes “rain”, “traffic” and “sleeper”. “Strong” likes “coffee”, “accent” and “feelings”. If you mix them up, everyone understands you, but something hurts."
+   ],
+   [
+    "f",
+    "Has a word ever beaten you?"
+   ],
+   [
+    "m",
+    "Once, in the final last year. Eleven letters, “the state of not being ready”."
+   ],
+   [
+    "f",
+    "Unreadiness?"
+   ],
+   [
+    "m",
+    "That's exactly what I wrote! It was “unpreparedness”, which has fourteen, so I should have known it was a misprint."
+   ],
+   [
+    "f",
+    "They'd made a mistake in the final?"
+   ],
+   [
+    "m",
+    "Yes. I pointed it out, and they gave me an apology and second place."
+   ],
+   [
+    "f",
+    "That seems unfair."
+   ],
+   [
+    "m",
+    "I wrote them a letter. Every sentence had eleven letters."
+   ],
+   [
+    "f",
+    "And what did they reply?"
+   ],
+   [
+    "m",
+    "They offered me a job. I'm the person who checks the clues now."
+   ],
+   [
+    "f",
+    "So you can't compete any more?"
+   ],
+   [
+    "m",
+    "No. It's the most satisfying defeat of my life."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Denis begin to do crosswords?",
+    "o": [
+     "It was the only page that was free.",
+     "His teacher recommended them.",
+     "He wanted to win a competition.",
+     "He couldn't sleep at night."
+    ],
+    "w": "“The only page my dad had finished with.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Denis collect?",
+    "o": [
+     "Words that go together",
+     "Very long words",
+     "Old newspapers",
+     "Mistakes in dictionaries"
+    ],
+    "w": "“Words that like each other.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "According to Denis, “strong” goes with coffee, accent and ___.",
+    "a": [
+     "feelings"
+    ],
+    "w": "“Strong” likes “coffee”, “accent” and “feelings”.",
+    "h": "Son emociones."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was wrong in last year's final?",
+    "o": [
+     "The number of letters in a clue",
+     "The spelling of Denis's name",
+     "The time that they gave him",
+     "The person who won it"
+    ],
+    "w": "Ponía once letras y la palabra tenía catorce: un “misprint”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Denis call it a “satisfying defeat”?",
+    "o": [
+     "He lost, but it led to a perfect job for him.",
+     "He lost, but he was given the prize later.",
+     "He won, but he didn't feel that he deserved it.",
+     "He won, but he didn't enjoy the competition."
+    ],
+    "w": "Perdió la final, pero “They offered me a job”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "take advantage of",
+   "p": "ˌteɪk ədˈvɑːntɪdʒ əv",
+   "m": "aprovechar",
+   "x": "Let's [take advantage of] the sun.",
+   "i": "use, while we can,",
+   "c": [
+    0.2,
+    4.09
+   ]
+  },
+  {
+   "e": "do more harm than good",
+   "p": "duː mɔː ˌhɑːm ðən ˈɡʊd",
+   "m": "ser peor el remedio que la enfermedad",
+   "x": "Too much advice can [do more harm than good].",
+   "i": "make things worse",
+   "c": [
+    4.54,
+    9.3
+   ]
+  },
+  {
+   "e": "highly unlikely",
+   "p": "ˌhaɪli ʌnˈlaɪkli",
+   "m": "muy improbable",
+   "x": "It's [highly unlikely] that they'll win.",
+   "i": "almost impossible",
+   "c": [
+    9.75,
+    13.61
+   ]
+  },
+  {
+   "e": "make a fuss",
+   "p": "ˌmeɪk ə ˈfʌs",
+   "m": "armar un escándalo",
+   "x": "Please don't [make a fuss].",
+   "i": "complain so loudly",
+   "c": [
+    14.06,
+    17.35
+   ]
+  },
+  {
+   "e": "have a go",
+   "p": "ˌhæv ə ˈɡəʊ",
+   "m": "probar, intentarlo",
+   "x": "Can I [have a go] on your bike?",
+   "i": "try riding a bit",
+   "c": [
+    17.8,
+    20.16
+   ]
+  },
+  {
+   "e": "take no notice of",
+   "p": "ˌteɪk nəʊ ˈnəʊtɪs əv",
+   "m": "no hacer caso de",
+   "x": "[Take no notice of] him: he's joking.",
+   "i": "pay no attention to",
+   "c": [
+    20.61,
+    25.18
+   ]
+  },
+  {
+   "e": "bitterly cold",
+   "p": "ˌbɪtəli ˈkəʊld",
+   "m": "con un frío que pela",
+   "x": "It's [bitterly cold] outside.",
+   "i": "freezing",
+   "c": [
+    25.63,
+    28.82
+   ]
+  },
+  {
+   "e": "hand in your notice",
+   "p": "ˌhænd ɪn jɔː ˈnəʊtɪs",
+   "m": "presentar la dimisión",
+   "x": "Before you [hand in your notice], find another job.",
+   "i": "tell your boss you're leaving",
+   "c": [
+    29.27,
+    34.28
+   ]
+  },
+  {
+   "e": "deeply grateful",
+   "p": "ˌdiːpli ˈɡreɪtfl",
+   "m": "profundamente agradecido",
+   "x": "I'm [deeply grateful] for your help.",
+   "i": "extremely thankful",
+   "c": [
+    34.73,
+    38.57
+   ]
+  },
+  {
+   "e": "heavy traffic",
+   "p": "ˌhevi ˈtræfɪk",
+   "m": "tráfico denso",
+   "x": "We were late because of [heavy traffic].",
+   "i": "all the cars on the road",
+   "c": [
+    39.02,
+    42.84
+   ]
+  },
+  {
+   "e": "an acquired taste",
+   "p": "ən əˌkwaɪəd ˈteɪst",
+   "m": "un gusto que se adquiere",
+   "x": "Blue cheese is [an acquired taste].",
+   "i": "something you learn to like",
+   "c": [
+    43.29,
+    47.27
+   ]
+  },
+  {
+   "e": "not my cup of tea",
+   "p": "ˌnɒt maɪ ˌkʌp əv ˈtiː",
+   "m": "no es lo mío",
+   "x": "Gyms are [not my cup of tea].",
+   "i": "not something I enjoy",
+   "c": [
+    47.72,
+    51.58
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you like working out in gyms?",
+  "who": "Stacy, de Australia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-015-STACY-AUSTRALIA-GYMS.htm",
+  "embed": "https://player.vimeo.com/video/1058142856?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Does Stacy like gyms?",
+    "o": [
+     "No, not at all",
+     "Yes, very much",
+     "Only in winter",
+     "Only with friends"
+    ],
+    "w": "Los odia: es un no rotundo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Stacy cancel the gym memberships?",
+    "o": [
+     "They were a waste of money.",
+     "The gyms were too crowded.",
+     "The gyms were far from home.",
+     "The classes had finished."
+    ],
+    "w": "Pagaba y casi no iba."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does Stacy keep fit?",
+    "o": [
+     "By dancing",
+     "By running",
+     "By swimming",
+     "By walking to work"
+    ],
+    "w": "Baila: para Stacy es ejercicio disfrazado."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Stacy think a gym can work for people?",
+    "o": [
+     "When it's near their work",
+     "When it's open all night",
+     "When it's free of charge",
+     "When it has new equipment"
+    ],
+    "w": "Si está cerca del trabajo o vas antes de entrar."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“It's just not for me” means that…",
+    "o": [
+     "it doesn't suit me",
+     "it's too expensive",
+     "I'm not invited",
+     "I've never tried it"
+    ],
+    "w": "Not for me = no va conmigo."
+   }
+  ]
+ }
+}

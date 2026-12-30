@@ -1,0 +1,598 @@
+{
+ "id": "u63",
+ "title": "How it's made",
+ "topic": "Pasiva en presente y pasado",
+ "theory": [
+  {
+   "t": "Pasiva en presente: is made, are sold",
+   "p": "Am, is o are + participio. Interesa el proceso, no la persona. Es habitual en instrucciones, noticias y carteles: English is spoken here.",
+   "x": [
+    "The olives are picked by hand.",
+    "This cheese is made in Asturias."
+   ],
+   "w": "Coffee grows and is sell ✗. Con participio: is sold."
+  },
+  {
+   "t": "Pasiva en pasado: was made, were sold",
+   "p": "Was o were + participio, con fechas y momentos terminados. Con be born se dice siempre I was born.",
+   "x": [
+    "The tower was built in 1889.",
+    "We were invited to the opening."
+   ],
+   "w": "I am born in 2010 ✗. Es pasado: I was born in 2010."
+  },
+  {
+   "t": "By, with, from y of",
+   "p": "By + quien lo hace; with + la herramienta; made of + el material que aún se ve; made from + el material que se ha transformado.",
+   "x": [
+    "It was cut with a knife.",
+    "The chair is made of wood.",
+    "Paper is made from trees."
+   ],
+   "w": "It was written with Lorca ✗. El autor: by Lorca."
+  },
+  {
+   "t": "De activa a pasiva",
+   "p": "El objeto pasa delante, be toma el tiempo del verbo y el verbo va en participio. They clean the rooms = The rooms are cleaned.",
+   "x": [
+    "People grow rice here. = Rice is grown here."
+   ],
+   "w": "The rooms are clean every day ✗ si alguien los limpia: are cleaned."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "These bags ___ by hand.",
+   "o": [
+    "are made",
+    "made",
+    "are make",
+    "is made"
+   ],
+   "w": "Bags es plural: are made.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The museum ___ in 1995.",
+   "o": [
+    "was opened",
+    "opened by",
+    "is opened",
+    "were opened"
+   ],
+   "w": "Pasado y singular: was opened.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The bread is cut ___ a special machine.",
+   "o": [
+    "with",
+    "by the",
+    "of",
+    "from"
+   ],
+   "w": "La herramienta: with.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“They sell tickets online” = Tickets ___ online.",
+   "o": [
+    "are sold",
+    "are sell",
+    "sold",
+    "were sold"
+   ],
+   "w": "Presente: are sold.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Where ___ (bananas, grow)?",
+   "a": [
+    "are bananas grown"
+   ],
+   "w": "Are va delante de bananas.",
+   "h": "Are + bananas + participio.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The letters ___ (not send) on time last week.",
+   "a": [
+    "weren't sent",
+    "were not sent"
+   ],
+   "w": "Pasado, plural y negativo: weren't sent.",
+   "h": "Usa weren't.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "This sweater is made ___ wool.",
+   "o": [
+    "of",
+    "by",
+    "with it",
+    "on"
+   ],
+   "w": "El material aún se ve: made of.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Somebody stole my bike” = My bike ___.",
+   "o": [
+    "was stolen",
+    "is stolen",
+    "stole",
+    "was stole"
+   ],
+   "w": "Pasado: was stolen.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They make this cheese from goat's milk.",
+   "st": "This cheese",
+   "a": [
+    "is made from goat's milk"
+   ],
+   "w": "Presente: is made.",
+   "h": "Usa is made from.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Someone found the painting in a garage.",
+   "st": "The painting",
+   "a": [
+    "was found in a garage"
+   ],
+   "w": "Pasado: was found.",
+   "h": "El participio de find es found.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "A twelve-year-old girl wrote this song.",
+   "st": "This song",
+   "a": [
+    "was written by a twelve-year-old girl"
+   ],
+   "w": "Quien lo hace: by.",
+   "h": "Usa written by.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "When did they build the bridge?",
+   "st": "When",
+   "a": [
+    "was the bridge built"
+   ],
+   "w": "When + was + sujeto + participio.",
+   "h": "No uses did.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The secret life of a football",
+  "text": [
+   "Most of the world's footballs were once sewn by hand in one city: Sialkot, in Pakistan. It is said that the story began in the nineteenth century, when a local man was asked to repair a leather ball for some British soldiers. He looked at how it was made, and then he made his own.",
+   "A traditional ball has thirty-two pieces. They are cut, painted and joined with hundreds of stitches. It takes about three hours to finish one by hand, and good workers are respected like artists. Today, many balls are made by machine, and the pieces are stuck together with glue and heat. They are rounder, and less water gets in.",
+   "Before a ball is sold, it is tested. It is thrown against a wall again and again, it is pressed under water, and it is measured to make sure that it is a perfect sphere. Some balls are even kicked by a robot leg. “I'm sorry for them,” says one worker. “They have a hard life before the game begins.”",
+   "In some workshops, there is still a small tradition. The last stitch is the most difficult, because it is made from the outside and it mustn't be seen. When a new worker finishes it for the first time, the ball isn't sold. It is given to the worker's family, and it is usually destroyed by the children in a week."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "According to the story, why did a man in Sialkot make a ball?",
+    "o": [
+     "He had learned how after repairing one.",
+     "Some soldiers paid him to invent it.",
+     "He wanted to sell balls in Britain.",
+     "His children needed a new toy."
+    ],
+    "w": "Reparó uno, “looked at how it was made”, y lo copió."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long does it take to make a ball by hand?",
+    "o": [
+     "About 3 hours",
+     "About 32 minutes",
+     "One week",
+     "One day"
+    ],
+    "w": "“It takes about three hours.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is an advantage of the machine-made balls?",
+    "o": [
+     "They take in less water.",
+     "They are more beautiful.",
+     "They have more pieces.",
+     "They are made by artists."
+    ],
+    "w": "“They are rounder, and less water gets in.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a sticky material used to join things”.",
+    "a": [
+     "glue"
+    ],
+    "w": "Glue = pegamento: “with glue and heat”.",
+    "h": "Une las piezas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why isn't the first ball sold?",
+    "o": [
+     "It's a present to celebrate the worker's progress.",
+     "It's never good enough to use in a match.",
+     "It's needed for the tests with the robot leg.",
+     "It belongs to the owner of the workshop."
+    ],
+    "w": "Se regala a la familia: “It is given to the worker's family”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Inside the chocolate factory",
+  "lines": [
+   [
+    "m",
+    "Welcome to Hart's Chocolate. Please put on your hats. No hair is allowed in the chocolate!"
+   ],
+   [
+    "f",
+    "How many bars are made here every day?"
+   ],
+   [
+    "m",
+    "About twelve thousand. But the first ones were made in my grandmother's bath."
+   ],
+   [
+    "f",
+    "In her bath?"
+   ],
+   [
+    "m",
+    "It was very clean! That was in 1962. The factory was built ten years later."
+   ],
+   [
+    "f",
+    "And where do the beans come from?"
+   ],
+   [
+    "m",
+    "They're grown in Ghana, and they're dried in the sun for a week. Then they're sent here by ship."
+   ],
+   [
+    "f",
+    "What happens in this room? It smells amazing."
+   ],
+   [
+    "m",
+    "Here they're roasted. And in the next room, sugar and milk are added."
+   ],
+   [
+    "f",
+    "Are the bars tasted by anyone?"
+   ],
+   [
+    "m",
+    "Every morning, by me. It's a terrible job."
+   ],
+   [
+    "f",
+    "Ha! And what's that box in the corner?"
+   ],
+   [
+    "m",
+    "Those are the broken bars. They can't be sold, so they're given to visitors."
+   ],
+   [
+    "f",
+    "Oh dear. I think I've just broken one."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where were the first bars made?",
+    "o": [
+     "In a bath",
+     "In a factory",
+     "In Ghana",
+     "On a ship"
+    ],
+    "w": "“In my grandmother's bath.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When was the factory built?",
+    "o": [
+     "In 1972",
+     "In 1962",
+     "In 1952",
+     "In 2010"
+    ],
+    "w": "En 1962 empezaron y “ten years later” se construyó."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The beans are dried in the ___.",
+    "a": [
+     "sun"
+    ],
+    "w": "“They're dried in the sun for a week.”",
+    "h": "Da calor."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is added after the roasting?",
+    "o": [
+     "Sugar and milk",
+     "Water and salt",
+     "Nuts and fruit",
+     "Butter and eggs"
+    ],
+    "w": "“Sugar and milk are added.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does the woman say she has broken a bar?",
+    "o": [
+     "She'd like to get a free one.",
+     "She fell in the factory.",
+     "She's nervous about the visit.",
+     "She wants to help the workers."
+    ],
+    "w": "Los rotos se regalan a los visitantes: es una broma."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "by hand",
+   "p": "baɪ ˈhænd",
+   "m": "a mano",
+   "x": "These plates are painted [by hand].",
+   "i": "without using a machine",
+   "c": [
+    0.2,
+    3.66
+   ]
+  },
+  {
+   "e": "throughout the world",
+   "p": "θruːˌaʊt ðə ˈwɜːld",
+   "m": "en todo el mundo",
+   "x": "This game is played [throughout the world].",
+   "i": "in every country",
+   "a": [
+    "all over the world"
+   ],
+   "c": [
+    4.11,
+    8.46
+   ]
+  },
+  {
+   "e": "be known as",
+   "p": "bi ˈnəʊn əz",
+   "m": "ser conocido como",
+   "x": "This street [is known as] Book Street.",
+   "i": "have the popular name of",
+   "a": [
+    "'s known as"
+   ],
+   "c": [
+    8.91,
+    12.77
+   ]
+  },
+  {
+   "e": "on display",
+   "p": "ɒn dɪˈspleɪ",
+   "m": "expuesto",
+   "x": "The first computer is [on display] here.",
+   "i": "where the public can see it",
+   "c": [
+    13.22,
+    17.66
+   ]
+  },
+  {
+   "e": "give away",
+   "p": "ˌɡɪv əˈweɪ",
+   "m": "regalar",
+   "x": "They [give away] old books on Fridays.",
+   "i": "let people have without paying",
+   "c": [
+    18.11,
+    21.94
+   ]
+  },
+  {
+   "e": "be used for",
+   "p": "bi ˈjuːzd fə",
+   "m": "usarse para",
+   "x": "This knife [is used for] cutting fish.",
+   "i": "have the purpose of",
+   "a": [
+    "'s used for"
+   ],
+   "c": [
+    22.39,
+    26.63
+   ]
+  },
+  {
+   "e": "in the beginning",
+   "p": "ɪn ðə bɪˈɡɪnɪŋ",
+   "m": "en un principio",
+   "x": "[In the beginning], there were only two workers.",
+   "i": "when everything started",
+   "c": [
+    27.08,
+    31.18
+   ]
+  },
+  {
+   "e": "fill in",
+   "p": "ˌfɪl ˈɪn",
+   "m": "rellenar",
+   "x": "Please [fill in] this form.",
+   "i": "write your information on",
+   "a": [
+    "fill out"
+   ],
+   "c": [
+    31.63,
+    34.94
+   ]
+  },
+  {
+   "e": "step by step",
+   "p": "ˌstep baɪ ˈstep",
+   "m": "paso a paso",
+   "x": "The process is explained [step by step].",
+   "i": "one thing after another",
+   "c": [
+    35.39,
+    40.37
+   ]
+  },
+  {
+   "e": "be able to afford",
+   "p": "bi ˌeɪbl tu əˈfɔːd",
+   "m": "poder permitirse (pagar)",
+   "x": "Not everybody [is able to afford] a car.",
+   "i": "have enough money for",
+   "c": [
+    40.82,
+    45.66
+   ]
+  },
+  {
+   "e": "put together",
+   "p": "ˌpʊt təˈɡeðə",
+   "m": "montar, armar",
+   "x": "The bikes are [put together] in Spain.",
+   "i": "join the parts of",
+   "c": [
+    46.11,
+    49.91
+   ]
+  },
+  {
+   "e": "date back to",
+   "p": "ˌdeɪt ˈbæk tə",
+   "m": "remontarse a, datar de",
+   "x": "The walls [date back to] the twelfth century.",
+   "i": "exist since",
+   "c": [
+    50.36,
+    54.7
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your favorite healthy drink?",
+  "who": "Lilit, de Armenia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-027-Lilit-Healthy-Drink.htm",
+  "embed": "https://player.vimeo.com/video/700615198?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the drink made from?",
+    "o": [
+     "Carrots and apples",
+     "Oranges and lemons",
+     "Milk and honey",
+     "Tea and mint"
+    ],
+    "w": "Es zumo de zanahoria y manzana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When does Lilit drink it?",
+    "o": [
+     "In the morning, before exercising",
+     "In the evening, after dinner",
+     "At lunch, with friends",
+     "Before going to bed"
+    ],
+    "w": "Por la mañana, media hora antes de hacer ejercicio."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the drink give Lilit?",
+    "o": [
+     "Energy for the day",
+     "A good night's sleep",
+     "Warm hands",
+     "A lot of sugar"
+    ],
+    "w": "Le da energía y vitaminas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How is the juice prepared?",
+    "o": [
+     "Fresh, with a juicer",
+     "From a bottle",
+     "From a powder",
+     "In a saucepan"
+    ],
+    "w": "Lo hace en el momento, con la licuadora."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "The juice “contains” vitamins. What does “contain” mean?",
+    "o": [
+     "have inside",
+     "take away",
+     "look like",
+     "pay for"
+    ],
+    "w": "Contain = contener."
+   }
+  ]
+ }
+}

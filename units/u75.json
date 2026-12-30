@@ -1,0 +1,597 @@
+{
+ "id": "u75",
+ "title": "Easy to talk to",
+ "topic": "Gerundio, infinitivo y phrasal verbs",
+ "theory": [
+  {
+   "t": "Mismo verbo, distinto significado",
+   "p": "Remember, forget, stop, try y regret cambian: + -ing mira a lo que ya ocurrió; + to mira a lo que falta por hacer. Stop + -ing: dejar de. Stop + to: parar para.",
+   "x": [
+    "I remember meeting her.",
+    "Remember to call her.",
+    "We stopped to have a coffee."
+   ],
+   "w": "I stopped to smoke last year (= dejé de fumar) ✗. Se dice: I stopped smoking."
+  },
+  {
+   "t": "Adjetivo + to + verbo, y la preposición al final",
+   "p": "Easy, hard, nice, impossible… + to + verbo. Si el verbo lleva preposición, se queda al final y sin pronombre: She's easy to talk to.",
+   "x": [
+    "He's hard to live with.",
+    "That chair is nice to sit on."
+   ],
+   "w": "She's easy to talk to her ✗. Sobra her: She's easy to talk to."
+  },
+  {
+   "t": "It's no use, there's no point, can't help + -ing",
+   "p": "Expresiones fijas con -ing: It's no use, there's no point in, can't help, feel like, have trouble. También el to preposición: look forward to, be used to, object to + -ing.",
+   "x": [
+    "There's no point in arguing.",
+    "I can't help laughing."
+   ],
+   "w": "I look forward to meet you ✗. To es preposición: to meeting you."
+  },
+  {
+   "t": "Phrasal verbs: ¿se separan?",
+   "p": "Con objeto nombre, a menudo hay dos órdenes: call off the party, call the party off. Con pronombre, siempre en medio: call it off. No se separan los de tres partes (put up with) ni look after, run into o get over.",
+   "x": [
+    "Turn it down, please.",
+    "I ran into her yesterday."
+   ],
+   "w": "We called off it ✗. Pronombre en medio: We called it off."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We were tired, so we stopped ___ a rest.",
+   "o": [
+    "to have",
+    "having",
+    "have",
+    "for have"
+   ],
+   "w": "Paramos para descansar: to have.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "My neighbour is very easy ___.",
+   "o": [
+    "to talk to",
+    "to talk",
+    "talking to",
+    "to talk to her"
+   ],
+   "w": "La preposición se queda al final.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There's no point in ___ with him.",
+   "o": [
+    "arguing",
+    "argue",
+    "to argue",
+    "argued"
+   ],
+   "w": "Detrás de in, -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The match? They've ___.",
+   "o": [
+    "called it off",
+    "called off it",
+    "called off",
+    "it called off"
+   ],
+   "w": "Con pronombre, en medio.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I clearly remember ___ (lock) the door, but now it's open!",
+   "a": [
+    "locking"
+   ],
+   "w": "Ya ocurrió: remember + -ing.",
+   "h": "Es un recuerdo.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He's a difficult person to live ___.",
+   "a": [
+    "with"
+   ],
+   "w": "Live with somebody: la preposición queda al final.",
+   "h": "Falta una preposición.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I look forward to ___ (hear) from you.",
+   "a": [
+    "hearing"
+   ],
+   "w": "Look forward to + -ing.",
+   "h": "Aquí to es preposición.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You'll never guess who I ___ yesterday.",
+   "o": [
+    "ran into",
+    "ran her into",
+    "ran into her",
+    "ran to into"
+   ],
+   "w": "Run into = encontrarse por casualidad; no se separa.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's useless to complain. (use)",
+   "st": "It's no",
+   "a": [
+    "use complaining"
+   ],
+   "w": "It's no use + -ing.",
+   "h": "Usa use + -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's hard to work with Marcus.",
+   "st": "Marcus is",
+   "a": [
+    "hard to work with"
+   ],
+   "w": "Adjetivo + to + verbo + preposición.",
+   "h": "Termina con with.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I had to laugh when I saw his face. (help)",
+   "st": "I couldn't",
+   "a": [
+    "help laughing when i saw his face"
+   ],
+   "w": "Can't help + -ing.",
+   "h": "Usa help + -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Don't forget that you have to buy bread. (remember)",
+   "st": "Remember",
+   "a": [
+    "to buy bread",
+    "to buy some bread",
+    "to buy the bread"
+   ],
+   "w": "Falta por hacer: remember to.",
+   "h": "Usa to buy.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The bench by the harbour",
+  "text": [
+   "On the harbour wall at Tolbrook there is a green bench with a small metal sign: “Sit here if you don't mind someone stopping to talk.” Nobody admits to having put it there. It appeared one morning in 2019, a few months after the bank and the post office had shut down within weeks of each other. At first, people avoided it. Then a retired bus driver called Clement sat down to tie his shoelace, and got up two hours later.",
+   "Clement is, by general agreement, one of the easiest people in town to talk to, although he insists that he hardly says a word. “There's no point in giving people advice,” he explains. “They come here having already decided. They just want to try saying it out loud.” In five years he has listened to a man rehearsing a marriage proposal, two sisters who hadn't spoken for a decade, and a teenager who couldn't help crying and then couldn't help laughing about it.",
+   "Local doctor Ines Rahal began to look into the bench when several of her older patients stopped making appointments. She was afraid that something had happened to them. What had happened was the bench. “A third of them had been coming to see me because they were lonely,” she says. “I used to give them ten minutes. Clement gives them the whole tide.” She now writes the address of the bench on her prescriptions, under the name of the medicine.",
+   "Last winter a storm carried the bench off. Within a week, four new ones had turned up along the wall, all green and all, naturally, anonymous. Clement tried them out one by one and settled on the last. A journalist asked him recently whether he ever got tired of listening. He thought about it for so long that she sat down beside him. “I remember looking at my watch once,” she wrote, “and then I remember it being dark.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had happened in Tolbrook shortly before the bench appeared?",
+    "o": [
+     "Two public places had closed.",
+     "Two sisters had moved away.",
+     "A storm had damaged the harbour.",
+     "A doctor had left the town."
+    ],
+    "w": "“The bank and the post office had shut down.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Clement think people want?",
+    "o": [
+     "To hear themselves say something",
+     "To receive practical advice",
+     "To meet new friends of their age",
+     "To forget what they've decided"
+    ],
+    "w": "“They just want to try saying it out loud.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Dr Rahal write the address on her prescriptions?",
+    "o": [
+     "Some of her patients need company, not medicine.",
+     "Clement has studied medicine for several years.",
+     "Her surgery is too far away for older people.",
+     "The bench is next to the best pharmacy in town."
+    ],
+    "w": "Un tercio de ellos iba porque “they were lonely”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “practising something before you do it in front of people”.",
+    "a": [
+     "rehearsing"
+    ],
+    "w": "Rehearse = ensayar: “rehearsing a marriage proposal”.",
+    "h": "Acaba en -ing."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we understand from the end of the text?",
+    "o": [
+     "The journalist ended up talking to Clement for hours.",
+     "The journalist got bored and left before it was dark.",
+     "Clement refused to answer the journalist's question.",
+     "Clement has decided to stop listening to people."
+    ],
+    "w": "Se sentó de día y lo siguiente que recuerda es “it being dark”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The difficult flatmate",
+  "lines": [
+   [
+    "f",
+    "Right, Owen, thanks for coming to see the room. I'll be honest: I've been told I'm hard to live with."
+   ],
+   [
+    "m",
+    "That's an unusual advert. Who told you that?"
+   ],
+   [
+    "f",
+    "My last three flatmates. I can't stand people leaving cups in the sink. And I can't help singing in the morning."
+   ],
+   [
+    "m",
+    "What time in the morning?"
+   ],
+   [
+    "f",
+    "Half past five."
+   ],
+   [
+    "m",
+    "I see. I work nights, actually. I get in at about six."
+   ],
+   [
+    "f",
+    "Oh! So you'd be coming in when I'm finishing."
+   ],
+   [
+    "m",
+    "Exactly. I wouldn't mind being sung to sleep."
+   ],
+   [
+    "f",
+    "And cups?"
+   ],
+   [
+    "m",
+    "I only own one. I take it with me everywhere."
+   ],
+   [
+    "f",
+    "This is going suspiciously well. What's wrong with you?"
+   ],
+   [
+    "m",
+    "Well, I tend to forget to pay the rent. I don't mean to. I just forget doing it, so once I paid it twice."
+   ],
+   [
+    "f",
+    "Twice? And did the landlord give it back?"
+   ],
+   [
+    "m",
+    "He's still looking forward to telling me about it."
+   ],
+   [
+    "f",
+    "Owen, you've got the room. When can you move in?"
+   ],
+   [
+    "m",
+    "I left my suitcase outside the door. I was trying to look optimistic."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the woman do at half past five?",
+    "o": [
+     "She sings.",
+     "She washes the cups.",
+     "She goes to work.",
+     "She comes home."
+    ],
+    "w": "“I can't help singing in the morning.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Owen get home?",
+    "o": [
+     "Around six in the morning",
+     "Around six in the evening",
+     "At half past five",
+     "In the middle of the night"
+    ],
+    "w": "Trabaja de noche: “I get in at about six”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Owen only owns one ___.",
+    "a": [
+     "cup"
+    ],
+    "w": "“And cups?” “I only own one.”",
+    "h": "Se deja en el fregadero."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Owen once do by mistake?",
+    "o": [
+     "He paid the rent two times.",
+     "He left without paying.",
+     "He paid somebody else's rent.",
+     "He lost the landlord's money."
+    ],
+    "w": "“Once I paid it twice.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did he leave his suitcase outside?",
+    "o": [
+     "He hoped that he would get the room.",
+     "He was afraid it might be stolen.",
+     "He was on his way to the airport.",
+     "He had forgotten to bring it in."
+    ],
+    "w": "“I was trying to look optimistic.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "get over",
+   "p": "ˌɡet ˈəʊvə",
+   "m": "superar",
+   "x": "It took her a year to [get over] the breakup.",
+   "i": "feel well again after",
+   "c": [
+    0.2,
+    3.5
+   ]
+  },
+  {
+   "e": "open up",
+   "p": "ˌəʊpən ˈʌp",
+   "m": "abrirse, sincerarse",
+   "x": "He finds it hard to [open up].",
+   "i": "talk about his feelings",
+   "c": [
+    3.95,
+    7.55
+   ]
+  },
+  {
+   "e": "stand by",
+   "p": "ˌstænd ˈbaɪ",
+   "m": "apoyar, no abandonar",
+   "x": "True friends [stand by] you.",
+   "i": "support",
+   "c": [
+    8.0,
+    10.85
+   ]
+  },
+  {
+   "e": "get something off your chest",
+   "p": "ˌɡet ˌsʌmθɪŋ ɒf jɔː ˈtʃest",
+   "m": "desahogarse",
+   "x": "Talk to me. It helps to [get something off your chest].",
+   "i": "say what's worrying you",
+   "c": [
+    11.3,
+    17.06
+   ]
+  },
+  {
+   "e": "drift apart",
+   "p": "ˌdrɪft əˈpɑːt",
+   "m": "distanciarse",
+   "x": "Friends sometimes [drift apart].",
+   "i": "slowly become less close",
+   "c": [
+    17.51,
+    20.86
+   ]
+  },
+  {
+   "e": "a shoulder to cry on",
+   "p": "ə ˌʃəʊldə tə ˈkraɪ ɒn",
+   "m": "un paño de lágrimas",
+   "x": "Sometimes you just need [a shoulder to cry on].",
+   "i": "somebody who listens to your troubles",
+   "c": [
+    21.31,
+    26.05
+   ]
+  },
+  {
+   "e": "there's no point in",
+   "p": "ðeəz nəʊ ˈpɔɪnt ɪn",
+   "m": "no tiene sentido",
+   "x": "[There's no point in] waiting.",
+   "i": "it isn't useful to keep",
+   "a": [
+    "there is no point in"
+   ],
+   "c": [
+    26.5,
+    29.86
+   ]
+  },
+  {
+   "e": "lend an ear",
+   "p": "ˌlend ən ˈɪə",
+   "m": "escuchar con atención",
+   "x": "She's always ready to [lend an ear].",
+   "i": "listen with sympathy",
+   "c": [
+    30.31,
+    34.06
+   ]
+  },
+  {
+   "e": "have trouble doing",
+   "p": "ˌhæv ˈtrʌbl ˌduːɪŋ",
+   "m": "tener dificultades para hacer",
+   "x": "Do you [have trouble doing] small jobs on your own?",
+   "i": "find it difficult to do",
+   "c": [
+    34.51,
+    38.1
+   ]
+  },
+  {
+   "e": "shut down",
+   "p": "ˌʃʌt ˈdaʊn",
+   "m": "cerrar definitivamente",
+   "x": "They're going to [shut down] the factory.",
+   "i": "close for ever",
+   "c": [
+    38.55,
+    42.19
+   ]
+  },
+  {
+   "e": "patch things up",
+   "p": "ˌpætʃ ˌθɪŋz ˈʌp",
+   "m": "hacer las paces",
+   "x": "Did they [patch things up]?",
+   "i": "become friends again",
+   "c": [
+    42.64,
+    45.53
+   ]
+  },
+  {
+   "e": "open-minded",
+   "p": "ˌəʊpən ˈmaɪndɪd",
+   "m": "de mente abierta",
+   "x": "Try to be [open-minded].",
+   "i": "ready to accept different ideas",
+   "c": [
+    45.98,
+    49.41
+   ]
+  }
+ ],
+ "video": {
+  "title": "Where does your best friend live?",
+  "who": "Olivia, de Estados Unidos, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-002-OLIVIA-BEST-FRIEND-LOCATION.htm",
+  "embed": "https://player.vimeo.com/video/1058144509?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Olivia's best friend live?",
+    "o": [
+     "In New York",
+     "In London",
+     "In Washington",
+     "In Paris"
+    ],
+    "w": "Vive en Nueva York."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How long have they known each other?",
+    "o": [
+     "Since they were about five",
+     "Since they were at university",
+     "For about a year",
+     "Since Olivia moved to London"
+    ],
+    "w": "Se conocen desde los 5 años, más o menos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Olivia hope for the future?",
+    "o": [
+     "To live in the same city as her friend",
+     "To go back to the place where she grew up",
+     "To visit her friend more often by plane",
+     "To find a better job than her friend's"
+    ],
+    "w": "Espera que acaben viviendo en la misma ciudad."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Olivia say about texting and calling?",
+    "o": [
+     "It's not the same as being together.",
+     "It's better than meeting in person.",
+     "It's too expensive from London.",
+     "It's something that they never do."
+    ],
+    "w": "No es lo mismo que estar con la persona."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Her friend is “thriving” in New York. That means that she is…",
+    "o": [
+     "doing very well",
+     "feeling lonely",
+     "looking for a job",
+     "spending too much"
+    ],
+    "w": "Thrive = prosperar, irle muy bien."
+   }
+  ]
+ }
+}

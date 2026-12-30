@@ -1,0 +1,593 @@
+{
+ "id": "u72",
+ "title": "Putting it all together",
+ "topic": "Repaso mixto con textos más largos",
+ "theory": [
+  {
+   "t": "Tiempos verbales: la pregunta clave",
+   "p": "¿Terminado y con fecha? Past simple. ¿Con efecto o relación con ahora? Present perfect. ¿Anterior a otro pasado? Past perfect. ¿En marcha en un momento? Continuous.",
+   "x": [
+    "I've lived here since 2020.",
+    "When I arrived, they had already eaten."
+   ],
+   "w": "I live here since 2020 ✗. Con since: I've lived here since 2020."
+  },
+  {
+   "t": "Cambiar la frase sin cambiar el sentido",
+   "p": "Tres cambios frecuentes: pasiva (They built it → It was built), estilo indirecto (He said he was…) y condicional (I don't have time → If I had time…). Cuida siempre el tiempo verbal.",
+   "x": [
+    "Somebody stole my bike. → My bike was stolen."
+   ],
+   "w": "My bike was stole ✗. Participio: stolen."
+  },
+  {
+   "t": "Relativos, conectores y wish",
+   "p": "Who para personas, which o that para cosas, whose para posesión, where para lugares. Although + frase; despite + nombre o -ing. Wish + pasado para lo que querrías distinto ahora.",
+   "x": [
+    "Despite the rain, we went out.",
+    "I wish I knew the answer."
+   ],
+   "w": "Despite it was raining ✗. Se dice: Although it was raining, o despite the rain."
+  },
+  {
+   "t": "Leer textos largos con método",
+   "p": "Primero, lectura rápida para la idea general. Después, lee la pregunta y busca la zona del texto. La respuesta suele decir lo mismo con otras palabras; desconfía de la opción que copia palabras del texto.",
+   "x": [
+    "Text: “He gave up his job.” Answer: He stopped working."
+   ],
+   "w": "Elegir una opción solo porque repite una palabra del texto ✗. Comprueba que diga lo mismo."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By the time the police arrived, the thief ___.",
+   "o": [
+    "had escaped",
+    "has escaped",
+    "escapes",
+    "was escape"
+   ],
+   "w": "Anterior a otro pasado: past perfect.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "That's the girl ___ mother won the prize.",
+   "o": [
+    "whose",
+    "who",
+    "which",
+    "who's"
+   ],
+   "w": "Posesión: whose.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ being tired, she kept running.",
+   "o": [
+    "Despite",
+    "Although",
+    "However",
+    "Because"
+   ],
+   "w": "Despite + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I wish I ___ play the piano.",
+   "o": [
+    "could",
+    "can",
+    "will",
+    "would to"
+   ],
+   "w": "Wish + pasado: could.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "This bridge ___ (build) in 1890.",
+   "a": [
+    "was built"
+   ],
+   "w": "Pasiva en pasado: was built.",
+   "h": "Usa was y el participio.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We ___ (know) each other since primary school.",
+   "a": [
+    "have known",
+    "'ve known"
+   ],
+   "w": "Con since: have known.",
+   "h": "Know no lleva -ing.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If I ___ (see) him tomorrow, I'll tell him.",
+   "a": [
+    "see"
+   ],
+   "w": "Primer condicional: if + presente.",
+   "h": "Aunque sea futuro, presente.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "She asked me ___ I had finished.",
+   "o": [
+    "if",
+    "that",
+    "did",
+    "what"
+   ],
+   "w": "Pregunta de sí o no: if.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't have a car, so I can't drive you.",
+   "st": "If I had a car,",
+   "a": [
+    "I could drive you",
+    "I'd be able to drive you",
+    "I would be able to drive you"
+   ],
+   "w": "Segundo condicional: could drive.",
+   "h": "Usa could.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They have cancelled the concert.",
+   "st": "The concert",
+   "a": [
+    "has been cancelled"
+   ],
+   "w": "Pasiva: has been + participio.",
+   "h": "Usa has been.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“I'll help you,” Dan told me.",
+   "st": "Dan told me he",
+   "a": [
+    "would help me"
+   ],
+   "w": "Will → would; you → me.",
+   "h": "Cambia también you.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I last saw her two years ago. (for)",
+   "st": "I haven't",
+   "a": [
+    "seen her for two years",
+    "seen her for 2 years"
+   ],
+   "w": "Present perfect negativo + for.",
+   "h": "Usa seen y for.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The village that rented itself",
+  "text": [
+   "For most of the year, there are eleven people in Ostrand, and one of them is always asleep. That is how Berit Aune, who has been the mayor for twenty-two years, likes to describe her village. In 1970 it had four hundred inhabitants, a cinema and two bakeries. Then the fish factory closed, and the young people left. By 2015 the school had become a place for storing boats, and the last bus had stopped coming. “I realised that we had everything except people,” says Aune. “So I put an advertisement on the internet.”",
+   "The advertisement was very simple: “Village for rent. Small church, large silence. Minimum stay: one week.” She had expected a few jokes. Instead, she received over nine hundred messages in ten days. The first guests were a choir from Rotterdam, who practised in the old cinema and paid with a concert. They were followed by a chess club, a family with seventeen cousins and a group of engineers whose only request was that nobody should tell them the Wi-Fi password.",
+   "Not everybody was happy at first. Sverre Moe, a retired fisherman, wrote to the newspaper that a village was not a hotel. If the visitors wanted silence, he argued, they should stay at home and be quiet there. Despite his doubts, he agreed to teach the engineers how to repair nets. By the end of the week, he had invited all of them to dinner. He still complains, but now he does it in three languages.",
+   "The money has been used to repair eight houses, and two of them are already occupied, by a potter and by a couple who first came with the choir. The population has risen to fourteen. It isn't a miracle, and Aune knows it. “People ask me whether we have saved the village,” she says. “I tell them that a village isn't something you save once. It's more like a boat. You have to keep taking the water out.” In September, a teacher is arriving with her two children. The boats, it seems, will have to find another place to sleep."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the young people leave Ostrand?",
+    "o": [
+     "The factory had closed.",
+     "The school was too small.",
+     "There was no internet.",
+     "The village was too noisy."
+    ],
+    "w": "“The fish factory closed, and the young people left.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did the choir pay for their stay?",
+    "o": [
+     "By singing for the village",
+     "By repairing the cinema",
+     "By teaching music at school",
+     "By cooking for everyone"
+    ],
+    "w": "Pagaron “with a concert”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the text suggest about Sverre Moe now?",
+    "o": [
+     "He enjoys the visitors, although he complains.",
+     "He has decided to move to another village.",
+     "He writes articles for a newspaper every week.",
+     "He has forbidden tourists to use his boat."
+    ],
+    "w": "Invitó a cenar a todos; sigue quejándose “in three languages”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “the number of people who live in a place”.",
+    "a": [
+     "population"
+    ],
+    "w": "Population = población: “The population has risen to fourteen”.",
+    "h": "Acaba en -tion."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the last sentence mean?",
+    "o": [
+     "The school will probably open again.",
+     "The boats are too old to be used.",
+     "The teacher will arrive by sea.",
+     "The village needs a new factory."
+    ],
+    "w": "Los barcos se guardan en la escuela, y llegan una maestra y 2 niños."
+   }
+  ]
+ },
+ "listening": {
+  "title": "One year without a mirror",
+  "lines": [
+   [
+    "f",
+    "Today I'm with Tobias Renn, who spent a whole year without looking in a mirror. Tobias, why?"
+   ],
+   [
+    "m",
+    "It began as a bet with my flatmate. I was late every morning, and she said that I'd save two weeks a year if I got rid of the bathroom mirror."
+   ],
+   [
+    "f",
+    "And did you?"
+   ],
+   [
+    "m",
+    "I've calculated it. I saved nine days. But that isn't the interesting part."
+   ],
+   [
+    "f",
+    "What is?"
+   ],
+   [
+    "m",
+    "For the first month, I felt nervous. I was sure there was food on my face. I kept asking people, “Do I look all right?”"
+   ],
+   [
+    "f",
+    "And what did they say?"
+   ],
+   [
+    "m",
+    "That was the surprise. Nobody had noticed anything. I once went to work with toothpaste on my chin until four o'clock, and only one person told me."
+   ],
+   [
+    "f",
+    "Who was it?"
+   ],
+   [
+    "m",
+    "My boss, who had been in a meeting with me for three hours! She said she hadn't wanted to embarrass me."
+   ],
+   [
+    "f",
+    "So what have you learned?"
+   ],
+   [
+    "m",
+    "That other people are thinking about their own toothpaste."
+   ],
+   [
+    "f",
+    "That's lovely. And when the year ended, what did you see in the mirror?"
+   ],
+   [
+    "m",
+    "My father. I'd grown a beard without meaning to, and I looked exactly like him. I laughed so much that I called him."
+   ],
+   [
+    "f",
+    "Have you put the mirror back?"
+   ],
+   [
+    "m",
+    "Yes, but in the kitchen. If I'm going to waste time, I might as well make coffee."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Whose idea was it to remove the mirror?",
+    "o": [
+     "His flatmate's",
+     "His father's",
+     "His boss's",
+     "His own"
+    ],
+    "w": "Fue una apuesta “with my flatmate”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much time did Tobias save?",
+    "o": [
+     "Nine days",
+     "Two weeks",
+     "A month",
+     "Three hours"
+    ],
+    "w": "“I saved nine days.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "He once had ___ on his chin at work.",
+    "a": [
+     "toothpaste"
+    ],
+    "w": "“With toothpaste on my chin.”",
+    "h": "Se usa para cepillarse los dientes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why didn't his boss tell him earlier?",
+    "o": [
+     "She didn't want to embarrass him.",
+     "She hadn't noticed it at all.",
+     "She thought that it was funny.",
+     "She was in a different meeting."
+    ],
+    "w": "“She hadn't wanted to embarrass me.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the main thing that he learned?",
+    "o": [
+     "People pay less attention to us than we think.",
+     "Mirrors are necessary if you want to be on time.",
+     "It's important to be similar to your parents.",
+     "Friends always tell you the truth about your face."
+    ],
+    "w": "“Other people are thinking about their own toothpaste.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "take place",
+   "p": "ˌteɪk ˈpleɪs",
+   "m": "tener lugar, celebrarse",
+   "x": "The concert will [take place] in the old cinema.",
+   "i": "happen",
+   "c": [
+    0.2,
+    3.74
+   ]
+  },
+  {
+   "e": "might as well",
+   "p": "ˌmaɪt əz ˈwel",
+   "m": "ya puestos, no estaría mal",
+   "x": "The bus has gone, so we [might as well] walk.",
+   "i": "have no better option than to",
+   "c": [
+    4.19,
+    8.68
+   ]
+  },
+  {
+   "e": "from now on",
+   "p": "frəm ˌnaʊ ˈɒn",
+   "m": "a partir de ahora",
+   "x": "[From now on], I'll check my face before work.",
+   "i": "starting today",
+   "c": [
+    9.13,
+    13.51
+   ]
+  },
+  {
+   "e": "make up for",
+   "p": "ˌmeɪk ˈʌp fə",
+   "m": "compensar",
+   "x": "I'll cook tonight to [make up for] being late.",
+   "i": "say sorry, in a practical way, for",
+   "c": [
+    13.96,
+    18.31
+   ]
+  },
+  {
+   "e": "in the meantime",
+   "p": "ɪn ðə ˈmiːntaɪm",
+   "m": "mientras tanto",
+   "x": "Dinner is at eight. [In the meantime], have some nuts.",
+   "i": "while we wait",
+   "c": [
+    18.76,
+    23.75
+   ]
+  },
+  {
+   "e": "on purpose",
+   "p": "ɒn ˈpɜːpəs",
+   "m": "a propósito, adrede",
+   "x": "I didn't break it [on purpose]!",
+   "i": "because I wanted to",
+   "c": [
+    24.2,
+    28.07
+   ]
+  },
+  {
+   "e": "out of date",
+   "p": "ˌaʊt əv ˈdeɪt",
+   "m": "anticuado, caducado",
+   "x": "These maps are [out of date].",
+   "i": "too old to be useful",
+   "c": [
+    28.52,
+    31.47
+   ]
+  },
+  {
+   "e": "give way to",
+   "p": "ˌɡɪv ˈweɪ tə",
+   "m": "dar paso a",
+   "x": "The factory will [give way to] a park.",
+   "i": "be replaced by",
+   "c": [
+    31.92,
+    35.64
+   ]
+  },
+  {
+   "e": "lead to",
+   "p": "ˈliːd tə",
+   "m": "llevar a, provocar",
+   "x": "Small ideas can [lead to] big changes.",
+   "i": "be the cause of",
+   "c": [
+    36.09,
+    39.93
+   ]
+  },
+  {
+   "e": "at first sight",
+   "p": "ət ˌfɜːst ˈsaɪt",
+   "m": "a primera vista",
+   "x": "[At first sight], the village looks empty.",
+   "i": "when you see it quickly for the first time",
+   "c": [
+    40.38,
+    45.1
+   ]
+  },
+  {
+   "e": "keep your word",
+   "p": "ˌkiːp jɔː ˈwɜːd",
+   "m": "cumplir tu palabra",
+   "x": "You said you'd help: [keep your word]!",
+   "i": "do what you promised",
+   "c": [
+    45.55,
+    48.79
+   ]
+  },
+  {
+   "e": "bring back memories",
+   "p": "ˌbrɪŋ ˌbæk ˈmeməriz",
+   "m": "traer recuerdos",
+   "x": "These photos [bring back memories].",
+   "i": "make me think of the past",
+   "c": [
+    49.24,
+    53.01
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a city that you visited?",
+  "who": "Bo, de Filipinas, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-027-Bo-City-You-Visited.htm",
+  "embed": "https://player.vimeo.com/video/700615223?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which city has Bo visited recently?",
+    "o": [
+     "Shanghai",
+     "Manila",
+     "Tokyo",
+     "Hong Kong"
+    ],
+    "w": "Habla de Shanghái, en China."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How many times has Bo been there?",
+    "o": [
+     "Twice",
+     "Once",
+     "Three times",
+     "Never"
+    ],
+    "w": "Ha estado 2 veces."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Bo especially look forward to?",
+    "o": [
+     "The train ride from the airport",
+     "The food in the old town",
+     "The shows at the theme park",
+     "The view from the towers"
+    ],
+    "w": "Le encanta el tren maglev del aeropuerto a la ciudad."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is special about that train?",
+    "o": [
+     "It floats and is very fast.",
+     "It is very old and slow.",
+     "It travels under the sea.",
+     "It has rooms to sleep in."
+    ],
+    "w": "Flota con imanes y alcanza unos 300 km/h."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Bo says that the city is “tourist-friendly”. That means that…",
+    "o": [
+     "it is easy for visitors",
+     "tourists live there",
+     "it is full of tourists",
+     "guides are friends"
+    ],
+    "w": "Tourist-friendly = pensada para quien la visita."
+   }
+  ]
+ }
+}

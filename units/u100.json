@@ -1,0 +1,590 @@
+{
+ "id": "u100",
+ "title": "The panel discussion",
+ "topic": "Situación: seguir una mesa redonda",
+ "theory": [
+  {
+   "t": "Reconocer quién habla y para qué",
+   "p": "Marcas del moderador: Let me bring in…, If I may stop you there, Turning to…, We're running short of time. Marcas de turno: Can I just pick up on that?, To come back to your point.",
+   "x": [
+    "Let me bring in Dr Amin on that.",
+    "Could I just pick up on something you said?"
+   ],
+   "w": "Let me to finish ✗. Sin to: Let me finish."
+  },
+  {
+   "t": "Conceder y contraatacar",
+   "p": "Primero se concede: Granted, That may well be true, I take your point. Luego llega lo importante: that said, having said that, be that as it may, by the same token. Escucha lo que va detrás.",
+   "x": [
+    "Granted, it's expensive. That said, it works."
+   ],
+   "w": "Quedarte con la primera mitad (Granted, it's expensive) ✗. La postura está en la segunda."
+  },
+  {
+   "t": "Matizar y evitar la respuesta",
+   "p": "Matizar: broadly speaking, up to a point, in the vast majority of cases. Evitar: That's a very good question; I think what people really want to know is… It depends what you mean by…",
+   "x": [
+    "Up to a point, I agree.",
+    "Broadly speaking, the figures are reliable."
+   ],
+   "w": "Entender Up to a point como un sí ✗. Es un sí con reservas."
+  },
+  {
+   "t": "Atribuir y distanciarse",
+   "p": "Who says it? As X puts it, X would have us believe that… (no me lo creo), so-called, supposedly, the claim that… Con whether y the extent to which se plantea el debate.",
+   "x": [
+    "The industry would have us believe that it's harmless.",
+    "The question is whether it works."
+   ],
+   "w": "The question is if it works ✗ (posible al hablar). En registro cuidado: whether it works."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“___ me bring in our second guest.”",
+   "o": [
+    "Let",
+    "Allow",
+    "Invite",
+    "Permit"
+   ],
+   "w": "Let + me + verbo sin to; allow y permit llevan to.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“It's costly. ___, it saves lives.”",
+   "o": [
+    "That said",
+    "As such",
+    "For instance",
+    "In turn"
+   ],
+   "w": "That said introduce el contraste.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“The company would have us ___ that nobody knew.” The speaker is sceptical.",
+   "o": [
+    "believe",
+    "to believe",
+    "believing",
+    "believed"
+   ],
+   "w": "Would have us + verbo sin to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“Up to a point” means the speaker… ___",
+   "o": [
+    "partly agrees",
+    "fully agrees",
+    "fully disagrees",
+    "hasn't decided"
+   ],
+   "w": "Acuerdo con reservas.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The question is ___ the public will accept it. (sí o no)",
+   "a": [
+    "whether",
+    "if"
+   ],
+   "w": "Whether presenta dos posibilidades.",
+   "h": "Empieza por wh.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We must look at the extent to ___ the law has worked.",
+   "a": [
+    "which"
+   ],
+   "w": "The extent to which.",
+   "h": "No es that.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Be ___ as it may, the decision has been made.”",
+   "o": [
+    "that",
+    "it",
+    "this",
+    "so"
+   ],
+   "w": "Be that as it may = sea como sea.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“___, the first plan was a failure. But we learned from it.”",
+   "o": [
+    "Granted",
+    "Provided",
+    "Supposed",
+    "Accepting"
+   ],
+   "w": "Granted = es cierto, lo admito.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'd like to say something about what you've just said. (pick)",
+   "st": "Can I just",
+   "a": [
+    "pick up on that",
+    "pick up on what you've just said",
+    "pick up on what you said",
+    "pick up on that point"
+   ],
+   "w": "Pick up on = retomar algo dicho.",
+   "h": "Usa pick up on.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I agree in part. (point)",
+   "st": "I agree",
+   "a": [
+    "up to a point"
+   ],
+   "w": "Up to a point.",
+   "h": "Cuatro palabras.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We don't have much time left. (short)",
+   "st": "We're running",
+   "a": [
+    "short of time",
+    "short on time"
+   ],
+   "w": "Run short of.",
+   "h": "Sigue con short.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Is it safe? That's what we have to ask. (whether)",
+   "st": "The question",
+   "a": [
+    "is whether it is safe",
+    "is whether it's safe"
+   ],
+   "w": "The question is whether…",
+   "h": "Usa is whether.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Notes from the third row",
+  "text": [
+   "There were four of them behind the table, each with a glass of water and a microphone that worked, and one chair, in both senses of the word, in the middle. The title of the discussion was “Should Museums Give Things Back?” I had come, I confess, because it was raining. I left two hours later with my shoes still wet and my opinion in pieces.",
+   "The first speaker, a curator, began by conceding almost everything. Granted, she said, many objects had been acquired in ways that nobody would now defend. That said, a museum allowed a schoolchild to walk from Egypt to Peru in a single afternoon, and one should think hard before breaking that up. It was elegantly done, and I noticed that the concession had taken ten seconds and the “that said” nearly nine minutes. The lawyer beside her was briefer. The question, in his view, was not whether an object was well looked after, but whose it was. “If I take good care of your bicycle,” he remarked, “it remains your bicycle.”",
+   "Then the chair brought in a potter from Benin, who had said nothing so far. She didn't dispute either of them. She simply described visiting a storeroom in a European capital, where she had been allowed to hold, in white gloves, a bowl made by somebody in her own family. It had never been on display. There were four hundred others on the same shelves. “I was told that it was safe there,” she said. “It is. It is as safe as a letter that nobody has delivered.”",
+   "Nobody applauded, which I took to be a form of respect. The fourth speaker, a minister, declared that these were very important questions and that a committee would be looking into them. When the lights came up, the woman next to me asked what I thought. I began, “Well, up to a point,” and discovered that I had no idea which point. I walked home without opening my umbrella. It had been lent to me in March, and it occurred to me that I knew exactly by whom."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the writer notice about the curator's speech?",
+    "o": [
+     "Most of it was devoted to defending museums.",
+     "She refused to admit that there was any problem.",
+     "She spoke for less time than the other guests.",
+     "She hadn't prepared what she was going to say."
+    ],
+    "w": "La concesión duró “ten seconds” y el resto, “nearly nine minutes”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the point of the lawyer's bicycle example?",
+    "o": [
+     "Good care doesn't give you ownership.",
+     "Museums should take better care of objects.",
+     "Small objects are the most difficult to return.",
+     "People often steal things without realising it."
+    ],
+    "w": "Lo que importa es “whose it was”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the potter mean by “a letter that nobody has delivered”?",
+    "o": [
+     "The object is preserved, but has lost its purpose.",
+     "The museum has never replied to her messages.",
+     "The bowl is likely to be returned to her soon.",
+     "The bowl contains a text that nobody can read."
+    ],
+    "w": "Está a salvo, pero nadie la ve ni la recibe quien debería."
+   },
+   {
+    "s": 3,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “obtained”, formal.",
+    "a": [
+     "acquired"
+    ],
+    "w": "Acquire = adquirir: “had been acquired in ways”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the detail of the umbrella suggest?",
+    "o": [
+     "The debate has made the writer think about returning things.",
+     "The writer has decided that museums are completely right.",
+     "The writer regrets having gone out in such bad weather.",
+     "The umbrella had been stolen from someone in the third row."
+    ],
+    "w": "Era prestado y sabe “exactly by whom”: aplica el debate a sí mismo."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Any questions?",
+  "lines": [
+   [
+    "m",
+    "Welcome back. We're discussing whether cities should ban cars from their centres. Professor Lindqvist, you're in favour."
+   ],
+   [
+    "f",
+    "Broadly speaking, yes. I'm in favour of children crossing the road."
+   ],
+   [
+    "m",
+    "But with respect, shopkeepers would have us believe that their streets would die."
+   ],
+   [
+    "f",
+    "They would, and I understand the fear. Granted, trade tends to dip for the first six months. That said, in most of the cities that have tried it, sales recover, because people who walk look in windows."
+   ],
+   [
+    "m",
+    "“In most”. Not in all."
+   ],
+   [
+    "f",
+    "Not in all. Where there were no decent buses, it was a disaster."
+   ],
+   [
+    "m",
+    "So it isn't really about cars at all."
+   ],
+   [
+    "f",
+    "Can I just pick up on that? That's exactly it. You can't take something away without putting something in its place."
+   ],
+   [
+    "m",
+    "We're running short of time. One question from the audience. The gentleman with the helmet. He asks… oh. He asks whether you drove here tonight."
+   ],
+   [
+    "f",
+    "It depends what you mean by “drove”."
+   ],
+   [
+    "m",
+    "Professor?"
+   ],
+   [
+    "f",
+    "I was given a lift. By my husband."
+   ],
+   [
+    "m",
+    "In a car."
+   ],
+   [
+    "f",
+    "In a van. He's a shopkeeper."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the debate about?",
+    "o": [
+     "Banning cars from city centres",
+     "Building new roads for children",
+     "Closing shops at the weekend",
+     "Making buses free of charge"
+    ],
+    "w": "“Whether cities should ban cars from their centres.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Professor Lindqvist concede?",
+    "o": [
+     "Shops may sell less at the beginning.",
+     "Children don't often cross the road.",
+     "Most people prefer to go by car.",
+     "Buses are too expensive for the city."
+    ],
+    "w": "“Trade tends to dip for the first six months.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Where there weren't any decent ___, the measure failed.",
+    "a": [
+     "buses"
+    ],
+    "w": "“Where there were no decent buses, it was a disaster.”",
+    "h": "Es un medio de transporte."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does “It depends what you mean by “drove”” show?",
+    "o": [
+     "She is trying to avoid an awkward answer.",
+     "She hasn't understood the man's question.",
+     "She is proud of the way that she came.",
+     "She thinks the question is off the subject."
+    ],
+    "w": "Gana tiempo: vino en furgoneta y le resulta incómodo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is her last sentence especially amusing?",
+    "o": [
+     "Her husband belongs to the group she's arguing against.",
+     "Her husband was sitting in the audience with a helmet.",
+     "Her husband had sold all his cars to buy a new van.",
+     "Her husband has never agreed to drive in the centre."
+    ],
+    "w": "Está casada con un “shopkeeper”, el gremio que se opone."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "broadly speaking",
+   "p": "ˌbrɔːdli ˈspiːkɪŋ",
+   "m": "en líneas generales",
+   "x": "[Broadly speaking], the plan has worked.",
+   "i": "In general,",
+   "c": [
+    0.2,
+    3.9
+   ]
+  },
+  {
+   "e": "that said",
+   "p": "ˌðæt ˈsed",
+   "m": "dicho esto, ahora bien",
+   "x": "It's expensive. [That said], it lasts for years.",
+   "i": "Even so,",
+   "c": [
+    4.35,
+    9.13
+   ]
+  },
+  {
+   "e": "open a can of worms",
+   "p": "ˌəʊpən ə ˌkæn əv ˈwɜːmz",
+   "m": "abrir la caja de los truenos",
+   "x": "Asking about money will [open a can of worms].",
+   "i": "cause a lot of new problems",
+   "c": [
+    9.58,
+    14.05
+   ]
+  },
+  {
+   "e": "a bone of contention",
+   "p": "ə ˌbəʊn əv kənˈtenʃn",
+   "m": "la manzana de la discordia",
+   "x": "Parking has always been [a bone of contention].",
+   "i": "something the neighbours argue about",
+   "c": [
+    14.5,
+    18.82
+   ]
+  },
+  {
+   "e": "play for time",
+   "p": "ˌpleɪ fə ˈtaɪm",
+   "m": "intentar ganar tiempo",
+   "x": "He's just trying to [play for time].",
+   "i": "delay his answer",
+   "c": [
+    19.27,
+    22.75
+   ]
+  },
+  {
+   "e": "get your point across",
+   "p": "ˌɡet jɔː ˌpɔɪnt əˈkrɒs",
+   "m": "hacerse entender",
+   "x": "A good example helps you to [get your point across].",
+   "i": "make people understand you",
+   "c": [
+    23.2,
+    27.96
+   ]
+  },
+  {
+   "e": "have an axe to grind",
+   "p": "hæv ən ˌæks tə ˈɡraɪnd",
+   "m": "tener un interés personal en el asunto",
+   "x": "I don't [have an axe to grind]: I'm just asking.",
+   "i": "have any personal interest in this",
+   "c": [
+    28.41,
+    32.62
+   ]
+  },
+  {
+   "e": "the lesser of two evils",
+   "p": "ðə ˌlesər əv tuː ˈiːvlz",
+   "m": "el mal menor",
+   "x": "The tax is [the lesser of two evils].",
+   "i": "bad, but better than the other option",
+   "c": [
+    33.07,
+    37.38
+   ]
+  },
+  {
+   "e": "be that as it may",
+   "p": "biː ˌðæt əz ɪt ˈmeɪ",
+   "m": "sea como sea",
+   "x": "“He's young.” “[Be that as it may], he should apologise.”",
+   "i": "Even if that's true",
+   "c": [
+    37.83,
+    42.25
+   ]
+  },
+  {
+   "e": "off the cuff",
+   "p": "ˌɒf ðə ˈkʌf",
+   "m": "improvisado, sin preparar",
+   "x": "Her best answers were [off the cuff].",
+   "i": "not prepared at all",
+   "c": [
+    42.7,
+    46.11
+   ]
+  },
+  {
+   "e": "sit on the fence",
+   "p": "ˌsɪt ɒn ðə ˈfens",
+   "m": "nadar entre dos aguas",
+   "x": "You can't [sit on the fence] for ever.",
+   "i": "refuse to take sides",
+   "c": [
+    46.56,
+    49.8
+   ]
+  },
+  {
+   "e": "in the heat of the moment",
+   "p": "ɪn ðə ˌhiːt əv ðə ˈməʊmənt",
+   "m": "en un arrebato, en caliente",
+   "x": "He said it [in the heat of the moment].",
+   "i": "because he was too angry to think",
+   "c": [
+    50.25,
+    54.44
+   ]
+  }
+ ],
+ "video": {
+  "title": "Is technology making our life better or worse?",
+  "who": "Saif, de Pakistán, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-043-Saif-Technology.htm",
+  "embed": "https://player.vimeo.com/video/1149849387?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Saif's overall view of technology?",
+    "o": [
+     "It has great benefits and serious risks.",
+     "It has made everything much worse.",
+     "It is only useful for scientists.",
+     "It will soon be forgotten."
+    ],
+    "w": "Facilita la vida, pero tiene un lado negativo que se ignora."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which negative effect does Saif mention?",
+    "o": [
+     "Loss of privacy",
+     "Loss of memory",
+     "Higher prices",
+     "Slower transport"
+    ],
+    "w": "Invade la intimidad y empeora la comunicación."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Saif fear for the future?",
+    "o": [
+     "That machines might end up controlling us",
+     "That robots will be too expensive to buy",
+     "That nobody will want to be a scientist",
+     "That children will stop using screens"
+    ],
+    "w": "Que quienes hoy nos sirven sean un día quienes manden."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who suffers from too much screen time, according to Saif?",
+    "o": [
+     "Young people",
+     "Musicians",
+     "Factory workers",
+     "Army generals"
+    ],
+    "w": "Los menores."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which word means “not being able to sleep”?",
+    "o": [
+     "insomnia",
+     "strain",
+     "addiction",
+     "minion"
+    ],
+    "w": "Insomnia = insomnio."
+   }
+  ]
+ }
+}

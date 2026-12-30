@@ -1,0 +1,592 @@
+{
+ "id": "u50",
+ "title": "Last weekend",
+ "topic": "Past simple: be y verbos regulares",
+ "theory": [
+  {
+   "t": "Was y were: era, estaba, fui",
+   "p": "El pasado de be. I, he, she, it: was. You, we, they: were. Se usa para decir dónde estabas y cómo era algo.",
+   "x": [
+    "I was at home.",
+    "The film was great.",
+    "We were tired."
+   ],
+   "w": "They was late ✗. Con they: They were late."
+  },
+  {
+   "t": "Wasn't, weren't y preguntas",
+   "p": "Negación: wasn't, weren't. En las preguntas, was o were va delante de la persona. Respuesta corta: Yes, I was.",
+   "x": [
+    "It wasn't cold.",
+    "Were you at work?",
+    "Where was Anna?"
+   ],
+   "w": "You were at home? ✗. Were va delante: Were you at home?"
+  },
+  {
+   "t": "Verbos regulares: -ed",
+   "p": "Para hablar del pasado, añade -ed: work, worked. Si acaba en -e, solo -d: dance, danced. Es igual con todas las personas.",
+   "x": [
+    "I watched TV.",
+    "She cooked dinner.",
+    "They lived in Rome."
+   ],
+   "w": "She cookeds ✗. En pasado no hay -s: She cooked."
+  },
+  {
+   "t": "Didn't: negar en pasado",
+   "p": "Didn't + verbo sin -ed. El pasado ya está en didn't. Sirve para todas las personas.",
+   "x": [
+    "I didn't call.",
+    "He didn't like the soup."
+   ],
+   "w": "I didn't worked ✗. Sin -ed: I didn't work."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I ___ at the beach on Saturday.",
+   "o": [
+    "was",
+    "were",
+    "am",
+    "be"
+   ],
+   "w": "Con I, en pasado: was.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ to music last night.",
+   "o": [
+    "listened",
+    "listen",
+    "listening",
+    "are listened"
+   ],
+   "w": "Last night es pasado: listened.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ your parents at home yesterday?",
+   "o": [
+    "Were",
+    "Was",
+    "Are",
+    "Did"
+   ],
+   "w": "Your parents = they: Were.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Tom didn't ___ dinner.",
+   "o": [
+    "cook",
+    "cooked",
+    "cooks",
+    "cooking"
+   ],
+   "w": "Detrás de didn't, sin -ed.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "She ___ (dance) all night.",
+   "a": [
+    "danced"
+   ],
+   "w": "Dance acaba en -e: solo se añade -d.",
+   "h": "Ya tiene una -e.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The shops ___ (not be) open on Sunday.",
+   "a": [
+    "weren't",
+    "were not"
+   ],
+   "w": "Shops es plural: weren't.",
+   "h": "Es plural.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The hotel was nice, but the rooms ___ small.",
+   "o": [
+    "were",
+    "was",
+    "are be",
+    "is"
+   ],
+   "w": "Rooms es plural: were.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I ___ the film. It was boring.",
+   "o": [
+    "didn't like",
+    "didn't liked",
+    "not liked",
+    "wasn't like"
+   ],
+   "w": "Didn't + verbo sin -ed.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm tired. (yesterday)",
+   "st": "I",
+   "a": [
+    "was tired yesterday"
+   ],
+   "w": "El pasado de am es was.",
+   "h": "Cambia am al pasado.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I clean my room every day. (yesterday)",
+   "st": "I",
+   "a": [
+    "cleaned my room yesterday"
+   ],
+   "w": "Clean + ed.",
+   "h": "Añade -ed.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We visited the museum. (negativa)",
+   "st": "We",
+   "a": [
+    "didn't visit the museum",
+    "did not visit the museum"
+   ],
+   "w": "Didn't + visit, sin -ed.",
+   "h": "Usa didn't y quita -ed.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He was at the party. (pregunta)",
+   "st": "Was",
+   "a": [
+    "he at the party"
+   ],
+   "w": "Was va delante de he.",
+   "h": "Primero was, después he.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The quiet Saturday",
+  "text": [
+   "Last Saturday the electricity stopped in our street. It was five o'clock in the afternoon, and it was already dark. There wasn't any television, there wasn't any internet and my phone was nearly dead.",
+   "At first we were bored. Then my mother opened a cupboard and there was an old box of candles in it. She used ten of them, and the living room looked like a restaurant. My brother laughed. “Are we in the year 1800?” he asked.",
+   "We cooked eggs on a small camping cooker. After dinner, our neighbour Mrs Ali knocked on the door. She was alone and she was cold, so she stayed with us. She played the piano, and we danced in our coats.",
+   "At ten o'clock the lights were on again. Everybody was quiet for a moment. Then my brother walked to the wall and turned them off. “One more song,” he said."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the problem?",
+    "o": [
+     "There was no electricity.",
+     "There was no food.",
+     "The television was old.",
+     "The door was closed."
+    ],
+    "w": "“The electricity stopped in our street.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in the cupboard?",
+    "o": [
+     "Candles",
+     "Eggs",
+     "A radio",
+     "Coats"
+    ],
+    "w": "“An old box of candles.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Mrs Ali stay with them?",
+    "o": [
+     "She was alone and cold.",
+     "She wanted some eggs.",
+     "She liked candles.",
+     "She didn't have a piano."
+    ],
+    "w": "“She was alone and she was cold.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “a person who lives near you”.",
+    "a": [
+     "neighbour"
+    ],
+    "w": "Neighbour = vecino, vecina: “our neighbour Mrs Ali”.",
+    "h": "Es la señora Ali."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did the brother turn off the lights?",
+    "o": [
+     "He liked the evening without electricity.",
+     "He wanted to go to bed.",
+     "He was angry with Mrs Ali.",
+     "He didn't like the piano."
+    ],
+    "w": "Quiere que siga la fiesta: “One more song”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Monday morning",
+  "lines": [
+   [
+    "m",
+    "Good morning, Julia! How was your weekend?"
+   ],
+   [
+    "f",
+    "It was terrible, thanks."
+   ],
+   [
+    "m",
+    "Terrible? Why?"
+   ],
+   [
+    "f",
+    "On Saturday I washed my car. It looked beautiful. Then it rained for two days."
+   ],
+   [
+    "m",
+    "Oh no! And on Sunday?"
+   ],
+   [
+    "f",
+    "I invited my parents for lunch. I cooked chicken for three hours."
+   ],
+   [
+    "m",
+    "Was it good?"
+   ],
+   [
+    "f",
+    "It was black! We ordered pizza. Were you at home too?"
+   ],
+   [
+    "m",
+    "No, I wasn't. I was at the beach with friends."
+   ],
+   [
+    "f",
+    "At the beach? But it rained!"
+   ],
+   [
+    "m",
+    "Not there. It was sunny, and we played volleyball all day."
+   ],
+   [
+    "f",
+    "OK. Next weekend, please call me!"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Julia wash on Saturday?",
+    "o": [
+     "Her car",
+     "Her clothes",
+     "Her dog",
+     "The dishes"
+    ],
+    "w": "“On Saturday I washed my car.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Julia and her parents eat?",
+    "o": [
+     "Pizza",
+     "Chicken",
+     "Fish",
+     "Nothing"
+    ],
+    "w": "El pollo se quemó: “We ordered pizza”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The man was at the ___ with friends.",
+    "a": [
+     "beach"
+    ],
+    "w": "“I was at the beach with friends.”",
+    "h": "Allí hay arena."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How was the weather for the man?",
+    "o": [
+     "Sunny",
+     "Rainy",
+     "Cold",
+     "Windy"
+    ],
+    "w": "“It was sunny.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Julia say “please call me”?",
+    "o": [
+     "She wants a better weekend.",
+     "She lost his number.",
+     "She wants to cook for him.",
+     "She has a new phone."
+    ],
+    "w": "Él lo pasó bien y ella no: quiere ir con él la próxima vez."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "yesterday morning",
+   "p": "ˌjestədeɪ ˈmɔːnɪŋ",
+   "m": "ayer por la mañana",
+   "x": "I called you [yesterday morning].",
+   "i": "in the first part of the day before today",
+   "c": [
+    0.2,
+    4.06
+   ]
+  },
+  {
+   "e": "last week",
+   "p": "ˌlɑːst ˈwiːk",
+   "m": "la semana pasada",
+   "x": "We finished the book [last week].",
+   "i": "seven days ago",
+   "c": [
+    4.51,
+    8.83
+   ]
+  },
+  {
+   "e": "have fun",
+   "p": "ˌhæv ˈfʌn",
+   "m": "divertirse",
+   "x": "Bye! [Have fun] at the party!",
+   "i": "enjoy yourself",
+   "c": [
+    9.28,
+    12.7
+   ]
+  },
+  {
+   "e": "stay at home",
+   "p": "ˌsteɪ ət ˈhəʊm",
+   "m": "quedarse en casa",
+   "x": "I want to [stay at home] tonight.",
+   "i": "not go out",
+   "c": [
+    13.15,
+    17.59
+   ]
+  },
+  {
+   "e": "be boring",
+   "p": "bi ˈbɔːrɪŋ",
+   "m": "ser aburrido",
+   "x": "The film [was boring].",
+   "i": "not be interesting",
+   "a": [
+    "was boring"
+   ],
+   "c": [
+    18.04,
+    21.07
+   ]
+  },
+  {
+   "e": "watch a film",
+   "p": "ˌwɒtʃ ə ˈfɪlm",
+   "m": "ver una película",
+   "x": "Let's [watch a film] after dinner.",
+   "i": "see a story at the cinema",
+   "a": [
+    "watch a movie"
+   ],
+   "c": [
+    21.52,
+    25.99
+   ]
+  },
+  {
+   "e": "invite friends",
+   "p": "ɪnˌvaɪt ˈfrendz",
+   "m": "invitar a amigos",
+   "x": "I [invite friends] to my house on Fridays.",
+   "i": "ask people I like to come to my house",
+   "c": [
+    26.44,
+    31.36
+   ]
+  },
+  {
+   "e": "all day",
+   "p": "ˌɔːl ˈdeɪ",
+   "m": "todo el día",
+   "x": "It rained [all day].",
+   "i": "from morning to night",
+   "c": [
+    31.81,
+    35.35
+   ]
+  },
+  {
+   "e": "be ill",
+   "p": "bi ˈɪl",
+   "m": "estar enfermo",
+   "x": "He [was ill] on Monday.",
+   "i": "not feel well",
+   "a": [
+    "was ill",
+    "be sick"
+   ],
+   "c": [
+    35.8,
+    38.6
+   ]
+  },
+  {
+   "e": "what a pity!",
+   "p": "ˌwɒt ə ˈpɪti",
+   "m": "¡qué pena!",
+   "x": "You can't come? [What a pity]!",
+   "i": "I'm sorry to hear that",
+   "c": [
+    39.05,
+    43.99
+   ]
+  },
+  {
+   "e": "turn on the light",
+   "p": "ˌtɜːn ɒn ðə ˈlaɪt",
+   "m": "encender la luz",
+   "x": "It's dark. Can you [turn on the light]?",
+   "i": "make this dark room bright",
+   "c": [
+    44.44,
+    48.8
+   ]
+  },
+  {
+   "e": "the best part",
+   "p": "ðə ˌbest ˈpɑːt",
+   "m": "la mejor parte",
+   "x": "[The best part] was the music.",
+   "i": "the thing I liked most",
+   "c": [
+    49.25,
+    53.47
+   ]
+  }
+ ],
+ "video": {
+  "title": "What did you do last night?",
+  "who": "Jill, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-023-JILL-LAST-NIGHT.htm",
+  "embed": "https://player.vimeo.com/video/1057720940?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who cooked dinner?",
+    "o": [
+     "Jill's friend",
+     "Jill",
+     "Jill's mother",
+     "A restaurant"
+    ],
+    "w": "Cocinó una amiga, en su casa."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did they do after dinner?",
+    "o": [
+     "They helped to clean.",
+     "They watched a film.",
+     "They went to bed.",
+     "They played football."
+    ],
+    "w": "Pasaron la aspiradora y lavaron los platos."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why were they scared in the bubble tea shop?",
+    "o": [
+     "They laughed very loudly.",
+     "They didn't have any money.",
+     "The shop was dark.",
+     "They were lost."
+    ],
+    "w": "Se reían tanto que temían que los echaran."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in the dish?",
+    "o": [
+     "Rice and chicken",
+     "Fish and salad",
+     "Pasta and cheese",
+     "Eggs and bread"
+    ],
+    "w": "Arroz con setas, pollo y patatas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "They wanted some “dessert”. When do people eat dessert?",
+    "o": [
+     "After the main dish",
+     "Before breakfast",
+     "In the morning",
+     "Before the soup"
+    ],
+    "w": "Dessert = postre."
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "u86",
+ "topic": "Clients and problems",
+ "who": "Elizabeth, from the USA, about 1 minute",
+ "theory": [
+  {
+   "t": "Asking politely",
+   "p": "Indirect questions: Could you tell me what the reference number is? Would you mind + -ing? May I ask…? Normal word order and no do.",
+   "w": "Could you tell me when did you order it? ✗. Say: when you ordered it."
+  },
+  {
+   "t": "Apologising and taking responsibility",
+   "p": "Sorry for or apologise for + -ing or noun. Informal: I'm really sorry about that. Formal: Please accept our apologies for… Avoid the passive that hides who did it: A mistake was made sounds like an excuse.",
+   "w": "We apologise the delay ✗. For is missing: We apologise for the delay."
+  },
+  {
+   "t": "Making a commitment: I'll, by, as soon as",
+   "p": "Will for what you decide at that moment: I'll look into it. As soon as, once, when + present: I'll call you as soon as I know. Don't promise what you can't control: I'll do my best to…",
+   "w": "I'll call you as soon as I will know ✗. In the present: as soon as I know."
+  },
+  {
+   "t": "Calming an angry client",
+   "p": "Recognise, repeat the problem and act: I understand how frustrating that must be. So, if I've understood correctly… What I can do right now is… Avoid but after an apology.",
+   "w": "Calm down ✗ (makes people angrier). Better: I completely understand."
+  }
+ ],
+ "grammar": [
+  "Normal word order: what… is.",
+  "Apologise for.",
+  "As soon as + present.",
+  "Would you mind + -ing.",
+  [
+   "Sorry for + -ing.",
+   "For is a preposition."
+  ],
+  "A decision made now: will.",
+  "Deduction: must be.",
+  [
+   "Once, when or as soon as + present.",
+   "It begins with o, w or a."
+  ],
+  [
+   "No did: where you bought it.",
+   "Buy, bought."
+  ],
+  [
+   "Apologise for + -ing.",
+   "Use sending."
+  ],
+  [
+   "Would you mind + -ing.",
+   "Use mind explaining."
+  ],
+  [
+   "As soon as + present.",
+   "Use the present after as soon as."
+  ]
+ ],
+ "reading": [
+  "“The last screw could not be reached by a human hand.”",
+  "“Asked if he could watch her build another one.”",
+  "“What gets to you is politeness.”",
+  [
+   "Decline: “She declined”.",
+   "It ends in -ed."
+  ],
+  "“Right about the problem” and “wrong about the solution”."
+ ],
+ "listening": [
+  "“We ordered four.”",
+  "“Somebody typed an extra zero.”",
+  [
+   "“Within forty minutes.”",
+   "It is the same as the number of cakes."
+  ],
+  "He says “That's our mistake, entirely” and sends a van.",
+  "His own car park was empty, and “I had been wondering why”."
+ ],
+ "video": [
+  "Nurse.",
+  "She doesn't like blood and tends to panic in an emergency.",
+  "She is thankful: they are very competent.",
+  "The smell.",
+  "Squeamish = easily shocked by things like blood."
+ ],
+ "vocab": [
+  "ask a company to send you something",
+  "correct a mistake or a bad situation",
+  "officially say that you're not satisfied",
+  "free",
+  "accept that something is your fault or duty",
+  "done to be kind, not because you have to",
+  "a small difficulty when something is new",
+  "pass a problem to somebody more senior",
+  "damage caused by normal use",
+  "find the real cause",
+  "please be patient while I do something",
+  "make a special effort"
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "id": "u103",
+ "title": "Ready for Bachillerato?",
+ "topic": "Reto: nivel de entrada a Bachillerato",
+ "theory": [
+  {
+   "t": "Mapa de los pasados",
+   "p": "Past simple: hechos. Past continuous: lo que estaba en marcha. Past perfect: lo anterior. Present perfect: lo que llega hasta hoy.",
+   "x": [
+    "When I got home (simple), Dad was cooking (continuous) because Mum had lost her keys (perfect)."
+   ],
+   "w": "When I arrived, the film already started ✗. Lo anterior: had already started."
+  },
+  {
+   "t": "Las 3 transformaciones que más caen",
+   "p": "Pasiva: They clean it → It is cleaned. Estilo indirecto: “I'm ill” → She said she was ill. Condicional: I don't know, so I can't tell you → If I knew, I'd tell you.",
+   "x": [
+    "Somebody has eaten my cake. → My cake has been eaten."
+   ],
+   "w": "My cake has eaten ✗ (¿comió la tarta?). Falta been: has been eaten."
+  },
+  {
+   "t": "Wish: lo que querrías cambiar",
+   "p": "Wish + pasado para el presente: I wish I had more time (= no tengo). Wish + past perfect para el pasado: I wish I had studied (= no estudié).",
+   "x": [
+    "I wish I could fly.",
+    "I wish I hadn't said that."
+   ],
+   "w": "I wish I have more time ✗. En pasado: I wish I had."
+  },
+  {
+   "t": "Relativos y conectores para escribir mejor",
+   "p": "Une frases: who, which, where, whose. Contrasta con although, however, on the other hand. Añade con besides, as well as. Concluye con so, that's why.",
+   "x": [
+    "The girl whose dog won is my cousin.",
+    "It's difficult. That's why I like it."
+   ],
+   "w": "The girl that her dog won ✗. Se dice: The girl whose dog won."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "By the time we arrived, they ___ all the pizza.",
+   "o": [
+    "had eaten",
+    "have eaten",
+    "eat",
+    "were eaten"
+   ],
+   "w": "Anterior a otro pasado: had eaten.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I wish I ___ taller.",
+   "o": [
+    "were",
+    "am",
+    "will be",
+    "be"
+   ],
+   "w": "Wish + pasado.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "That's the boy ___ father is a pilot.",
+   "o": [
+    "whose",
+    "who",
+    "which",
+    "that"
+   ],
+   "w": "Posesión: whose.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "English ___ all over the world.",
+   "o": [
+    "is spoken",
+    "speaks",
+    "is speaking",
+    "has spoke"
+   ],
+   "w": "Pasiva en presente.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I wish I ___ (not, tell) her the secret. Now everybody knows.",
+   "a": [
+    "hadn't told",
+    "had not told"
+   ],
+   "w": "Wish sobre el pasado: past perfect.",
+   "h": "Usa hadn't.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If you ___ (ask) me, I would have helped you.",
+   "a": [
+    "had asked",
+    "'d asked"
+   ],
+   "w": "Tercer condicional: if + had.",
+   "h": "Usa had.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "We were tired. ___, we kept walking.",
+   "o": [
+    "However",
+    "Although",
+    "Because",
+    "Despite"
+   ],
+   "w": "Con coma y frase nueva: However.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The windows ___ (clean) every Friday.",
+   "a": [
+    "are cleaned"
+   ],
+   "w": "Pasiva: are + participio.",
+   "h": "Usa are.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“I'll phone you tomorrow,” she told me.",
+   "st": "She told me she",
+   "a": [
+    "would phone me the next day",
+    "would phone me the following day"
+   ],
+   "w": "Will → would; tomorrow → the next day.",
+   "h": "Cambia you y tomorrow.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Somebody has taken my seat.",
+   "st": "My seat",
+   "a": [
+    "has been taken"
+   ],
+   "w": "Pasiva: has been + participio.",
+   "h": "Usa has been.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't have wings, so I can't fly.",
+   "st": "If I had wings,",
+   "a": [
+    "i could fly",
+    "i'd be able to fly",
+    "i would be able to fly"
+   ],
+   "w": "Segundo condicional.",
+   "h": "Usa could.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I regret buying these shoes. (wish)",
+   "st": "I wish",
+   "a": [
+    "i hadn't bought these shoes",
+    "i had not bought these shoes"
+   ],
+   "w": "Wish + past perfect.",
+   "h": "Usa hadn't.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The box of excuses",
+  "text": [
+   "On the desk of Mr Okoro, who teaches physics to first-year Bachillerato students, there is a wooden box with a hole in the top. Anyone who hasn't done the homework must write an excuse and put it inside. There are no punishments. There is only one rule: at the end of the month, the excuses are read aloud, and the class votes for the best.",
+   "He invented the system after a difficult year. “I had been told so many stories about sick grandmothers that I felt I was running a hospital,” he says. He realised that students were spending more energy on lying than they would have needed for the homework. So he decided to use it. The results have been extraordinary. One boy wrote that his exercise book had been eaten by his own robot, and explained the robot's design in two pages. It was wrong, but it was physics.",
+   "Something else happened that he hadn't expected. As the excuses got better, the number of them fell. “It takes me an hour to invent a good one,” complains Lucía, who won in October with a story about time travel. “The homework takes me twenty minutes.” She has thought about it carefully, and she has reached a sad conclusion: it's quicker to study.",
+   "Mr Okoro admits that the box doesn't work for everyone. Last spring he found a piece of paper with no joke on it. It said, “I can't concentrate at home. There are seven of us.” He didn't read that one aloud. The next day the library stayed open until eight, and it has been open until eight ever since. Nobody has ever asked why. “I wish they had all been lies,” he says, “but I'm glad that one wasn't kept a secret.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happens to the excuses?",
+    "o": [
+     "The class chooses the best one.",
+     "They are sent to the parents.",
+     "The teacher throws them away.",
+     "They are used in the exam."
+    ],
+    "w": "“The class votes for the best.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Mr Okoro invent the box?",
+    "o": [
+     "He was tired of hearing lies.",
+     "He had lost some homework.",
+     "He wanted to work in a hospital.",
+     "His students asked him for it."
+    ],
+    "w": "Oía demasiadas historias “about sick grandmothers”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why are there fewer excuses now?",
+    "o": [
+     "A good excuse takes longer than the homework.",
+     "The students have started to respect the rules.",
+     "Nobody enjoys the jokes any more.",
+     "The physics exercises have become easier."
+    ],
+    "w": "Inventar una le lleva “an hour”; los deberes, “twenty minutes”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “so that other people can hear it”, about reading.",
+    "a": [
+     "aloud"
+    ],
+    "w": "Read aloud = leer en voz alta.",
+    "h": "Va detrás de read."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why did the library start to stay open until eight?",
+    "o": [
+     "A student needed a quiet place to study.",
+     "The students had voted for it in class.",
+     "Mr Okoro wanted to read there.",
+     "It had too many books about physics."
+    ],
+    "w": "Alguien escribió: “I can't concentrate at home”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Science or art?",
+  "lines": [
+   [
+    "m",
+    "So, Ainhoa, have you chosen your Bachillerato yet?"
+   ],
+   [
+    "f",
+    "I've chosen it three times. On Monday it was Science, on Tuesday it was Arts, and yesterday I thought about becoming a baker."
+   ],
+   [
+    "m",
+    "What do your teachers say?"
+   ],
+   [
+    "f",
+    "They say I'd do well in anything, which doesn't help at all!"
+   ],
+   [
+    "m",
+    "What would you do if nobody gave you marks?"
+   ],
+   [
+    "f",
+    "Hmm. I'd draw. And I'd find out how whales sleep."
+   ],
+   [
+    "m",
+    "How do they sleep?"
+   ],
+   [
+    "f",
+    "Half of the brain at a time. The other half stays awake so that they can breathe."
+   ],
+   [
+    "m",
+    "You see? You've just explained biology with your hands. You were drawing in the air."
+   ],
+   [
+    "f",
+    "Was I?"
+   ],
+   [
+    "m",
+    "Have you ever heard of scientific illustrators? They draw animals for books and museums."
+   ],
+   [
+    "f",
+    "Is that a real job?"
+   ],
+   [
+    "m",
+    "My sister does it. She wishes somebody had told her about it when she was your age."
+   ],
+   [
+    "f",
+    "Could I meet her?"
+   ],
+   [
+    "m",
+    "Of course. But don't ask her about whales unless you've got the whole afternoon."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many times has Ainhoa changed her mind?",
+    "o": [
+     "Several times",
+     "Never",
+     "Only once",
+     "She hasn't thought about it"
+    ],
+    "w": "“I've chosen it three times.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What do her teachers say?",
+    "o": [
+     "She'd be good at any subject.",
+     "She should study Science.",
+     "She'd be a great baker.",
+     "She needs better marks."
+    ],
+    "w": "“They say I'd do well in anything.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Whales sleep with ___ of the brain at a time.",
+    "a": [
+     "half"
+    ],
+    "w": "“Half of the brain at a time.”",
+    "h": "Es el 50 %."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the man's sister do?",
+    "o": [
+     "She draws animals for books and museums.",
+     "She studies how whales breathe.",
+     "She teaches biology in a school.",
+     "She bakes bread in a museum."
+    ],
+    "w": "“They draw animals for books and museums.” “My sister does it.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is that job a good idea for Ainhoa?",
+    "o": [
+     "It joins two things that she likes.",
+     "It's easier than studying Science.",
+     "It pays more than other jobs.",
+     "It doesn't need any studies."
+    ],
+    "w": "Une el dibujo y la biología."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "move up a level",
+   "p": "ˌmuːv ˌʌp ə ˈlevl",
+   "m": "subir de nivel",
+   "x": "I want to [move up a level] this year.",
+   "i": "go to a higher class",
+   "c": [
+    0.2,
+    3.91
+   ]
+  },
+  {
+   "e": "do well in",
+   "p": "ˌduː ˈwel ɪn",
+   "m": "ir bien en, sacar buena nota en",
+   "x": "If you revise, you'll [do well in] the exam.",
+   "i": "get a good result in",
+   "c": [
+    4.36,
+    9.04
+   ]
+  },
+  {
+   "e": "be nervous about",
+   "p": "bi ˈnɜːvəs əˌbaʊt",
+   "m": "estar nervioso por",
+   "x": "It's normal to [be nervous about] a new school.",
+   "i": "worry a little about",
+   "c": [
+    9.49,
+    13.73
+   ]
+  },
+  {
+   "e": "take notes",
+   "p": "ˌteɪk ˈnəʊts",
+   "m": "tomar apuntes",
+   "x": "[Take notes] while you listen.",
+   "i": "Write the main ideas",
+   "c": [
+    14.18,
+    18.02
+   ]
+  },
+  {
+   "e": "ask for advice",
+   "p": "ˌɑːsk fər ədˈvaɪs",
+   "m": "pedir consejo",
+   "x": "If you aren't sure, [ask for advice].",
+   "i": "find somebody who can help you decide",
+   "c": [
+    18.47,
+    22.61
+   ]
+  },
+  {
+   "e": "that's why",
+   "p": "ˌðæts ˈwaɪ",
+   "m": "por eso",
+   "x": "I overslept. [That's why] I'm late.",
+   "i": "For this reason,",
+   "a": [
+    "that is why"
+   ],
+   "c": [
+    23.06,
+    27.95
+   ]
+  },
+  {
+   "e": "at least",
+   "p": "ət ˈliːst",
+   "m": "al menos",
+   "x": "Sleep [at least] eight hours.",
+   "i": "a minimum of",
+   "c": [
+    28.4,
+    31.5
+   ]
+  },
+  {
+   "e": "pay attention to",
+   "p": "ˌpeɪ əˈtenʃn tə",
+   "m": "prestar atención a",
+   "x": "[Pay attention to] the verb tenses.",
+   "i": "Look carefully at",
+   "c": [
+    31.95,
+    36.58
+   ]
+  },
+  {
+   "e": "hand in homework",
+   "p": "ˌhænd ɪn ˈhəʊmwɜːk",
+   "m": "entregar los deberes",
+   "x": "When do we have to [hand in homework]?",
+   "i": "give the teacher our exercises",
+   "c": [
+    37.03,
+    40.88
+   ]
+  },
+  {
+   "e": "improve my English",
+   "p": "ɪmˌpruːv maɪ ˈɪŋɡlɪʃ",
+   "m": "mejorar mi inglés",
+   "x": "I watch films to [improve my English].",
+   "i": "speak and understand it better",
+   "c": [
+    41.33,
+    46.27
+   ]
+  },
+  {
+   "e": "make progress",
+   "p": "ˌmeɪk ˈprəʊɡres",
+   "m": "progresar",
+   "x": "You'll [make progress] if you practise.",
+   "i": "get better",
+   "c": [
+    46.72,
+    50.56
+   ]
+  },
+  {
+   "e": "be worth doing",
+   "p": "bi ˌwɜːθ ˈduːɪŋ",
+   "m": "merecer la pena hacerlo",
+   "x": "It's hard, but it must [be worth doing].",
+   "i": "give good results",
+   "c": [
+    51.01,
+    55.42
+   ]
+  }
+ ],
+ "video": {
+  "title": "What language would you like to learn?",
+  "who": "Juan Cruz, de Argentina, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-019-JUAN-ARGENTINA-LEARN-LANGUAGE.htm",
+  "embed": "https://player.vimeo.com/video/1057779734?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which language is Juan Cruz learning?",
+    "o": [
+     "Italian",
+     "French",
+     "German",
+     "Portuguese"
+    ],
+    "w": "Está aprendiendo italiano."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does he want to learn it?",
+    "o": [
+     "His family comes from Italy.",
+     "He has found a job in Italy.",
+     "His friends at school speak it.",
+     "He likes Italian films."
+    ],
+    "w": "Su familia es de origen italiano."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What would he like to do one day?",
+    "o": [
+     "Go to Italy and talk to people there",
+     "Teach Italian in Argentina",
+     "Write a book about his family",
+     "Move to Italy to study cooking"
+    ],
+    "w": "Viajar a Italia y comunicarse con la gente."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does he say about Argentina?",
+    "o": [
+     "Many people there have Italian roots.",
+     "Nobody there speaks Italian.",
+     "Everybody there wants to leave.",
+     "Italian is studied in all the schools."
+    ],
+    "w": "Es muy común tener familia de origen italiano."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Descent” here means…",
+    "o": [
+     "family origin",
+     "a way down",
+     "a good smell",
+     "an old city"
+    ],
+    "w": "Descent = ascendencia, origen familiar."
+   }
+  ]
+ }
+}

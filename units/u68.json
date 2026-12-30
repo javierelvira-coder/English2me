@@ -1,0 +1,580 @@
+{
+ "id": "u68",
+ "title": "Breaking news",
+ "topic": "Estilo indirecto",
+ "theory": [
+  {
+   "t": "Citar con cambio de tiempo",
+   "p": "Presente → pasado; present perfect y past simple → past perfect; will → would; can → could; must → had to.",
+   "x": [
+    "“We've found him.” → They said they had found him.",
+    "“I saw it.” → He said he had seen it."
+   ],
+   "w": "She said she has seen it ✗. Retrocede: she had seen it."
+  },
+  {
+   "t": "Tiempo y lugar también cambian",
+   "p": "Today → that day; yesterday → the day before; tomorrow → the next day; here → there; this → that; now → then.",
+   "x": [
+    "“I'm leaving tomorrow.” → She said she was leaving the next day."
+   ],
+   "w": "He said he had arrived yesterday ✗ si lo cuentas otro día: the day before."
+  },
+  {
+   "t": "Preguntas indirectas",
+   "p": "Asked + palabra interrogativa + orden afirmativo: He asked where she was. Sin palabra interrogativa: if. Desaparecen do, did y el signo de interrogación.",
+   "x": [
+    "“Do you like it?” → She asked if I liked it.",
+    "“Where is he?” → They asked where he was."
+   ],
+   "w": "They asked where was he ✗. Orden afirmativo: where he was."
+  },
+  {
+   "t": "Órdenes y peticiones",
+   "p": "Told o asked + persona + to + verbo; en negativa, not to. “Stay inside” → They told us to stay inside.",
+   "x": [
+    "The police asked people not to panic.",
+    "She told him to wait."
+   ],
+   "w": "They told us stay ✗. Falta to: They told us to stay."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I live here,” she said. = She said she ___ there.",
+   "o": [
+    "lived",
+    "lives",
+    "has lived",
+    "living"
+   ],
+   "w": "Presente → pasado: lived.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“I'll come tomorrow.” = He said he would come ___.",
+   "o": [
+    "the next day",
+    "tomorrow",
+    "yesterday",
+    "that day"
+   ],
+   "w": "Tomorrow → the next day.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The reporter asked me what ___.",
+   "o": [
+    "I had seen",
+    "had I seen",
+    "did I see",
+    "I have seen"
+   ],
+   "w": "Orden afirmativo y past perfect.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The firefighters told us ___ the building.",
+   "o": [
+    "to leave",
+    "leave",
+    "that leave",
+    "leaving"
+   ],
+   "w": "Told us + to + verbo.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“We have won!” = They said they ___.",
+   "a": [
+    "had won"
+   ],
+   "w": "Present perfect → past perfect: had won.",
+   "h": "Have cambia a had.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "“Are you OK?” = He asked me ___ I was OK.",
+   "a": [
+    "if",
+    "whether"
+   ],
+   "w": "Pregunta de sí o no: if.",
+   "h": "Son dos letras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“I saw it yesterday.” = She said she had seen it ___.",
+   "o": [
+    "the day before",
+    "yesterday",
+    "the next day",
+    "last day"
+   ],
+   "w": "Yesterday → the day before.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Don't touch it!” = He told her ___ it.",
+   "o": [
+    "not to touch",
+    "don't touch",
+    "to not touching",
+    "didn't touch"
+   ],
+   "w": "Negativa: not to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“I can't find the camera,” the journalist said.",
+   "st": "The journalist said that he",
+   "a": [
+    "couldn't find the camera",
+    "could not find the camera"
+   ],
+   "w": "Can't → couldn't.",
+   "h": "Cambia can't.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Where do you work?” she asked me.",
+   "st": "She asked me",
+   "a": [
+    "where I worked"
+   ],
+   "w": "Sin do y en pasado: where I worked.",
+   "h": "Quita do.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Please turn off your phones,” the actor said to us.",
+   "st": "The actor asked us",
+   "a": [
+    "to turn off our phones",
+    "to turn our phones off"
+   ],
+   "w": "Asked us + to; your → our.",
+   "h": "Your cambia a our.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“We're closing today,” they said.",
+   "st": "They said they",
+   "a": [
+    "were closing that day"
+   ],
+   "w": "Are → were; today → that day.",
+   "h": "Cambia también today.",
+   "n": 1
+  }
+ ],
+ "reading": {
+  "title": "The cow that made the news",
+  "text": [
+   "At 7.15 on a Tuesday morning, a listener called Radio Bell and said that there was a cow on the roof of the shopping centre. The presenter, Imran Sadiq, thanked her politely and played another song. Then a second listener called. He said that he could see it too, and that it was eating the plants in the roof garden.",
+   "By eight o'clock the story was everywhere. One website said that the cow had escaped from a zoo. Another said that she had climbed four floors. A politician promised that he would look into the matter. “Nobody asked the obvious question,” remembers Imran. “So I put on my shoes and went there.”",
+   "He asked a security guard how the cow had got up. The guard told him to take the lift. On the roof he found a woman in a white coat, a cow and a camera team. They were filming an advertisement for yoghurt. “She told me that they had asked for permission weeks before,” says Imran, “and she asked me not to stand in front of the cow.”",
+   "He explained everything on air ten minutes later. It didn't matter. That evening, his own mother phoned to ask whether he had heard about the cow from the zoo. “I told her I'd been there. I told her I had touched it!” he laughs. “She said that I shouldn't believe everything I saw.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the first listener say?",
+    "o": [
+     "A cow was on a roof.",
+     "A cow was in the radio station.",
+     "A cow was on the road.",
+     "A cow was ill."
+    ],
+    "w": "“There was a cow on the roof of the shopping centre.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How did the cow get to the roof?",
+    "o": [
+     "In the lift",
+     "By the stairs",
+     "From a zoo",
+     "By helicopter"
+    ],
+    "w": "El guardia le dijo que tomara “the lift”: por ahí subió."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why was the cow there?",
+    "o": [
+     "They were making an advert.",
+     "She had escaped from a zoo.",
+     "There was a garden show.",
+     "A politician had asked for her."
+    ],
+    "w": "“They were filming an advertisement for yoghurt.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “easy to see or understand; clear”.",
+    "a": [
+     "obvious"
+    ],
+    "w": "Obvious = evidente: “the obvious question”.",
+    "h": "Describe la pregunta."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is funny about his mother's reaction?",
+    "o": [
+     "She trusts the false story more than her son.",
+     "She thinks that he has stolen the cow.",
+     "She wants to buy the yoghurt.",
+     "She was on the roof with him."
+    ],
+    "w": "Él lo había visto, pero ella le aconseja no creer “everything I saw”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Live from the bridge",
+  "lines": [
+   [
+    "m",
+    "We go live now to our reporter, Gemma Lowe. Gemma, what's happening?"
+   ],
+   [
+    "f",
+    "Good evening, Paul. I'm on Castle Bridge, where a man has been sitting on the top for five hours."
+   ],
+   [
+    "m",
+    "Do we know why?"
+   ],
+   [
+    "f",
+    "The police told me that he wasn't in danger. He says he's painting the sunset."
+   ],
+   [
+    "m",
+    "Painting? Up there?"
+   ],
+   [
+    "f",
+    "Yes. I asked him if he was cold, and he said that he had brought a blanket and some soup."
+   ],
+   [
+    "m",
+    "What are the police going to do?"
+   ],
+   [
+    "f",
+    "They asked him to come down at six. He said he would come down when the light changed."
+   ],
+   [
+    "m",
+    "And has it changed?"
+   ],
+   [
+    "f",
+    "Not yet. By the way, drivers are angry. One told me that he had missed his daughter's birthday party."
+   ],
+   [
+    "m",
+    "Oh dear. And what do other people say?"
+   ],
+   [
+    "f",
+    "Well, a woman said that it was the first time she had looked at the sunset from this bridge in twenty years. And Paul… everybody has turned off their engines. They're all looking."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the man on the bridge doing?",
+    "o": [
+     "Painting",
+     "Sleeping",
+     "Repairing it",
+     "Taking photos"
+    ],
+    "w": "“He's painting the sunset.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has he brought with him?",
+    "o": [
+     "A blanket and some soup",
+     "A chair and a book",
+     "A radio and a coat",
+     "A map and a torch"
+    ],
+    "w": "“He had brought a blanket and some soup.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "He has been there for ___ hours.",
+    "a": [
+     "five",
+     "5"
+    ],
+    "w": "“For five hours.”",
+    "h": "Es un número."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "When will the man come down?",
+    "o": [
+     "When the light changes",
+     "At six o'clock exactly",
+     "When the police leave",
+     "After the party"
+    ],
+    "w": "“When the light changed.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What effect has the man had on people?",
+    "o": [
+     "They have stopped to enjoy the view.",
+     "They have all become very angry.",
+     "They want to paint the bridge.",
+     "They have decided to walk home."
+    ],
+    "w": "Al principio hay enfado, pero al final todos miran el atardecer."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "the headlines",
+   "p": "ðə ˈhedlaɪnz",
+   "m": "los titulares",
+   "x": "Did you read [the headlines] this morning?",
+   "i": "the big titles in a newspaper",
+   "c": [
+    0.2,
+    3.9
+   ]
+  },
+  {
+   "e": "on the front page",
+   "p": "ɒn ðə ˌfrʌnt ˈpeɪdʒ",
+   "m": "en portada",
+   "x": "Our school was [on the front page]!",
+   "i": "in the first place that you see in a newspaper",
+   "c": [
+    4.35,
+    8.21
+   ]
+  },
+  {
+   "e": "spread a rumour",
+   "p": "ˌspred ə ˈruːmə",
+   "m": "difundir un rumor",
+   "x": "Don't [spread a rumour] like that.",
+   "i": "tell many people something that may be false",
+   "c": [
+    8.66,
+    12.31
+   ]
+  },
+  {
+   "e": "according to",
+   "p": "əˈkɔːdɪŋ tə",
+   "m": "según",
+   "x": "[According to] the police, nobody was hurt.",
+   "i": "as it was said by",
+   "c": [
+    12.76,
+    17.45
+   ]
+  },
+  {
+   "e": "share a post",
+   "p": "ˌʃeər ə ˈpəʊst",
+   "m": "compartir una publicación",
+   "x": "Check it before you [share a post].",
+   "i": "show your friends something from social media",
+   "c": [
+    17.9,
+    21.21
+   ]
+  },
+  {
+   "e": "break the news",
+   "p": "ˌbreɪk ðə ˈnjuːz",
+   "m": "dar la noticia",
+   "x": "Who's going to [break the news] to Dad?",
+   "i": "be the first to tell somebody something important",
+   "c": [
+    21.66,
+    25.59
+   ]
+  },
+  {
+   "e": "up to date",
+   "p": "ˌʌp tə ˈdeɪt",
+   "m": "al día, actualizado",
+   "x": "This map isn't [up to date].",
+   "i": "with the latest information",
+   "c": [
+    26.04,
+    29.13
+   ]
+  },
+  {
+   "e": "get in the way",
+   "p": "ˌɡet ɪn ðə ˈweɪ",
+   "m": "estorbar",
+   "x": "Please don't [get in the way] of the cameras.",
+   "i": "stop people from passing",
+   "c": [
+    29.58,
+    33.73
+   ]
+  },
+  {
+   "e": "witness an accident",
+   "p": "ˌwɪtnəs ən ˈæksɪdənt",
+   "m": "presenciar un accidente",
+   "x": "Call this number if you [witness an accident].",
+   "i": "see a crash with your own eyes",
+   "c": [
+    34.18,
+    38.37
+   ]
+  },
+  {
+   "e": "as far as I know",
+   "p": "əz ˌfɑːr əz aɪ ˈnəʊ",
+   "m": "que yo sepa",
+   "x": "[As far as I know], the road is closed.",
+   "i": "I think it's true, but I may be wrong",
+   "c": [
+    38.82,
+    43.39
+   ]
+  },
+  {
+   "e": "come as a surprise",
+   "p": "ˌkʌm əz ə səˈpraɪz",
+   "m": "resultar una sorpresa",
+   "x": "The news will [come as a surprise] to many.",
+   "i": "be something nobody expected",
+   "c": [
+    43.84,
+    47.96
+   ]
+  },
+  {
+   "e": "live broadcast",
+   "p": "ˌlaɪv ˈbrɔːdkɑːst",
+   "m": "retransmisión en directo",
+   "x": "The [live broadcast] starts at nine.",
+   "i": "a programme you see while it's happening",
+   "c": [
+    48.41,
+    52.78
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your country's busiest city?",
+  "who": "Doron, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-037-Doron-Busiest-City.html",
+  "embed": "https://player.vimeo.com/video/365176388?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which city does Doron choose?",
+    "o": [
+     "New York",
+     "London",
+     "Tokyo",
+     "Los Angeles"
+    ],
+    "w": "Elige Nueva York."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What job did Doron do there?",
+    "o": [
+     "Tour guide",
+     "Taxi driver",
+     "Waiter",
+     "Teacher"
+    ],
+    "w": "Trabajó como guía turístico."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did Doron tell tourists about Times Square?",
+    "o": [
+     "To avoid it",
+     "To visit it at night",
+     "To eat there",
+     "To buy souvenirs there"
+    ],
+    "w": "Los llevaba unos minutos y les decía que lo evitaran."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What type of city does Doron prefer?",
+    "o": [
+     "Small ones",
+     "Very big ones",
+     "Cities near the sea",
+     "Cities with tall buildings"
+    ],
+    "w": "Prefiere las ciudades pequeñas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Rush hour” is the time when…",
+    "o": [
+     "most people travel to or from work",
+     "shops are closed",
+     "trains don't run",
+     "tourists have dinner"
+    ],
+    "w": "Rush hour = hora punta."
+   }
+  ]
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "id": "u51",
+ "title": "Where did you go?",
+ "topic": "Past simple: irregulares y preguntas",
+ "theory": [
+  {
+   "t": "Verbos irregulares: hay que aprenderlos",
+   "p": "No llevan -ed: go, went; have, had; see, saw; eat, ate; buy, bought; take, took. La forma es igual con todas las personas.",
+   "x": [
+    "We went to Paris.",
+    "I bought a hat.",
+    "She saw a dolphin."
+   ],
+   "w": "I goed ✗. Es irregular: I went."
+  },
+  {
+   "t": "Did en las preguntas",
+   "p": "Did + persona + verbo normal, sin pasado. Did you go? Respuesta corta: Yes, I did. No, I didn't.",
+   "x": [
+    "Did you see the castle?",
+    "Did they have a good trip?"
+   ],
+   "w": "Did you went? ✗. Did ya es pasado: Did you go?"
+  },
+  {
+   "t": "Where, when, how, who + did",
+   "p": "La palabra interrogativa va delante de did. Con be no se usa did: Where were you?",
+   "x": [
+    "Where did you stay?",
+    "How did you get there?",
+    "When did they come back?"
+   ],
+   "w": "Where you went? ✗. Falta did: Where did you go?"
+  },
+  {
+   "t": "First, then, after that, finally",
+   "p": "Ordenan una historia. First, para empezar; then y after that, para seguir; finally, para acabar.",
+   "x": [
+    "First, we took a train. Then we walked. Finally, we found the hotel."
+   ],
+   "w": "After we had lunch, … si es el paso siguiente sin más ✗: After that, we had lunch."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We ___ a wonderful holiday.",
+   "o": [
+    "had",
+    "haved",
+    "have had it",
+    "has"
+   ],
+   "w": "El pasado de have es had.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Did you ___ the train?",
+   "o": [
+    "take",
+    "took",
+    "taked",
+    "taking"
+   ],
+   "w": "Detrás de did, el verbo normal.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Where ___ you stay?",
+   "o": [
+    "did",
+    "were",
+    "was",
+    "do be"
+   ],
+   "w": "Pregunta en pasado con stay: did.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "We walked for five hours. ___, we saw the sea!",
+   "o": [
+    "Finally",
+    "First",
+    "Before",
+    "Because"
+   ],
+   "w": "Es el final de la historia: finally.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I ___ (buy) a T-shirt at the airport.",
+   "a": [
+    "bought"
+   ],
+   "w": "Buy, bought.",
+   "h": "Acaba en -ought.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "They ___ (see) a bear in the mountains!",
+   "a": [
+    "saw"
+   ],
+   "w": "See, saw.",
+   "h": "Son tres letras.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Did you like the food?” “Yes, I ___.”",
+   "o": [
+    "did",
+    "liked",
+    "do",
+    "was"
+   ],
+   "w": "Respuesta corta con did.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "How ___ to the island?",
+   "o": [
+    "did you get",
+    "you got",
+    "did you got",
+    "got you"
+   ],
+   "w": "How + did + you + verbo normal.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You ate fish. (pregunta)",
+   "st": "Did",
+   "a": [
+    "you eat fish"
+   ],
+   "w": "Did + you + eat.",
+   "h": "Ate vuelve a eat.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They went to Greece. (pregunta)",
+   "st": "Where",
+   "a": [
+    "did they go"
+   ],
+   "w": "Where + did + they + go.",
+   "h": "Went vuelve a go.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I go to the market. (yesterday)",
+   "st": "Yesterday I",
+   "a": [
+    "went to the market"
+   ],
+   "w": "El pasado de go es went.",
+   "h": "Es irregular.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We had lunch. The next thing: we took a boat.",
+   "st": "We had lunch. After",
+   "a": [
+    "that we took a boat",
+    "that, we took a boat"
+   ],
+   "w": "After that = después de eso.",
+   "h": "Usa that.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The bag with no name",
+  "text": [
+   "In 2019, Rosa and Miguel went to Iceland for a week. On the first day, they took the wrong bag at the airport. It was black, like Rosa's bag, but inside there were twelve wool jumpers and a birthday card.",
+   "There wasn't a name or a phone number. The card said, “To Gran. You made all of these. Now they are coming home.” Rosa thought about it all night. “We have to find her,” she told Miguel.",
+   "First they went back to the airport, but it was closed. Then they drove to the next village and showed the jumpers to a man in a shop. He looked at them for one second. “That's Gudrun's work,” he said. “She lives in the yellow house.”",
+   "Gudrun was ninety. She gave them coffee and cake, and she cried a little when she saw her jumpers. Her grandson arrived in the evening with Rosa's bag. And Rosa and Miguel? They didn't see any volcanoes that week, but they came home with two new jumpers."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was in the wrong bag?",
+    "o": [
+     "Jumpers and a card",
+     "Books and a hat",
+     "A cake and coffee",
+     "Shoes and a phone"
+    ],
+    "w": "“Twelve wool jumpers and a birthday card.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who made the jumpers?",
+    "o": [
+     "Gudrun",
+     "Rosa",
+     "Miguel",
+     "The man in the shop"
+    ],
+    "w": "“That's Gudrun's work.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did the man in the shop help them?",
+    "o": [
+     "He knew the person who made the jumpers.",
+     "He called the airport.",
+     "He bought the jumpers.",
+     "He took them home in his car."
+    ],
+    "w": "Reconoció los jerséis: “She lives in the yellow house”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “a very small town”.",
+    "a": [
+     "village"
+    ],
+    "w": "Village = pueblo: “the next village”.",
+    "h": "Empieza por v."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Where did Rosa and Miguel get their two jumpers?",
+    "o": [
+     "Gudrun gave them to them.",
+     "They bought them at the airport.",
+     "They found them in a shop.",
+     "Rosa made them."
+    ],
+    "w": "No lo dice, pero se deduce: los hacía Gudrun."
+   }
+  ]
+ },
+ "listening": {
+  "title": "How was Rome?",
+  "lines": [
+   [
+    "f",
+    "You're back! Did you have a good time in Rome?"
+   ],
+   [
+    "m",
+    "We had a great time. We saw everything!"
+   ],
+   [
+    "f",
+    "What did you eat?"
+   ],
+   [
+    "m",
+    "Ice cream. Every day. I ate fourteen ice creams in one week."
+   ],
+   [
+    "f",
+    "Fourteen! And where did you stay?"
+   ],
+   [
+    "m",
+    "In a small hotel near the river. But we had a problem on the last day."
+   ],
+   [
+    "f",
+    "What happened?"
+   ],
+   [
+    "m",
+    "We got up late, and we took a taxi to the airport."
+   ],
+   [
+    "f",
+    "Did you miss the plane?"
+   ],
+   [
+    "m",
+    "No. We ran and we got there at ten. But the plane left at ten at night!"
+   ],
+   [
+    "f",
+    "Oh no! What did you do all day?"
+   ],
+   [
+    "m",
+    "We went back to the city and had two more ice creams."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the man eat every day?",
+    "o": [
+     "Ice cream",
+     "Pizza",
+     "Pasta",
+     "Cake"
+    ],
+    "w": "“Ice cream. Every day.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where was the hotel?",
+    "o": [
+     "Near the river",
+     "At the airport",
+     "Next to the station",
+     "In a square"
+    ],
+    "w": "“In a small hotel near the river.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They went to the airport by ___.",
+    "a": [
+     "taxi"
+    ],
+    "w": "“We took a taxi to the airport.”",
+    "h": "Es un coche con conductor."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What mistake did they make?",
+    "o": [
+     "They thought the plane was in the morning.",
+     "They went to the wrong airport.",
+     "They forgot their bags.",
+     "They lost their tickets."
+    ],
+    "w": "Llegaron a las diez de la mañana, y “the plane left at ten at night”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How many ice creams did he probably eat in total?",
+    "o": [
+     "Sixteen or more",
+     "Two",
+     "Ten",
+     "Seven"
+    ],
+    "w": "Catorce en la semana y dos más el último día."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "go on a trip",
+   "p": "ˌɡəʊ ɒn ə ˈtrɪp",
+   "m": "irse de viaje",
+   "x": "We want to [go on a trip] to Portugal.",
+   "i": "travel to a place for some days",
+   "c": [
+    0.2,
+    4.1
+   ]
+  },
+  {
+   "e": "take the train",
+   "p": "ˌteɪk ðə ˈtreɪn",
+   "m": "coger el tren",
+   "x": "Let's [take the train]. It's faster.",
+   "i": "travel by rail",
+   "c": [
+    4.55,
+    10.24
+   ]
+  },
+  {
+   "e": "come back",
+   "p": "ˌkʌm ˈbæk",
+   "m": "volver",
+   "x": "When did you [come back]?",
+   "i": "return",
+   "c": [
+    10.69,
+    13.49
+   ]
+  },
+  {
+   "e": "stay in a hotel",
+   "p": "ˌsteɪ ɪn ə həʊˈtel",
+   "m": "alojarse en un hotel",
+   "x": "We always [stay in a hotel] by the sea.",
+   "i": "sleep in a building for travellers",
+   "c": [
+    13.94,
+    19.47
+   ]
+  },
+  {
+   "e": "buy a ticket",
+   "p": "ˌbaɪ ə ˈtɪkɪt",
+   "m": "comprar un billete",
+   "x": "You have to [buy a ticket] first.",
+   "i": "pay for the bus or the museum",
+   "c": [
+    19.92,
+    23.89
+   ]
+  },
+  {
+   "e": "have an accident",
+   "p": "ˌhæv ən ˈæksɪdənt",
+   "m": "tener un accidente",
+   "x": "Drive slowly or you'll [have an accident].",
+   "i": "crash the car",
+   "c": [
+    24.34,
+    29.71
+   ]
+  },
+  {
+   "e": "at the airport",
+   "p": "ət ði ˈeəpɔːt",
+   "m": "en el aeropuerto",
+   "x": "We met [at the airport].",
+   "i": "in the place where planes leave",
+   "c": [
+    30.16,
+    33.84
+   ]
+  },
+  {
+   "e": "a long time ago",
+   "p": "ə ˌlɒŋ taɪm əˈɡəʊ",
+   "m": "hace mucho tiempo",
+   "x": "It happened [a long time ago].",
+   "i": "many years before now",
+   "c": [
+    34.29,
+    38.97
+   ]
+  },
+  {
+   "e": "go swimming",
+   "p": "ˌɡəʊ ˈswɪmɪŋ",
+   "m": "ir a nadar",
+   "x": "They [go swimming] every morning.",
+   "i": "move in the water for fun",
+   "c": [
+    39.42,
+    43.15
+   ]
+  },
+  {
+   "e": "by plane",
+   "p": "baɪ ˈpleɪn",
+   "m": "en avión",
+   "x": "We went to Greece [by plane].",
+   "i": "in the air, not by boat",
+   "c": [
+    43.6,
+    47.87
+   ]
+  },
+  {
+   "e": "that sounds great",
+   "p": "ˌðæt saʊndz ˈɡreɪt",
+   "m": "suena genial",
+   "x": "A week in Rome? [That sounds great]!",
+   "i": "I like that idea very much",
+   "c": [
+    48.32,
+    53.82
+   ]
+  },
+  {
+   "e": "send a postcard",
+   "p": "ˌsend ə ˈpəʊstkɑːd",
+   "m": "mandar una postal",
+   "x": "[Send a postcard] to Grandma!",
+   "i": "write to someone from your holiday place",
+   "c": [
+    54.27,
+    59.32
+   ]
+  }
+ ],
+ "video": {
+  "title": "What did you do over the weekend?",
+  "who": "Jill, de Australia, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/A2BEG/A2-049-JILL-AUSTRALIA-WEEKEND.htm",
+  "embed": "https://player.vimeo.com/video/1057708174?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who did Jill travel with?",
+    "o": [
+     "Her mum",
+     "Her friends",
+     "Her sister",
+     "Nobody"
+    ],
+    "w": "Llevó a su madre a una isla."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How did they get to the island?",
+    "o": [
+     "By boat",
+     "By plane",
+     "By car",
+     "By train"
+    ],
+    "w": "Fueron en barco."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What surprised Jill about the weather?",
+    "o": [
+     "It was good.",
+     "It was very cold.",
+     "It was rainy.",
+     "It was windy."
+    ],
+    "w": "Hizo buen tiempo, aunque suele hacer algo de frío."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did they eat?",
+    "o": [
+     "Seafood",
+     "Pizza",
+     "Chicken",
+     "Soup"
+    ],
+    "w": "Comieron marisco y pescado muy frescos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "They went on lots of “hikes”. What is a hike?",
+    "o": [
+     "a long walk in nature",
+     "a small boat",
+     "a type of fish",
+     "a cup of coffee"
+    ],
+    "w": "Hike = caminata, excursión a pie."
+   }
+  ]
+ }
+}

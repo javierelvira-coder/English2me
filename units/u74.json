@@ -1,0 +1,602 @@
+{
+ "id": "u74",
+ "title": "It can't be true",
+ "topic": "Modales de deducción y especulación",
+ "theory": [
+  {
+   "t": "Escala de certeza en presente",
+   "p": "Must be: seguro que sí. May, might, could be: quizá. Can't be: imposible. Con acciones en marcha: must be doing.",
+   "x": [
+    "She must be joking.",
+    "He might be waiting outside."
+   ],
+   "w": "It mustn't be true, he's never lied ✗. Deducción negativa: It can't be true."
+  },
+  {
+   "t": "Deducir sobre el pasado",
+   "p": "Modal + have + participio. Must have: seguro que pasó. Can't have o couldn't have: es imposible que pasara. May, might o could have: quizá pasó.",
+   "x": [
+    "They must have left.",
+    "She can't have seen us.",
+    "I may have lost it."
+   ],
+   "w": "He must had forgotten ✗. Detrás del modal, siempre have: must have forgotten."
+  },
+  {
+   "t": "Pasado en marcha y pasiva",
+   "p": "Must have been + -ing: algo en marcha en el pasado. Must have been + participio: pasiva.",
+   "x": [
+    "They must have been sleeping.",
+    "The window might have been broken by the wind."
+   ],
+   "w": "He must have been steal it ✗. Activa: must have stolen; pasiva: must have been stolen."
+  },
+  {
+   "t": "Cuidado: had to y didn't have to",
+   "p": "Must have no expresa obligación pasada. Para obligación: had to. He must have gone = seguramente se fue. He had to go = tuvo que irse.",
+   "x": [
+    "I had to call the police.",
+    "They must have called the police: here they are."
+   ],
+   "w": "Yesterday I must have worked late because my boss asked me ✗. Obligación: I had to work late."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Her coat is here, so she ___ far away.",
+   "o": [
+    "can't be",
+    "mustn't be",
+    "must be",
+    "might be"
+   ],
+   "w": "Imposible que esté lejos: can't be.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The ground is wet. It ___ during the night.",
+   "o": [
+    "must have rained",
+    "must rain",
+    "had to rain",
+    "can't have rained"
+   ],
+   "w": "Deducción segura sobre el pasado.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I can't find my keys. I ___ them at work.",
+   "o": [
+    "may have left",
+    "may left",
+    "must leave",
+    "can't have leave"
+   ],
+   "w": "Quizá: may have + participio.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Which sentence is about an obligation? ___",
+   "o": [
+    "She had to leave early.",
+    "She must have left early.",
+    "She might have left early.",
+    "She can't have left early."
+   ],
+   "w": "Had to = tuvo que.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "You must have ___ (be) exhausted after the race.",
+   "a": [
+    "been"
+   ],
+   "w": "Must have + participio.",
+   "h": "Es el participio de be.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He can't ___ (write) this letter. It isn't his handwriting.",
+   "a": [
+    "have written"
+   ],
+   "w": "Can't have + participio.",
+   "h": "Habla del pasado: usa have.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "They didn't answer the door. They might ___ music.",
+   "o": [
+    "have been listening to",
+    "been listening to",
+    "have listening to",
+    "be listened to"
+   ],
+   "w": "Pasado en marcha: have been + -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The documents ___ by mistake.",
+   "o": [
+    "could have been destroyed",
+    "could have destroyed",
+    "could been destroyed",
+    "could be destroying"
+   ],
+   "w": "Pasiva: could have been + participio.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure they took the wrong road.",
+   "st": "They must",
+   "a": [
+    "have taken the wrong road"
+   ],
+   "w": "Must have + participio.",
+   "h": "Take, taken.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It's impossible that he finished so quickly.",
+   "st": "He can't",
+   "a": [
+    "have finished so quickly"
+   ],
+   "w": "Can't have + participio.",
+   "h": "Usa have finished.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Perhaps she didn't get your message.",
+   "st": "She might",
+   "a": [
+    "not have got your message",
+    "not have gotten your message"
+   ],
+   "w": "Might not have + participio.",
+   "h": "Not va detrás de might.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm certain that he's working late.",
+   "st": "He must",
+   "a": [
+    "be working late"
+   ],
+   "w": "Presente en marcha: must be + -ing.",
+   "h": "Usa be y -ing.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The empty table for eight",
+  "text": [
+   "When the staff of the restaurant Halvard arrived on the morning of 4 March, table nine had been laid for eight people. The glasses were clean, the candles had burned down to the last centimetre, and there were crumbs on the cloth. But nobody had booked table nine the night before. The doors had been locked from the inside. And the kitchen, according to the chef, was cleaner than he had left it, which he found more alarming than anything else.",
+   "Everyone had a theory. The waiters thought that somebody must have hidden in the cellar until closing time. “They can't have,” said the manager. “I was down there at midnight, counting bottles.” The chef's assistant suggested that they might have come through the kitchen window, which is thirty centimetres wide. “They must have been very elegant cats,” replied the manager. Nothing had been stolen. In fact, a bottle of wine had been left on the bar, with a note that said, “Thank you. The soup could have been hotter.”",
+   "It was the note that solved the case. The cleaner, Mrs Oduya, recognised the handwriting at once. She said nothing for an hour, during which two police officers took photographs of the crumbs. Then she sighed and asked everyone to sit down.",
+   "Twenty-five years earlier, the building had been her family's home, and table nine stood exactly where their dining table used to be. Every fourth of March, on her mother's birthday, she and her seven brothers and sisters had dinner there. She had the keys, naturally. They had been doing it for eleven years, and they had always tidied up. “This year my brother must have forgotten the candles,” she said. “He's getting old.” The manager looked at the note, then at the chef, who had turned red. “Eleven years,” he said at last, “and nobody ever told us about the soup.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the situation seem impossible?",
+    "o": [
+     "The doors had been locked from inside.",
+     "The restaurant had been closed for years.",
+     "The kitchen window had been broken.",
+     "The table had disappeared in the night."
+    ],
+    "w": "“The doors had been locked from the inside.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the manager think of the window theory?",
+    "o": [
+     "It's ridiculous.",
+     "It's possible.",
+     "It's the best one.",
+     "It's dangerous."
+    ],
+    "w": "Se burla: “They must have been very elegant cats”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Mrs Oduya wait before she spoke?",
+    "o": [
+     "She was unwilling to reveal her family's secret.",
+     "She was waiting for the police to go home.",
+     "She couldn't remember whose writing it was.",
+     "She wanted the chef to apologise first."
+    ],
+    "w": "Reconoció la letra “at once”, pero calló una hora."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a room under a building, often used to keep wine”.",
+    "a": [
+     "cellar"
+    ],
+    "w": "Cellar = bodega, sótano.",
+    "h": "El encargado contaba allí botellas."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the manager seem to feel at the end?",
+    "o": [
+     "More concerned about the food than the intruders",
+     "Furious with the cleaner and her whole family",
+     "Frightened that it could happen again next year",
+     "Relieved that nothing valuable was stolen"
+    ],
+    "w": "Lo que le llama la atención es que nadie les dijera nada “about the soup”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The man in the photograph",
+  "lines": [
+   [
+    "f",
+    "Dad, look at this photo I found in the attic. Who's the man next to Grandma?"
+   ],
+   [
+    "m",
+    "Let me see. That can't be your grandfather. He was much taller."
+   ],
+   [
+    "f",
+    "Could it be her brother?"
+   ],
+   [
+    "m",
+    "Uncle Reg? No, he'd have been in Canada by then. Look at the car. It must have been taken around 1962."
+   ],
+   [
+    "f",
+    "She looks really happy."
+   ],
+   [
+    "m",
+    "Too happy. Hmm. He might have been a colleague. She worked at a newspaper before she got married."
+   ],
+   [
+    "f",
+    "There's something written on the back. “To the fastest woman in Leeds.”"
+   ],
+   [
+    "m",
+    "The fastest? She can't have been a runner. She hated walking to the shops!"
+   ],
+   [
+    "f",
+    "Maybe it's about typing?"
+   ],
+   [
+    "m",
+    "Oh! You may be right. She must have won some sort of competition."
+   ],
+   [
+    "f",
+    "Wait, there's more in the envelope. It's a newspaper cutting. “Local typist breaks record.” Dad… she did a hundred and forty words a minute!"
+   ],
+   [
+    "m",
+    "She never said a word about it."
+   ],
+   [
+    "f",
+    "And the man must be the one who gave her the prize."
+   ],
+   [
+    "m",
+    "No. Read the last line."
+   ],
+   [
+    "f",
+    "“She was congratulated by her rival, Mr Arthur Penn, who asked her to dinner.”"
+   ],
+   [
+    "m",
+    "Penn. That's our neighbour. She must have said no."
+   ],
+   [
+    "f",
+    "Or she might have said yes, Dad. They still play cards every Thursday."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why isn't the man her grandfather?",
+    "o": [
+     "He isn't tall enough.",
+     "He's too young.",
+     "He's in Canada.",
+     "He's got a car."
+    ],
+    "w": "“He was much taller.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was Grandma very good at?",
+    "o": [
+     "Typing",
+     "Running",
+     "Driving",
+     "Cooking"
+    ],
+    "w": "“Local typist breaks record.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The photo must have been taken around ___.",
+    "a": [
+     "1962"
+    ],
+    "w": "“Around 1962.”",
+    "h": "Es un año."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does the father date the photo?",
+    "o": [
+     "By the car",
+     "By the clothes",
+     "By the envelope",
+     "By the handwriting"
+    ],
+    "w": "“Look at the car.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the daughter suggest at the end?",
+    "o": [
+     "Grandma and Mr Penn have been close for years.",
+     "Grandma never forgave Mr Penn for the record.",
+     "Mr Penn is the one who hid the photograph.",
+     "Her father has known the truth all along."
+    ],
+    "w": "Quizá aceptó la cena: siguen jugando a las cartas los jueves."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "smell a rat",
+   "p": "ˌsmel ə ˈræt",
+   "m": "olerse algo raro",
+   "x": "When he offered me the watch so cheaply, I began to [smell a rat].",
+   "i": "suspect something dishonest",
+   "c": [
+    0.2,
+    4.76
+   ]
+  },
+  {
+   "e": "draw a blank",
+   "p": "ˌdrɔː ə ˈblæŋk",
+   "m": "no conseguir averiguar nada",
+   "x": "They searched the house, only to [draw a blank].",
+   "i": "find nothing at all",
+   "c": [
+    5.21,
+    9.2
+   ]
+  },
+  {
+   "e": "in all likelihood",
+   "p": "ɪn ˌɔːl ˈlaɪklihʊd",
+   "m": "con toda probabilidad",
+   "x": "[In all likelihood], he's forgotten.",
+   "i": "very probably",
+   "c": [
+    9.65,
+    13.81
+   ]
+  },
+  {
+   "e": "beyond doubt",
+   "p": "bɪˌjɒnd ˈdaʊt",
+   "m": "sin lugar a dudas",
+   "x": "The test proved it [beyond doubt].",
+   "i": "with complete certainty",
+   "c": [
+    14.26,
+    17.79
+   ]
+  },
+  {
+   "e": "none the wiser",
+   "p": "ˌnʌn ðə ˈwaɪzə",
+   "m": "tan en blanco como antes",
+   "x": "He explained it twice, but I'm still [none the wiser].",
+   "i": "as confused as before",
+   "c": [
+    18.24,
+    23.38
+   ]
+  },
+  {
+   "e": "it doesn't add up",
+   "p": "ɪt ˌdʌznt æd ˈʌp",
+   "m": "no cuadra",
+   "x": "He says he was at home, but [it doesn't add up].",
+   "i": "his story isn't logical",
+   "a": [
+    "it does not add up"
+   ],
+   "c": [
+    23.83,
+    28.35
+   ]
+  },
+  {
+   "e": "have a hunch",
+   "p": "ˌhæv ə ˈhʌntʃ",
+   "m": "tener una corazonada",
+   "x": "I [have a hunch] that she knows.",
+   "i": "feel, without any proof,",
+   "c": [
+    28.8,
+    31.68
+   ]
+  },
+  {
+   "e": "leave no trace",
+   "p": "ˌliːv nəʊ ˈtreɪs",
+   "m": "no dejar rastro",
+   "x": "Good thieves [leave no trace].",
+   "i": "don't leave any signs behind",
+   "c": [
+    32.13,
+    35.75
+   ]
+  },
+  {
+   "e": "a dead end",
+   "p": "ə ˌded ˈend",
+   "m": "un callejón sin salida",
+   "x": "The investigation has reached [a dead end].",
+   "i": "a point where it can't continue",
+   "c": [
+    36.2,
+    39.84
+   ]
+  },
+  {
+   "e": "catch red-handed",
+   "p": "ˌkætʃ ˌred ˈhændɪd",
+   "m": "pillar con las manos en la masa",
+   "x": "They wanted to [catch red-handed] whoever was stealing the biscuits.",
+   "i": "find, in the middle of the crime,",
+   "c": [
+    40.29,
+    45.6
+   ]
+  },
+  {
+   "e": "for no apparent reason",
+   "p": "fə ˌnəʊ əˌpærənt ˈriːzn",
+   "m": "sin motivo aparente",
+   "x": "She left [for no apparent reason].",
+   "i": "and nobody could see why",
+   "c": [
+    46.05,
+    49.72
+   ]
+  },
+  {
+   "e": "give the game away",
+   "p": "ˌɡɪv ðə ˈɡeɪm əˌweɪ",
+   "m": "descubrir el pastel",
+   "x": "Don't smile, or you'll [give the game away].",
+   "i": "reveal our secret",
+   "c": [
+    50.17,
+    54.32
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is your idea for a movie?",
+  "who": "Lilit, de Armenia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-040-Lilit-Movie-Idea.htm",
+  "embed": "https://player.vimeo.com/video/744882956?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What type of film does Lilit imagine?",
+    "o": [
+     "One that seems to be a horror film",
+     "A romantic comedy with music",
+     "A documentary about cinema",
+     "A historical drama in Armenia"
+    ],
+    "w": "Parece de terror, pero en realidad es de suspense."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What would make people feel afraid?",
+    "o": [
+     "The background music",
+     "The dark images",
+     "The violent scenes",
+     "The strange voices"
+    ],
+    "w": "Música inquietante de fondo todo el tiempo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What actually happens in the film?",
+    "o": [
+     "Nothing at all",
+     "A crime is solved",
+     "Everybody escapes",
+     "A ghost appears"
+    ],
+    "w": "No pasa nada: el público se queda pensando."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What would the title be?",
+    "o": [
+     "Suspense",
+     "Shock",
+     "Silence",
+     "Horror"
+    ],
+    "w": "Se llamaría Suspense."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "The film leaves the audience “hanging”. That means that they are…",
+    "o": [
+     "left without an answer",
+     "very relaxed",
+     "asked to leave",
+     "made to laugh"
+    ],
+    "w": "Leave somebody hanging = dejar en vilo."
+   }
+  ]
+ }
+}

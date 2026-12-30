@@ -1,0 +1,109 @@
+{
+ "id": "u107",
+ "topic": "Challenge: popular science texts close to C1",
+ "who": "Carla, from South Africa, about 2 minutes",
+ "theory": [
+  {
+   "t": "Reading science: facts, hypotheses and opinions",
+   "p": "Fact: Researchers found that… Hypothesis: It may be that…, One possible explanation is… Opinion: It is worrying that… The verbs tell you how certain it is: show, suggest, claim.",
+   "w": "Reading suggest as prove ✗. Suggest = point to something with no proof."
+  },
+  {
+   "t": "Long sentences: finding the skeleton",
+   "p": "First find the subject and the main verb; the rest are additions between commas, relative clauses or participles. The birds, tagged in May by a team from Oslo, returned.",
+   "w": "Taking studied as the main verb ✗. It is a participle: that were studied."
+  },
+  {
+   "t": "Nominalisation and passive: the scientific tone",
+   "p": "People discovered it → its discovery. We measured it → It was measured. With a preposition: the discovery of, a rise in, research into.",
+   "w": "the discover of the fossil ✗. A noun: the discovery."
+  },
+  {
+   "t": "Relating ideas in an academic text",
+   "p": "Whereas and while contrast; thus and hence conclude; provided that sets a condition; the more… the more… links two changes. This, that and such refer back.",
+   "w": "Not knowing what this refers to ✗. Always look at the previous sentence."
+  }
+ ],
+ "grammar": [
+  "Suggest points to something; it doesn't prove it.",
+  "Participle = that were tagged.",
+  "After the, a noun.",
+  "Contrast: whereas.",
+  [
+   "Past passive.",
+   "Use was discovered."
+  ],
+  [
+   "Reduced relative: studied by.",
+   "Take out which were."
+  ],
+  [
+   "A rise in + what goes up.",
+   "A two-letter preposition."
+  ],
+  [
+   "The less…, the less…",
+   "Repeat the less."
+  ],
+  [
+   "Subject + are thought to.",
+   "Use are thought to."
+  ],
+  [
+   "May have + participle.",
+   "Use may have."
+  ],
+  [
+   "Having + participle.",
+   "Use measured."
+  ],
+  [
+   "Rise (verb) → a rise in (noun).",
+   "Continue with in."
+  ]
+ ],
+ "reading": [
+  "“More recent work suggests that it is nothing of the kind.”",
+  "“Almonds with almonds and hazelnuts with hazelnuts.”",
+  [
+   "Frequent: “a frequent occurrence”.",
+   "It is an adjective."
+  ],
+  [
+   "Unwise: “It may be unwise to draw a moral”.",
+   "It begins with un-."
+  ],
+  "What is forgotten may be “growing”, like the nuts."
+ ],
+ "listening": [
+  "“Why is the sky dark at night?”",
+  "“That the universe had a beginning.”",
+  [
+   "“The writer of horror stories?”",
+   "They make you afraid."
+  ],
+  "He wasn't a scientist, but “he had looked up and wondered”.",
+  "“It's how it starts”: being puzzled is the beginning."
+ ],
+ "video": [
+  "Nobody knows enough to say it definitively.",
+  "The operators who used to reroute calls.",
+  "The jobs became obsolete, but people still need to contact each other.",
+  "They'll exist in some form, with lots of changes.",
+  "Obsolete = out of use."
+ ],
+ "vocab": [
+  "something produced without intending it",
+  "not at all what was said",
+  "learn about new ideas",
+  "the piece that completes an explanation",
+  "an idea worth considering",
+  "be getting close to the answer",
+  "without planning it",
+  "seeing with no telescope or microscope",
+  "a practical rule that isn't exact",
+  "in the process of becoming something",
+  "still be good after many years",
+  "carry something along when leaving"
+ ]
+}

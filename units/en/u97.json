@@ -1,0 +1,103 @@
+{
+ "id": "u97",
+ "topic": "Challenge: first inversions and mixed conditionals",
+ "who": "Ahmed, from Egypt, about 2 minutes",
+ "theory": [
+  {
+   "t": "First inversions",
+   "p": "Never, rarely, not only, no sooner, only when at the beginning change the order: auxiliary + subject. They sound formal or dramatic.",
+   "w": "Never she had felt so free ✗. Invert: Never had she felt."
+  },
+  {
+   "t": "Mixed conditionals",
+   "p": "Past → present: If I had taken the job, I'd be in Oslo now. Present → past: If I were braver, I'd have said yes.",
+   "w": "If I took the job last year, I'd be in Oslo ✗. Past cause: had taken."
+  },
+  {
+   "t": "Conditionals with no if",
+   "p": "Formal, with inversion: Had I known (= If I had known); Were I to refuse (= If I refused); Should you need help (= If you need). Also otherwise and but for.",
+   "w": "Had I knew ✗. Participle: Had I known."
+  },
+  {
+   "t": "Participles to shorten sentences",
+   "p": "Because I was tired, I left → Being tired, I left. After he had eaten, he slept → Having eaten, he slept. The subject must be the same.",
+   "w": "Being tired, the bed looked wonderful ✗ (was the bed tired?)."
+  }
+ ],
+ "grammar": [
+  "Never + auxiliary + subject.",
+  "Result now: would + verb.",
+  "Should you need = if you need.",
+  "Earlier action: having + participle.",
+  [
+   "Only when… + did + subject.",
+   "Use did."
+  ],
+  [
+   "A permanent quality: if + past.",
+   "She is always like that: past simple."
+  ],
+  "Otherwise = if not.",
+  [
+   "Not + -ing for the reason.",
+   "Not goes first."
+  ],
+  [
+   "Had + subject + participle.",
+   "Continue with I known."
+  ],
+  [
+   "Not only + does + subject.",
+   "Use does."
+  ],
+  [
+   "Result now: wouldn't take.",
+   "Don't use have taken."
+  ],
+  [
+   "Being + adjective for the reason.",
+   "Take out because and she."
+  ]
+ ],
+ "reading": [
+  "“Forgot to abolish the examination.”",
+  "“Had she known about the month”: a month alone on a rock.",
+  "She always wrote “sea, grey”, and it wasn't true.",
+  [
+   "Withdraw: “it would be rude to withdraw”.",
+   "It comes after to."
+  ],
+  "He writes what he had always crossed out: “Just this once”."
+ ],
+ "listening": [
+  "“Do you live here?” “I repair it.”",
+  "“My tools are in the van.”",
+  [
+   "“Sixth floor. Harlow and Finch.”",
+   "It is an ordinal number."
+  ],
+  "“I'm just not screaming.” “That's all calm is.”",
+  "“The interview started when the doors closed.”"
+ ],
+ "video": [
+  "Being thankful for what we have.",
+  "That the people we care about are healthy.",
+  "Do our best to influence the outcome, and make that the goal.",
+  "As an ignorant 24-year-old, he says with humour.",
+  "Outcome = result."
+ ],
+ "vocab": [
+  "if you happen to require",
+  "if something happens",
+  "if somebody or something didn't exist",
+  "be very close to something, usually bad",
+  "very near",
+  "try very hard to get something",
+  "be the best except for one",
+  "stop a problem at the beginning",
+  "be useful",
+  "immediately, with no hesitation",
+  "not have done something so far",
+  "a difficult problem or person"
+ ]
+}

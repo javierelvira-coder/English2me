@@ -1,0 +1,601 @@
+{
+ "id": "u76",
+ "title": "Which is why…",
+ "topic": "Relativas, conectores y énfasis",
+ "theory": [
+  {
+   "t": "Which para comentar toda la frase",
+   "p": "Coma + which se refiere a todo lo anterior: He was late, which annoyed me. Which is why… = y por eso. No se usa what ni that.",
+   "x": [
+    "She never studies, which is why she fails.",
+    "It rained all day, which was a pity."
+   ],
+   "w": "He was late, what annoyed me ✗. Se dice: which annoyed me."
+  },
+  {
+   "t": "Whom, whose y preposición + which",
+   "p": "Formal: the person to whom I spoke, the house in which he lived. Informal: the person I spoke to. Con cantidades: some of whom, most of which.",
+   "x": [
+    "I have two brothers, both of whom live abroad.",
+    "He wrote ten books, most of which are terrible."
+   ],
+   "w": "I have two brothers, both of them live abroad ✗ (dos frases con coma). Se dice: both of whom."
+  },
+  {
+   "t": "Énfasis: What… is, It is… that",
+   "p": "Para destacar una parte: What I like is the ending. = Lo que me gusta es el final. It was Ana who called. = Fue Ana quien llamó. Con do: I do like it!",
+   "x": [
+    "What surprised me was the price.",
+    "It was in Rome that they met."
+   ],
+   "w": "That I like is the ending ✗. Se dice: What I like is the ending."
+  },
+  {
+   "t": "Conectores de contraste y consecuencia",
+   "p": "Contraste: despite o in spite of + nombre o -ing; whereas + frase; nevertheless, entre pausas. Consecuencia: therefore, as a result; so… that y such a… that.",
+   "x": [
+    "It was such a good film that I saw it twice.",
+    "She's shy, whereas her sister is loud."
+   ],
+   "w": "It was so good film that… ✗. Con adjetivo + nombre: such a good film that…"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The show was cancelled, ___ disappointed everyone.",
+   "o": [
+    "which",
+    "what",
+    "that",
+    "it"
+   ],
+   "w": "Coma + which para toda la frase.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She has three children, all of ___ are actors.",
+   "o": [
+    "whom",
+    "them",
+    "who",
+    "which"
+   ],
+   "w": "Personas con all of: whom.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "___ I love about this series is the music.",
+   "o": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "w": "What I love… is.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It was ___ boring film that I fell asleep.",
+   "o": [
+    "such a",
+    "so",
+    "so a",
+    "such"
+   ],
+   "w": "Such a + adjetivo + nombre.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He grew up by the sea, ___ is why he loves fish.",
+   "a": [
+    "which"
+   ],
+   "w": "Which is why = y por eso.",
+   "h": "No es what.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The people with ___ I work are very friendly.",
+   "a": [
+    "whom"
+   ],
+   "w": "Preposición + whom (formal).",
+   "h": "Detrás de una preposición no se usa who.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "I enjoy comedies, ___ my brother prefers horror films.",
+   "o": [
+    "whereas",
+    "despite",
+    "therefore",
+    "in spite"
+   ],
+   "w": "Whereas + frase: contraste.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“You don't like my cooking.” “I ___ like it! I'm just not hungry.”",
+   "o": [
+    "do",
+    "am",
+    "have",
+    "so"
+   ],
+   "w": "Do + verbo para dar énfasis.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Marta wrote the script. (it)",
+   "st": "It",
+   "a": [
+    "was marta who wrote the script",
+    "was marta that wrote the script"
+   ],
+   "w": "It was… who + verbo.",
+   "h": "Usa was… who.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I need a holiday. (what)",
+   "st": "What I",
+   "a": [
+    "need is a holiday"
+   ],
+   "w": "What I need is…",
+   "h": "Usa need is.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The book was so good that I read it twice. (such)",
+   "st": "It was",
+   "a": [
+    "such a good book that i read it twice"
+   ],
+   "w": "Such a + adjetivo + nombre + that.",
+   "h": "Sigue con such a good.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Although the tickets were expensive, we went. (despite)",
+   "st": "Despite",
+   "a": [
+    "the expensive tickets, we went",
+    "the tickets being expensive, we went",
+    "the expensive tickets we went",
+    "the price of the tickets, we went"
+   ],
+   "w": "Despite + nombre o -ing.",
+   "h": "Empieza por the.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "In praise of the boring scene",
+  "text": [
+   "There is a scene in the third episode of The Long Ferry in which a woman peels an orange. Nothing else happens. She peels it slowly, in one piece, and looks at the sea, and it takes two minutes and forty seconds, which in television is roughly the length of the Middle Ages. When the series came out, nearly a quarter of the audience left at that precise moment. Those who stayed, however, have never stopped talking about it.",
+   "Its director, Mateja Kos, had been warned. The producers, most of whom had wanted a car chase, sent her a graph showing the exact second at which viewers get bored. “What they didn't understand,” she says, “is that boredom is where people start to think.” In the scene, she claims, you suddenly notice that the woman is wearing two watches. It is the watches that explain the whole story, and no character ever mentions them, which is why half of those who left early later wrote to ask what the ending meant.",
+   "Not everyone is convinced. Critic Hal Brody called the scene “a brave attempt to film nothing”, whereas his own teenage daughter has watched it eleven times. The orange has nevertheless become something of a celebrity. There is a café in Zagreb where you may only order one if you agree to peel it in silence, and fans hold an annual competition, the record for which currently stands at nineteen minutes.",
+   "What interests me about all this isn't the orange. It's that we have become so used to being entertained every four seconds that two quiet minutes feel like an insult. I do understand the people who left; I was one of them. It was my mother, with whom I was watching, who called me back from the kitchen. “Come here,” she said. “You're missing it.” “Missing what?” I asked. “I don't know yet,” she said, and she patted the sofa."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happened when the orange scene was first shown?",
+    "o": [
+     "Many viewers stopped watching.",
+     "The producers cancelled the series.",
+     "Critics praised it unanimously.",
+     "People complained about the sea."
+    ],
+    "w": "“Nearly a quarter of the audience left at that precise moment.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why is the scene important for the plot?",
+    "o": [
+     "It contains a detail that explains everything.",
+     "It is the only one in which the woman speaks.",
+     "It shows how the car chase begins.",
+     "It introduces a new main character."
+    ],
+    "w": "“It is the watches that explain the whole story.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the writer's attitude to the phrase “the length of the Middle Ages”?",
+    "o": [
+     "It's a joking exaggeration.",
+     "It's an exact comparison.",
+     "It's a criticism of history.",
+     "It's a quote from Kos."
+    ],
+    "w": "Es una exageración: para la televisión, casi 3 minutos es una eternidad."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “happening once every year”.",
+    "a": [
+     "annual"
+    ],
+    "w": "Annual = anual: “an annual competition”.",
+    "h": "Es un adjetivo."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the writer's mother represent in the last paragraph?",
+    "o": [
+     "Patience and curiosity",
+     "Boredom and confusion",
+     "Lack of respect for television",
+     "Knowledge of cinema history"
+    ],
+    "w": "No sabe qué viene, pero quiere quedarse a verlo: “I don't know yet”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The spoiler",
+  "lines": [
+   [
+    "m",
+    "Whatever you do, don't tell me how it ends. I'm on episode six."
+   ],
+   [
+    "f",
+    "I won't. Although you do know who the gardener is, don't you?"
+   ],
+   [
+    "m",
+    "What gardener?"
+   ],
+   [
+    "f",
+    "Nothing. Forget I spoke."
+   ],
+   [
+    "m",
+    "There hasn't been a gardener in six episodes! Which means he's going to be important."
+   ],
+   [
+    "f",
+    "Or she."
+   ],
+   [
+    "m",
+    "Priya!"
+   ],
+   [
+    "f",
+    "Sorry! It's such a good twist that I can't keep it in. What I'll say is this: watch the shoes."
+   ],
+   [
+    "m",
+    "The shoes. Right. You realise I'm going to spend the next four hours looking at people's feet."
+   ],
+   [
+    "f",
+    "Which is exactly what the director wants."
+   ],
+   [
+    "m",
+    "Last time you told me to watch the clock, and the clock had nothing to do with it."
+   ],
+   [
+    "f",
+    "That was a joke. It was your face that I was enjoying."
+   ],
+   [
+    "m",
+    "This is why I watch things alone."
+   ],
+   [
+    "f",
+    "You called me, Sam. Twice."
+   ],
+   [
+    "m",
+    "Because I'm scared! There's a noise in the cellar and the detective is going down without a torch."
+   ],
+   [
+    "f",
+    "Then sit down and hold the phone. I'll stay on the line."
+   ],
+   [
+    "m",
+    "Thanks. Wait… she's just taken her shoes off. Priya? Why has she taken her shoes off?"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which episode is Sam watching?",
+    "o": [
+     "The sixth",
+     "The fourth",
+     "The second",
+     "The last"
+    ],
+    "w": "“I'm on episode six.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Priya reveal by accident?",
+    "o": [
+     "The existence of a gardener",
+     "The name of the director",
+     "The end of the last episode",
+     "The place where the clock is"
+    ],
+    "w": "“You do know who the gardener is, don't you?”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Priya tells Sam to watch the ___.",
+    "a": [
+     "shoes"
+    ],
+    "w": "“Watch the shoes.”",
+    "h": "Se llevan en los pies."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did Sam call Priya?",
+    "o": [
+     "He was frightened.",
+     "He was bored.",
+     "He hadn't understood the plot.",
+     "He wanted to know the ending."
+    ],
+    "w": "“Because I'm scared!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What do we learn about their friendship?",
+    "o": [
+     "She teases him, but she's there when he needs her.",
+     "They argue so much that they rarely watch series.",
+     "He only calls her when he has finished a series.",
+     "She doesn't like the same programmes as he does."
+    ],
+    "w": "Se ríe de él, pero se queda: “I'll stay on the line”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "which is why",
+   "p": "ˌwɪtʃ ɪz ˈwaɪ",
+   "m": "y por eso",
+   "x": "I overslept, [which is why] I'm late.",
+   "i": "and that's the reason",
+   "c": [
+    0.2,
+    4.49
+   ]
+  },
+  {
+   "e": "such a shame",
+   "p": "ˌsʌtʃ ə ˈʃeɪm",
+   "m": "una verdadera lástima",
+   "x": "It's [such a shame] that you can't come.",
+   "i": "so sad",
+   "c": [
+    4.94,
+    8.43
+   ]
+  },
+  {
+   "e": "plot twist",
+   "p": "ˈplɒt twɪst",
+   "m": "giro de guion",
+   "x": "I didn't expect that [plot twist].",
+   "i": "surprising change in the story",
+   "c": [
+    8.88,
+    12.24
+   ]
+  },
+  {
+   "e": "binge-watch",
+   "p": "ˈbɪndʒ wɒtʃ",
+   "m": "ver capítulos de un tirón",
+   "x": "We're going to [binge-watch] the whole season.",
+   "i": "watch, in one weekend,",
+   "c": [
+    12.69,
+    16.38
+   ]
+  },
+  {
+   "e": "be glued to",
+   "p": "bi ˈɡluːd tə",
+   "m": "estar pegado a",
+   "x": "He can [be glued to] a screen for hours.",
+   "i": "look without a break at",
+   "c": [
+    16.83,
+    20.27
+   ]
+  },
+  {
+   "e": "leave a lot to be desired",
+   "p": "ˌliːv ə ˌlɒt tə bi dɪˈzaɪəd",
+   "m": "dejar mucho que desear",
+   "x": "The acting may [leave a lot to be desired], but the story is great.",
+   "i": "be rather bad",
+   "c": [
+    20.72,
+    26.78
+   ]
+  },
+  {
+   "e": "steal the show",
+   "p": "ˌstiːl ðə ˈʃəʊ",
+   "m": "llevarse todo el protagonismo",
+   "x": "The dog will [steal the show].",
+   "i": "get more attention than the actors",
+   "c": [
+    27.23,
+    30.52
+   ]
+  },
+  {
+   "e": "be over the top",
+   "p": "bi ˌəʊvə ðə ˈtɒp",
+   "m": "ser exagerado",
+   "x": "Isn't it a bit loud? It mustn't [be over the top].",
+   "i": "be too extreme",
+   "c": [
+    30.97,
+    36.26
+   ]
+  },
+  {
+   "e": "live up to expectations",
+   "p": "lɪv ˌʌp tu ˌekspekˈteɪʃnz",
+   "m": "estar a la altura de lo esperado",
+   "x": "The sequel didn't [live up to expectations].",
+   "i": "turn out as good as we'd hoped",
+   "c": [
+    36.71,
+    41.38
+   ]
+  },
+  {
+   "e": "long-awaited",
+   "p": "ˌlɒŋ əˈweɪtɪd",
+   "m": "muy esperado",
+   "x": "The [long-awaited] second season is here.",
+   "i": "eagerly expected",
+   "c": [
+    41.83,
+    45.96
+   ]
+  },
+  {
+   "e": "get the gist",
+   "p": "ˌɡet ðə ˈdʒɪst",
+   "m": "captar la idea general",
+   "x": "I missed some words, but I [get the gist].",
+   "i": "understand the main idea",
+   "c": [
+    46.41,
+    50.11
+   ]
+  },
+  {
+   "e": "a matter of taste",
+   "p": "ə ˌmætər əv ˈteɪst",
+   "m": "cuestión de gustos",
+   "x": "Whether it's funny is [a matter of taste].",
+   "i": "something each person decides",
+   "c": [
+    50.56,
+    54.99
+   ]
+  }
+ ],
+ "video": {
+  "title": "What types of TV shows do you like and dislike?",
+  "who": "Eulices, de Costa Rica, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B2INT/B2-041-Eullices-TV.htm",
+  "embed": "https://player.vimeo.com/video/782001468?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What types of programmes does Eulices like most?",
+    "o": [
+     "Science documentaries and crime shows",
+     "Romantic dramas and comedies",
+     "Cooking and travel programmes",
+     "Sports and game shows"
+    ],
+    "w": "Documentales de ciencia y series policiacas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Eulices like documentaries?",
+    "o": [
+     "You can learn a lot from them.",
+     "They are shorter than series.",
+     "They help you to relax.",
+     "They are easy to find."
+    ],
+    "w": "Siempre muestran algo interesante y se aprende."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What's the problem with dramas about relationships?",
+    "o": [
+     "They don't hold Eulices's interest.",
+     "They are too violent for Eulices.",
+     "They have too many characters.",
+     "They are always very old."
+    ],
+    "w": "Demasiadas escenas de llanto: no mantienen su interés."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Eulices enjoy a drama?",
+    "o": [
+     "When it's mixed with police, history or politics",
+     "When it's based on a famous romantic novel",
+     "When it has only one or two episodes",
+     "When somebody cries at the end"
+    ],
+    "w": "Si es policiaco, histórico o político, sí."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“I give them a shot” means…",
+    "o": [
+     "I try them",
+     "I hate them",
+     "I record them",
+     "I recommend them"
+    ],
+    "w": "Give something a shot = darle una oportunidad."
+   }
+  ]
+ }
+}

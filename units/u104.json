@@ -1,0 +1,615 @@
+{
+ "id": "u104",
+ "title": "The exchange student",
+ "topic": "Situación: recibir a un estudiante de intercambio",
+ "theory": [
+  {
+   "t": "Dar la bienvenida y romper el hielo",
+   "p": "How was your flight? You must be tired. Make yourself at home. Have you eaten? Preguntas abiertas para que hable: What's your town like?",
+   "x": [
+    "Welcome! How was the journey?",
+    "What's your school like?"
+   ],
+   "w": "How is your town? ✗ (parece que pregunta por su salud). Para describir: What's your town like?"
+  },
+  {
+   "t": "Explicar costumbres",
+   "p": "We usually… We tend to have dinner at nine. It's normal to… You're supposed to… (es lo que se espera). You don't have to…",
+   "x": [
+    "You're supposed to say hello with two kisses, but you don't have to."
+   ],
+   "w": "You suppose to wait ✗. Se dice: You're supposed to wait."
+  },
+  {
+   "t": "Ofrecer, sugerir y preguntar preferencias",
+   "p": "Would you like…? Would you rather + verbo… or…? Do you fancy + -ing? We could + verbo. If you want, we can…",
+   "x": [
+    "Would you rather go out or stay in?",
+    "Do you fancy going to the beach?"
+   ],
+   "w": "Would you rather to stay? ✗. Sin to: Would you rather stay?"
+  },
+  {
+   "t": "Cuando no se entienden",
+   "p": "Sorry, I didn't catch that. What do you mean by…? How do you say… in English? It's a kind of… It's something you use for + -ing.",
+   "x": [
+    "Churros? They're a kind of long doughnut. You eat them with chocolate."
+   ],
+   "w": "It's for to open bottles ✗. Se dice: It's for opening bottles."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“What's your village ___?” “It's small and quiet.”",
+   "o": [
+    "like",
+    "as",
+    "how",
+    "look"
+   ],
+   "w": "What's it like? pide una descripción.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Do you fancy ___ to the cinema?",
+   "o": [
+    "going",
+    "to go",
+    "go",
+    "to going"
+   ],
+   "w": "Fancy + -ing.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You're ___ to take off your shoes here.",
+   "o": [
+    "supposed",
+    "suppose",
+    "supposing",
+    "suppose that"
+   ],
+   "w": "Be supposed to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's a kind ___ cold tomato soup.",
+   "o": [
+    "of",
+    "from",
+    "to",
+    "with"
+   ],
+   "w": "A kind of = una especie de.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Would you rather ___ (watch) a film or go for a walk?",
+   "a": [
+    "watch"
+   ],
+   "w": "Would rather + verbo sin to.",
+   "h": "No lleva to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It's a thing for ___ (cut) paper.",
+   "a": [
+    "cutting"
+   ],
+   "w": "For + -ing para decir para qué sirve.",
+   "h": "Lleva -ing.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You've travelled for ten hours. You ___ be exhausted!",
+   "o": [
+    "must",
+    "can't",
+    "mustn't",
+    "have"
+   ],
+   "w": "Deducción: must.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We tend ___ (have) lunch at two.",
+   "a": [
+    "to have"
+   ],
+   "w": "Tend to + verbo.",
+   "h": "Lleva to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Tell me about your school. (like)",
+   "st": "What's",
+   "a": [
+    "your school like",
+    "your school like?"
+   ],
+   "w": "What's … like?",
+   "h": "Like va al final.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Let's go swimming. (fancy)",
+   "st": "Do you",
+   "a": [
+    "fancy going swimming",
+    "fancy swimming"
+   ],
+   "w": "Fancy + -ing.",
+   "h": "Usa fancy.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "People expect you to arrive on time. (supposed)",
+   "st": "You're",
+   "a": [
+    "supposed to arrive on time"
+   ],
+   "w": "Be supposed to.",
+   "h": "Usa supposed to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't understand what you said. (catch)",
+   "st": "Sorry, I didn't",
+   "a": [
+    "catch that",
+    "catch what you said"
+   ],
+   "w": "Didn't catch that = no lo he oído bien.",
+   "h": "Usa catch.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "Two weeks with a silent guest",
+  "text": [
+   "We had prepared everything for Lauri. My mother had cooked for three days, my father had learned to say “good morning” in Finnish, and I had made a list of questions, so that there wouldn't be any silences. He got off the plane with a small rucksack, shook my hand and said, “Hello.” That was all he said until Wednesday.",
+   "I was sure that he hated us. At dinner, my family talks all at once, with our hands and with our mouths full, and Lauri just looked from one to another, as if he were watching tennis. I asked him whether he was homesick. “No,” he said. I asked if he would rather eat something else. “No,” he said, and took a third piece of tortilla.",
+   "On Thursday it rained, and we stayed at home. I had run out of questions, so I sat by the window and, for once, I kept my mouth shut. After ten minutes, Lauri said, “This is nice.” Then he explained that in his country silence isn't empty. It's something you can share. “When you asked me so many things,” he said, “I thought you were worried about something.” I laughed so loudly that my grandmother came to see what had happened.",
+   "After that, we took turns. An hour of noise, an hour of quiet. He taught me to skip stones on the river without talking, and I taught him to interrupt people, which he found terribly difficult. At the airport, my whole family was crying and shouting advice. Lauri waited politely. Then, right in the middle of my mother's sentence, he interrupted her. “Thank you,” he said, “I'm going to miss this noise.” She has told the story to everybody in the street."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What had the writer prepared before Lauri arrived?",
+    "o": [
+     "A list of questions",
+     "A Finnish dinner",
+     "A game of tennis",
+     "A rucksack"
+    ],
+    "w": "“I had made a list of questions.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the writer think that Lauri was unhappy?",
+    "o": [
+     "He hardly spoke.",
+     "He didn't eat anything.",
+     "He cried at night.",
+     "He wanted to go home."
+    ],
+    "w": "Dijo “Hello” y nada más “until Wednesday”."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Lauri think about all the questions?",
+    "o": [
+     "That something was worrying the writer",
+     "That they were very interesting",
+     "That the writer wanted to learn Finnish",
+     "That they were a kind of game"
+    ],
+    "w": "“I thought you were worried about something.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “sad because you are far from your home”.",
+    "a": [
+     "homesick"
+    ],
+    "w": "Homesick = con nostalgia de casa.",
+    "h": "Palabra compuesta con home."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why was the mother so happy at the airport?",
+    "o": [
+     "Lauri had learned to behave like one of the family.",
+     "Lauri had promised to come back the next summer.",
+     "Lauri had finally stopped making so much noise.",
+     "Lauri had thanked her for the food in Spanish."
+    ],
+    "w": "La interrumpió, como hacen ellos: eso le costaba mucho."
+   }
+  ]
+ },
+ "listening": {
+  "title": "What's a brasero?",
+  "lines": [
+   [
+    "m",
+    "Hi, you must be Freya! How was your flight?"
+   ],
+   [
+    "f",
+    "Long, thanks. I've brought you some liquorice. It's salty."
+   ],
+   [
+    "m",
+    "Salty? Oh. Thank you! Come and sit at the table. Put your legs under the cloth."
+   ],
+   [
+    "f",
+    "Under the… oh, it's warm! What is that?"
+   ],
+   [
+    "m",
+    "It's a brasero. It's a kind of heater that we put under the table."
+   ],
+   [
+    "f",
+    "That's brilliant! Why doesn't everybody have one?"
+   ],
+   [
+    "m",
+    "No idea. Would you rather have dinner now or rest a bit?"
+   ],
+   [
+    "f",
+    "What time is it?"
+   ],
+   [
+    "m",
+    "Half past nine."
+   ],
+   [
+    "f",
+    "Then I've already missed dinner!"
+   ],
+   [
+    "m",
+    "No, no. We're having it in half an hour."
+   ],
+   [
+    "f",
+    "At ten? When do you sleep?"
+   ],
+   [
+    "m",
+    "We tend to go to bed at about midnight. You don't have to, of course."
+   ],
+   [
+    "f",
+    "And what are we having?"
+   ],
+   [
+    "m",
+    "Croquettes. They're a sort of small, soft… you'll see. You're supposed to say that my grandma's are the best in the world."
+   ],
+   [
+    "f",
+    "And are they?"
+   ],
+   [
+    "m",
+    "Freya, she's standing behind you. Be careful what you say."
+   ],
+   [
+    "f",
+    "They're the best in the world!"
+   ],
+   [
+    "m",
+    "You haven't tried them yet."
+   ],
+   [
+    "f",
+    "I'm a quick learner."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What has Freya brought?",
+    "o": [
+     "Salty sweets",
+     "Warm clothes",
+     "A small heater",
+     "Some croquettes"
+    ],
+    "w": "“I've brought you some liquorice. It's salty.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is a brasero?",
+    "o": [
+     "A heater under the table",
+     "A type of soup",
+     "A thick tablecloth",
+     "A late dinner"
+    ],
+    "w": "“It's a kind of heater that we put under the table.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "They're having dinner at ___ o'clock.",
+    "a": [
+     "ten",
+     "10"
+    ],
+    "w": "Son las nueve y media y cenan “in half an hour”.",
+    "h": "Suma media hora."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What are guests supposed to say about the croquettes?",
+    "o": [
+     "That they're the best in the world",
+     "That they're too hot to eat",
+     "That they need more salt",
+     "That they'd like the recipe"
+    ],
+    "w": "“My grandma's are the best in the world.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why does Freya praise the croquettes before trying them?",
+    "o": [
+     "The grandmother is listening.",
+     "She has eaten them before.",
+     "She is very hungry.",
+     "She can smell them already."
+    ],
+    "w": "“She's standing behind you.”"
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "pick somebody up",
+   "p": "ˌpɪk ˌsʌmbədi ˈʌp",
+   "m": "recoger a alguien",
+   "x": "Can Dad [pick somebody up] at the airport tonight?",
+   "i": "collect a friend of mine",
+   "c": [
+    0.2,
+    4.69
+   ]
+  },
+  {
+   "e": "show somebody around",
+   "p": "ˌʃəʊ ˌsʌmbədi əˈraʊnd",
+   "m": "enseñar el lugar a alguien",
+   "x": "It's fun to [show somebody around] your town.",
+   "i": "walk with a visitor through",
+   "c": [
+    5.14,
+    10.31
+   ]
+  },
+  {
+   "e": "would rather",
+   "p": "wʊd ˈrɑːðə",
+   "m": "preferir",
+   "x": "I [would rather] stay at home tonight.",
+   "i": "think it's better to",
+   "a": [
+    "'d rather"
+   ],
+   "c": [
+    10.76,
+    14.32
+   ]
+  },
+  {
+   "e": "do you fancy",
+   "p": "də ju ˈfænsi",
+   "m": "¿te apetece…?",
+   "x": "[Do you fancy] a hot chocolate?",
+   "i": "Would you like",
+   "c": [
+    14.77,
+    18.37
+   ]
+  },
+  {
+   "e": "it's a kind of",
+   "p": "ɪts ə ˈkaɪnd əv",
+   "m": "es una especie de",
+   "x": "[It's a kind of] fish soup.",
+   "i": "You could call it a",
+   "a": [
+    "it is a kind of"
+   ],
+   "c": [
+    18.82,
+    21.98
+   ]
+  },
+  {
+   "e": "get to know each other",
+   "p": "ɡet tə ˈnəʊ iːtʃ ˌʌðə",
+   "m": "conocerse",
+   "x": "Games help people to [get to know each other].",
+   "i": "become friends",
+   "c": [
+    22.43,
+    26.87
+   ]
+  },
+  {
+   "e": "be shy",
+   "p": "bi ˈʃaɪ",
+   "m": "ser tímido",
+   "x": "Don't [be shy]: ask what you want!",
+   "i": "be afraid to talk",
+   "c": [
+    27.32,
+    30.54
+   ]
+  },
+  {
+   "e": "have nothing in common",
+   "p": "hæv ˌnʌθɪŋ ɪn ˈkɒmən",
+   "m": "no tener nada en común",
+   "x": "They [have nothing in common], but they're friends.",
+   "i": "like completely different things",
+   "c": [
+    30.99,
+    36.14
+   ]
+  },
+  {
+   "e": "local food",
+   "p": "ˌləʊkl ˈfuːd",
+   "m": "comida típica del lugar",
+   "x": "You must try the [local food].",
+   "i": "dishes from this area",
+   "c": [
+    36.59,
+    40.15
+   ]
+  },
+  {
+   "e": "say goodbye",
+   "p": "ˌseɪ ɡʊdˈbaɪ",
+   "m": "despedirse",
+   "x": "I hate to [say goodbye] at airports.",
+   "i": "leave my friends",
+   "c": [
+    40.6,
+    44.82
+   ]
+  },
+  {
+   "e": "do as you like",
+   "p": "ˌduː əz ju ˈlaɪk",
+   "m": "haz lo que quieras",
+   "x": "Sleep, read, go out: [do as you like].",
+   "i": "it's your choice",
+   "c": [
+    45.27,
+    49.34
+   ]
+  },
+  {
+   "e": "be welcome to",
+   "p": "bi ˈwelkəm tə",
+   "m": "poder hacer algo con toda libertad",
+   "x": "Guests will always [be welcome to] use the kitchen.",
+   "i": "be free to",
+   "c": [
+    49.79,
+    54.54
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you like about your country?",
+  "who": "Ozlem, de Turquía, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B1INT/B1-023-OZLEM-WHAT-LIKE-ABOUT-YOUR-COUNTRY.htm",
+  "embed": "https://player.vimeo.com/video/1057779840?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which country is Ozlem from?",
+    "o": [
+     "Turkey",
+     "Greece",
+     "Italy",
+     "Egypt"
+    ],
+    "w": "Es de Turquía."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is its position special?",
+    "o": [
+     "It's between two continents.",
+     "It's near the North Pole.",
+     "It's an island in the Black Sea.",
+     "It's in the centre of Africa."
+    ],
+    "w": "Es un puente entre Asia y Europa."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Ozlem joke about?",
+    "o": [
+     "Visitors will put on weight.",
+     "Visitors will get lost in the cities.",
+     "Visitors will never want to swim.",
+     "Visitors will need a warm coat."
+    ],
+    "w": "Se come tan bien que engordarás."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does every region have?",
+    "o": [
+     "Its own cooking",
+     "Its own language",
+     "Its own beach",
+     "Its own airport"
+    ],
+    "w": "Su propia cocina."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "“Unique” means…",
+    "o": [
+     "the only one of its kind",
+     "very small",
+     "easy to find",
+     "a little strange"
+    ],
+    "w": "Unique = único."
+   }
+  ]
+ }
+}

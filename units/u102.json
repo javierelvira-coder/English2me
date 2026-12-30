@@ -1,0 +1,598 @@
+{
+ "id": "u102",
+ "title": "A week in Dublin",
+ "topic": "Situación: vivir una semana con una familia irlandesa",
+ "theory": [
+  {
+   "t": "Presentarse y agradecer",
+   "p": "Nice to meet you para la primera vez. Thank you for + -ing: Thank you for having me. Para regalos: This is for you.",
+   "x": [
+    "Hello, Mrs Kelly. Nice to meet you.",
+    "Thank you for helping me."
+   ],
+   "w": "Thank you for help me ✗. Con -ing: Thank you for helping me."
+  },
+  {
+   "t": "Pedir permiso y pedir cosas",
+   "p": "Can I…? Could I…? (más educado) para permiso. Can you…? Could you…? para que otra persona haga algo.",
+   "x": [
+    "Could I have some water, please?",
+    "Could you repeat that, please?"
+   ],
+   "w": "Can I to use the phone? ✗. Sin to: Can I use the phone?"
+  },
+  {
+   "t": "Normas de la casa: must, have to, don't have to",
+   "p": "Must y have to: obligación. Mustn't: prohibido. Don't have to: no hace falta. You mustn't y you don't have to no significan lo mismo.",
+   "x": [
+    "You have to take off your shoes.",
+    "You don't have to wash up: we have a machine."
+   ],
+   "w": "You don't have to smoke here (= está prohibido) ✗. Se dice: You mustn't smoke here."
+  },
+  {
+   "t": "Proponer planes",
+   "p": "Let's + verbo. Shall we + verbo? How about + -ing? Would you like to + verbo?",
+   "x": [
+    "How about going to the beach?",
+    "Would you like to see the castle?"
+   ],
+   "w": "How about go to the park? ✗. Con -ing: How about going to the park?"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Hello, Mr Kelly. ___ to meet you.",
+   "o": [
+    "Nice",
+    "Happy birthday",
+    "Well",
+    "Fine"
+   ],
+   "w": "Nice to meet you, al conocer a alguien.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could I ___ some more potatoes, please?",
+   "o": [
+    "have",
+    "to have",
+    "having",
+    "has"
+   ],
+   "w": "Could I + verbo sin to.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ get up early on Sunday. You can sleep!",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "have to",
+    "must"
+   ],
+   "w": "No hace falta: don't have to.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "How about ___ to the zoo?",
+   "o": [
+    "going",
+    "go",
+    "to go",
+    "goes"
+   ],
+   "w": "How about + -ing.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Thank you for ___ (cook) dinner. It was delicious.",
+   "a": [
+    "cooking"
+   ],
+   "w": "Thank you for + -ing.",
+   "h": "Lleva -ing.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“___ you speak more slowly, please?”",
+   "o": [
+    "Could",
+    "Must",
+    "Shall",
+    "Are"
+   ],
+   "w": "Una petición: could you.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "In this house you ___ use your phone at the table. It's a rule!",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "needn't to",
+    "aren't"
+   ],
+   "w": "Prohibido: mustn't.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Would you like ___ (visit) a castle?",
+   "a": [
+    "to visit"
+   ],
+   "w": "Would you like + to + verbo.",
+   "h": "Lleva to.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I want to open the window. (Could)",
+   "st": "Could",
+   "a": [
+    "i open the window",
+    "i open the window, please",
+    "i open the window please"
+   ],
+   "w": "Could I + verbo?",
+   "h": "Sigue con I.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It isn't necessary to bring a towel.",
+   "st": "You don't",
+   "a": [
+    "have to bring a towel",
+    "need to bring a towel"
+   ],
+   "w": "No hace falta: don't have to.",
+   "h": "Usa have to.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Let's play cards. (Shall)",
+   "st": "Shall",
+   "a": [
+    "we play cards"
+   ],
+   "w": "Shall we + verbo?",
+   "h": "Sigue con we.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "You helped me. Thank you. (for)",
+   "st": "Thank you",
+   "a": [
+    "for helping me"
+   ],
+   "w": "Thank you for + -ing.",
+   "h": "Usa for + -ing.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "Seven days with the Kellys",
+  "text": [
+   "Sunday. I'm in Dublin! The Kellys met me at the airport with a big sign, but they wrote my name wrong. “WELCOME, PALACE!” My name is Pilar. They laughed and laughed. Now everybody in the family calls me Palace, even the baby.",
+   "Tuesday. There are many rules here. You have to take your shoes off at the door. You mustn't feed the dog under the table (but Grandpa always does it). And you don't have to be quiet, because nobody is. At dinner, six people speak at the same time. I only understand one word: “potatoes”.",
+   "Thursday. It rained, then it was sunny, then it rained again, all before ten o'clock. We went to a beach called Portmarnock in our coats. Sinead, who is twelve like me, swam in the sea. In April! I put one foot in the water and screamed. A seal looked at me. I think it was laughing.",
+   "Saturday. Tomorrow I'm going home. Last night there was music in the kitchen: Grandpa played the fiddle and Mr Kelly played two spoons. They asked me for a song, so I sang one from my town. Nobody spoke. Then Grandpa said, “Again.” I understood everything at dinner today. I didn't tell them. I just passed the potatoes."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why do they call the girl “Palace”?",
+    "o": [
+     "They wrote her name wrong.",
+     "She lives in a castle.",
+     "It's the name of her school.",
+     "It's an Irish name."
+    ],
+    "w": "“They wrote my name wrong.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What must you do at the door?",
+    "o": [
+     "Take off your shoes",
+     "Feed the dog",
+     "Be quiet",
+     "Wash your hands"
+    ],
+    "w": "“You have to take your shoes off at the door.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was the weather like on Thursday morning?",
+    "o": [
+     "It changed all the time.",
+     "It was very hot.",
+     "It snowed a little.",
+     "It was sunny all day."
+    ],
+    "w": "“It rained, then it was sunny, then it rained again.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that means “made a loud, high noise because of cold or fear”.",
+    "a": [
+     "screamed"
+    ],
+    "w": "Scream = gritar: “screamed”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is different for Pilar at the end of the week?",
+    "o": [
+     "She understands the family's English.",
+     "She doesn't like potatoes now.",
+     "She wants to go home early.",
+     "She can play the fiddle."
+    ],
+    "w": "El martes entendía una palabra; el sábado, “everything”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "First night",
+  "lines": [
+   [
+    "f",
+    "Come in, Bruno! You're very welcome. I'm Nora. Is that all your luggage?"
+   ],
+   [
+    "m",
+    "Yes, thank you. This is for you. It's olive oil from my village."
+   ],
+   [
+    "f",
+    "That's lovely! Thank you so much. Are you hungry?"
+   ],
+   [
+    "m",
+    "A little. Sorry, could you speak more slowly, please?"
+   ],
+   [
+    "f",
+    "Of course! Dinner… is… at… six."
+   ],
+   [
+    "m",
+    "At six? In the afternoon?"
+   ],
+   [
+    "f",
+    "Yes. What time do you have dinner at home?"
+   ],
+   [
+    "m",
+    "At half past nine!"
+   ],
+   [
+    "f",
+    "Goodness! We're in bed at ten. Now, this is your room. You're sharing with Finn."
+   ],
+   [
+    "m",
+    "Is Finn your son?"
+   ],
+   [
+    "f",
+    "No, he's the dog. My son's called Rory."
+   ],
+   [
+    "m",
+    "Oh! Could I ask you something, Nora?"
+   ],
+   [
+    "f",
+    "Anything."
+   ],
+   [
+    "m",
+    "Does the dog have to sleep on my bed?"
+   ],
+   [
+    "f",
+    "No, no. You have to sleep on his."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Bruno give Nora?",
+    "o": [
+     "Olive oil",
+     "Flowers",
+     "A book",
+     "Chocolate"
+    ],
+    "w": "“It's olive oil from my village.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What time is dinner in Nora's house?",
+    "o": [
+     "At six",
+     "At ten",
+     "At half past nine",
+     "At half past six"
+    ],
+    "w": "“Dinner… is… at… six.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Nora's son is called ___.",
+    "a": [
+     "Rory"
+    ],
+    "w": "“My son's called Rory.”",
+    "h": "Finn es el perro."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Bruno ask Nora to do?",
+    "o": [
+     "To speak more slowly",
+     "To cook something else",
+     "To open the window",
+     "To call his mother"
+    ],
+    "w": "“Could you speak more slowly, please?”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Nora mean with her last sentence?",
+    "o": [
+     "It's a joke: the bed is really the dog's.",
+     "Bruno must sleep in the garden.",
+     "The dog is going to leave the house.",
+     "Bruno can choose another room."
+    ],
+    "w": "Bromea: la cama es del perro."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "host family",
+   "p": "ˈhəʊst ˌfæməli",
+   "m": "familia de acogida",
+   "x": "My [host family] lives near the sea.",
+   "i": "new family for this week",
+   "c": [
+    0.2,
+    4.24
+   ]
+  },
+  {
+   "e": "take off your shoes",
+   "p": "ˌteɪk ˌɒf jɔː ˈʃuːz",
+   "m": "quitarse los zapatos",
+   "x": "Please [take off your shoes] here.",
+   "i": "leave your trainers",
+   "c": [
+    4.69,
+    9.12
+   ]
+  },
+  {
+   "e": "could you repeat that?",
+   "p": "kʊd ju rɪˌpiːt ˈðæt",
+   "m": "¿puedes repetirlo?",
+   "x": "Sorry, [could you repeat that?]",
+   "i": "please say it again",
+   "c": [
+    9.57,
+    13.54
+   ]
+  },
+  {
+   "e": "thank you for having me",
+   "p": "ˌθæŋk ju fə ˈhævɪŋ mi",
+   "m": "gracias por recibirme",
+   "x": "It was great. [Thank you for having me]!",
+   "i": "I loved being in your house",
+   "c": [
+    13.99,
+    19.35
+   ]
+  },
+  {
+   "e": "be used to the food",
+   "p": "bi ˈjuːst tə ðə ˌfuːd",
+   "m": "estar acostumbrado a la comida",
+   "x": "After a week, you'll [be used to the food].",
+   "i": "like the meals here",
+   "c": [
+    19.8,
+    23.93
+   ]
+  },
+  {
+   "e": "go to the seaside",
+   "p": "ˌɡəʊ tə ðə ˈsiːsaɪd",
+   "m": "ir a la playa, a la costa",
+   "x": "Let's [go to the seaside] tomorrow.",
+   "i": "visit the beach",
+   "c": [
+    24.38,
+    29.26
+   ]
+  },
+  {
+   "e": "would you like some more?",
+   "p": "wʊd ju ˌlaɪk səm ˈmɔː",
+   "m": "¿quieres un poco más?",
+   "x": "There's a lot of soup. [Would you like some more?]",
+   "i": "Are you still hungry?",
+   "c": [
+    29.71,
+    34.17
+   ]
+  },
+  {
+   "e": "I'm full",
+   "p": "aɪm ˈfʊl",
+   "m": "estoy lleno",
+   "x": "No, thank you. [I'm full].",
+   "i": "I can't eat more",
+   "a": [
+    "I am full"
+   ],
+   "c": [
+    34.62,
+    39.08
+   ]
+  },
+  {
+   "e": "buy a present for",
+   "p": "ˌbaɪ ə ˈpreznt fə",
+   "m": "comprar un regalo para",
+   "x": "I want to [buy a present for] my mum.",
+   "i": "find something nice to give",
+   "c": [
+    39.53,
+    43.57
+   ]
+  },
+  {
+   "e": "it's raining cats and dogs",
+   "p": "ɪts ˌreɪnɪŋ ˌkæts ən ˈdɒɡz",
+   "m": "llueve a cántaros",
+   "x": "Take a coat: [it's raining cats and dogs]!",
+   "i": "the weather is really wet",
+   "a": [
+    "it is raining cats and dogs"
+   ],
+   "c": [
+    44.02,
+    49.94
+   ]
+  },
+  {
+   "e": "make a noise",
+   "p": "ˌmeɪk ə ˈnɔɪz",
+   "m": "hacer ruido",
+   "x": "Don't [make a noise]: the baby's sleeping.",
+   "i": "speak loudly",
+   "c": [
+    50.39,
+    54.45
+   ]
+  },
+  {
+   "e": "safe journey",
+   "p": "ˌseɪf ˈdʒɜːni",
+   "m": "buen viaje",
+   "x": "Goodbye, and [safe journey]!",
+   "i": "I hope you get home well",
+   "c": [
+    54.9,
+    58.44
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you miss about your home country?",
+  "who": "Sarah, de Inglaterra, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/A2BEG/A2-005-Sarah-England-Miss-Home.htm",
+  "embed": "https://player.vimeo.com/video/788136110?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does Sarah live now?",
+    "o": [
+     "In Thailand",
+     "In England",
+     "In Spain",
+     "In Ireland"
+    ],
+    "w": "Vive en Tailandia."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does Sarah miss most?",
+    "o": [
+     "Friends and family",
+     "The food",
+     "Her old school",
+     "The beaches"
+    ],
+    "w": "A su familia y a sus amistades."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "When does Sarah miss home more?",
+    "o": [
+     "At Christmas and on birthdays",
+     "In the summer",
+     "On Monday mornings",
+     "When it's very hot"
+    ],
+    "w": "En Navidad, cumpleaños y fiestas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How long has Sarah lived there?",
+    "o": [
+     "About 6 or 7 years",
+     "About 6 months",
+     "1 year",
+     "20 years"
+    ],
+    "w": "Unos 6 o 7 años."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What surprises Sarah?",
+    "o": [
+     "She misses the cold weather.",
+     "She doesn't like Christmas.",
+     "She never phones home.",
+     "She wants to live in the snow."
+    ],
+    "w": "Echa de menos el frío y la nieve, y no lo esperaba."
+   }
+  ]
+ }
+}

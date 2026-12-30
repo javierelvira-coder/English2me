@@ -1,0 +1,596 @@
+{
+ "id": "u56",
+ "title": "Once upon a time",
+ "topic": "Past simple y past continuous",
+ "theory": [
+  {
+   "t": "Past simple: la lista de los irregulares",
+   "p": "Muchos verbos de los cuentos son irregulares: begin, began; come, came; find, found; hear, heard; run, ran; say, said; think, thought; tell, told.",
+   "x": [
+    "She heard a noise.",
+    "They found a door.",
+    "He ran home."
+   ],
+   "w": "He telled a story ✗. Es irregular: He told a story."
+  },
+  {
+   "t": "Did: preguntas y negativas",
+   "p": "Did y didn't ya marcan el pasado, así que el verbo vuelve a su forma normal: He didn't come. Did you hear that?",
+   "x": [
+    "We didn't see anybody.",
+    "What did she say?"
+   ],
+   "w": "She didn't found it ✗. Verbo normal: She didn't find it."
+  },
+  {
+   "t": "Past continuous: was o were + -ing",
+   "p": "Describe la escena o lo que alguien estaba haciendo en un momento del pasado: At nine o'clock I was sleeping.",
+   "x": [
+    "The wind was blowing.",
+    "They were hiding.",
+    "What were you doing?"
+   ],
+   "w": "We was walking ✗. Con we: We were walking."
+  },
+  {
+   "t": "When y while: dos acciones juntas",
+   "p": "La acción larga va en past continuous y la corta que la interrumpe, en past simple. While + acción larga; when + acción corta.",
+   "x": [
+    "I was reading when the lights went out.",
+    "While we were eating, somebody knocked."
+   ],
+   "w": "While I slept, the phone rang ✗. La acción larga: While I was sleeping."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The old woman ___ him a secret.",
+   "o": [
+    "told",
+    "telled",
+    "tell",
+    "was tell"
+   ],
+   "w": "Tell, told.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Did you ___ that noise?",
+   "o": [
+    "hear",
+    "heard",
+    "heared",
+    "hearing"
+   ],
+   "w": "Detrás de did, el verbo normal.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It ___ hard when we left the castle.",
+   "o": [
+    "was raining",
+    "were raining",
+    "raining",
+    "is raining"
+   ],
+   "w": "It + was + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I was having a shower ___ the phone rang.",
+   "o": [
+    "when",
+    "while",
+    "what",
+    "during"
+   ],
+   "w": "Delante de la acción corta: when.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The dragon ___ (run) into the forest.",
+   "a": [
+    "ran"
+   ],
+   "w": "Run, ran.",
+   "h": "Cambia solo la vocal.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What ___ (you, do) at ten o'clock last night?",
+   "a": [
+    "were you doing"
+   ],
+   "w": "Pregunta por un momento del pasado: were you doing.",
+   "h": "Usa were.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "They ___ the map because it was dark.",
+   "o": [
+    "didn't find",
+    "didn't found",
+    "not found",
+    "weren't find"
+   ],
+   "w": "Didn't + verbo normal.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "___ we were walking home, we saw a fox.",
+   "o": [
+    "While",
+    "During",
+    "What",
+    "After that"
+   ],
+   "w": "While + acción larga.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I was sleeping. My brother came home. (when)",
+   "st": "I was sleeping",
+   "a": [
+    "when my brother came home"
+   ],
+   "w": "Acción larga + when + acción corta.",
+   "h": "Usa when.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She said something. (pregunta)",
+   "st": "What",
+   "a": [
+    "did she say"
+   ],
+   "w": "Did + she + say.",
+   "h": "Said vuelve a say.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "The children played in the garden. (at five o'clock)",
+   "st": "At five o'clock the children",
+   "a": [
+    "were playing in the garden"
+   ],
+   "w": "Una acción en marcha a una hora: were playing.",
+   "h": "Usa were y play en -ing.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He thinks about the treasure. (yesterday)",
+   "st": "Yesterday he",
+   "a": [
+    "thought about the treasure"
+   ],
+   "w": "Think, thought.",
+   "h": "Acaba en -ought.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The boy who sold a storm",
+  "text": [
+   "Once upon a time there was a village where it never rained. The river was a road, and people washed their faces with sand. One evening, while everybody was sitting in the square, a boy with an enormous drum came down from the mountains.",
+   "“I'm selling a storm,” he said. “It costs one loaf of bread.” People laughed, but an old woman called Petra gave him her last loaf. The boy ate it slowly. Then he began to play. Boom. Boom. Boom. Nothing happened, and people went home. They were still laughing.",
+   "That night, while Petra was sleeping, something fell on her nose. She opened her eyes. It was a drop of water. Then she heard another drum, much bigger than the boy's, and it was coming from the sky. When she ran outside, all her neighbours were standing in the street with their mouths open.",
+   "It rained for nine days. When the sun came out, the boy wasn't there, but his drum was still in the square, and it was full of water. Little fish were swimming in it. “How did he do it?” a girl asked. Petra smiled. “He was hungry,” she said, “and I listened.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the problem in the village?",
+    "o": [
+     "It never rained.",
+     "There wasn't any bread.",
+     "Nobody could sleep.",
+     "The river was too big."
+    ],
+    "w": "“A village where it never rained.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How much did the storm cost?",
+    "o": [
+     "A loaf of bread",
+     "A drum",
+     "Nine coins",
+     "A fish"
+    ],
+    "w": "“It costs one loaf of bread.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What was Petra doing when the rain began?",
+    "o": [
+     "She was sleeping.",
+     "She was sitting in the square.",
+     "She was playing the drum.",
+     "She was washing her face."
+    ],
+    "w": "“While Petra was sleeping, something fell on her nose.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means “very, very big”.",
+    "a": [
+     "enormous"
+    ],
+    "w": "Enormous = enorme: “an enormous drum”.",
+    "h": "Describe el tambor."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What was different about Petra?",
+    "o": [
+     "She was kind and paid attention to him.",
+     "She was richer than her neighbours.",
+     "She knew the boy's family.",
+     "She could play the drum too."
+    ],
+    "w": "Le dio su último pan: Lo resume así: él tenía hambre, “and I listened”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "What were you doing at midnight?",
+  "lines": [
+   [
+    "f",
+    "OK, everybody, sit around the fire. Whose turn is it?"
+   ],
+   [
+    "m",
+    "Mine! This is a true story. It happened in this camp, last summer."
+   ],
+   [
+    "f",
+    "Ooh. Go on."
+   ],
+   [
+    "m",
+    "It was midnight. My friends were sleeping, and I was reading with a torch. Suddenly I heard a noise outside the tent."
+   ],
+   [
+    "f",
+    "What kind of noise?"
+   ],
+   [
+    "m",
+    "Like this: crrr, crrr. Something was walking around us, very slowly."
+   ],
+   [
+    "f",
+    "What did you do?"
+   ],
+   [
+    "m",
+    "I woke up Pablo. We were both shaking! Then a hand opened the tent."
+   ],
+   [
+    "f",
+    "A hand? No!"
+   ],
+   [
+    "m",
+    "Yes! It was white, and it was holding… a sandwich."
+   ],
+   [
+    "f",
+    "A sandwich?"
+   ],
+   [
+    "m",
+    "It was the cook. She was looking for her cat, and she thought we were hungry."
+   ],
+   [
+    "f",
+    "And were you?"
+   ],
+   [
+    "m",
+    "Well, yes. It was the best sandwich of my life."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When did the story happen?",
+    "o": [
+     "Last summer",
+     "Last night",
+     "Last winter",
+     "Two days ago"
+    ],
+    "w": "“In this camp, last summer.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the boy doing at midnight?",
+    "o": [
+     "Reading",
+     "Sleeping",
+     "Walking",
+     "Cooking"
+    ],
+    "w": "“I was reading with a torch.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The hand was holding a ___.",
+    "a": [
+     "sandwich"
+    ],
+    "w": "“It was holding… a sandwich.”",
+    "h": "Se come."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Who was outside the tent?",
+    "o": [
+     "The cook",
+     "Pablo",
+     "A ghost",
+     "A teacher"
+    ],
+    "w": "“It was the cook.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the story change at the end?",
+    "o": [
+     "It starts scary and ends funny.",
+     "It starts funny and ends sad.",
+     "It starts happy and ends scary.",
+     "It starts sad and ends boring."
+    ],
+    "w": "Parece de miedo y termina con un bocadillo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "once upon a time",
+   "p": "ˌwʌns əˌpɒn ə ˈtaɪm",
+   "m": "érase una vez",
+   "x": "[Once upon a time], there was a brave princess.",
+   "i": "many, many years ago, in a story",
+   "c": [
+    0.2,
+    5.73
+   ]
+  },
+  {
+   "e": "tell a story",
+   "p": "ˌtel ə ˈstɔːri",
+   "m": "contar una historia",
+   "x": "Can you [tell a story] before bed?",
+   "i": "say what happened to a prince and a dragon",
+   "c": [
+    6.18,
+    10.14
+   ]
+  },
+  {
+   "e": "hide behind",
+   "p": "ˌhaɪd bɪˈhaɪnd",
+   "m": "esconderse detrás de",
+   "x": "Let's [hide behind] that tree!",
+   "i": "go to the back of, so nobody can see us",
+   "c": [
+    10.59,
+    14.16
+   ]
+  },
+  {
+   "e": "be scared",
+   "p": "bi ˈskeəd",
+   "m": "estar asustado",
+   "x": "The boy [was scared] of the dark.",
+   "i": "feel fear",
+   "a": [
+    "was scared"
+   ],
+   "c": [
+    14.61,
+    18.46
+   ]
+  },
+  {
+   "e": "in the middle of the night",
+   "p": "ɪn ðə ˌmɪdl əv ðə ˈnaɪt",
+   "m": "en mitad de la noche",
+   "x": "The baby cries [in the middle of the night].",
+   "i": "at two or three, when everybody is asleep",
+   "c": [
+    18.91,
+    22.96
+   ]
+  },
+  {
+   "e": "hear a noise",
+   "p": "ˌhɪər ə ˈnɔɪz",
+   "m": "oír un ruido",
+   "x": "Did you [hear a noise]?",
+   "i": "notice a sound",
+   "c": [
+    23.41,
+    26.85
+   ]
+  },
+  {
+   "e": "knock on the door",
+   "p": "ˌnɒk ɒn ðə ˈdɔː",
+   "m": "llamar a la puerta",
+   "x": "[Knock on the door] before you come in.",
+   "i": "hit it with your hand before you enter",
+   "c": [
+    27.3,
+    31.19
+   ]
+  },
+  {
+   "e": "climb a tree",
+   "p": "ˌklaɪm ə ˈtriː",
+   "m": "trepar a un árbol",
+   "x": "The cat can [climb a tree] in two seconds.",
+   "i": "go up a very tall plant",
+   "c": [
+    31.64,
+    36.12
+   ]
+  },
+  {
+   "e": "find a treasure",
+   "p": "ˌfaɪnd ə ˈtreʒə",
+   "m": "encontrar un tesoro",
+   "x": "The pirates want to [find a treasure].",
+   "i": "discover a box full of gold",
+   "c": [
+    36.57,
+    39.95
+   ]
+  },
+  {
+   "e": "have a dream",
+   "p": "ˌhæv ə ˈdriːm",
+   "m": "tener un sueño",
+   "x": "Last night I [had a dream] about a whale.",
+   "i": "see strange things while I'm asleep",
+   "a": [
+    "have a dream"
+   ],
+   "c": [
+    40.4,
+    44.68
+   ]
+  },
+  {
+   "e": "be brave",
+   "p": "bi ˈbreɪv",
+   "m": "ser valiente",
+   "x": "You have to [be brave] to sleep in a cave.",
+   "i": "not be afraid",
+   "c": [
+    45.13,
+    48.88
+   ]
+  },
+  {
+   "e": "live happily ever after",
+   "p": "lɪv ˌhæpɪli ˌevər ˈɑːftə",
+   "m": "vivir felices para siempre",
+   "x": "They married and they [lived happily ever after].",
+   "i": "have a good life until the end of the story",
+   "a": [
+    "live happily ever after"
+   ],
+   "c": [
+    49.33,
+    54.74
+   ]
+  }
+ ],
+ "video": {
+  "title": "Have you ever had a beloved pet?",
+  "who": "Serena, de Albania, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-005-SERENA-ALBANIA-BELOVED-PET.htm",
+  "embed": "https://player.vimeo.com/video/1057773366?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What pet has Serena got?",
+    "o": [
+     "A dog",
+     "A cat",
+     "A bird",
+     "A fish"
+    ],
+    "w": "Tiene un perro, un pastor belga."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the dog's name like?",
+    "o": [
+     "It's like the name of a food.",
+     "It's like the name of a city.",
+     "It's a person's name.",
+     "It's the name of a colour."
+    ],
+    "w": "Se llama Maki, como el sushi."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What didn't Serena understand before?",
+    "o": [
+     "Why people love their pets so much",
+     "Why dogs need a lot of space",
+     "Why people eat sushi",
+     "Why her family had cats"
+    ],
+    "w": "Ahora que tiene a Maki, sí lo entiende."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Is the dog small?",
+    "o": [
+     "No, it's getting very big.",
+     "Yes, it's tiny.",
+     "Yes, and it will always be small.",
+     "Serena doesn't say."
+    ],
+    "w": "Ya no es un cachorro pequeño."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A “beloved” pet is a pet that you…",
+    "o": [
+     "love a lot",
+     "want to sell",
+     "don't know",
+     "can't find"
+    ],
+    "w": "Beloved = muy querido."
+   }
+  ]
+ }
+}

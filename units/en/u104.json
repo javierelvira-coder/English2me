@@ -1,0 +1,103 @@
+{
+ "id": "u104",
+ "topic": "Situation: welcome an exchange student",
+ "who": "Ozlem, from Turkey, about 1 and a half minutes",
+ "theory": [
+  {
+   "t": "Welcoming somebody and breaking the ice",
+   "p": "How was your flight? You must be tired. Make yourself at home. Have you eaten? Open questions so that your guest talks: What's your town like?",
+   "w": "How is your town? ✗ (it sounds as if you ask about its health). To describe: What's your town like?"
+  },
+  {
+   "t": "Explaining customs",
+   "p": "We usually… We tend to have dinner at nine. It's normal to… You're supposed to… (it's what people expect). You don't have to…",
+   "w": "You suppose to wait ✗. Say: You're supposed to wait."
+  },
+  {
+   "t": "Offering, suggesting and asking about preferences",
+   "p": "Would you like…? Would you rather + verb… or…? Do you fancy + -ing? We could + verb. If you want, we can…",
+   "w": "Would you rather to stay? ✗. No to: Would you rather stay?"
+  },
+  {
+   "t": "When you don't understand each other",
+   "p": "Sorry, I didn't catch that. What do you mean by…? How do you say… in English? It's a kind of… It's something you use for + -ing.",
+   "w": "It's for to open bottles ✗. Say: It's for opening bottles."
+  }
+ ],
+ "grammar": [
+  "What's it like? asks for a description.",
+  "Fancy + -ing.",
+  "Be supposed to.",
+  "A kind of = a type of.",
+  [
+   "Would rather + verb with no to.",
+   "It has no to."
+  ],
+  [
+   "For + -ing to say what it is for.",
+   "It takes -ing."
+  ],
+  "Deduction: must.",
+  [
+   "Tend to + verb.",
+   "It takes to."
+  ],
+  [
+   "What's … like?",
+   "Like goes at the end."
+  ],
+  [
+   "Fancy + -ing.",
+   "Use fancy."
+  ],
+  [
+   "Be supposed to.",
+   "Use supposed to."
+  ],
+  [
+   "Didn't catch that = I didn't hear it well.",
+   "Use catch."
+  ]
+ ],
+ "reading": [
+  "“I had made a list of questions.”",
+  "He said “Hello” and nothing else “until Wednesday”.",
+  "“I thought you were worried about something.”",
+  [
+   "Homesick: “whether he was homesick”.",
+   "A compound word with home."
+  ],
+  "He interrupted her, as the family does: he found that very difficult."
+ ],
+ "listening": [
+  "“I've brought you some liquorice. It's salty.”",
+  "“It's a kind of heater that we put under the table.”",
+  [
+   "It is half past nine, and dinner is “in half an hour”.",
+   "Add half an hour."
+  ],
+  "“My grandma's are the best in the world.”",
+  "“She's standing behind you.”"
+ ],
+ "video": [
+  "Ozlem is from Turkey.",
+  "It's a bridge between Asia and Europe.",
+  "The food is so good that you'll gain weight.",
+  "Its own kitchen culture.",
+  "Unique = different from all the others."
+ ],
+ "vocab": [
+  "go and collect a person",
+  "visit a place with a new person",
+  "like one thing more than another",
+  "an informal question to suggest something",
+  "words to explain something new",
+  "become friends little by little",
+  "find it hard to talk to new people",
+  "be completely different",
+  "what people usually eat in that place",
+  "speak before you leave",
+  "you're free to choose",
+  "have permission, in a friendly way"
+ ]
+}

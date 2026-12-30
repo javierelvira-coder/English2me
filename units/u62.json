@@ -1,0 +1,601 @@
+{
+ "id": "u62",
+ "title": "What would you do?",
+ "topic": "Segundo condicional",
+ "theory": [
+  {
+   "t": "Segundo condicional: imaginar",
+   "p": "If + pasado, would + verbo. Habla de algo imaginario ahora o en el futuro. If I won the lottery, I'd travel.",
+   "x": [
+    "If I had wings, I'd fly to school.",
+    "We'd go out if it weren't so cold."
+   ],
+   "w": "If I would win ✗. Detrás de if, pasado: If I won."
+  },
+  {
+   "t": "Were con todas las personas",
+   "p": "En estas frases se prefiere were también con I, he, she e it. If I were you, I'd… es la forma típica de dar un consejo.",
+   "x": [
+    "If I were taller, I'd play basketball.",
+    "If I were you, I'd tell her."
+   ],
+   "w": "If I were you, I will wait ✗. Con would: I'd wait."
+  },
+  {
+   "t": "Preguntas: What would you do if…?",
+   "p": "Would + sujeto + verbo + if + pasado. Respuesta corta: Yes, I would. No, I wouldn't.",
+   "x": [
+    "What would you say if he asked you?",
+    "Would you live there if you could?"
+   ],
+   "w": "What you would do? ✗. Would va delante: What would you do?"
+  },
+  {
+   "t": "¿Primer o segundo condicional?",
+   "p": "Posible: If it rains, we'll stay in. Imaginario o muy poco probable: If it rained in the desert, people would dance.",
+   "x": [
+    "If I see Ana today, I'll tell her.",
+    "If I saw a ghost, I'd scream."
+   ],
+   "w": "If I see a ghost, I'd scream ✗. No mezcles: If I saw… I'd…"
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ more time, I'd learn to cook.",
+   "o": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ],
+   "w": "Imaginario: if + pasado.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ you, I'd say sorry.",
+   "o": [
+    "were",
+    "am",
+    "would be",
+    "be"
+   ],
+   "w": "If I were you, para aconsejar.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "What ___ you do if you lost your passport?",
+   "o": [
+    "would",
+    "will",
+    "did",
+    "do"
+   ],
+   "w": "Pregunta imaginaria: would.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you're hungry later, there ___ some soup in the fridge.",
+   "o": [
+    "will be",
+    "would be",
+    "was",
+    "were"
+   ],
+   "w": "Es una situación posible: primer condicional.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We ___ (buy) that house if it weren't so expensive.",
+   "a": [
+    "would buy",
+    "'d buy"
+   ],
+   "w": "Imaginario: would + verbo.",
+   "h": "Usa would.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "If she ___ (not live) so far away, I'd visit her more.",
+   "a": [
+    "didn't live",
+    "did not live"
+   ],
+   "w": "If + pasado negativo.",
+   "h": "Usa didn't.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“Would you tell the truth?” “Yes, I ___.”",
+   "o": [
+    "would",
+    "will",
+    "do",
+    "tell"
+   ],
+   "w": "Respuesta corta con would.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Which sentence talks about something almost impossible? ___",
+   "o": [
+    "If I met an alien, I'd invite it to tea.",
+    "If I meet Tom, I'll invite him to tea.",
+    "If you're cold, I'll make some tea.",
+    "When I'm home, I'll make some tea."
+   ],
+   "w": "Pasado + would: imaginario.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I can't call him because I don't know his number.",
+   "st": "If I knew his number,",
+   "a": [
+    "I'd call him",
+    "I would call him",
+    "I could call him"
+   ],
+   "w": "El hecho es negativo; el condicional, afirmativo.",
+   "h": "Usa I'd.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "My advice is to take the job.",
+   "st": "If I were you,",
+   "a": [
+    "I'd take the job",
+    "I would take the job"
+   ],
+   "w": "If I were you, I'd…",
+   "h": "Usa I'd take.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Imagine you find a wallet. Tell me your reaction.",
+   "st": "What would you do",
+   "a": [
+    "if you found a wallet"
+   ],
+   "w": "Would… if + pasado.",
+   "h": "El pasado de find es found.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We don't go camping because Dad hates insects.",
+   "st": "We'd go camping",
+   "a": [
+    "if dad didn't hate insects",
+    "if dad liked insects"
+   ],
+   "w": "Si no los odiara: if he didn't hate.",
+   "h": "Usa didn't hate.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "Four envelopes",
+  "text": [
+   "At the entrance of the Museum of Choices, every visitor gets four envelopes. Each one contains a problem, and you have to answer before you can walk into the next room. There are no correct answers. The museum only wants to know what you would do.",
+   "The first one is easy to laugh at. “If you could never use one letter of the alphabet again, which would you give up?” Most people choose Q or X. The second is harder: “If your best friend's cooking were terrible, would you tell them?” Seventy per cent of visitors say they would. “But we also ask them if they've ever done it,” says the director, Naomi Blum, “and then it's only twenty.”",
+   "By the third room, people walk more slowly. “If you found out that you were going to live to one hundred and twenty, what would you change tomorrow?” An architect wrote that he would learn Chinese. A nine-year-old girl wrote that she wouldn't be in such a hurry to finish her homework.",
+   "The last envelope is empty. “People think it's a mistake,” says Naomi. “They come back to the desk and complain. I tell them: if you had to write a question for the next visitor, what would it be?” She keeps the best ones on the wall behind her. Her favourite is written in green crayon. It says: “Would you swap places with your dog? Would he say yes?”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does each envelope contain?",
+    "o": [
+     "A question",
+     "A ticket",
+     "A photograph",
+     "A prize"
+    ],
+    "w": "Un problema que hay que contestar: “what you would do”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? The museum tells you if your answer is right.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“There are no correct answers.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the question about the friend's cooking show?",
+    "o": [
+     "People do less than they say they would.",
+     "Most people can't cook very well.",
+     "Friends always tell each other the truth.",
+     "Visitors don't understand the question."
+    ],
+    "w": "El 70 % dice que lo haría, pero lo ha hecho “only twenty”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “change one thing for another”.",
+    "a": [
+     "swap"
+    ],
+    "w": "Swap = intercambiar: “swap places with your dog”.",
+    "h": "Lo dice la pregunta escrita en verde."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is the last envelope empty?",
+    "o": [
+     "Because visitors have to write the question",
+     "Because the museum has run out of ideas",
+     "Because someone made a mistake",
+     "Because the answer is a secret"
+    ],
+    "w": "Ahora le toca preguntar al visitante."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The suitcase game",
+  "lines": [
+   [
+    "f",
+    "OK, last question of our quiz. Imagine your house is on fire. Everybody's safe, the pets too. You've got one minute and one suitcase. What would you take?"
+   ],
+   [
+    "m",
+    "My laptop. No, wait. Everything's saved online. I'd take my grandfather's watch."
+   ],
+   [
+    "f",
+    "Does it work?"
+   ],
+   [
+    "m",
+    "No, but if I lost it, I'd never forgive myself. What about you?"
+   ],
+   [
+    "f",
+    "I'd take the drawings on the fridge."
+   ],
+   [
+    "m",
+    "The kids' drawings? They'd make new ones!"
+   ],
+   [
+    "f",
+    "Not the same ones. They're nearly teenagers. If I asked them for a drawing now, they'd laugh at me."
+   ],
+   [
+    "m",
+    "That's true. And would you take any clothes?"
+   ],
+   [
+    "f",
+    "If there were space, I'd take my red boots."
+   ],
+   [
+    "m",
+    "I'd take a phone charger. If I didn't have my phone, I couldn't call anyone."
+   ],
+   [
+    "f",
+    "So we've got a broken watch, ten drawings, some boots and a charger."
+   ],
+   [
+    "m",
+    "We'd be terrible in a real fire."
+   ],
+   [
+    "f",
+    "Actually, the firefighters say you shouldn't take anything. You should just get out!"
+   ],
+   [
+    "m",
+    "Good point. I'd still take the watch."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What would the man take first?",
+    "o": [
+     "A watch",
+     "A laptop",
+     "A phone",
+     "Some boots"
+    ],
+    "w": "“I'd take my grandfather's watch.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where are the drawings?",
+    "o": [
+     "On the fridge",
+     "In a suitcase",
+     "On the laptop",
+     "In a book"
+    ],
+    "w": "“The drawings on the fridge.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "If there were space, she would take her red ___.",
+    "a": [
+     "boots"
+    ],
+    "w": "“I'd take my red boots.”",
+    "h": "Se llevan en los pies."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why doesn't the man need his laptop?",
+    "o": [
+     "His files are on the internet.",
+     "It's broken.",
+     "He hates computers.",
+     "It's at work."
+    ],
+    "w": "“Everything's saved online.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why are the drawings special to her?",
+    "o": [
+     "Her children won't draw things like that again.",
+     "A famous artist made them.",
+     "They are worth a lot of money.",
+     "They are her own drawings."
+    ],
+    "w": "Ya son casi adolescentes: no harán otros iguales."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "make a decision",
+   "p": "ˌmeɪk ə dɪˈsɪʒn",
+   "m": "tomar una decisión",
+   "x": "You have to [make a decision] by Friday.",
+   "i": "choose what to do",
+   "c": [
+    0.2,
+    3.82
+   ]
+  },
+  {
+   "e": "change my mind",
+   "p": "ˌtʃeɪndʒ maɪ ˈmaɪnd",
+   "m": "cambiar de opinión",
+   "x": "I was going to buy it, but I [changed my mind].",
+   "i": "decide something different from before",
+   "a": [
+    "change my mind"
+   ],
+   "c": [
+    4.27,
+    9.66
+   ]
+  },
+  {
+   "e": "think about it",
+   "p": "ˌθɪŋk əˈbaʊt ɪt",
+   "m": "pensárselo",
+   "x": "Don't say no yet. [Think about it].",
+   "i": "take some time before you answer",
+   "c": [
+    10.11,
+    13.88
+   ]
+  },
+  {
+   "e": "if I were you",
+   "p": "ɪf ˌaɪ wə ˈjuː",
+   "m": "yo que tú, en tu lugar",
+   "x": "[If I were you], I'd go to bed earlier.",
+   "i": "my advice is this",
+   "a": [
+    "if I was you"
+   ],
+   "c": [
+    14.33,
+    18.22
+   ]
+  },
+  {
+   "e": "have a problem with",
+   "p": "ˌhæv ə ˈprɒbləm wɪð",
+   "m": "tener un problema con",
+   "x": "I [have a problem with] my computer.",
+   "i": "find it difficult to work or live with",
+   "c": [
+    18.67,
+    22.07
+   ]
+  },
+  {
+   "e": "take a chance",
+   "p": "ˌteɪk ə ˈtʃɑːns",
+   "m": "arriesgarse, probar suerte",
+   "x": "I wasn't sure, but I decided to [take a chance].",
+   "i": "do it although it may go wrong",
+   "c": [
+    22.52,
+    27.53
+   ]
+  },
+  {
+   "e": "get into trouble",
+   "p": "ˌɡet ˌɪntə ˈtrʌbl",
+   "m": "meterse en líos",
+   "x": "You'll [get into trouble] if you copy.",
+   "i": "do something and be punished for it",
+   "c": [
+    27.98,
+    31.02
+   ]
+  },
+  {
+   "e": "do the right thing",
+   "p": "ˌduː ðə ˌraɪt ˈθɪŋ",
+   "m": "hacer lo correcto",
+   "x": "It isn't easy to [do the right thing].",
+   "i": "act in an honest way",
+   "c": [
+    31.47,
+    35.71
+   ]
+  },
+  {
+   "e": "win the lottery",
+   "p": "ˌwɪn ðə ˈlɒtəri",
+   "m": "tocarle a uno la lotería",
+   "x": "What would you do if you [won the lottery]?",
+   "i": "become rich with a lucky number",
+   "a": [
+    "win the lottery"
+   ],
+   "c": [
+    36.16,
+    39.81
+   ]
+  },
+  {
+   "e": "on my own",
+   "p": "ɒn ˌmaɪ ˈəʊn",
+   "m": "yo solo, por mi cuenta",
+   "x": "I'd never travel [on my own].",
+   "i": "without other people",
+   "a": [
+    "by myself"
+   ],
+   "c": [
+    40.26,
+    43.58
+   ]
+  },
+  {
+   "e": "let me know",
+   "p": "ˌlet mi ˈnəʊ",
+   "m": "avísame",
+   "x": "[Let me know] if you need help.",
+   "i": "tell me when you have the information",
+   "c": [
+    44.03,
+    47.24
+   ]
+  },
+  {
+   "e": "no matter what",
+   "p": "nəʊ ˌmætə ˈwɒt",
+   "m": "pase lo que pase",
+   "x": "I'll be there for you, [no matter what].",
+   "i": "in every possible situation",
+   "c": [
+    47.69,
+    52.25
+   ]
+  }
+ ],
+ "video": {
+  "title": "If you could change your nationality, what would it be?",
+  "who": "Serena, de Albania, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-025-SERENA-ALBANIA-CHANGE-NATIONALITY.htm",
+  "embed": "https://player.vimeo.com/video/1057781772?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which nationality would Serena choose?",
+    "o": [
+     "Italian",
+     "Spanish",
+     "French",
+     "Greek"
+    ],
+    "w": "Elegiría ser italiana."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why would it be easy for Serena?",
+    "o": [
+     "She already speaks the language.",
+     "She has family there.",
+     "She has got a house there.",
+     "She studied there."
+    ],
+    "w": "Habla italiano desde muy pequeña."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the most important reason, in the end?",
+    "o": [
+     "The food",
+     "The weather",
+     "The people",
+     "The history"
+    ],
+    "w": "La comida está la primera de su lista."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What else does Serena like about the country?",
+    "o": [
+     "The weather and the south",
+     "The mountains and the snow",
+     "The schools and the jobs",
+     "The music and the films"
+    ],
+    "w": "Menciona el clima y el sur."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Serena has known the language since she was a “toddler”. How old is a toddler?",
+    "o": [
+     "1 to 3 years old",
+     "6 to 8 years old",
+     "10 to 12 years old",
+     "13 to 15 years old"
+    ],
+    "w": "Toddler = niño que empieza a andar."
+   }
+  ]
+ }
+}

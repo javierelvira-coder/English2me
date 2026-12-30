@@ -1,0 +1,594 @@
+{
+ "id": "u57",
+ "title": "Wild world",
+ "topic": "Comparativos, superlativos y cantidad",
+ "theory": [
+  {
+   "t": "Comparar dos: -er than o more than",
+   "p": "Cortos: fast, faster than. Largos: dangerous, more dangerous than. Acabados en -y: heavy, heavier than. Less + adjetivo: menos.",
+   "x": [
+    "A horse is faster than a bear.",
+    "Snakes are less dangerous than you think."
+   ],
+   "w": "Lions are more big that dogs ✗. Se dice: bigger than."
+  },
+  {
+   "t": "El primero del grupo: the -est o the most",
+   "p": "The tallest, the most intelligent, the heaviest. Irregulares: the best, the worst. In + lugar; of + grupo.",
+   "x": [
+    "It's the biggest animal in the world.",
+    "She's the youngest of the five."
+   ],
+   "w": "The most fast animal ✗. Es corto: the fastest animal."
+  },
+  {
+   "t": "Not as… as y the same as",
+   "p": "As + adjetivo + as: igual de. Not as… as: no tan… como. El adjetivo no cambia. The same… as: el mismo que.",
+   "x": [
+    "Cats aren't as noisy as dogs.",
+    "It's the same size as a mouse."
+   ],
+   "w": "As taller as ✗. El adjetivo no cambia: as tall as."
+  },
+  {
+   "t": "Cantidad: a lot of, enough, too many",
+   "p": "Enough + nombre: suficiente. Not enough: insuficiente. Too many + plural y too much + incontable: demasiado. Too + adjetivo.",
+   "x": [
+    "There isn't enough food.",
+    "There are too many tourists.",
+    "It's too hot."
+   ],
+   "w": "Too much people ✗. People es plural: too many people."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "An elephant is ___ than a rhino.",
+   "o": [
+    "heavier",
+    "more heavy",
+    "heavyer",
+    "heaviest"
+   ],
+   "w": "Heavy, heavier.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's one of the ___ snakes in Africa.",
+   "o": [
+    "most dangerous",
+    "more dangerous",
+    "dangerousest",
+    "danger"
+   ],
+   "w": "Largo: the most dangerous.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "A wolf isn't as big ___ a bear.",
+   "o": [
+    "as",
+    "than",
+    "like",
+    "that"
+   ],
+   "w": "Not as… as.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "There are too ___ people on this beach.",
+   "o": [
+    "many",
+    "much",
+    "lot",
+    "enough"
+   ],
+   "w": "People es plural: too many.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The weather in the desert is ___ (dry) than here.",
+   "a": [
+    "drier"
+   ],
+   "w": "Dry, drier.",
+   "h": "La y cambia a i.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What's the ___ (bad) insect in your country?",
+   "a": [
+    "worst"
+   ],
+   "w": "Bad, worse, the worst.",
+   "h": "Es irregular.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "The pandas haven't got ___ bamboo.",
+   "o": [
+    "enough",
+    "too",
+    "many",
+    "few"
+   ],
+   "w": "Enough + nombre: suficiente.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "Dolphins are ___ dangerous than sharks.",
+   "o": [
+    "less",
+    "fewer",
+    "least",
+    "not"
+   ],
+   "w": "Less + adjetivo: menos.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Zebras are smaller than horses. (as)",
+   "st": "Zebras aren't",
+   "a": [
+    "as big as horses"
+   ],
+   "w": "Not as big as = smaller than.",
+   "h": "Usa as big as.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "No animal on land is faster than the cheetah.",
+   "st": "The cheetah is",
+   "a": [
+    "the fastest animal on land",
+    "the fastest land animal"
+   ],
+   "w": "The + fastest.",
+   "h": "Usa fast con -est.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "A tortoise is slower than a rabbit. (fast)",
+   "st": "A rabbit is",
+   "a": [
+    "faster than a tortoise"
+   ],
+   "w": "El contrario de slower es faster.",
+   "h": "Usa faster.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "There are more visitors than the park can accept. (too)",
+   "st": "There are",
+   "a": [
+    "too many visitors in the park",
+    "too many visitors"
+   ],
+   "w": "Visitors es plural: too many.",
+   "h": "Usa too many.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The champion nobody wanted",
+  "text": [
+   "In 2013, people around the world voted for the ugliest animal on the planet. The winner was the blobfish. In the photo it looked sad, pink and soft, like an old jelly with a nose. It became the face of the Ugly Animal Preservation Society, and it was soon more famous than many pop stars.",
+   "But the competition wasn't fair. The blobfish lives in very deep water near Australia, much deeper than any diver can go. Down there, the water pushes on everything very hard. The blobfish hasn't got strong bones or big muscles, because it doesn't need them. In its own home, it looks like a normal fish.",
+   "The famous photo shows a blobfish on a boat. When it came up too fast, its body changed shape. So the ugliest animal in the world was really the unluckiest one. It's as if somebody took a photo of you on the worst morning of your life.",
+   "Why did scientists organise the vote, then? Pandas and tigers have always got enough friends. Small brown frogs haven't. “We need to talk about the less beautiful animals too,” they said. There aren't as many photos of them, but some are in more danger than the panda."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did the blobfish win?",
+    "o": [
+     "A vote for the ugliest animal",
+     "A prize for the fastest fish",
+     "A photo competition",
+     "A trip to Australia"
+    ],
+    "w": "“People around the world voted for the ugliest animal.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Where does the blobfish live?",
+    "o": [
+     "In very deep water",
+     "Near the beach",
+     "In rivers",
+     "In a zoo"
+    ],
+    "w": "“In very deep water near Australia.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does it look strange in the photo?",
+    "o": [
+     "It isn't in its normal place.",
+     "The photo is very old.",
+     "It was a baby.",
+     "The boat was moving."
+    ],
+    "w": "Al subir rápido, “its body changed shape”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “a person who swims under the water”.",
+    "a": [
+     "diver"
+    ],
+    "w": "Diver = buzo: “deeper than any diver can go”.",
+    "h": "Acaba en -er."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What did the scientists want?",
+    "o": [
+     "More attention for animals that aren't pretty",
+     "More visitors to the zoos in Australia",
+     "Better photos of pandas and tigers",
+     "A new name for the blobfish"
+    ],
+    "w": "Los animales bonitos ya tienen “enough friends”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Night at the wildlife park",
+  "lines": [
+   [
+    "m",
+    "Good evening, everybody. I'm Rob, and tonight we're going to meet some of our quietest animals."
+   ],
+   [
+    "f",
+    "Are there any lions?"
+   ],
+   [
+    "m",
+    "No lions, sorry. But we've got something with better ears. Look up. That's an owl."
+   ],
+   [
+    "f",
+    "It's smaller than I thought."
+   ],
+   [
+    "m",
+    "She's lighter than a bag of crisps! But she can hear a mouse under the snow."
+   ],
+   [
+    "f",
+    "Wow. And what's that noise?"
+   ],
+   [
+    "m",
+    "That's Boris, our hedgehog. He's the noisiest eater in the park."
+   ],
+   [
+    "f",
+    "Is he dangerous?"
+   ],
+   [
+    "m",
+    "Only for snails! Please don't give him milk. People think it's good for him, but it's the worst thing you can give a hedgehog."
+   ],
+   [
+    "f",
+    "Really? My gran always does that!"
+   ],
+   [
+    "m",
+    "Tell her water is better. OK, now the most dangerous animal in the park. It's behind this door."
+   ],
+   [
+    "f",
+    "Behind this door? But… it's a mirror!"
+   ],
+   [
+    "m",
+    "Exactly."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What can the owl do?",
+    "o": [
+     "Hear a mouse under the snow",
+     "Fly faster than a plane",
+     "Eat a bag of crisps",
+     "See in colour"
+    ],
+    "w": "“She can hear a mouse under the snow.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Boris?",
+    "o": [
+     "A hedgehog",
+     "An owl",
+     "A lion",
+     "A mouse"
+    ],
+    "w": "“Boris, our hedgehog.” Hedgehog = erizo."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "You mustn't give ___ to a hedgehog.",
+    "a": [
+     "milk"
+    ],
+    "w": "“Please don't give him milk.”",
+    "h": "Es una bebida blanca."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What do we know about the girl's gran?",
+    "o": [
+     "She gives milk to hedgehogs.",
+     "She works at the park.",
+     "She is afraid of owls.",
+     "She has got a hedgehog at home."
+    ],
+    "w": "“My gran always does that!”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the most dangerous animal, according to Rob?",
+    "o": [
+     "People",
+     "Lions",
+     "Owls",
+     "Snails"
+    ],
+    "w": "Detrás de la puerta hay un espejo: se ven a sí mismos."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "wild animal",
+   "p": "ˌwaɪld ˈænɪml",
+   "m": "animal salvaje",
+   "x": "A fox is a [wild animal].",
+   "i": "a creature that lives free, not with people",
+   "c": [
+    0.2,
+    4.22
+   ]
+  },
+  {
+   "e": "sea turtle",
+   "p": "ˈsiː ˌtɜːtl",
+   "m": "tortuga marina",
+   "x": "We saw a [sea turtle] near the beach.",
+   "i": "an ocean animal with a shell",
+   "c": [
+    4.67,
+    9.38
+   ]
+  },
+  {
+   "e": "be dangerous",
+   "p": "bi ˈdeɪndʒərəs",
+   "m": "ser peligroso",
+   "x": "Some jellyfish [are dangerous].",
+   "i": "be able to hurt you",
+   "a": [
+    "are dangerous"
+   ],
+   "c": [
+    9.83,
+    13.92
+   ]
+  },
+  {
+   "e": "in the wild",
+   "p": "ɪn ðə ˈwaɪld",
+   "m": "en libertad, en estado salvaje",
+   "x": "There are few tigers left [in the wild].",
+   "i": "free in nature, not in a zoo",
+   "c": [
+    14.37,
+    19.1
+   ]
+  },
+  {
+   "e": "rainforest",
+   "p": "ˈreɪnfɒrɪst",
+   "m": "selva tropical",
+   "x": "Many frogs live in the [rainforest].",
+   "i": "a hot, wet place with thousands of trees",
+   "c": [
+    19.55,
+    24.49
+   ]
+  },
+  {
+   "e": "be able to",
+   "p": "bi ˈeɪbl tə",
+   "m": "ser capaz de",
+   "x": "Penguins [aren't able to] fly.",
+   "i": "can",
+   "a": [
+    "are able to",
+    "aren't able to"
+   ],
+   "c": [
+    24.94,
+    29.17
+   ]
+  },
+  {
+   "e": "take care of",
+   "p": "ˌteɪk ˈkeər əv",
+   "m": "cuidar de",
+   "x": "We [take care of] two old donkeys.",
+   "i": "give food, love and help to",
+   "c": [
+    29.62,
+    33.7
+   ]
+  },
+  {
+   "e": "as heavy as",
+   "p": "əz ˈhevi əz",
+   "m": "tan pesado como",
+   "x": "A baby whale is [as heavy as] a car.",
+   "i": "with the same weight",
+   "c": [
+    34.15,
+    39.26
+   ]
+  },
+  {
+   "e": "feed the animals",
+   "p": "ˌfiːd ði ˈænɪmlz",
+   "m": "dar de comer a los animales",
+   "x": "Please don't [feed the animals]!",
+   "i": "give food to the monkeys",
+   "c": [
+    39.71,
+    43.33
+   ]
+  },
+  {
+   "e": "be asleep",
+   "p": "bi əˈsliːp",
+   "m": "estar dormido",
+   "x": "Shh! The lions [are asleep].",
+   "i": "not be awake",
+   "a": [
+    "are asleep"
+   ],
+   "c": [
+    43.78,
+    48.96
+   ]
+  },
+  {
+   "e": "keep quiet",
+   "p": "ˌkiːp ˈkwaɪət",
+   "m": "guardar silencio",
+   "x": "[Keep quiet] or the birds will fly away.",
+   "i": "not make any noise",
+   "c": [
+    49.41,
+    54.09
+   ]
+  },
+  {
+   "e": "the biggest in the world",
+   "p": "ðə ˌbɪɡɪst ɪn ðə ˈwɜːld",
+   "m": "el más grande del mundo",
+   "x": "The blue whale is [the biggest in the world].",
+   "i": "larger than all the others on Earth",
+   "c": [
+    54.54,
+    59.69
+   ]
+  }
+ ],
+ "video": {
+  "title": "Do you have a zoo in your town?",
+  "who": "Elisabeth, de Estados Unidos, menos de 1 minuto",
+  "url": "https://elllo.org/video/A1BEG/A1-047-ELISABETH-ZOO.html",
+  "embed": "https://player.vimeo.com/video/1056637398?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Is there a zoo in Elisabeth's town?",
+    "o": [
+     "No, there isn't.",
+     "Yes, a big one.",
+     "Yes, a small one.",
+     "Yes, but it's closed."
+    ],
+    "w": "No hay; visita el de otra ciudad."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Which animals are there in the zoo she visits?",
+    "o": [
+     "Giraffes and zebras",
+     "Lions and tigers",
+     "Elephants and bears",
+     "Penguins and seals"
+    ],
+    "w": "Tiene jirafas y cebras, pero no elefantes ni leones."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What can she do there?",
+    "o": [
+     "Feed the farm animals",
+     "Sleep near the giraffes",
+     "Ride a zebra",
+     "Swim with the ducks"
+    ],
+    "w": "Puede dar de comer a los animales de granja."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Which animals live in her town?",
+    "o": [
+     "Squirrels and ducks",
+     "Giraffes and zebras",
+     "Elephants",
+     "Tigers"
+    ],
+    "w": "En su pueblo hay ardillas, patos, perros y gatos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A “raccoon” is an animal with a black “mask” on its face. Where does it live in Elisabeth's video?",
+    "o": [
+     "In her town",
+     "In the zoo",
+     "In the sea",
+     "In Africa"
+    ],
+    "w": "Raccoon = mapache. Los hay en su pueblo."
+   }
+  ]
+ }
+}

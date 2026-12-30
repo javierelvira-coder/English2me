@@ -1,0 +1,594 @@
+{
+ "id": "u78",
+ "title": "It could have been different",
+ "topic": "Modales perfectos",
+ "theory": [
+  {
+   "t": "Should have: reproches y arrepentimiento",
+   "p": "Should have + participio: era lo correcto, pero no se hizo. Shouldn't have + participio: se hizo y fue un error. Equivale a I regret + -ing y a I wish + past perfect.",
+   "x": [
+    "You should have asked. = I wish you had asked.",
+    "I shouldn't have said it. = I regret saying it."
+   ],
+   "w": "You should had told me ✗. Siempre have: You should have told me."
+  },
+  {
+   "t": "Must have y can't have: deducciones",
+   "p": "I'm sure he left = He must have left. I'm sure he didn't leave = He can't have left. Perhaps he left = He may, might o could have left.",
+   "x": [
+    "It's possible that they missed the train. = They may have missed the train."
+   ],
+   "w": "He mustn't have left ✗ (deducción negativa en el examen). Se dice: He can't have left."
+  },
+  {
+   "t": "Could have: una posibilidad que no ocurrió",
+   "p": "Could have + participio: habría podido, pero no. You could have hurt yourself! También es la segunda parte del tercer condicional: If I had known, I could have helped.",
+   "x": [
+    "She could have been a doctor, but she chose music."
+   ],
+   "w": "If I would have known, I could have helped ✗. Detrás de if: If I had known."
+  },
+  {
+   "t": "Needn't have y didn't need to",
+   "p": "Needn't have + participio: se hizo, pero no hacía falta. Didn't need to + verbo: no hacía falta (y normalmente no se hizo).",
+   "x": [
+    "You needn't have cooked: we've already eaten.",
+    "I didn't need to cook, so I went to bed."
+   ],
+   "w": "You needn't cook yesterday ✗. Pasado: You needn't have cooked."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You look terrible. You ___ to bed earlier last night.",
+   "o": [
+    "should have gone",
+    "should go",
+    "must have gone",
+    "should had gone"
+   ],
+   "w": "Reproche sobre el pasado: should have gone.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "She ___ the message; her phone was at home.",
+   "o": [
+    "can't have read",
+    "must have read",
+    "shouldn't read",
+    "can't had read"
+   ],
+   "w": "Deducción negativa: can't have read.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You ___ bought bread. We've got three loaves!",
+   "o": [
+    "needn't have",
+    "didn't need",
+    "mustn't have",
+    "can't have"
+   ],
+   "w": "Se compró y no hacía falta: needn't have.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "That was dangerous! You ___ been killed.",
+   "o": [
+    "could have",
+    "should have",
+    "must have",
+    "can have"
+   ],
+   "w": "Posibilidad que no ocurrió: could have.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I'm sure that they forgot about the meeting.",
+   "st": "They must",
+   "a": [
+    "have forgotten about the meeting"
+   ],
+   "w": "I'm sure + pasado = must have + participio.",
+   "h": "Forget, forgotten.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "I regret telling him the truth.",
+   "st": "I shouldn't",
+   "a": [
+    "have told him the truth"
+   ],
+   "w": "I regret + -ing = I shouldn't have + participio.",
+   "h": "Tell, told.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "It's possible that the thieves came through the garden.",
+   "st": "The thieves might",
+   "a": [
+    "have come through the garden"
+   ],
+   "w": "Possible + pasado = might have + participio.",
+   "h": "El participio de come es come.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "It was sunny, so I ___ (need, not, take) my umbrella, but I did.",
+   "a": [
+    "needn't have taken",
+    "need not have taken"
+   ],
+   "w": "Se hizo sin necesidad: needn't have + participio.",
+   "h": "Usa needn't have.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I'm sure Laura didn't write this letter.",
+   "st": "Laura can't",
+   "a": [
+    "have written this letter"
+   ],
+   "w": "I'm sure + negativo = can't have.",
+   "h": "Write, written.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I wish you had told me about the exam.",
+   "st": "You should",
+   "a": [
+    "have told me about the exam"
+   ],
+   "w": "I wish you had = You should have.",
+   "h": "Cambia had por have.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It wasn't necessary for you to bring a present, but thank you.",
+   "st": "You needn't",
+   "a": [
+    "have brought a present",
+    "have brought a present, but thank you"
+   ],
+   "w": "Lo trajo sin necesidad: needn't have.",
+   "h": "Bring, brought.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "We didn't win because we were nervous.",
+   "st": "If we hadn't been nervous,",
+   "a": [
+    "we could have won",
+    "we would have won",
+    "we might have won",
+    "we'd have won"
+   ],
+   "w": "Tercer condicional con would, could o might have.",
+   "h": "Win, won.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The museum of roads not taken",
+  "text": [
+   "In a former sock factory outside Ghent there is a museum with nothing valuable in it. Its two hundred objects have all been donated by strangers, and each one represents a life that somebody could have had. There is a pair of ballet shoes, worn once. There is an unopened letter from a university. There is an aeroplane ticket to Montevideo, dated 9 June 1994, with a card beside it that reads, “I should have gone. I got as far as the taxi.”",
+   "The museum was founded by Lieve Maes, a former careers adviser. For twenty years she had listened to teenagers who were terrified of choosing wrongly, and to parents who, once the teenagers had left the room, would tell her what they themselves might have become. “I must have heard a thousand secret biographies,” she says. “I thought that somebody ought to keep them.” She expected the collection to be a sad one. It isn't, or not entirely.",
+   "The reason is a small rule. Every donor must write two cards: one about the life that was lost, and another about something that would never have happened otherwise. Next to the ticket to Montevideo there is a photograph of three children. The man in the taxi had asked the driver to turn round, and they had talked all the way home. He married the driver's sister. “If I had been braver, I wouldn't have met her,” says his second card. “I needn't have worried so much about being a coward.”",
+   "Psychologists have shown interest in the project, since regret is usually described as a useless emotion. Maes disagrees. In her opinion, it is simply imagination looking in the wrong direction. School groups visit every week, and at the exit they are given a blank card to take home. They are asked not to fill it in yet. Most of them are relieved. One girl, Maes recalls, handed hers back. “I don't need it,” she said. “I'm going to do all of them.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "All the objects in the museum used to belong to famous people.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "Los donaron “strangers”: personas desconocidas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Lieve Maes decide to open the museum?",
+    "o": [
+     "She wanted to preserve the stories she had been told.",
+     "She had always regretted leaving her job at a school.",
+     "She needed a place to show her own paintings.",
+     "She was asked to do so by a group of parents."
+    ],
+    "w": "“I thought that somebody ought to keep them.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 1 that means the OPPOSITE of “worthless”.",
+    "a": [
+     "valuable"
+    ],
+    "w": "Valuable = valioso: “nothing valuable in it”.",
+    "h": "Acaba en -able."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that is a SYNONYM of “a person who is not brave”.",
+    "a": [
+     "coward"
+    ],
+    "w": "Coward = cobarde: “being a coward”.",
+    "h": "Va detrás de a."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the second card add to each story?",
+    "o": [
+     "Something good that came from not taking that road",
+     "A piece of advice for the teenagers who visit",
+     "The price that the object had when it was new",
+     "An apology to the people who had been hurt"
+    ],
+    "w": "Habla de lo que “would never have happened otherwise”."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The wrong platform",
+  "lines": [
+   [
+    "f",
+    "You're telling me you've lived in this town for forty years because of a mistake?"
+   ],
+   [
+    "m",
+    "Because of a sandwich, actually. I should have changed trains here in eleven minutes."
+   ],
+   [
+    "f",
+    "And you didn't?"
+   ],
+   [
+    "m",
+    "I went to buy a sandwich. The girl at the kiosk must have been new, because it took her nine minutes."
+   ],
+   [
+    "f",
+    "So you missed your train."
+   ],
+   [
+    "m",
+    "By about four seconds. I could have waved to the driver."
+   ],
+   [
+    "f",
+    "You must have been furious."
+   ],
+   [
+    "m",
+    "I was on my way to start a job at a bank! I needed a phone, so I asked the girl. She said I needn't have hurried: the next train wasn't until the following morning."
+   ],
+   [
+    "f",
+    "What did you do?"
+   ],
+   [
+    "m",
+    "I helped her close the kiosk. She couldn't have carried those boxes on her own."
+   ],
+   [
+    "f",
+    "And let me guess. You married her."
+   ],
+   [
+    "m",
+    "No! She married a dentist. But her father owned the kiosk, and he was looking for someone. I've been here ever since."
+   ],
+   [
+    "f",
+    "Do you ever think about the bank?"
+   ],
+   [
+    "m",
+    "It closed down in 2009. I might have been its last customer: I bought the building."
+   ],
+   [
+    "f",
+    "To make a hotel?"
+   ],
+   [
+    "m",
+    "To make sandwiches. It takes us two minutes now."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did the man miss his train?",
+    "o": [
+     "It took too long to buy a sandwich.",
+     "He was waiting on the wrong platform.",
+     "The train left four minutes early.",
+     "He was talking on the phone to the bank."
+    ],
+    "w": "El kiosco tardó “nine minutes” y solo tenía once."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When was the next train?",
+    "o": [
+     "The next morning",
+     "Eleven minutes later",
+     "Later that evening",
+     "Four hours later"
+    ],
+    "w": "“The next train wasn't until the following morning.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The girl from the kiosk married a ___.",
+    "a": [
+     "dentist"
+    ],
+    "w": "“She married a dentist.”",
+    "h": "Cuida los dientes."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did the man do with the bank?",
+    "o": [
+     "He bought the building to use it for his business.",
+     "He became its director before it closed down.",
+     "He turned it into a hotel for train passengers.",
+     "He sold it to the father of the girl at the kiosk."
+    ],
+    "w": "“I bought the building.” Ahora hace bocadillos allí."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How does the man seem to feel about his mistake?",
+    "o": [
+     "Glad: it gave him a life that he likes",
+     "Bitter: he would have been a rich banker",
+     "Ashamed: he never tells anybody about it",
+     "Indifferent: he hardly remembers that day"
+    ],
+    "w": "Lo cuenta con humor y ha prosperado con ello."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "with the benefit of hindsight",
+   "p": "wɪð ðə ˌbenɪfɪt əv ˈhaɪndsaɪt",
+   "m": "visto con perspectiva",
+   "x": "[With the benefit of hindsight], I'd have chosen art.",
+   "i": "knowing what I know now",
+   "c": [
+    0.2,
+    5.02
+   ]
+  },
+  {
+   "e": "too late to turn back",
+   "p": "tuː ˌleɪt tə ˌtɜːn ˈbæk",
+   "m": "demasiado tarde para echarse atrás",
+   "x": "We've signed: it's [too late to turn back].",
+   "i": "no longer possible to stop",
+   "c": [
+    5.47,
+    10.17
+   ]
+  },
+  {
+   "e": "a missed opportunity",
+   "p": "ə ˌmɪst ɒpəˈtjuːnəti",
+   "m": "una ocasión perdida",
+   "x": "It was [a missed opportunity] for both of us.",
+   "i": "a chance that wasn't used",
+   "c": [
+    10.62,
+    14.37
+   ]
+  },
+  {
+   "e": "seize the moment",
+   "p": "ˌsiːz ðə ˈməʊmənt",
+   "m": "aprovechar el momento",
+   "x": "Don't think too much: [seize the moment]!",
+   "i": "act now, while you can",
+   "c": [
+    14.82,
+    19.12
+   ]
+  },
+  {
+   "e": "it's no use crying over spilt milk",
+   "p": "ɪts nəʊ juːs ˌkraɪɪŋ əʊvə ˌspɪlt ˈmɪlk",
+   "m": "a lo hecho, pecho",
+   "x": "You failed. [It's no use crying over spilt milk]: study for the next one.",
+   "i": "You can't change the past",
+   "a": [
+    "it is no use crying over spilt milk"
+   ],
+   "c": [
+    19.57,
+    26.01
+   ]
+  },
+  {
+   "e": "have regrets",
+   "p": "ˌhæv rɪˈɡrets",
+   "m": "tener remordimientos",
+   "x": "I don't want to [have regrets] when I'm old.",
+   "i": "wish I had done things differently",
+   "c": [
+    26.46,
+    30.36
+   ]
+  },
+  {
+   "e": "turn out for the best",
+   "p": "tɜːn ˌaʊt fə ðə ˈbest",
+   "m": "acabar siendo para bien",
+   "x": "Don't worry: it'll [turn out for the best].",
+   "i": "have a good result",
+   "c": [
+    30.81,
+    34.47
+   ]
+  },
+  {
+   "e": "have a narrow escape",
+   "p": "hæv ə ˌnærəʊ ɪˈskeɪp",
+   "m": "salvarse por los pelos",
+   "x": "The driver was lucky to [have a narrow escape].",
+   "i": "only just avoid a crash",
+   "c": [
+    34.92,
+    39.55
+   ]
+  },
+  {
+   "e": "if only",
+   "p": "ɪf ˈəʊnli",
+   "m": "ojalá",
+   "x": "[If only] I had listened to you!",
+   "i": "I really wish",
+   "c": [
+    40.0,
+    42.55
+   ]
+  },
+  {
+   "e": "make amends",
+   "p": "ˌmeɪk əˈmendz",
+   "m": "reparar el daño, compensar",
+   "x": "He wants to [make amends] for what he did.",
+   "i": "show that he's sorry",
+   "c": [
+    43.0,
+    47.02
+   ]
+  },
+  {
+   "e": "be to blame for",
+   "p": "bi tə ˈbleɪm fə",
+   "m": "tener la culpa de",
+   "x": "Nobody seems to [be to blame for] the accident.",
+   "i": "be responsible for",
+   "c": [
+    47.47,
+    51.37
+   ]
+  },
+  {
+   "e": "learn the hard way",
+   "p": "ˌlɜːn ðə ˌhɑːd ˈweɪ",
+   "m": "aprender a base de golpes",
+   "x": "Some people have to [learn the hard way].",
+   "i": "make mistakes before they understand",
+   "c": [
+    51.82,
+    55.45
+   ]
+  }
+ ],
+ "video": {
+  "title": "What is a hardship you've dealt with?",
+  "who": "Rocio, de El Salvador, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/C1ADV/C1-045-Rocio-Past-Hardship.htm",
+  "embed": "https://player.vimeo.com/video/1149849417?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How old was Rocio when the story happened?",
+    "o": [
+     "18",
+     "16",
+     "21",
+     "25"
+    ],
+    "w": "Tenía 18 años: fue su primer trabajo tras el instituto."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why did the job turn out to be difficult?",
+    "o": [
+     "It was medical interpreting.",
+     "Rocio didn't speak English.",
+     "The office was very far away.",
+     "There were no other workers."
+    ],
+    "w": "Resultó ser interpretación médica."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What attitude helped Rocio to do well?",
+    "o": [
+     "Accepting failure as a way to learn",
+     "Avoiding the most difficult tasks",
+     "Pretending to know everything",
+     "Asking the bosses for another job"
+    ],
+    "w": "Pensó: voy a fallar, pero voy a aprender."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What happened in the end?",
+    "o": [
+     "Rocio got a better position.",
+     "Rocio left the company.",
+     "Rocio became a doctor.",
+     "Rocio went back to school."
+    ],
+    "w": "Le dieron un ascenso."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "A “hardship” is…",
+    "o": [
+     "a difficult situation",
+     "a heavy ship",
+     "a strict boss",
+     "a boring job"
+    ],
+    "w": "Hardship = dificultad, penuria."
+   }
+  ]
+ }
+}

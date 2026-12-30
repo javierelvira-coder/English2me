@@ -1,0 +1,583 @@
+{
+ "id": "u70",
+ "title": "Building words",
+ "topic": "Formación de palabras y vocabulario académico",
+ "theory": [
+  {
+   "t": "Nombres: -tion, -ment, -ness, -ity",
+   "p": "Verbo + -tion o -ment: inform, information; develop, development. Adjetivo + -ness o -ity: dark, darkness; possible, possibility. Detrás de the, a o un adjetivo suele faltar un nombre.",
+   "x": [
+    "The invention changed the city.",
+    "Thank you for your kindness."
+   ],
+   "w": "The develop of the city ✗. Hace falta un nombre: the development."
+  },
+  {
+   "t": "Adjetivos: -ful, -less, -able, -ous, -ive",
+   "p": "-ful = con; -less = sin: careful, careless. -able = que se puede: readable. Otros: danger, dangerous; create, creative; nature, natural.",
+   "x": [
+    "It was a painful decision, but a useful one.",
+    "The instructions were useless."
+   ],
+   "w": "He is a very care driver ✗. Adjetivo: careful."
+  },
+  {
+   "t": "Contrarios: un-, in-, im-, ir-, dis-",
+   "p": "Un- es el más común: unfair. In-, im- (delante de p y m), il- (l) e ir- (r): incorrect, impossible, illegal, irregular. Dis- con verbos y algún adjetivo: disagree, dishonest.",
+   "x": [
+    "It's illegal to park here.",
+    "I disagree with you."
+   ],
+   "w": "It's unpossible ✗. Delante de p: impossible."
+  },
+  {
+   "t": "Personas y adverbios: -er, -ist, -ly",
+   "p": "Personas: -er, -or, -ist, -ian: researcher, inventor, scientist, musician. Adverbios: adjetivo + -ly, para decir cómo: quick, quickly. Excepciones: good, well; hard, hard; fast, fast.",
+   "x": [
+    "The scientist explained it clearly.",
+    "She works hard."
+   ],
+   "w": "She speaks English perfect ✗. Cómo habla: perfectly."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The ___ of penicillin saved millions of lives.",
+   "o": [
+    "discovery",
+    "discover",
+    "discovered",
+    "discovering"
+   ],
+   "w": "Detrás de the hace falta un nombre: discovery.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "This map is ___. It's thirty years old and half the roads are new.",
+   "o": [
+    "useless",
+    "useful",
+    "unuse",
+    "used"
+   ],
+   "w": "Sin utilidad: useless.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "It's ___ to say that. You didn't even listen to her!",
+   "o": [
+    "unfair",
+    "infair",
+    "disfair",
+    "fairless"
+   ],
+   "w": "El contrario de fair es unfair.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "The ___ mixed the two liquids.",
+   "o": [
+    "scientist",
+    "science",
+    "scientific",
+    "scientifically"
+   ],
+   "w": "Una persona: scientist.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Thank you for the ___ (invite)! I'll be there at eight.",
+   "a": [
+    "invitation"
+   ],
+   "w": "Invite → invitation.",
+   "h": "Acaba en -tion.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "The streets are very ___ (danger) at night.",
+   "a": [
+    "dangerous"
+   ],
+   "w": "Danger → dangerous.",
+   "h": "Acaba en -ous.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Your answer is ___ (correct). Try again!",
+   "a": [
+    "incorrect"
+   ],
+   "w": "El contrario de correct es incorrect.",
+   "h": "Hay que intentarlo otra vez: es negativo.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He explained everything very ___ (clear).",
+   "a": [
+    "clearly"
+   ],
+   "w": "Dice cómo lo explicó: adverbio en -ly.",
+   "h": "Dice cómo.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "This water is safe to drink. (drink)",
+   "st": "This water is",
+   "a": [
+    "drinkable"
+   ],
+   "w": "-able = que se puede beber.",
+   "h": "Forma un adjetivo en -able.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "She is a good singer. (sing)",
+   "st": "She",
+   "a": [
+    "sings well"
+   ],
+   "w": "Good → well.",
+   "h": "El adverbio de good es irregular.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't agree with the author. (disagree)",
+   "st": "I",
+   "a": [
+    "disagree with the author"
+   ],
+   "w": "Don't agree = disagree.",
+   "h": "Usa disagree with.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They decided quickly. (decision)",
+   "st": "They made",
+   "a": [
+    "a quick decision"
+   ],
+   "w": "Verbo + adverbio = make a + adjetivo + nombre.",
+   "h": "Usa a + adjetivo + decision.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The man who collects missing words",
+  "text": [
+   "Portuguese has saudade, Danish has hygge, and Spanish has sobremesa. Languages are full of words that have no exact equivalent anywhere else. For more than ten years, translator Ola Brandvold has been collecting them on small cards in a kitchen drawer. When the drawer became unusable because it would no longer open, he realised that he needed to turn his collection into a book.",
+   "What surprised him was not the variety, but the usefulness of the words. “We usually say that these words are untranslatable,” he writes, “but that is a careless way of speaking. It is perfectly possible to explain them. It simply takes longer.” There is an Inuit word for the feeling of going outside again and again to see if a visitor is coming. English needs fourteen words for that. The feeling, however, is recognisable in any country.",
+   "Some researchers believe that new words can change our behaviour. In one school in Bergen, teachers taught a class of ten-year-olds a Japanese word for sunlight that shines through leaves. The following week, there was a noticeable difference in their drawings. “They hadn't been blind before,” says Brandvold. “But giving something a name is like switching on a light.”",
+   "His book is a surprising success, although one of his readers was unhappy. A retired teacher from Lugo wrote to complain about an unforgivable absence: the word morriña. Brandvold apologised, wrote it on a new card and opened the drawer. “It's a kind of homesickness,” he explains, “but with rain.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did Ola Brandvold decide to write a book?",
+    "o": [
+     "His collection had grown too big.",
+     "A publisher had asked him for one.",
+     "He had lost most of his cards.",
+     "His students needed a dictionary."
+    ],
+    "w": "El cajón ya no se abría de lleno que estaba."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "True or false? Brandvold believes that these words are impossible to explain.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“It is perfectly possible to explain them.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “that you can easily identify”.",
+    "a": [
+     "recognisable"
+    ],
+    "w": "Recognise + -able = recognisable.",
+    "h": "Acaba en -able."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the experiment in Bergen suggest?",
+    "o": [
+     "Learning a word helps us to notice things.",
+     "Children learn Japanese very quickly.",
+     "Drawing helps children to learn new words.",
+     "Trees are important for a good education."
+    ],
+    "w": "Tras aprender la palabra hubo “a noticeable difference in their drawings”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "How would you describe Brandvold's definition of morriña?",
+    "o": [
+     "Humorous but affectionate",
+     "Scientific and very exact",
+     "Critical and quite unkind",
+     "Incorrect and confusing"
+    ],
+    "w": "“But with rain”: un guiño cariñoso a Galicia."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The word laboratory",
+  "lines": [
+   [
+    "f",
+    "Professor Lind, you invent words for a living. Is that a real job?"
+   ],
+   [
+    "m",
+    "It is, and it's harder than people think. A company comes to me with a product and no name. I give them three hundred suggestions."
+   ],
+   [
+    "f",
+    "Three hundred! And how many are usable?"
+   ],
+   [
+    "m",
+    "Usually two. The others are unpronounceable, or they mean something horrible in another language."
+   ],
+   [
+    "f",
+    "Have you got an example?"
+   ],
+   [
+    "m",
+    "I once created a beautiful name for a car. Unfortunately, in Finnish it sounded like “slow potato”."
+   ],
+   [
+    "f",
+    "Oh no! What did the company do?"
+   ],
+   [
+    "m",
+    "They were surprisingly calm. They sold it everywhere except in Finland."
+   ],
+   [
+    "f",
+    "And how do you build a new word?"
+   ],
+   [
+    "m",
+    "I play with pieces. A short beginning, a soft ending. Endings are powerful. If I say “bravity” or “snowless”, you understand immediately, although you've never heard them."
+   ],
+   [
+    "f",
+    "That's true! So we all have a word laboratory in our heads."
+   ],
+   [
+    "m",
+    "Exactly. Children use it constantly. My daughter used to say “unhungry”."
+   ],
+   [
+    "f",
+    "That's a perfect word."
+   ],
+   [
+    "m",
+    "I know. I've tried to sell it, but without success."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Professor Lind do?",
+    "o": [
+     "He invents names for products.",
+     "He translates books into Finnish.",
+     "He sells cars in different countries.",
+     "He teaches children to read."
+    ],
+    "w": "Las empresas le llevan “a product and no name”."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What was the problem with the name of the car?",
+    "o": [
+     "It sounded funny in Finnish.",
+     "It was too long to remember.",
+     "Another car already had it.",
+     "Children couldn't say it."
+    ],
+    "w": "Sonaba a “slow potato”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "About ___ of the three hundred suggestions are usable.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "w": "“Usually two.”",
+    "h": "Es un número muy pequeño."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why do we understand a new word like “snowless”?",
+    "o": [
+     "We know what its parts mean.",
+     "We have heard it many times.",
+     "It looks like a Spanish word.",
+     "It is in every dictionary."
+    ],
+    "w": "Conocemos el final: “Endings are powerful”."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the professor think of “unhungry”?",
+    "o": [
+     "He loves it, although nobody has bought it.",
+     "He finds it useless because it is too childish.",
+     "He is worried about his daughter's English.",
+     "He thinks that it is too difficult to say."
+    ],
+    "w": "Lo dice en broma: “I've tried to sell it”."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "be made up of",
+   "p": "bi ˌmeɪd ˈʌp əv",
+   "m": "estar compuesto de",
+   "x": "The word [is made up of] three parts.",
+   "i": "consist of",
+   "a": [
+    "'s made up of"
+   ],
+   "c": [
+    0.2,
+    3.67
+   ]
+  },
+  {
+   "e": "stand for",
+   "p": "ˈstænd fə",
+   "m": "significar, ser la abreviatura de",
+   "x": "What does EU [stand for]?",
+   "i": "represent, when we talk about letters",
+   "c": [
+    4.12,
+    7.11
+   ]
+  },
+  {
+   "e": "in other words",
+   "p": "ɪn ˌʌðə ˈwɜːdz",
+   "m": "en otras palabras",
+   "x": "[In other words], the answer is no.",
+   "i": "to say the same more simply",
+   "c": [
+    7.56,
+    12.02
+   ]
+  },
+  {
+   "e": "carry out research",
+   "p": "ˌkæri ˌaʊt rɪˈsɜːtʃ",
+   "m": "realizar una investigación",
+   "x": "They will [carry out research] on sleep.",
+   "i": "study something to discover new facts",
+   "c": [
+    12.47,
+    16.69
+   ]
+  },
+  {
+   "e": "as a result",
+   "p": "əz ə rɪˈzʌlt",
+   "m": "como resultado",
+   "x": "It rained for a week. [As a result], the road was closed.",
+   "i": "because of that",
+   "c": [
+    17.14,
+    22.28
+   ]
+  },
+  {
+   "e": "to a large extent",
+   "p": "tʊ ə ˌlɑːdʒ ɪkˈstent",
+   "m": "en gran medida",
+   "x": "Success depends [to a large extent] on practice.",
+   "i": "mainly",
+   "c": [
+    22.73,
+    27.79
+   ]
+  },
+  {
+   "e": "be likely to",
+   "p": "bi ˈlaɪkli tə",
+   "m": "ser probable que",
+   "x": "Prices [are likely to] rise.",
+   "i": "will probably",
+   "c": [
+    28.24,
+    31.43
+   ]
+  },
+  {
+   "e": "have an impact on",
+   "p": "ˌhæv ən ˈɪmpækt ɒn",
+   "m": "tener un impacto en",
+   "x": "Words [have an impact on] our behaviour.",
+   "i": "influence strongly",
+   "c": [
+    31.88,
+    35.83
+   ]
+  },
+  {
+   "e": "draw attention to",
+   "p": "ˌdrɔː əˈtenʃn tə",
+   "m": "llamar la atención sobre",
+   "x": "The article wants to [draw attention to] the problem.",
+   "i": "make people notice",
+   "c": [
+    36.28,
+    40.88
+   ]
+  },
+  {
+   "e": "a wide range of",
+   "p": "ə ˌwaɪd ˈreɪndʒ əv",
+   "m": "una amplia gama de",
+   "x": "The library offers [a wide range of] courses.",
+   "i": "many different types of",
+   "c": [
+    41.33,
+    46.04
+   ]
+  },
+  {
+   "e": "as opposed to",
+   "p": "əz əˈpəʊzd tə",
+   "m": "en contraposición a",
+   "x": "I prefer facts, [as opposed to] opinions.",
+   "i": "in contrast with",
+   "c": [
+    46.49,
+    51.58
+   ]
+  },
+  {
+   "e": "on average",
+   "p": "ɒn ˈævərɪdʒ",
+   "m": "de media",
+   "x": "[On average], we use our phones four hours a day.",
+   "i": "if you calculate the typical number",
+   "c": [
+    52.03,
+    56.59
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are some tips for learning a language?",
+  "who": "Eulices, de Costa Rica, alrededor de 1 minuto y medio",
+  "url": "https://elllo.org/video/B2INT/B2-048-Ulicises-Language.htm",
+  "embed": "https://player.vimeo.com/video/782005307?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "How many tips does Eulices give?",
+    "o": [
+     "Three",
+     "Two",
+     "Five",
+     "Ten"
+    ],
+    "w": "Da tres consejos."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why is it important to like the language?",
+    "o": [
+     "It keeps you motivated when it's hard.",
+     "It helps you to find a teacher.",
+     "It makes the grammar simpler.",
+     "It is necessary to get a job."
+    ],
+    "w": "Da motivación cuando se complica."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What happens if you stop practising?",
+    "o": [
+     "You lose the language without noticing.",
+     "You begin to mix two languages.",
+     "You only forget the difficult words.",
+     "You remember it after a long time."
+    ],
+    "w": "Se pierde el idioma sin darse cuenta."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the second tip?",
+    "o": [
+     "To be in contact with the language every day",
+     "To study grammar before speaking",
+     "To travel to a different country",
+     "To use only one good dictionary"
+    ],
+    "w": "Rodearse de películas, música y personas nativas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "All languages have some kind of “barrier”. What is a barrier?",
+    "o": [
+     "something that makes progress difficult",
+     "a type of dictionary",
+     "a person who translates",
+     "a very old word"
+    ],
+    "w": "Barrier = barrera, obstáculo."
+   }
+  ]
+ }
+}

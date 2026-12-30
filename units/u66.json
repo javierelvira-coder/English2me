@@ -1,0 +1,600 @@
+{
+ "id": "u66",
+ "title": "At the crossroads",
+ "topic": "Los tres condicionales",
+ "theory": [
+  {
+   "t": "Primer condicional: puede pasar",
+   "p": "If + presente, will + verbo. Decisiones reales con consecuencias posibles. También con unless y con imperativos.",
+   "x": [
+    "If I choose science, I'll have more maths.",
+    "Unless you ask, you won't know."
+   ],
+   "w": "If I will choose science ✗. Detrás de if, presente: If I choose."
+  },
+  {
+   "t": "Segundo condicional: imagínalo",
+   "p": "If + pasado, would + verbo. La situación no es real ahora. Were sirve para todas las personas.",
+   "x": [
+    "If I were braver, I'd study abroad.",
+    "What would you do if you failed?"
+   ],
+   "w": "If I would be braver ✗. Detrás de if, pasado: If I were braver."
+  },
+  {
+   "t": "Tercer condicional: ya no tiene remedio",
+   "p": "If + had + participio, would have + participio. Imagina un pasado distinto. If I had studied = pero no estudié.",
+   "x": [
+    "If I had left earlier, I wouldn't have missed the bus.",
+    "She'd have come if you'd invited her."
+   ],
+   "w": "If I would have studied ✗. Se dice: If I had studied."
+  },
+  {
+   "t": "Elegir el condicional correcto",
+   "p": "Pregúntate: ¿puede pasar? Primero. ¿Es imaginario ahora? Segundo. ¿Es sobre el pasado? Tercero. La contracción 'd puede ser had o would: delante de participio, had.",
+   "x": [
+    "If you'd told me (= had), I'd have helped (= would)."
+   ],
+   "w": "If you told me yesterday, I would help ✗. Es pasado: If you had told me, I would have helped."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If you ___ hard, you'll pass.",
+   "o": [
+    "work",
+    "will work",
+    "worked",
+    "had worked"
+   ],
+   "w": "Primer condicional: if + presente.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If I ___ rich, I'd buy a boat.",
+   "o": [
+    "were",
+    "am",
+    "will be",
+    "had been"
+   ],
+   "w": "Imaginario ahora: were.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "If she had seen you, she ___ hello.",
+   "o": [
+    "would have said",
+    "would say",
+    "will say",
+    "said"
+   ],
+   "w": "Tercer condicional: would have + participio.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I didn't know about the exam. If I ___, I would have studied.",
+   "o": [
+    "had known",
+    "knew",
+    "know",
+    "would know"
+   ],
+   "w": "Habla del pasado: had known.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "We wouldn't have got lost if we ___ (bring) a map.",
+   "a": [
+    "had brought",
+    "'d brought"
+   ],
+   "w": "If + had + participio.",
+   "h": "El participio de bring es brought.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "What ___ (you, do) if you didn't have a phone?",
+   "a": [
+    "would you do"
+   ],
+   "w": "Pregunta imaginaria: would you do.",
+   "h": "Usa would.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“If you'd asked me, I'd have come.” The first 'd means… ___",
+   "o": [
+    "had",
+    "would",
+    "did",
+    "should"
+   ],
+   "w": "Delante de participio (asked), 'd = had.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "You won't get the job ___ you call them today.",
+   "o": [
+    "unless",
+    "if",
+    "when",
+    "because"
+   ],
+   "w": "Unless = si no.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't set the alarm, so I was late.",
+   "st": "If I had set the alarm, I",
+   "a": [
+    "wouldn't have been late",
+    "would not have been late"
+   ],
+   "w": "Hecho pasado: would not have been.",
+   "h": "Usa wouldn't have been.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't live near the sea, so I don't surf.",
+   "st": "If I lived near the sea,",
+   "a": [
+    "I'd surf",
+    "I would surf"
+   ],
+   "w": "Hecho presente: would + verbo.",
+   "h": "Usa I'd.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "He failed because he copied.",
+   "st": "He wouldn't have failed",
+   "a": [
+    "if he hadn't copied",
+    "if he had not copied"
+   ],
+   "w": "If + hadn't + participio.",
+   "h": "Usa if he hadn't.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Practise more or you won't improve. (if)",
+   "st": "If you don't",
+   "a": [
+    "practise more, you won't improve",
+    "practise more you won't improve",
+    "practise more, you will not improve"
+   ],
+   "w": "If + presente negativo, won't.",
+   "h": "Repite la segunda parte.",
+   "n": 0
+  }
+ ],
+ "reading": {
+  "title": "The door on the left",
+  "text": [
+   "At the end of his fourth year at secondary school, Yusuf had to fill in a form with one question: sciences or arts? He looked at the two small boxes for a week. “If I choose sciences, my father will be happy,” he told his friends. “If I choose arts, I'll be happy. Unless I'm terrible at it.”",
+   "On the last day, he ran to the school office with the form in his hand. There were two doors. He should have opened the one on the right. If he had been calmer, he would have read the sign. Instead he opened the door on the left, and walked into a room full of smoke, wires and a very surprised technician who was repairing the lights of the theatre.",
+   "“Hold this,” said the technician. Yusuf held it. Two hours later he knew how to make a sunset with three lamps and a piece of orange plastic. He had needed some physics for that, and some imagination too. “If someone had told me that this job existed,” he says today, “I wouldn't have worried for a week.”",
+   "Yusuf is thirty now, and he designs lights for concerts. In the end, by the way, he chose sciences, and he took drawing classes on Saturdays. “People think that you decide your life with one box,” he says. “If that were true, I'd be very worried. I still can't find the right door.”"
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What did Yusuf have to decide?",
+    "o": [
+     "What to study",
+     "Where to work",
+     "Who to invite",
+     "When to leave school"
+    ],
+    "w": "“Sciences or arts?”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why did he open the wrong door?",
+    "o": [
+     "He was nervous and didn't read the sign.",
+     "The technician called him.",
+     "The right door was closed.",
+     "His friends told him to do it."
+    ],
+    "w": "“If he had been calmer, he would have read the sign.”"
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did he learn in the room?",
+    "o": [
+     "His two interests could go together.",
+     "Physics was too difficult for him.",
+     "The theatre needed a new actor.",
+     "His father had been right."
+    ],
+    "w": "Hizo un atardecer con “some physics” y “some imagination”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 2 that means “not nervous”, in the comparative.",
+    "a": [
+     "calmer"
+    ],
+    "w": "Calm, calmer: “If he had been calmer”.",
+    "h": "Acaba en -er."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is Yusuf's message?",
+    "o": [
+     "One choice doesn't decide your whole life.",
+     "You should always choose sciences.",
+     "It's better not to fill in forms.",
+     "Parents know what is best for you."
+    ],
+    "w": "No todo depende de una casilla: hay más caminos."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The letter I didn't open",
+  "lines": [
+   [
+    "f",
+    "Grandad, have you ever regretted a decision?"
+   ],
+   [
+    "m",
+    "Oh, yes. When I was eighteen, I got a letter from a football club. A real one."
+   ],
+   [
+    "f",
+    "From a club? What did it say?"
+   ],
+   [
+    "m",
+    "I don't know. I never opened it."
+   ],
+   [
+    "f",
+    "What? Why not?"
+   ],
+   [
+    "m",
+    "I was sure they'd said no. I put it in a drawer, and I started working at the bakery."
+   ],
+   [
+    "f",
+    "But if you'd opened it, you might have become a footballer!"
+   ],
+   [
+    "m",
+    "Perhaps. But if I'd become a footballer, I wouldn't have met your grandmother. She came in every day for a cinnamon roll."
+   ],
+   [
+    "f",
+    "Have you still got the letter?"
+   ],
+   [
+    "m",
+    "It's in that drawer."
+   ],
+   [
+    "f",
+    "Can I open it? If they said no, you'll feel better."
+   ],
+   [
+    "m",
+    "And if they said yes?"
+   ],
+   [
+    "f",
+    "Then you'll feel… famous!"
+   ],
+   [
+    "m",
+    "No, leave it. If I knew the answer, I'd lose a good story."
+   ],
+   [
+    "f",
+    "Grandad, there's a second letter here. It says: “We are still waiting for your answer.”"
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who sent the letter?",
+    "o": [
+     "A football club",
+     "A bakery",
+     "A school",
+     "His grandmother"
+    ],
+    "w": "“I got a letter from a football club.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why didn't he open it?",
+    "o": [
+     "He thought the answer was no.",
+     "He couldn't read very well.",
+     "He had lost the key.",
+     "He was too busy at work."
+    ],
+    "w": "“I was sure they'd said no.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "His wife used to buy a cinnamon ___ every day.",
+    "a": [
+     "roll"
+    ],
+    "w": "“She came in every day for a cinnamon roll.”",
+    "h": "Es un bollo."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does he say about becoming a footballer?",
+    "o": [
+     "He wouldn't have met his wife.",
+     "He would have been unhappy.",
+     "He would have earned less money.",
+     "He wouldn't have been good enough."
+    ],
+    "w": "“If I'd become a footballer, I wouldn't have met your grandmother.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does the second letter suggest?",
+    "o": [
+     "The club had probably said yes.",
+     "The club had lost his address.",
+     "The club wanted its letter back.",
+     "The club had made a mistake."
+    ],
+    "w": "Seguían “waiting for your answer”: le habían ofrecido algo."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "at a crossroads",
+   "p": "ət ə ˈkrɒsrəʊdz",
+   "m": "en una encrucijada",
+   "x": "After school, she was [at a crossroads].",
+   "i": "at the moment for an important choice",
+   "c": [
+    0.2,
+    5.08
+   ]
+  },
+  {
+   "e": "make a choice",
+   "p": "ˌmeɪk ə ˈtʃɔɪs",
+   "m": "elegir",
+   "x": "You can't have both. [Make a choice]!",
+   "i": "pick one thing or the other",
+   "c": [
+    5.53,
+    10.52
+   ]
+  },
+  {
+   "e": "have no choice",
+   "p": "ˌhæv nəʊ ˈtʃɔɪs",
+   "m": "no tener otra opción",
+   "x": "The last bus had left, so we [had no choice]: we walked.",
+   "i": "be able to do only one thing",
+   "a": [
+    "have no choice"
+   ],
+   "c": [
+    10.97,
+    15.71
+   ]
+  },
+  {
+   "e": "regret doing",
+   "p": "rɪˈɡret ˌduːɪŋ",
+   "m": "arrepentirse de hacer",
+   "x": "You won't [regret doing] this course.",
+   "i": "feel sorry later about",
+   "c": [
+    16.16,
+    20.17
+   ]
+  },
+  {
+   "e": "take the risk",
+   "p": "ˌteɪk ðə ˈrɪsk",
+   "m": "correr el riesgo",
+   "x": "It may not work, but I'll [take the risk].",
+   "i": "do it although it could end badly",
+   "c": [
+    20.62,
+    24.7
+   ]
+  },
+  {
+   "e": "what if",
+   "p": "ˈwɒt ɪf",
+   "m": "¿y si…?",
+   "x": "[What if] nobody comes to the party?",
+   "i": "what will happen when",
+   "c": [
+    25.15,
+    29.2
+   ]
+  },
+  {
+   "e": "it's up to you",
+   "p": "ɪts ˌʌp tə ˈjuː",
+   "m": "depende de ti",
+   "x": "Pizza or pasta? [It's up to you].",
+   "i": "You can decide",
+   "a": [
+    "it is up to you"
+   ],
+   "c": [
+    29.65,
+    33.76
+   ]
+  },
+  {
+   "e": "think twice",
+   "p": "ˌθɪŋk ˈtwaɪs",
+   "m": "pensárselo dos veces",
+   "x": "[Think twice] before you send that message.",
+   "i": "consider it very carefully",
+   "c": [
+    34.21,
+    38.47
+   ]
+  },
+  {
+   "e": "miss a chance",
+   "p": "ˌmɪs ə ˈtʃɑːns",
+   "m": "perder una oportunidad",
+   "x": "Don't [miss a chance] like this!",
+   "i": "not use an opportunity",
+   "c": [
+    38.92,
+    42.29
+   ]
+  },
+  {
+   "e": "in that case",
+   "p": "ɪn ˈðæt keɪs",
+   "m": "en ese caso",
+   "x": "“It's raining.” “[In that case], let's stay in.”",
+   "i": "if that is true",
+   "c": [
+    42.74,
+    48.09
+   ]
+  },
+  {
+   "e": "good at maths",
+   "p": "ˌɡʊd ət ˈmæθs",
+   "m": "bueno en matemáticas",
+   "x": "You don't have to be [good at maths] to be a vet.",
+   "i": "getting high marks with numbers",
+   "c": [
+    48.54,
+    52.09
+   ]
+  },
+  {
+   "e": "either way",
+   "p": "ˌaɪðə ˈweɪ",
+   "m": "en cualquier caso, de un modo u otro",
+   "x": "Train or bus? [Either way], we'll be late.",
+   "i": "with the first or the second option",
+   "c": [
+    52.54,
+    57.28
+   ]
+  }
+ ],
+ "video": {
+  "title": "What are the best and worst parts of your job?",
+  "who": "Arthur, de Australia, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/B1INT/B1-040-Arthur-Best-Part-Job.htm",
+  "embed": "https://player.vimeo.com/video/782004388?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is Arthur's main job?",
+    "o": [
+     "He records his voice for videos.",
+     "He writes books about sport.",
+     "He teaches German and Russian.",
+     "He makes maps for travellers."
+    ],
+    "w": "Pone la voz en vídeos y anuncios."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is the best part of the job?",
+    "o": [
+     "He learns about many subjects.",
+     "He can travel to other countries.",
+     "He works only in the mornings.",
+     "He meets famous people."
+    ],
+    "w": "Aprende de espacio, finanzas, viajes, deportes…"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the worst part?",
+    "o": [
+     "Pronouncing foreign names",
+     "Working at night",
+     "Reading boring scripts",
+     "Speaking too loudly"
+    ],
+    "w": "Le cuestan los nombres de otros idiomas."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does he do when he doesn't know how to say a word?",
+    "o": [
+     "He looks for it on the internet.",
+     "He asks his boss.",
+     "He leaves it out.",
+     "He invents it."
+    ],
+    "w": "Lo busca en YouTube o en internet."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Arthur reads “scripts”. What is a script?",
+    "o": [
+     "the text that somebody reads aloud",
+     "a type of microphone",
+     "a short film",
+     "a place to travel to"
+    ],
+    "w": "Script = guion."
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "u102",
+ "topic": "Situation: spend a week with an Irish family",
+ "who": "Sarah, from England, about 1 minute",
+ "theory": [
+  {
+   "t": "Introducing yourself and saying thank you",
+   "p": "Nice to meet you for the first time. Thank you for + -ing: Thank you for having me. For presents: This is for you.",
+   "w": "Thank you for help me ✗. Use -ing: Thank you for helping me."
+  },
+  {
+   "t": "Asking for permission and for things",
+   "p": "Can I…? Could I…? (more polite) for permission. Can you…? Could you…? to ask another person to do something.",
+   "w": "Can I to use the phone? ✗. No to: Can I use the phone?"
+  },
+  {
+   "t": "House rules: must, have to, don't have to",
+   "p": "Must and have to: obligation. Mustn't: not allowed. Don't have to: not necessary. You mustn't and you don't have to don't mean the same.",
+   "w": "You don't have to smoke here (= it's not allowed) ✗. Say: You mustn't smoke here."
+  },
+  {
+   "t": "Making plans",
+   "p": "Let's + verb. Shall we + verb? How about + -ing? Would you like to + verb?",
+   "w": "How about go to the park? ✗. Use -ing: How about going to the park?"
+  }
+ ],
+ "grammar": [
+  "Nice to meet you, the first time you meet.",
+  "Could I + verb with no to.",
+  "It isn't necessary: don't have to.",
+  "How about + -ing.",
+  [
+   "Thank you for + -ing.",
+   "It takes -ing."
+  ],
+  "A request: could you.",
+  "Not allowed: mustn't.",
+  [
+   "Would you like + to + verb.",
+   "It takes to."
+  ],
+  [
+   "Could I + verb?",
+   "Continue with I."
+  ],
+  [
+   "Not necessary: don't have to.",
+   "Use have to."
+  ],
+  [
+   "Shall we + verb?",
+   "Continue with we."
+  ],
+  [
+   "Thank you for + -ing.",
+   "Use for + -ing."
+  ]
+ ],
+ "reading": [
+  "“They wrote my name wrong.”",
+  "“You have to take your shoes off at the door.”",
+  "“It rained, then it was sunny, then it rained again.”",
+  [
+   "Scream: “I put one foot in the water and screamed”.",
+   "It ends in -ed."
+  ],
+  "On Tuesday she understood one word; on Saturday, “everything”."
+ ],
+ "listening": [
+  "“It's olive oil from my village.”",
+  "“Dinner… is… at… six.”",
+  [
+   "“My son's called Rory.”",
+   "Finn is the dog."
+  ],
+  "“Could you speak more slowly, please?”",
+  "She is joking: the bed belongs to the dog."
+ ],
+ "video": [
+  "Sarah lives in Thailand.",
+  "Friends and family.",
+  "At Christmas, birthdays and holidays.",
+  "About 6 or 7 years.",
+  "She misses the cold and the snow, and never expected it."
+ ],
+ "vocab": [
+  "people who let a student live with them",
+  "not wear anything on your feet but socks",
+  "words for when you didn't understand",
+  "words for the people whose house you visit",
+  "not find the meals strange",
+  "visit the coast",
+  "a question at the table",
+  "I can't eat anything else",
+  "get something nice to give",
+  "there's a lot of water from the sky",
+  "not be quiet",
+  "words for somebody who is leaving"
+ ]
+}

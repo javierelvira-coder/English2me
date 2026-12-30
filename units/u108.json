@@ -1,0 +1,609 @@
+{
+ "id": "u108",
+ "title": "First week at university",
+ "topic": "Situación: matrícula, piso y primeras clases",
+ "theory": [
+  {
+   "t": "Trámites: enrol, register, apply",
+   "p": "Apply for (solicitar), enrol on o in (matricularse), register for (apuntarse a), hand in (entregar). Tuition fees: tasas. Degree: carrera. Career es la trayectoria profesional, no la carrera.",
+   "x": [
+    "I've enrolled on a degree in Physics.",
+    "Where do I register for the lab sessions?"
+   ],
+   "w": "I'm studying a career ✗. Se dice: I'm doing a degree."
+  },
+  {
+   "t": "Correo a un profesor o a secretaría",
+   "p": "Dear Dr Brown (con el título, si lo sabes). Motivo en la primera frase. I would appreciate it if you could… Cierra con Kind regards o Yours sincerely, y tu nombre completo.",
+   "x": [
+    "I am writing to ask whether it would be possible to change groups."
+   ],
+   "w": "Hi teacher! ✗. Se dice: Dear Dr Brown o Dear Professor Brown."
+  },
+  {
+   "t": "Pedir aclaraciones en clase",
+   "p": "Could you go over that again? Sorry, I'm not sure I follow. What exactly do you mean by…? Is this going to be on the exam? (mejor, al final de la clase).",
+   "x": [
+    "I'm not sure I follow. Could you give us an example?"
+   ],
+   "w": "Can you explain me that? ✗. Se dice: Can you explain that to me?"
+  },
+  {
+   "t": "Hablar de adaptación",
+   "p": "Be used to y get used to + -ing: I'm getting used to living alone. Used to + verbo: lo de antes. Present perfect para lo hecho hasta hoy: I've already got lost twice.",
+   "x": [
+    "I'm not used to cooking for myself.",
+    "I used to have lunch at home."
+   ],
+   "w": "I'm used to cook ✗. Con -ing: I'm used to cooking."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm doing a ___ in History.",
+   "o": [
+    "degree",
+    "career",
+    "race",
+    "study"
+   ],
+   "w": "Degree = carrera universitaria.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "Could you explain ___, please?",
+   "o": [
+    "this to me",
+    "me this",
+    "to me this",
+    "this me"
+   ],
+   "w": "Explain something to somebody.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "I'm still getting used to ___ on my own.",
+   "o": [
+    "living",
+    "live",
+    "lived",
+    "be living"
+   ],
+   "w": "Get used to + -ing.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "You have to ___ for the course before Friday.",
+   "o": [
+    "register",
+    "enter to",
+    "inscribe",
+    "matriculate to"
+   ],
+   "w": "Register for.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Can I change groups? (possible)",
+   "st": "I am writing to ask whether it",
+   "a": [
+    "would be possible to change groups",
+    "is possible to change groups"
+   ],
+   "w": "Would it be possible, en orden afirmativo.",
+   "h": "Usa would be possible to.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "This is my first time in a shared flat. (never)",
+   "st": "I've",
+   "a": [
+    "never lived in a shared flat before",
+    "never been in a shared flat before",
+    "never lived in a shared flat",
+    "never shared a flat before",
+    "never shared a flat"
+   ],
+   "w": "First time = never… before.",
+   "h": "Usa never lived.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "I would appreciate ___ if you could reply soon.",
+   "a": [
+    "it"
+   ],
+   "w": "Appreciate it if.",
+   "h": "Un pronombre de dos letras.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "re",
+   "q": "Living alone was strange at first, but now it's normal. (used)",
+   "st": "Now I'm",
+   "a": [
+    "used to living alone"
+   ],
+   "w": "Be used to + -ing.",
+   "h": "Usa used to + -ing.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "“Have you paid the fees?” the secretary asked me.",
+   "st": "The secretary asked me",
+   "a": [
+    "if i had paid the fees",
+    "whether i had paid the fees",
+    "if i'd paid the fees"
+   ],
+   "w": "If + past perfect.",
+   "h": "Usa if I had.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I didn't read the email, so I missed the first class.",
+   "st": "If I had read the email,",
+   "a": [
+    "i wouldn't have missed the first class",
+    "i would not have missed the first class"
+   ],
+   "w": "Tercer condicional.",
+   "h": "Usa wouldn't have.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "They will publish the timetable tomorrow.",
+   "st": "The timetable",
+   "a": [
+    "will be published tomorrow"
+   ],
+   "w": "Pasiva en futuro.",
+   "h": "Usa will be.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I don't cook as well as my flatmate.",
+   "st": "My flatmate",
+   "a": [
+    "cooks better than me",
+    "cooks better than i do",
+    "is a better cook than me",
+    "is a better cook than i am"
+   ],
+   "w": "As well as → better than.",
+   "h": "Usa better than.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The student who went to the wrong lecture",
+  "text": [
+   "On the first Tuesday of term, at nine in the morning, Farid Azimi walked into Lecture Theatre B, sat down in the fourth row and took out a new notebook. He had enrolled on a degree in Economics. For the first twenty minutes he wrote down everything the lecturer said, including the word “moss”, which came up, by his own count, thirty-one times. He assumed that it was a metaphor.",
+   "By the time he realised that he was attending a class on Arctic botany, it was too late to leave without climbing over eleven people. So he stayed. He had never thought about moss before, he admits; few of us have. But the lecturer, Dr Sunniva Hagen, was explaining how a cushion of it no bigger than a dinner plate could be older than the university, and how it could be frozen for centuries and then, given a little water and light, simply carry on. “I remember thinking that nobody had ever told me anything like that about inflation,” says Farid.",
+   "He went back the following Tuesday, on purpose. In the fourth week, Dr Hagen, who had noticed that he handed in no essays, asked him for his name, and couldn't find it on the list. Instead of sending him away, she told him that he should at least do the reading. It was she who suggested, months later, that somebody ought to work out what it costs a country to lose its bogs, and that this person would need to understand both moss and money.",
+   "Farid finished his degree in Economics last June, and he is now paid by three governments to answer precisely that question. When new students ask him for advice, he tells them to check their timetable carefully, and then, once a term, to ignore it. The university has since put larger letters on the doors of its lecture theatres. He is, he says, slightly sorry about that."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Farid had chosen to study Botany at university.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "w": "“He had enrolled on a degree in Economics.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Why didn't he leave when he realised his mistake?",
+    "o": [
+     "Too many people were in his way.",
+     "He was already interested in Arctic plants.",
+     "The lecturer had asked him a question.",
+     "The doors were locked until the end."
+    ],
+    "w": "Tendría que haber pasado por encima de “eleven people”."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 3 that is a SYNONYM of “gave” (work to a teacher), as part of an expression with “in”.",
+    "a": [
+     "handed"
+    ],
+    "w": "Hand in = entregar: “he handed in no essays”.",
+    "h": "Acaba en -ed."
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means the OPPOSITE of “roughly”.",
+    "a": [
+     "precisely"
+    ],
+    "w": "Precisely = exactamente: “precisely that question”.",
+    "h": "Acaba en -ly."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is Farid “slightly sorry” about the larger letters?",
+    "o": [
+     "Fewer students will make a lucky mistake like his.",
+     "He had asked the university for a different design.",
+     "The new signs were very expensive for the students.",
+     "He still can't find the right lecture theatre."
+    ],
+    "w": "Su error le cambió la vida: con letreros claros, nadie se equivocará."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Kitchen rules",
+  "lines": [
+   [
+    "f",
+    "Hi! You must be the new flatmate. I'm Maren. Third year, Chemistry."
+   ],
+   [
+    "m",
+    "I'm Lluís. First year, Philosophy. Sorry about the boxes."
+   ],
+   [
+    "f",
+    "Don't worry. Have you enrolled yet?"
+   ],
+   [
+    "m",
+    "I've spent the whole morning queuing. When I got to the desk, they told me I should have done it online."
+   ],
+   [
+    "f",
+    "Classic. Everyone does that once. Right, kitchen rules. Top shelf's yours. Never touch the blue pot."
+   ],
+   [
+    "m",
+    "Whose is it?"
+   ],
+   [
+    "f",
+    "Nobody knows. It was here before any of us. We think that it's holding up the shelf."
+   ],
+   [
+    "m",
+    "OK. And the washing-up?"
+   ],
+   [
+    "f",
+    "Whoever cooks doesn't wash. Can you cook?"
+   ],
+   [
+    "m",
+    "I can make lentils. My father rang to dictate the recipe, and he's rung twice since then to check."
+   ],
+   [
+    "f",
+    "Lentils! You're going to be very popular. The last boy lived on toast for a year."
+   ],
+   [
+    "m",
+    "What happened to him?"
+   ],
+   [
+    "f",
+    "He graduated. Don't tell your father. When's your first class?"
+   ],
+   [
+    "m",
+    "Tomorrow at eight. Introduction to Logic."
+   ],
+   [
+    "f",
+    "With Professor Amsel? Sit at the back, and whatever you do, don't answer his first question."
+   ],
+   [
+    "m",
+    "Why not?"
+   ],
+   [
+    "f",
+    "He asks whether anyone has a question."
+   ],
+   [
+    "m",
+    "But… if I say no, I've answered it."
+   ],
+   [
+    "f",
+    "Now you know why there are only nine people in second year."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What went wrong with Lluís's enrolment?",
+    "o": [
+     "He should have done it on the internet.",
+     "He went to the desk of another faculty.",
+     "He had forgotten his documents at home.",
+     "He arrived when the office was closed."
+    ],
+    "w": "“They told me I should have done it online.”"
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the rule about washing up?",
+    "o": [
+     "The person who cooks doesn't do it.",
+     "Everybody washes his or her own plate.",
+     "The first-year students always do it.",
+     "They take turns, one week each."
+    ],
+    "w": "“Whoever cooks doesn't wash.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "The pot that nobody can touch is ___.",
+    "a": [
+     "blue"
+    ],
+    "w": "“Never touch the blue pot.”",
+    "h": "Es un color."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "Why does Maren think that Lluís will be popular?",
+    "o": [
+     "He can cook a proper meal.",
+     "He is studying Philosophy.",
+     "He has brought a lot of boxes.",
+     "He is the youngest in the flat."
+    ],
+    "w": "“Lentils! You're going to be very popular.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is the joke about Professor Amsel's question?",
+    "o": [
+     "Whatever you reply, you fall into a trap.",
+     "Nobody can hear it from the back row.",
+     "It is always the same as in the final exam.",
+     "It has nothing to do with Philosophy."
+    ],
+    "w": "Si dices que no, ya has contestado."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "find your feet",
+   "p": "ˌfaɪnd jɔː ˈfiːt",
+   "m": "adaptarse, cogerle el aire",
+   "x": "It takes a month to [find your feet].",
+   "i": "feel comfortable",
+   "c": [
+    0.2,
+    3.64
+   ]
+  },
+  {
+   "e": "sign up for",
+   "p": "ˌsaɪn ˈʌp fə",
+   "m": "apuntarse a",
+   "x": "I want to [sign up for] the theatre group.",
+   "i": "join",
+   "c": [
+    4.09,
+    7.59
+   ]
+  },
+  {
+   "e": "tuition fees",
+   "p": "tjuˈɪʃn ˌfiːz",
+   "m": "tasas de matrícula",
+   "x": "Have [tuition fees] gone up again?",
+   "i": "the prices of the courses",
+   "c": [
+    8.04,
+    11.52
+   ]
+  },
+  {
+   "e": "hall of residence",
+   "p": "ˌhɔːl əv ˈrezɪdəns",
+   "m": "residencia universitaria",
+   "x": "She lives in a [hall of residence].",
+   "i": "big building with other students",
+   "c": [
+    11.97,
+    15.83
+   ]
+  },
+  {
+   "e": "freshers' week",
+   "p": "ˈfreʃəz ˌwiːk",
+   "m": "semana de bienvenida a la universidad",
+   "x": "I met my best friend in [freshers' week].",
+   "i": "the first days of university",
+   "c": [
+    16.28,
+    19.58
+   ]
+  },
+  {
+   "e": "be snowed under with",
+   "p": "bi ˌsnəʊd ˈʌndə wɪð",
+   "m": "estar hasta arriba de",
+   "x": "By November you'll [be snowed under with] essays.",
+   "i": "have far too many",
+   "c": [
+    20.03,
+    24.57
+   ]
+  },
+  {
+   "e": "skip a class",
+   "p": "ˌskɪp ə ˈklɑːs",
+   "m": "saltarse una clase",
+   "x": "Don't [skip a class] in the first week.",
+   "i": "miss any lessons",
+   "c": [
+    25.02,
+    28.56
+   ]
+  },
+  {
+   "e": "go over something again",
+   "p": "ɡəʊ ˌəʊvə ˌsʌmθɪŋ əˈɡen",
+   "m": "repasar o explicar algo otra vez",
+   "x": "Lecturers are happy to [go over something again] if you ask.",
+   "i": "repeat an explanation",
+   "c": [
+    29.01,
+    34.21
+   ]
+  },
+  {
+   "e": "stand on ceremony",
+   "p": "ˌstænd ɒn ˈserəməni",
+   "m": "andarse con formalidades",
+   "x": "Sit anywhere: we don't [stand on ceremony] here.",
+   "i": "behave formally",
+   "c": [
+    34.66,
+    38.68
+   ]
+  },
+  {
+   "e": "live off",
+   "p": "ˌlɪv ˈɒf",
+   "m": "vivir a base de",
+   "x": "You can't [live off] pasta for four years.",
+   "i": "eat nothing but",
+   "c": [
+    39.13,
+    43.1
+   ]
+  },
+  {
+   "e": "an early riser",
+   "p": "ən ˌɜːli ˈraɪzə",
+   "m": "una persona madrugadora",
+   "x": "I've never been [an early riser].",
+   "i": "good at getting out of bed",
+   "c": [
+    43.55,
+    46.86
+   ]
+  },
+  {
+   "e": "word gets around",
+   "p": "ˌwɜːd ˌɡets əˈraʊnd",
+   "m": "las noticias vuelan",
+   "x": "He cooks well, and [word gets around].",
+   "i": "everybody soon hears about it",
+   "c": [
+    47.31,
+    51.74
+   ]
+  }
+ ],
+ "video": {
+  "title": "What do you do to manage stress?",
+  "who": "Preah, de Belice, alrededor de 2 minutos",
+  "url": "https://elllo.org/video/C1ADV/C1-036-Preah-Manage-Stress.htm",
+  "embed": "https://player.vimeo.com/video/1149851246?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What is the first thing Preah tries to do?",
+    "o": [
+     "Avoid stressful situations",
+     "Talk to a professional",
+     "Go out to a club",
+     "Do some exercise"
+    ],
+    "w": "Evitar situaciones y personas que estresan."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the image of the full cup mean?",
+    "o": [
+     "You can't take on other people's problems too.",
+     "You should drink more water when you're stressed.",
+     "You need to share your things with your friends.",
+     "You have to finish one task before the next one."
+    ],
+    "w": "Si ya estás al límite, la carga ajena te desborda."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Preah do before speaking to somebody?",
+    "o": [
+     "Spend some time alone to calm down",
+     "Write a list of all the problems",
+     "Ask the family for permission",
+     "Look for advice on the internet"
+    ],
+    "w": "Busca la soledad, respira y se relaja."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Who does Preah talk to about it?",
+    "o": [
+     "Somebody that Preah trusts",
+     "Anybody who is near",
+     "Only the boss",
+     "Nobody at all"
+    ],
+    "w": "Alguien de confianza."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "To “confide in” somebody is to…",
+    "o": [
+     "tell that person something private",
+     "follow that person's orders",
+     "compete with that person",
+     "lend that person money"
+    ],
+    "w": "Confide in = confiarse a alguien, contarle algo íntimo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,616 @@
+{
+ "id": "u99",
+ "title": "Say it without saying it",
+ "topic": "Reto: ironía y sobrentendidos",
+ "theory": [
+  {
+   "t": "Decir menos de lo que se piensa",
+   "p": "El understatement británico rebaja: It's a bit of a problem = es un desastre. Not bad = muy bueno. I'm not best pleased = estoy furioso. Pistas: a bit, slightly, rather, not exactly.",
+   "x": [
+    "“The house was slightly on fire.”",
+    "He's not exactly a genius."
+   ],
+   "w": "Tomar It's an interesting idea siempre como elogio ✗. A menudo significa: no me convence."
+  },
+  {
+   "t": "Ironía: el contexto dice lo contrario",
+   "p": "Las palabras son positivas y la situación, no: “Lovely weather!” bajo la lluvia. Marcas: as if!, a fat lot of good that did, I couldn't care less, thanks a bunch, oh, great.",
+   "x": [
+    "“He's broken it again.” “Oh, wonderful.”"
+   ],
+   "w": "I could care less (= no me importa) es habitual en Estados Unidos, pero en un examen escribe: I couldn't care less."
+  },
+  {
+   "t": "Lo que se da por supuesto",
+   "p": "Algunas palabras esconden información: still, again, even, stop, manage, only. “Even Tom passed” supone que nadie lo esperaba. “Have you stopped lying?” supone que mentías.",
+   "x": [
+    "She managed to smile. (le costó)",
+    "He only apologised twice. (se esperaba más)"
+   ],
+   "w": "“Have you stopped lying?” “No.” ✗ (admites que sigues). Mejor: I've never lied."
+  },
+  {
+   "t": "Insinuar con cortesía",
+   "p": "With all due respect anuncia una crítica. I hear what you say = no estoy de acuerdo. You might want to think about it = cámbialo. It's getting late = marchaos ya. Con would, could y might, más distancia.",
+   "x": [
+    "“Is anyone else cold?” (= cierra la ventana)"
+   ],
+   "w": "Contestar “No” a “Is anyone else cold?” y seguir igual ✗. Era una petición."
+  }
+ ],
+ "grammar": [
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“How was the concert?” “Well, the seats were comfortable.” The speaker probably… ___",
+   "o": [
+    "didn't enjoy the music",
+    "loved every minute",
+    "didn't go at all",
+    "works as a designer"
+   ],
+   "w": "Elogia lo que no importa y calla sobre la música.",
+   "n": 0
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“Even my grandmother could do it” suggests that the task is… ___",
+   "o": [
+    "easy",
+    "dangerous",
+    "old-fashioned",
+    "impossible"
+   ],
+   "w": "Even supone que ella sería la última en lograrlo.",
+   "n": 1
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“With all due respect” normally introduces… ___",
+   "o": [
+    "a criticism",
+    "a compliment",
+    "an apology",
+    "a joke"
+   ],
+   "w": "Es el aviso cortés de una crítica.",
+   "n": 2
+  },
+  {
+   "s": 1,
+   "t": "mc",
+   "q": "“He managed to spell his own name” is… ___",
+   "o": [
+    "sarcastic",
+    "admiring",
+    "neutral",
+    "grateful"
+   ],
+   "w": "Managed supone dificultad: aquí, una burla.",
+   "n": 3
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "He's not ___ a genius. (= es bastante torpe)",
+   "a": [
+    "exactly"
+   ],
+   "w": "Not exactly + elogio = lo contrario.",
+   "h": "Adverbio en -ly.",
+   "n": 0
+  },
+  {
+   "s": 2,
+   "t": "gap",
+   "q": "Tell him or don't. I ___ care less.",
+   "a": [
+    "couldn't",
+    "could not"
+   ],
+   "w": "I couldn't care less = me da igual.",
+   "h": "En negativo.",
+   "n": 1
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“You might want to read it again before you send it” means… ___",
+   "o": [
+    "it has mistakes",
+    "it's brilliant",
+    "it's too short",
+    "send it now"
+   ],
+   "w": "Consejo suave = hay que corregirlo.",
+   "n": 2
+  },
+  {
+   "s": 2,
+   "t": "mc",
+   "q": "“I'm sure you did your best” often implies… ___",
+   "o": [
+    "the result was poor",
+    "the result was excellent",
+    "you didn't try",
+    "nobody noticed"
+   ],
+   "w": "Consuelo por un mal resultado.",
+   "n": 3
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "It was a disaster. (understatement: exactly)",
+   "st": "It wasn't",
+   "a": [
+    "exactly a success",
+    "exactly a triumph",
+    "exactly a great success"
+   ],
+   "w": "Not exactly + lo contrario.",
+   "h": "Usa exactly a success.",
+   "n": 0
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "I totally disagree. (cortés: sure)",
+   "st": "I'm not",
+   "a": [
+    "sure i agree",
+    "entirely sure i agree",
+    "sure that i agree",
+    "sure i agree with you",
+    "sure i agree with that"
+   ],
+   "w": "Not sure I agree rebaja el desacuerdo.",
+   "h": "Usa sure I.",
+   "n": 1
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Please close the window. (indirecto: cold)",
+   "st": "Is it",
+   "a": [
+    "cold in here",
+    "a bit cold in here",
+    "just me, or is it cold in here",
+    "just me or is it cold in here"
+   ],
+   "w": "Una pregunta como petición.",
+   "h": "Pregunta por el frío.",
+   "n": 2
+  },
+  {
+   "s": 3,
+   "t": "re",
+   "q": "Your essay is far too long. (tacto: could)",
+   "st": "Your essay",
+   "a": [
+    "could be a little shorter",
+    "could be a bit shorter",
+    "could be shorter",
+    "could perhaps be shorter"
+   ],
+   "w": "Could be + comparativo.",
+   "h": "Usa could be.",
+   "n": 3
+  }
+ ],
+ "reading": {
+  "title": "The reference",
+  "text": [
+   "Among the papers of the late headmaster of Thornleigh College is a letter of recommendation, dated 1961, for a chemistry teacher named Purvis. It runs to four sentences. “Mr Purvis was with us for two years,” it begins. “He was always punctual. The new laboratory is expected to be ready by Easter. Whoever succeeds in getting Mr Purvis to work for them will be fortunate indeed.”",
+   "Nothing in it is untrue. A lawyer could read it aloud in court without a blush. And yet no head teacher in the land would have missed what it said, because of what it so carefully didn't. The British reference of that period was an art form, practised by people who had been brought up to believe that plain speaking was for emergencies. Its raw material was silence. To praise a man's punctuality was to suggest that one had searched for something else. To mention a new laboratory was, well, to mention a new laboratory.",
+   "The linguist Harriet Boyle, who has collected some nine hundred such letters, warns against nostalgia. The code worked only for those who had been taught to read it. Applicants from other countries, or from the wrong schools, carried their ruin in their own pockets, delighted by the compliments. “It's charming until you realise who's outside the joke,” she observes. She has found one letter in which a woman is described as “refreshingly independent”. It cost her, as far as Boyle can establish, three jobs.",
+   "Modern references, drawn up in fear of litigation, tend to confirm the dates of employment and nothing more, which has merely moved the art elsewhere. Boyle finds it flourishing in online reviews of holiday cottages. “The owner was very present,” wrote one recent guest. “We learned a great deal about his knee.” As for Purvis, he was hired by a school in Kent, where he remained for thirty years, blew up nothing at all, and was, by every account, adored. The headmaster, it turns out, had simply been changing the subject."
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does the letter appear to be hinting at?",
+    "o": [
+     "That Purvis destroyed the old laboratory",
+     "That Purvis was often late for his classes",
+     "That Purvis had never worked at the college",
+     "That Purvis deserved a much better salary"
+    ],
+    "w": "Un laboratorio “new” hace pensar que el anterior acabó mal."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What does the writer mean by “Its raw material was silence”?",
+    "o": [
+     "The message lay in what was left out.",
+     "The letters were usually read in private.",
+     "Teachers were not allowed to complain.",
+     "Good references were always very short."
+    ],
+    "w": "Se entendía “because of what it so carefully didn't” decir."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What is Harriet Boyle's criticism of these letters?",
+    "o": [
+     "They harmed people who couldn't decode them.",
+     "They were often written by dishonest teachers.",
+     "They contained facts that were simply not true.",
+     "They took too long to write and to understand."
+    ],
+    "w": "Quien no conocía el código llevaba “their ruin in their own pockets”."
+   },
+   {
+    "s": 3,
+    "t": "gap",
+    "q": "Find ONE WORD in paragraph 4 that means “growing or developing successfully”.",
+    "a": [
+     "flourishing"
+    ],
+    "w": "Flourish = florecer: “Boyle finds it flourishing in online reviews”.",
+    "h": "Acaba en -ing."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What is ironic about the ending?",
+    "o": [
+     "The hidden meaning that everyone saw wasn't there.",
+     "Purvis had written the famous letter himself.",
+     "The school in Kent had a laboratory accident later.",
+     "The headmaster had wanted to keep Purvis for himself."
+    ],
+    "w": "El director solo “had simply been changing the subject”: no insinuaba nada."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Dinner at the Prestons'",
+  "lines": [
+   [
+    "f",
+    "So. What did you think of the Prestons' new house?"
+   ],
+   [
+    "m",
+    "It's very… large."
+   ],
+   [
+    "f",
+    "Large."
+   ],
+   [
+    "m",
+    "And they've clearly spent a great deal of money on it."
+   ],
+   [
+    "f",
+    "You hated it."
+   ],
+   [
+    "m",
+    "I didn't say that. I said that the gold taps were brave."
+   ],
+   [
+    "f",
+    "And the food?"
+   ],
+   [
+    "m",
+    "Gerald told us he'd made it himself."
+   ],
+   [
+    "f",
+    "He told us four times."
+   ],
+   [
+    "m",
+    "Well, I'm sure it's a very difficult recipe. The dog seemed fond of it."
+   ],
+   [
+    "f",
+    "You didn't!"
+   ],
+   [
+    "m",
+    "Only the second helping."
+   ],
+   [
+    "f",
+    "Did you notice Moira's face when you asked who had painted the portrait in the hall?"
+   ],
+   [
+    "m",
+    "I was admiring it. I said I'd never seen anything like it."
+   ],
+   [
+    "f",
+    "She painted it, Hugh. It's you."
+   ],
+   [
+    "m",
+    "Me? With that nose?"
+   ],
+   [
+    "f",
+    "She was planning to give it to you for your birthday. She asked me whether I thought you'd like it."
+   ],
+   [
+    "m",
+    "And what did you say?"
+   ],
+   [
+    "f",
+    "I said that you'd be speechless."
+   ]
+  ],
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "What does Hugh really think of the house?",
+    "o": [
+     "It's in poor taste.",
+     "It's too small for the Prestons.",
+     "It's the nicest one he's seen.",
+     "It's cheaper than it looks."
+    ],
+    "w": "“Brave” y “large” son críticas disfrazadas."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "What did Hugh do with part of his dinner?",
+    "o": [
+     "He gave it to the dog.",
+     "He asked for the recipe.",
+     "He took it home with him.",
+     "He returned it to Gerald."
+    ],
+    "w": "“The dog seemed fond of it.” “Only the second helping.”"
+   },
+   {
+    "s": 2,
+    "t": "gap",
+    "q": "Moira was going to give Hugh the portrait for his ___.",
+    "a": [
+     "birthday"
+    ],
+    "w": "“For your birthday.”",
+    "h": "Ocurre una vez al año."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why was Hugh's remark about the portrait unfortunate?",
+    "o": [
+     "Moira had painted it, and it was of him.",
+     "Moira had bought it, and it was a fake.",
+     "Gerald had painted it, and he was listening.",
+     "Gerald had stolen it from another house."
+    ],
+    "w": "“She painted it, Hugh. It's you.”"
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "Why is “speechless” a clever answer?",
+    "o": [
+     "It could describe either delight or horror.",
+     "It means that Hugh never talks at parties.",
+     "It shows that she didn't understand Moira.",
+     "It is a word that is used only for paintings."
+    ],
+    "w": "Se puede quedar uno sin palabras de emoción o de espanto."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "e": "between you and me",
+   "p": "bɪˌtwiːn ˌjuː ən ˈmiː",
+   "m": "entre nosotros",
+   "x": "[Between you and me], he can't sing.",
+   "i": "Don't tell anyone, but",
+   "c": [
+    0.2,
+    3.87
+   ]
+  },
+  {
+   "e": "damn with faint praise",
+   "p": "ˌdæm wɪð ˌfeɪnt ˈpreɪz",
+   "m": "elogiar con tan poco entusiasmo que parece crítica",
+   "x": "Critics who call a novel “competent” [damn with faint praise].",
+   "i": "are really saying that it's bad",
+   "c": [
+    4.32,
+    9.58
+   ]
+  },
+  {
+   "e": "drop a hint",
+   "p": "ˌdrɒp ə ˈhɪnt",
+   "m": "lanzar una indirecta",
+   "x": "I'll [drop a hint] about my birthday.",
+   "i": "casually mention something",
+   "c": [
+    10.03,
+    13.02
+   ]
+  },
+  {
+   "e": "with all due respect",
+   "p": "wɪð ˌɔːl ˌdjuː rɪˈspekt",
+   "m": "con el debido respeto",
+   "x": "[With all due respect], I think you're wrong.",
+   "i": "I don't want to be rude, but",
+   "c": [
+    13.47,
+    17.75
+   ]
+  },
+  {
+   "e": "get the message",
+   "p": "ˌɡet ðə ˈmesɪdʒ",
+   "m": "captar la indirecta",
+   "x": "I yawned twice, but he didn't [get the message].",
+   "i": "understand what I meant",
+   "c": [
+    18.2,
+    22.03
+   ]
+  },
+  {
+   "e": "tell it like it is",
+   "p": "ˌtel ɪt laɪk ɪt ˈɪz",
+   "m": "decir las cosas como son",
+   "x": "You can trust her to [tell it like it is].",
+   "i": "be completely honest",
+   "c": [
+    22.48,
+    26.48
+   ]
+  },
+  {
+   "e": "speak for itself",
+   "p": "ˌspiːk fər ɪtˈself",
+   "m": "hablar por sí solo",
+   "x": "The result should [speak for itself].",
+   "i": "be clear enough with no comment",
+   "c": [
+    26.93,
+    30.63
+   ]
+  },
+  {
+   "e": "a backhanded compliment",
+   "p": "ə ˌbækhændɪd ˈkɒmplɪmənt",
+   "m": "un cumplido con segundas",
+   "x": "“You look good for your age” is [a backhanded compliment].",
+   "i": "nice and rude at the same time",
+   "c": [
+    31.08,
+    35.61
+   ]
+  },
+  {
+   "e": "sugar-coat",
+   "p": "ˈʃʊɡə ˌkəʊt",
+   "m": "dorar la píldora, endulzar",
+   "x": "Don't [sugar-coat] it: tell me the truth.",
+   "i": "try to make it sound better",
+   "c": [
+    36.06,
+    39.4
+   ]
+  },
+  {
+   "e": "a white lie",
+   "p": "ə ˌwaɪt ˈlaɪ",
+   "m": "una mentira piadosa",
+   "x": "I told her [a white lie] about the haircut.",
+   "i": "something kind but untrue",
+   "c": [
+    39.85,
+    43.83
+   ]
+  },
+  {
+   "e": "the elephant in the room",
+   "p": "ði ˌelɪfənt ɪn ðə ˈruːm",
+   "m": "lo que todos saben y nadie menciona",
+   "x": "Money was [the elephant in the room].",
+   "i": "what nobody dared to mention",
+   "c": [
+    44.28,
+    48.21
+   ]
+  },
+  {
+   "e": "take the hint",
+   "p": "ˌteɪk ðə ˈhɪnt",
+   "m": "darse por aludido",
+   "x": "I looked at my watch, but he wouldn't [take the hint].",
+   "i": "realise that he should go",
+   "c": [
+    48.66,
+    53.03
+   ]
+  }
+ ],
+ "video": {
+  "title": "When is it okay to lie?",
+  "who": "Saif, de Pakistán, alrededor de 1 minuto",
+  "url": "https://elllo.org/video/C1ADV/C1-037-Saif-When-Lie.htm",
+  "embed": "https://player.vimeo.com/video/1149850416?dnt=1",
+  "qs": [
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "When does Saif think a lie is acceptable?",
+    "o": [
+     "When the truth could lead somebody to cause harm",
+     "When nobody will ever find out about it",
+     "When it helps you to get what you want",
+     "When the other person has lied to you first"
+    ],
+    "w": "Si la verdad puede hacer que alguien se dañe o dañe a otros."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "How does Saif see most people?",
+    "o": [
+     "As reactive rather than rational",
+     "As honest rather than polite",
+     "As calm in difficult situations",
+     "As dangerous to their families"
+    ],
+    "w": "Cree que reaccionan más que razonan."
+   },
+   {
+    "s": 3,
+    "t": "mc",
+    "q": "What does Saif suggest about the truth?",
+    "o": [
+     "It can be hidden for a time.",
+     "It should always be told at once.",
+     "It is impossible to discover.",
+     "It only matters in court."
+    ],
+    "w": "Mejor ocultarla de momento para proteger a la persona."
+   },
+   {
+    "s": 1,
+    "t": "mc",
+    "q": "Is Saif presenting a fact or an opinion?",
+    "o": [
+     "An opinion",
+     "A proven fact",
+     "A law of his country",
+     "A piece of news"
+    ],
+    "w": "Lo dice expresamente: en su opinión."
+   },
+   {
+    "s": 2,
+    "t": "mc",
+    "q": "To react “adversely” is to react…",
+    "o": [
+     "in a negative way",
+     "very quickly",
+     "with a joke",
+     "without interest"
+    ],
+    "w": "Adversely = de forma negativa."
+   }
+  ]
+ }
+}
