@@ -598,5 +598,179 @@
     "w": "Stick to = ceñirse a algo."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "advice",
+   "p": "ədˈvaɪs",
+   "m": "consejo, consejos",
+   "d": "what you tell someone to help them",
+   "x": "Can you give me some [advice]?",
+   "g": 1,
+   "c": [
+    0.2,
+    1.36
+   ]
+  },
+  {
+   "e": "fever",
+   "p": "ˈfiːvə",
+   "m": "fiebre",
+   "d": "a high body temperature when you are ill",
+   "x": "She stayed in bed with a [fever].",
+   "g": 1,
+   "c": [
+    1.7,
+    2.55
+   ]
+  },
+  {
+   "e": "silence",
+   "p": "ˈsaɪləns",
+   "m": "silencio",
+   "d": "when there is no sound at all",
+   "x": "There was a long [silence] after his question.",
+   "g": 1,
+   "c": [
+    2.89,
+    4.01
+   ]
+  },
+  {
+   "e": "exist",
+   "p": "ɪɡˈzɪst",
+   "m": "existir",
+   "d": "to be real",
+   "x": "That island does not [exist].",
+   "g": 1,
+   "c": [
+    4.35,
+    5.47
+   ]
+  },
+  {
+   "e": "slow down",
+   "p": "ˌsləʊ ˈdaʊn",
+   "m": "bajar el ritmo",
+   "d": "to do things less quickly",
+   "x": "You should [slow down] a little.",
+   "g": 1,
+   "c": [
+    5.81,
+    7.32
+   ]
+  },
+  {
+   "e": "rowing",
+   "p": "ˈrəʊɪŋ",
+   "m": "remo (deporte)",
+   "d": "the sport of moving a boat with your arms",
+   "x": "I do [rowing] on Saturdays.",
+   "g": 1,
+   "c": [
+    7.66,
+    8.45
+   ]
+  },
+  {
+   "e": "instead",
+   "p": "ɪnˈsted",
+   "m": "en su lugar, en vez de eso",
+   "d": "in place of that",
+   "x": "There was no tea, so I had milk [instead].",
+   "g": 2,
+   "c": [
+    8.79,
+    9.95
+   ]
+  },
+  {
+   "e": "rest",
+   "p": "rest",
+   "m": "descansar",
+   "d": "to stop working or moving for a while",
+   "x": "The doctor told him to [rest].",
+   "c": [
+    10.29,
+    11.04
+   ]
+  },
+  {
+   "e": "follow",
+   "p": "ˈfɒləʊ",
+   "m": "seguir",
+   "d": "to do what a person or a rule says",
+   "x": "Did you [follow] the instructions?",
+   "c": [
+    11.38,
+    12.45
+   ]
+  },
+  {
+   "e": "interview",
+   "p": "ˈɪntəvjuː",
+   "m": "entrevista",
+   "d": "a meeting where someone asks you questions for a job",
+   "x": "I have a job [interview] tomorrow.",
+   "c": [
+    12.79,
+    14.19
+   ]
+  },
+  {
+   "e": "stairs",
+   "p": "steəz",
+   "m": "escaleras",
+   "d": "you walk up or down them in a building",
+   "x": "He fell on the [stairs].",
+   "c": [
+    14.53,
+    15.61
+   ]
+  },
+  {
+   "e": "join",
+   "p": "dʒɔɪn",
+   "m": "unirse a, hacerse socio de",
+   "d": "to become a member of a group",
+   "x": "I want to [join] a running club.",
+   "c": [
+    15.95,
+    17.04
+   ]
+  },
+  {
+   "e": "ankle",
+   "p": "ˈæŋkl",
+   "m": "tobillo",
+   "d": "the part between your foot and your leg",
+   "x": "I hurt my [ankle] playing tennis.",
+   "c": [
+    17.38,
+    17.95
+   ]
+  },
+  {
+   "e": "badly",
+   "p": "ˈbædli",
+   "m": "mal, gravemente",
+   "d": "not well, or seriously",
+   "x": "He played [badly] in the final.",
+   "c": [
+    18.29,
+    19.31
+   ]
+  },
+  {
+   "e": "useful",
+   "p": "ˈjuːsfl",
+   "m": "provechoso",
+   "d": "good for doing or learning something",
+   "x": "That was a [useful] lesson.",
+   "c": [
+    19.65,
+    20.79
+   ]
+  }
+ ]
 }

@@ -574,5 +574,180 @@
    }
   ],
   "embed": "https://www.youtube-nocookie.com/embed/ZksKaWXZWzY"
- }
+ },
+ "words": [
+  {
+   "e": "least",
+   "p": "liːst",
+   "m": "lo de menos, lo menor",
+   "d": "the smallest amount or degree",
+   "x": "It was the [least] of my problems.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.87
+   ]
+  },
+  {
+   "e": "rely on",
+   "p": "rɪˈlaɪ ɒn",
+   "m": "depender de, contar con",
+   "d": "to need or trust someone or something",
+   "x": "You can [rely on] me.",
+   "g": 2,
+   "c": [
+    1.21,
+    2.55
+   ]
+  },
+  {
+   "e": "accurate",
+   "p": "ˈækjərət",
+   "m": "preciso, exacto",
+   "d": "correct in every detail",
+   "x": "We need [accurate] information.",
+   "g": 1,
+   "c": [
+    2.89,
+    4.04
+   ]
+  },
+  {
+   "e": "power grid",
+   "p": "ˈpaʊə ɡrɪd",
+   "m": "red eléctrica",
+   "d": "the system that carries electricity across a country",
+   "x": "The storm damaged the [power grid].",
+   "g": 1,
+   "c": [
+    4.38,
+    5.77
+   ]
+  },
+  {
+   "e": "cope",
+   "p": "kəʊp",
+   "m": "arreglárselas",
+   "d": "to manage a difficult situation",
+   "x": "I don't know how they [cope].",
+   "g": 1,
+   "c": [
+    6.11,
+    6.97
+   ]
+  },
+  {
+   "e": "drift apart",
+   "p": "ˌdrɪft əˈpɑːt",
+   "m": "separarse poco a poco",
+   "d": "to move slowly away from each other",
+   "x": "Old friends sometimes [drift apart].",
+   "g": 1,
+   "c": [
+    7.31,
+    8.97
+   ]
+  },
+  {
+   "e": "device",
+   "p": "dɪˈvaɪs",
+   "m": "aparato, dispositivo",
+   "d": "a machine or tool made for a particular job",
+   "x": "This [device] measures the temperature.",
+   "g": 1,
+   "c": [
+    9.31,
+    10.5
+   ]
+  },
+  {
+   "e": "old-fashioned",
+   "p": "ˌəʊld ˈfæʃnd",
+   "m": "anticuado",
+   "d": "not modern",
+   "x": "My phone looks [old-fashioned] now.",
+   "g": 1,
+   "c": [
+    10.84,
+    12.46
+   ]
+  },
+  {
+   "e": "satellite",
+   "p": "ˈsætəlaɪt",
+   "m": "satélite",
+   "d": "a machine in space that sends signals to Earth",
+   "x": "The [satellite] takes photos of the ocean.",
+   "c": [
+    12.8,
+    13.95
+   ]
+  },
+  {
+   "e": "trouble",
+   "p": "ˈtrʌbl",
+   "m": "problemas",
+   "d": "a difficult or worrying situation",
+   "x": "We had some [trouble] with the car.",
+   "c": [
+    14.29,
+    15.27
+   ]
+  },
+  {
+   "e": "skill",
+   "p": "skɪl",
+   "m": "habilidad, destreza",
+   "d": "the ability to do something well",
+   "x": "Cooking is a useful [skill].",
+   "c": [
+    15.61,
+    16.54
+   ]
+  },
+  {
+   "e": "develop",
+   "p": "dɪˈveləp",
+   "m": "desarrollar",
+   "d": "to create something over a period of time",
+   "x": "They want to [develop] a new app.",
+   "c": [
+    16.88,
+    18.03
+   ]
+  },
+  {
+   "e": "switch off",
+   "p": "ˌswɪtʃ ˈɒf",
+   "m": "apagar",
+   "d": "to stop a machine by pressing a button",
+   "x": "Please [switch off] the lights.",
+   "c": [
+    18.37,
+    19.51
+   ]
+  },
+  {
+   "e": "internship",
+   "p": "ˈɪntɜːnʃɪp",
+   "m": "prácticas en empresa",
+   "d": "a period when a student works to get experience",
+   "x": "She did an [internship] at a bank.",
+   "c": [
+    19.85,
+    21.31
+   ]
+  },
+  {
+   "e": "lecture",
+   "p": "ˈlektʃə",
+   "m": "clase magistral, conferencia",
+   "d": "a talk given to students at university",
+   "x": "The [lecture] lasted two hours.",
+   "c": [
+    21.65,
+    22.73
+   ]
+  }
+ ]
 }

@@ -610,7 +610,7 @@
    "g": 1,
    "c": [
     0.2,
-    0.95
+    0.77
    ]
   },
   {
@@ -621,8 +621,8 @@
    "x": "Her sudden change of mind was [puzzling].",
    "g": 1,
    "c": [
-    1.33,
-    2.2
+    1.11,
+    2.18
    ]
   },
   {
@@ -633,8 +633,8 @@
    "x": "I felt [homesick] during my first week abroad.",
    "g": 1,
    "c": [
-    2.58,
-    3.36
+    2.52,
+    3.61
    ]
   },
   {
@@ -645,8 +645,8 @@
    "x": "His version of events did not [hold up] in court.",
    "g": 1,
    "c": [
-    3.74,
-    4.69
+    3.95,
+    5.04
    ]
   },
   {
@@ -657,8 +657,8 @@
    "x": "She has learnt to [cope with] pressure.",
    "g": 1,
    "c": [
-    5.07,
-    5.81
+    5.38,
+    6.62
    ]
   },
   {
@@ -669,8 +669,8 @@
    "x": "They [curate] every photo they post online.",
    "g": 1,
    "c": [
-    6.19,
-    7.02
+    6.96,
+    8.15
    ]
   },
   {
@@ -681,8 +681,8 @@
    "x": "He remained [unmoved] by their complaints.",
    "g": 1,
    "c": [
-    7.4,
-    8.42
+    8.49,
+    9.81
    ]
   },
   {
@@ -693,8 +693,8 @@
    "x": "Bad weather forced them to [abandon] the climb.",
    "g": 2,
    "c": [
-    8.8,
-    9.64
+    10.15,
+    11.41
    ]
   },
   {
@@ -704,8 +704,8 @@
    "d": "to receive money or property from someone who has died",
    "x": "She will [inherit] her aunt's flat.",
    "c": [
-    10.02,
-    10.95
+    11.75,
+    13.0
    ]
   },
   {
@@ -715,8 +715,8 @@
    "d": "a room or space just under the roof of a house",
    "x": "We keep the Christmas decorations in the [attic].",
    "c": [
-    11.33,
-    11.99
+    13.34,
+    13.94
    ]
   },
   {
@@ -726,8 +726,8 @@
    "d": "saying two things that cannot both be true",
    "x": "The two witnesses gave [contradictory] accounts.",
    "c": [
-    12.37,
-    13.42
+    14.28,
+    15.82
    ]
   },
   {
@@ -737,8 +737,8 @@
    "d": "making you feel slightly worried or uneasy",
    "x": "There was an [unsettling] silence in the house.",
    "c": [
-    13.8,
-    14.79
+    16.16,
+    17.62
    ]
   },
   {
@@ -748,8 +748,8 @@
    "d": "to bring something back into your mind",
    "x": "I cannot [recall] where we first met.",
    "c": [
-    15.17,
-    16.12
+    17.96,
+    19.15
    ]
   },
   {
@@ -759,8 +759,8 @@
    "d": "completely; used to make a word stronger",
    "x": "The plan was [utterly] ridiculous.",
    "c": [
-    16.5,
-    17.2
+    19.49,
+    20.45
    ]
   },
   {
@@ -770,8 +770,8 @@
    "d": "a person who sees something happen, especially a crime",
    "x": "The police are looking for a [witness] to the accident.",
    "c": [
-    17.58,
-    18.43
+    20.79,
+    21.6
    ]
   }
  ]

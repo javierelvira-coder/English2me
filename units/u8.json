@@ -591,5 +591,178 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1136705437?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "drawer",
+   "p": "drɔː",
+   "m": "cajón",
+   "d": "a box in a desk or cupboard that you pull out to open",
+   "x": "The keys are in the top [drawer].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.15
+   ]
+  },
+  {
+   "e": "sporty",
+   "p": "ˈspɔːti",
+   "m": "deportista",
+   "d": "someone who likes sport and is good at it",
+   "x": "My brother is very [sporty].",
+   "g": 1,
+   "c": [
+    1.49,
+    2.63
+   ]
+  },
+  {
+   "e": "bakery",
+   "p": "ˈbeɪkəri",
+   "m": "panadería",
+   "d": "a shop where you can buy bread and cakes",
+   "x": "I work in a [bakery] on Saturdays.",
+   "g": 1,
+   "c": [
+    2.97,
+    4.13
+   ]
+  },
+  {
+   "e": "recipe",
+   "p": "ˈresəpi",
+   "m": "receta",
+   "d": "it tells you how to cook something",
+   "x": "Can you give me the [recipe]?",
+   "g": 1,
+   "c": [
+    4.47,
+    5.73
+   ]
+  },
+  {
+   "e": "complain",
+   "p": "kəmˈpleɪn",
+   "m": "quejarse",
+   "d": "to say that you are not happy about something",
+   "x": "They [complain] about everything.",
+   "g": 2,
+   "c": [
+    6.07,
+    7.37
+   ]
+  },
+  {
+   "e": "midnight",
+   "p": "ˈmɪdnaɪt",
+   "m": "medianoche",
+   "d": "twelve o'clock at night",
+   "x": "We went to bed at [midnight].",
+   "g": 1,
+   "c": [
+    7.71,
+    8.94
+   ]
+  },
+  {
+   "e": "smell",
+   "p": "smel",
+   "m": "olor",
+   "d": "what you notice with your nose",
+   "x": "I love the [smell] of coffee.",
+   "c": [
+    9.28,
+    10.26
+   ]
+  },
+  {
+   "e": "fresh",
+   "p": "freʃ",
+   "m": "fresco, recién hecho",
+   "d": "made or picked a short time ago",
+   "x": "The bread is still [fresh].",
+   "c": [
+    10.6,
+    11.45
+   ]
+  },
+  {
+   "e": "harder",
+   "p": "ˈhɑːdə",
+   "m": "más difícil",
+   "d": "more difficult",
+   "x": "The second question was [harder].",
+   "c": [
+    11.79,
+    12.78
+   ]
+  },
+  {
+   "e": "draw",
+   "p": "drɔː",
+   "m": "dibujar",
+   "d": "to make a picture with a pencil",
+   "x": "I can't [draw] people.",
+   "c": [
+    13.12,
+    14.08
+   ]
+  },
+  {
+   "e": "notice",
+   "p": "ˈnəʊtɪs",
+   "m": "darse cuenta de",
+   "d": "to see, hear or smell something",
+   "x": "Did you [notice] the smell?",
+   "c": [
+    14.42,
+    15.54
+   ]
+  },
+  {
+   "e": "rope",
+   "p": "rəʊp",
+   "m": "cuerda",
+   "d": "it is long and strong, and you can climb it",
+   "x": "Hold the [rope] with both hands.",
+   "c": [
+    15.88,
+    16.83
+   ]
+  },
+  {
+   "e": "comfortable",
+   "p": "ˈkʌmftəbl",
+   "m": "cómodo",
+   "d": "nice to wear, sit on or be in",
+   "x": "These shoes are very [comfortable].",
+   "c": [
+    17.17,
+    18.28
+   ]
+  },
+  {
+   "e": "climbing",
+   "p": "ˈklaɪmɪŋ",
+   "m": "escalada",
+   "d": "the sport of going up mountains or walls",
+   "x": "We go [climbing] every Sunday.",
+   "c": [
+    18.62,
+    19.79
+   ]
+  },
+  {
+   "e": "drama",
+   "p": "ˈdrɑːmə",
+   "m": "teatro (actividad)",
+   "d": "the activity of acting in plays",
+   "x": "I am in the [drama] club.",
+   "c": [
+    20.13,
+    21.1
+   ]
+  }
+ ]
 }

@@ -595,5 +595,177 @@
     "w": "Stressed = estresado. Estuvo relajado todo el día."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "shell",
+   "p": "ʃel",
+   "m": "concha",
+   "d": "a hard thing you find on the beach",
+   "x": "I found a pink [shell] on the beach.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.13
+   ]
+  },
+  {
+   "e": "fisherman",
+   "p": "ˈfɪʃəmən",
+   "m": "pescador",
+   "d": "a man who catches fish as a job",
+   "x": "My grandfather was a [fisherman].",
+   "g": 1,
+   "c": [
+    1.47,
+    2.65
+   ]
+  },
+  {
+   "e": "collect",
+   "p": "kəˈlekt",
+   "m": "recoger, coleccionar",
+   "d": "to bring together many things of the same kind",
+   "x": "I [collect] old stamps.",
+   "g": 1,
+   "c": [
+    2.99,
+    3.79
+   ]
+  },
+  {
+   "e": "bored",
+   "p": "bɔːd",
+   "m": "aburrido, sin nada que hacer",
+   "d": "with nothing interesting to do",
+   "x": "The children are [bored].",
+   "g": 2,
+   "c": [
+    4.13,
+    5.19
+   ]
+  },
+  {
+   "e": "village",
+   "p": "ˈvɪlɪdʒ",
+   "m": "pueblo",
+   "d": "a place smaller than a town",
+   "x": "There are fifty houses in the [village].",
+   "g": 1,
+   "c": [
+    5.53,
+    6.64
+   ]
+  },
+  {
+   "e": "beach",
+   "p": "biːtʃ",
+   "m": "playa",
+   "d": "the place next to the sea",
+   "x": "We are going to the [beach].",
+   "c": [
+    6.98,
+    7.6
+   ]
+  },
+  {
+   "e": "behind",
+   "p": "bɪˈhaɪnd",
+   "m": "detrás de",
+   "d": "at the back of something",
+   "x": "The cat is [behind] the door.",
+   "c": [
+    7.94,
+    9.1
+   ]
+  },
+  {
+   "e": "hat",
+   "p": "hæt",
+   "m": "sombrero",
+   "d": "you wear it on your head",
+   "x": "My grandmother is wearing a big [hat].",
+   "c": [
+    9.44,
+    10.31
+   ]
+  },
+  {
+   "e": "outside",
+   "p": "ˌaʊtˈsaɪd",
+   "m": "fuera, al aire libre",
+   "d": "not in a building",
+   "x": "The children are playing [outside].",
+   "c": [
+    10.65,
+    11.96
+   ]
+  },
+  {
+   "e": "stay",
+   "p": "steɪ",
+   "m": "quedarse, alojarse",
+   "d": "to live in a place for a short time",
+   "x": "We [stay] with my aunt every summer.",
+   "c": [
+    12.3,
+    13.21
+   ]
+  },
+  {
+   "e": "car park",
+   "p": "ˈkɑː pɑːk",
+   "m": "aparcamiento",
+   "d": "a place where you leave your car",
+   "x": "The [car park] is full today.",
+   "c": [
+    13.55,
+    14.75
+   ]
+  },
+  {
+   "e": "funny",
+   "p": "ˈfʌni",
+   "m": "gracioso",
+   "d": "it makes you laugh",
+   "x": "That is a very [funny] photo.",
+   "c": [
+    15.09,
+    16.04
+   ]
+  },
+  {
+   "e": "wear",
+   "p": "weə",
+   "m": "llevar puesto",
+   "d": "to have clothes on your body",
+   "x": "I always [wear] a jacket in winter.",
+   "c": [
+    16.38,
+    17.28
+   ]
+  },
+  {
+   "e": "nose",
+   "p": "nəʊz",
+   "m": "nariz",
+   "d": "you smell with it",
+   "x": "Your [nose] is red!",
+   "c": [
+    17.62,
+    18.71
+   ]
+  },
+  {
+   "e": "fifteen",
+   "p": "ˌfɪfˈtiːn",
+   "m": "quince",
+   "d": "the number after fourteen",
+   "x": "She is [fifteen] years old.",
+   "c": [
+    19.05,
+    20.1
+   ]
+  }
+ ]
 }

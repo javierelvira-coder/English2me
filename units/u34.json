@@ -591,5 +591,180 @@
     "w": "Squeamish = aprensiva."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "bakery",
+   "p": "ˈbeɪkəri",
+   "m": "panadería",
+   "d": "a place where bread is made and sold",
+   "x": "The [bakery] opens at six.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.36
+   ]
+  },
+  {
+   "e": "stranger",
+   "p": "ˈstreɪndʒə",
+   "m": "desconocido",
+   "d": "a person you do not know",
+   "x": "A [stranger] helped me with my bags.",
+   "g": 1,
+   "c": [
+    1.7,
+    2.99
+   ]
+  },
+  {
+   "e": "appointment",
+   "p": "əˈpɔɪntmənt",
+   "m": "cita",
+   "d": "an arranged time to see a doctor or another professional",
+   "x": "I have an [appointment] at four.",
+   "g": 1,
+   "c": [
+    3.33,
+    4.54
+   ]
+  },
+  {
+   "e": "all along",
+   "p": "ˌɔːl əˈlɒŋ",
+   "m": "desde el principio",
+   "d": "from the very beginning",
+   "x": "I knew the answer [all along].",
+   "g": 1,
+   "c": [
+    4.88,
+    5.81
+   ]
+  },
+  {
+   "e": "garlic",
+   "p": "ˈɡɑːlɪk",
+   "m": "ajo",
+   "d": "a small white vegetable with a strong taste and smell",
+   "x": "Fry the [garlic] for one minute.",
+   "g": 1,
+   "c": [
+    6.15,
+    7.2
+   ]
+  },
+  {
+   "e": "punctual",
+   "p": "ˈpʌŋktʃuəl",
+   "m": "puntual",
+   "d": "always arriving or happening at the right time",
+   "x": "Trains here are very [punctual].",
+   "g": 2,
+   "c": [
+    7.54,
+    8.61
+   ]
+  },
+  {
+   "e": "impressed",
+   "p": "ɪmˈprest",
+   "m": "impresionado",
+   "d": "feeling admiration for someone or something",
+   "x": "I was [impressed] by her answer.",
+   "g": 1,
+   "c": [
+    8.95,
+    10.17
+   ]
+  },
+  {
+   "e": "adopt",
+   "p": "əˈdɒpt",
+   "m": "adoptar",
+   "d": "to start using a new idea or method",
+   "x": "We should [adopt] a different plan.",
+   "g": 1,
+   "c": [
+    10.51,
+    11.66
+   ]
+  },
+  {
+   "e": "oven",
+   "p": "ˈʌvn",
+   "m": "horno",
+   "d": "the part of a cooker where you bake food",
+   "x": "The pizza is in the [oven].",
+   "c": [
+    12.0,
+    12.83
+   ]
+  },
+  {
+   "e": "burn",
+   "p": "bɜːn",
+   "m": "quemar",
+   "d": "to damage something with heat or fire",
+   "x": "Be careful not to [burn] the toast.",
+   "c": [
+    13.17,
+    13.93
+   ]
+  },
+  {
+   "e": "disaster",
+   "p": "dɪˈzɑːstə",
+   "m": "desastre",
+   "d": "something that goes completely wrong",
+   "x": "The party was a [disaster].",
+   "c": [
+    14.27,
+    15.61
+   ]
+  },
+  {
+   "e": "announce",
+   "p": "əˈnaʊns",
+   "m": "anunciar",
+   "d": "to tell people about something officially",
+   "x": "They will [announce] the winner tonight.",
+   "c": [
+    15.95,
+    16.97
+   ]
+  },
+  {
+   "e": "feed",
+   "p": "fiːd",
+   "m": "dar de comer a",
+   "d": "to give food to a person or an animal",
+   "x": "Can you [feed] my cat this weekend?",
+   "c": [
+    17.31,
+    18.14
+   ]
+  },
+  {
+   "e": "noon",
+   "p": "nuːn",
+   "m": "mediodía",
+   "d": "twelve o'clock in the day",
+   "x": "The shop closes at [noon].",
+   "c": [
+    18.48,
+    19.48
+   ]
+  },
+  {
+   "e": "tram",
+   "p": "træm",
+   "m": "tranvía",
+   "d": "a kind of train that runs along city streets",
+   "x": "We took the [tram] to the beach.",
+   "c": [
+    19.82,
+    20.71
+   ]
+  }
+ ]
 }

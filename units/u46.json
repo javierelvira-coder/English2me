@@ -606,5 +606,180 @@
     "w": "Hands down = sin duda alguna."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "costume",
+   "p": "ˈkɒstjuːm",
+   "m": "disfraz",
+   "d": "clothes that make you look like someone or something else",
+   "x": "He came in a pirate [costume].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.51
+   ]
+  },
+  {
+   "e": "insurance",
+   "p": "ɪnˈʃʊərəns",
+   "m": "seguro",
+   "d": "you pay for it so that a company covers your losses",
+   "x": "Do you have travel [insurance]?",
+   "g": 1,
+   "c": [
+    1.85,
+    3.32
+   ]
+  },
+  {
+   "e": "loss",
+   "p": "lɒs",
+   "m": "pérdida",
+   "d": "money that a company no longer has",
+   "x": "The company made a [loss] last year.",
+   "g": 1,
+   "c": [
+    3.66,
+    4.6
+   ]
+  },
+  {
+   "e": "interrupt",
+   "p": "ˌɪntəˈrʌpt",
+   "m": "interrumpir",
+   "d": "to stop someone while they are speaking",
+   "x": "Sorry to [interrupt] you.",
+   "g": 1,
+   "c": [
+    4.94,
+    6.23
+   ]
+  },
+  {
+   "e": "rudeness",
+   "p": "ˈruːdnəs",
+   "m": "mala educación",
+   "d": "behaviour that shows no respect",
+   "x": "I won't accept that kind of [rudeness].",
+   "g": 1,
+   "c": [
+    6.57,
+    7.79
+   ]
+  },
+  {
+   "e": "brochure",
+   "p": "ˈbrəʊʃə",
+   "m": "folleto",
+   "d": "a thin book with pictures that gives information",
+   "x": "Our new [brochure] is ready to print.",
+   "g": 1,
+   "c": [
+    8.13,
+    9.36
+   ]
+  },
+  {
+   "e": "nod",
+   "p": "nɒd",
+   "m": "asentir con la cabeza",
+   "d": "to move your head up and down to say yes",
+   "x": "They all [nod] when the boss speaks.",
+   "g": 2,
+   "c": [
+    9.7,
+    10.76
+   ]
+  },
+  {
+   "e": "incidentally",
+   "p": "ˌɪnsɪˈdentəli",
+   "m": "por cierto",
+   "d": "used to add something extra to what you are saying",
+   "x": "[Incidentally], have you met our new director?",
+   "g": 1,
+   "c": [
+    11.1,
+    12.65
+   ]
+  },
+  {
+   "e": "rather than",
+   "p": "ˈrɑːðə ðən",
+   "m": "en lugar de",
+   "d": "instead of",
+   "x": "Call me [rather than] sending an email.",
+   "c": [
+    12.99,
+    14.09
+   ]
+  },
+  {
+   "e": "annual",
+   "p": "ˈænjuəl",
+   "m": "anual",
+   "d": "happening once a year",
+   "x": "The [annual] report is on your desk.",
+   "c": [
+    14.43,
+    15.34
+   ]
+  },
+  {
+   "e": "drop",
+   "p": "drɒp",
+   "m": "abandonar, retirar",
+   "d": "to stop doing or using something",
+   "x": "We decided to [drop] the idea.",
+   "c": [
+    15.68,
+    16.69
+   ]
+  },
+  {
+   "e": "attention",
+   "p": "əˈtenʃn",
+   "m": "atención",
+   "d": "the act of listening or watching carefully",
+   "x": "May I have your [attention], please?",
+   "c": [
+    17.03,
+    18.13
+   ]
+  },
+  {
+   "e": "launch",
+   "p": "lɔːntʃ",
+   "m": "lanzar al mercado",
+   "d": "to start selling a new product",
+   "x": "They will [launch] it in spring.",
+   "c": [
+    18.47,
+    19.34
+   ]
+  },
+  {
+   "e": "quantity",
+   "p": "ˈkwɒntəti",
+   "m": "cantidad",
+   "d": "how much or how many there is of something",
+   "x": "Please check the [quantity] and the price.",
+   "c": [
+    19.68,
+    20.81
+   ]
+  },
+  {
+   "e": "confirm",
+   "p": "kənˈfɜːm",
+   "m": "confirmar",
+   "d": "to say that something is definitely true or will happen",
+   "x": "Could you [confirm] the time?",
+   "c": [
+    21.15,
+    22.29
+   ]
+  }
+ ]
 }

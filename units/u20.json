@@ -592,5 +592,177 @@
     "w": "Gym = gimnasio."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "owner",
+   "p": "ˈəʊnə",
+   "m": "dueño",
+   "d": "the person an animal lives with",
+   "x": "The dog's [owner] is my friend.",
+   "g": 2,
+   "c": [
+    0.2,
+    0.79
+   ]
+  },
+  {
+   "e": "collar",
+   "p": "ˈkɒlə",
+   "m": "collar de perro",
+   "d": "a dog wears it around its neck",
+   "x": "The dog has got a red [collar].",
+   "g": 1,
+   "c": [
+    1.13,
+    2.16
+   ]
+  },
+  {
+   "e": "note",
+   "p": "nəʊt",
+   "m": "nota",
+   "d": "a short message on paper",
+   "x": "There is a [note] on the door.",
+   "g": 1,
+   "c": [
+    2.5,
+    3.38
+   ]
+  },
+  {
+   "e": "get off",
+   "p": "ˌɡet ˈɒf",
+   "m": "bajarse",
+   "d": "to leave a bus or a train",
+   "x": "We [get off] at the next stop.",
+   "g": 1,
+   "c": [
+    3.72,
+    4.71
+   ]
+  },
+  {
+   "e": "worried",
+   "p": "ˈwʌrid",
+   "m": "preocupado",
+   "d": "not calm; you think there is a problem",
+   "x": "My mum is [worried] about me.",
+   "g": 1,
+   "c": [
+    5.05,
+    6.12
+   ]
+  },
+  {
+   "e": "driver",
+   "p": "ˈdraɪvə",
+   "m": "conductor",
+   "d": "the person who drives a car or a bus",
+   "x": "The [driver] is very friendly.",
+   "c": [
+    6.46,
+    7.52
+   ]
+  },
+  {
+   "e": "ticket",
+   "p": "ˈtɪkɪt",
+   "m": "billete, entrada",
+   "d": "you buy it to go on a bus or to a cinema",
+   "x": "I have got a [ticket] for the train.",
+   "c": [
+    7.86,
+    8.63
+   ]
+  },
+  {
+   "e": "wait",
+   "p": "weɪt",
+   "m": "esperar",
+   "d": "to stay in a place until something happens",
+   "x": "[Wait] here, please.",
+   "c": [
+    8.97,
+    9.93
+   ]
+  },
+  {
+   "e": "lost",
+   "p": "lɒst",
+   "m": "perdido",
+   "d": "you don't know where you are",
+   "x": "Excuse me, I'm [lost].",
+   "c": [
+    10.27,
+    11.24
+   ]
+  },
+  {
+   "e": "alone",
+   "p": "əˈləʊn",
+   "m": "solo",
+   "d": "with no other people",
+   "x": "She lives [alone].",
+   "c": [
+    11.58,
+    12.59
+   ]
+  },
+  {
+   "e": "food",
+   "p": "fuːd",
+   "m": "comida",
+   "d": "things that you eat",
+   "x": "The [food] here is good.",
+   "c": [
+    12.93,
+    13.94
+   ]
+  },
+  {
+   "e": "swim",
+   "p": "swɪm",
+   "m": "nadar",
+   "d": "to move in the water",
+   "x": "I can [swim] very well.",
+   "c": [
+    14.28,
+    15.26
+   ]
+  },
+  {
+   "e": "swimming pool",
+   "p": "ˈswɪmɪŋ puːl",
+   "m": "piscina",
+   "d": "a place with water where you swim",
+   "x": "The [swimming pool] is open today.",
+   "c": [
+    15.6,
+    17.11
+   ]
+  },
+  {
+   "e": "playground",
+   "p": "ˈpleɪɡraʊnd",
+   "m": "patio, parque infantil",
+   "d": "a place where children play outside",
+   "x": "The children are in the [playground].",
+   "c": [
+    17.45,
+    18.75
+   ]
+  },
+  {
+   "e": "every day",
+   "p": "ˌevri ˈdeɪ",
+   "m": "todos los días",
+   "d": "on Monday, Tuesday, Wednesday and so on",
+   "x": "I go to the park [every day].",
+   "c": [
+    19.09,
+    20.42
+   ]
+  }
+ ]
 }

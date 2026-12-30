@@ -568,5 +568,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/744883122?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "torn",
+   "p": "tɔːn",
+   "m": "roto, rasgado",
+   "d": "damaged by being pulled apart",
+   "x": "His jeans were [torn].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.28
+   ]
+  },
+  {
+   "e": "brake",
+   "p": "breɪk",
+   "m": "frenar",
+   "d": "to make a vehicle stop or go more slowly",
+   "x": "You have to [brake] before the corner.",
+   "g": 1,
+   "c": [
+    1.62,
+    2.59
+   ]
+  },
+  {
+   "e": "torch",
+   "p": "tɔːtʃ",
+   "m": "linterna",
+   "d": "a small light you can hold in your hand",
+   "x": "Take a [torch], it's dark outside.",
+   "g": 1,
+   "c": [
+    2.93,
+    3.62
+   ]
+  },
+  {
+   "e": "mend",
+   "p": "mend",
+   "m": "reparar",
+   "d": "to make something broken work again",
+   "x": "Can you [mend] my bike?",
+   "g": 2,
+   "c": [
+    3.96,
+    4.81
+   ]
+  },
+  {
+   "e": "screwdriver",
+   "p": "ˈskruːdraɪvə",
+   "m": "destornillador",
+   "d": "a tool you turn to fix two things together",
+   "x": "I need a small [screwdriver].",
+   "g": 1,
+   "c": [
+    5.15,
+    6.57
+   ]
+  },
+  {
+   "e": "drop off",
+   "p": "ˌdrɒp ˈɒf",
+   "m": "dejar algo en un sitio",
+   "d": "to take something somewhere and leave it there",
+   "x": "I will [drop off] the books later.",
+   "g": 1,
+   "c": [
+    6.91,
+    8.11
+   ]
+  },
+  {
+   "e": "kettle",
+   "p": "ˈketl",
+   "m": "hervidor",
+   "d": "you use it to boil water",
+   "x": "Put the [kettle] on, please.",
+   "g": 1,
+   "c": [
+    8.45,
+    8.98
+   ]
+  },
+  {
+   "e": "terrify",
+   "p": "ˈterɪfaɪ",
+   "m": "aterrorizar",
+   "d": "to make someone very afraid",
+   "x": "Spiders [terrify] me.",
+   "g": 1,
+   "c": [
+    9.32,
+    10.63
+   ]
+  },
+  {
+   "e": "by chance",
+   "p": "baɪ ˈtʃɑːns",
+   "m": "por casualidad",
+   "d": "without planning it",
+   "x": "We met [by chance] in the street.",
+   "c": [
+    10.97,
+    12.33
+   ]
+  },
+  {
+   "e": "hand",
+   "p": "hænd",
+   "m": "dar, pasar",
+   "d": "to pass something to another person",
+   "x": "Could you [hand] me that pen?",
+   "c": [
+    12.67,
+    13.73
+   ]
+  },
+  {
+   "e": "headphones",
+   "p": "ˈhedfəʊnz",
+   "m": "auriculares",
+   "d": "you wear them on your ears to listen to music",
+   "x": "My [headphones] have stopped working.",
+   "c": [
+    14.07,
+    15.38
+   ]
+  },
+  {
+   "e": "engineering",
+   "p": "ˌendʒɪˈnɪərɪŋ",
+   "m": "ingeniería",
+   "d": "the work of designing machines, roads or bridges",
+   "x": "He is studying [engineering].",
+   "c": [
+    15.72,
+    17.1
+   ]
+  },
+  {
+   "e": "beg",
+   "p": "beɡ",
+   "m": "suplicar",
+   "d": "to ask for something in a very strong way",
+   "x": "I [beg] you to listen to me.",
+   "c": [
+    17.44,
+    18.06
+   ]
+  },
+  {
+   "e": "practise",
+   "p": "ˈpræktɪs",
+   "m": "practicar",
+   "d": "to do something many times to get better at it",
+   "x": "You must [practise] every day.",
+   "c": [
+    18.4,
+    19.6
+   ]
+  },
+  {
+   "e": "promise",
+   "p": "ˈprɒmɪs",
+   "m": "prometer",
+   "d": "to say you will certainly do something",
+   "x": "I [promise] I will help you.",
+   "c": [
+    19.94,
+    21.0
+   ]
+  }
+ ]
 }

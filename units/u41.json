@@ -598,5 +598,180 @@
     "w": "Calm down = tranquilizar."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "admirer",
+   "p": "ədˈmaɪərə",
+   "m": "admirador",
+   "d": "someone who likes and respects a person or thing",
+   "x": "The singer met an [admirer] after the show.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.58
+   ]
+  },
+  {
+   "e": "assure",
+   "p": "əˈʃʊə",
+   "m": "asegurar, garantizar",
+   "d": "to tell someone that something is certainly true",
+   "x": "I can [assure] you that it is safe.",
+   "g": 1,
+   "c": [
+    1.92,
+    2.98
+   ]
+  },
+  {
+   "e": "charming",
+   "p": "ˈtʃɑːmɪŋ",
+   "m": "encantador",
+   "d": "very pleasant and attractive",
+   "x": "They live in a [charming] little village.",
+   "g": 2,
+   "c": [
+    3.32,
+    4.47
+   ]
+  },
+  {
+   "e": "backwards",
+   "p": "ˈbækwədz",
+   "m": "hacia atrás",
+   "d": "in the opposite direction to normal",
+   "x": "Can you say the alphabet [backwards]?",
+   "g": 1,
+   "c": [
+    4.81,
+    6.02
+   ]
+  },
+  {
+   "e": "accuse",
+   "p": "əˈkjuːz",
+   "m": "acusar",
+   "d": "to say that someone has done something wrong",
+   "x": "They may [accuse] you of lying.",
+   "g": 1,
+   "c": [
+    6.36,
+    7.62
+   ]
+  },
+  {
+   "e": "colleague",
+   "p": "ˈkɒliːɡ",
+   "m": "compañero de trabajo",
+   "d": "a person you work with",
+   "x": "I had lunch with a [colleague].",
+   "g": 2,
+   "c": [
+    7.96,
+    8.69
+   ]
+  },
+  {
+   "e": "apologise",
+   "p": "əˈpɒlədʒaɪz",
+   "m": "disculparse",
+   "d": "to say that you are sorry",
+   "x": "You should [apologise] to her.",
+   "g": 1,
+   "c": [
+    9.03,
+    10.63
+   ]
+  },
+  {
+   "e": "rubbish",
+   "p": "ˈrʌbɪʃ",
+   "m": "basura, tonterías",
+   "d": "things that are useless or not true",
+   "x": "Don't believe that [rubbish].",
+   "g": 1,
+   "c": [
+    10.97,
+    11.94
+   ]
+  },
+  {
+   "e": "claim",
+   "p": "kleɪm",
+   "m": "afirmar",
+   "d": "to say that something is true, without proving it",
+   "x": "They [claim] that the photo is real.",
+   "c": [
+    12.28,
+    13.43
+   ]
+  },
+  {
+   "e": "exist",
+   "p": "ɪɡˈzɪst",
+   "m": "existir",
+   "d": "to be real",
+   "x": "Do ghosts really [exist]?",
+   "c": [
+    13.77,
+    14.9
+   ]
+  },
+  {
+   "e": "warn",
+   "p": "wɔːn",
+   "m": "advertir",
+   "d": "to tell someone about a possible danger",
+   "x": "I must [warn] you about the dog.",
+   "c": [
+    15.24,
+    16.05
+   ]
+  },
+  {
+   "e": "edit",
+   "p": "ˈedɪt",
+   "m": "editar",
+   "d": "to prepare a text or a film by changing and correcting it",
+   "x": "I need to [edit] this video tonight.",
+   "c": [
+    16.39,
+    17.24
+   ]
+  },
+  {
+   "e": "shark",
+   "p": "ʃɑːk",
+   "m": "tiburón",
+   "d": "a large fish with very sharp teeth",
+   "x": "A [shark] was seen near the coast.",
+   "c": [
+    17.58,
+    18.58
+   ]
+  },
+  {
+   "e": "flood",
+   "p": "flʌd",
+   "m": "inundar",
+   "d": "to cover a place with water",
+   "x": "Heavy rain can [flood] these streets.",
+   "c": [
+    18.92,
+    19.84
+   ]
+  },
+  {
+   "e": "unemployment",
+   "p": "ˌʌnɪmˈplɔɪmənt",
+   "m": "desempleo",
+   "d": "the situation of not having a job",
+   "x": "[Unemployment] fell last year.",
+   "c": [
+    20.18,
+    21.82
+   ]
+  }
+ ]
 }

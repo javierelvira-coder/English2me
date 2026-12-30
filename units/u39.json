@@ -595,5 +595,180 @@
     "w": "Ailment = dolencia."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "pad",
+   "p": "pæd",
+   "m": "bloc de notas",
+   "d": "sheets of paper joined together at one side",
+   "x": "She wrote the number on a [pad].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.14
+   ]
+  },
+  {
+   "e": "choir",
+   "p": "ˈkwaɪə",
+   "m": "coro",
+   "d": "a group of people who sing together",
+   "x": "My sister sings in a [choir].",
+   "g": 1,
+   "c": [
+    1.48,
+    2.04
+   ]
+  },
+  {
+   "e": "prescribe",
+   "p": "prɪˈskraɪb",
+   "m": "recetar",
+   "d": "to say officially which medicine a patient must take",
+   "x": "The doctor will [prescribe] something for the pain.",
+   "g": 1,
+   "c": [
+    2.38,
+    3.81
+   ]
+  },
+  {
+   "e": "lonely",
+   "p": "ˈləʊnli",
+   "m": "solo, que se siente solo",
+   "d": "sad because you have nobody to talk to",
+   "x": "He felt [lonely] in the new city.",
+   "g": 1,
+   "c": [
+    4.15,
+    5.26
+   ]
+  },
+  {
+   "e": "crucial",
+   "p": "ˈkruːʃl",
+   "m": "crucial, decisivo",
+   "d": "extremely important",
+   "x": "Sleep is [crucial] for your health.",
+   "g": 2,
+   "c": [
+    5.6,
+    6.65
+   ]
+  },
+  {
+   "e": "evidence",
+   "p": "ˈevɪdəns",
+   "m": "pruebas, evidencia",
+   "d": "facts that show whether something is true",
+   "x": "There is no [evidence] that it works.",
+   "g": 1,
+   "c": [
+    6.99,
+    8.15
+   ]
+  },
+  {
+   "e": "promising",
+   "p": "ˈprɒmɪsɪŋ",
+   "m": "prometedor",
+   "d": "likely to be good or successful",
+   "x": "The first results are [promising].",
+   "g": 1,
+   "c": [
+    8.49,
+    9.7
+   ]
+  },
+  {
+   "e": "pill",
+   "p": "pɪl",
+   "m": "pastilla",
+   "d": "a small piece of medicine that you swallow",
+   "x": "Take one [pill] after lunch.",
+   "g": 1,
+   "c": [
+    10.04,
+    10.93
+   ]
+  },
+  {
+   "e": "doubt",
+   "p": "daʊt",
+   "m": "duda",
+   "d": "a feeling of not being certain",
+   "x": "I have one [doubt] about the plan.",
+   "c": [
+    11.27,
+    12.26
+   ]
+  },
+  {
+   "e": "therapy",
+   "p": "ˈθerəpi",
+   "m": "terapia",
+   "d": "treatment for an illness or a problem",
+   "x": "The [therapy] lasted six months.",
+   "c": [
+    12.6,
+    13.74
+   ]
+  },
+  {
+   "e": "government",
+   "p": "ˈɡʌvənmənt",
+   "m": "gobierno",
+   "d": "the people who control a country",
+   "x": "The [government] has announced a new law.",
+   "c": [
+    14.08,
+    15.33
+   ]
+  },
+  {
+   "e": "avoid",
+   "p": "əˈvɔɪd",
+   "m": "evitar",
+   "d": "to stay away from something or stop it happening",
+   "x": "Try to [avoid] sugary drinks.",
+   "c": [
+    15.67,
+    16.85
+   ]
+  },
+  {
+   "e": "slightly",
+   "p": "ˈslaɪtli",
+   "m": "ligeramente",
+   "d": "a little",
+   "x": "The second exam was [slightly] easier.",
+   "c": [
+    17.19,
+    18.25
+   ]
+  },
+  {
+   "e": "properly",
+   "p": "ˈprɒpəli",
+   "m": "bien, como es debido",
+   "d": "in the correct way",
+   "x": "You have to warm up [properly].",
+   "c": [
+    18.59,
+    19.75
+   ]
+  },
+  {
+   "e": "survive",
+   "p": "səˈvaɪv",
+   "m": "sobrevivir",
+   "d": "to continue to live after something dangerous",
+   "x": "Few plants [survive] in the desert.",
+   "c": [
+    20.09,
+    21.29
+   ]
+  }
+ ]
 }

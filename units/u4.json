@@ -575,5 +575,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1058142775?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "shipwreck",
+   "p": "ˈʃɪprek",
+   "m": "naufragio",
+   "d": "a ship that has sunk or been destroyed at sea",
+   "x": "Divers found an old [shipwreck].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.17
+   ]
+  },
+  {
+   "e": "lump",
+   "p": "lʌmp",
+   "m": "trozo, bulto",
+   "d": "a solid piece of something with no particular shape",
+   "x": "There was a [lump] of metal on the table.",
+   "g": 1,
+   "c": [
+    1.51,
+    2.2
+   ]
+  },
+  {
+   "e": "gear",
+   "p": "ɡɪə",
+   "m": "engranaje",
+   "d": "a wheel with teeth that moves another wheel",
+   "x": "One [gear] of the clock was broken.",
+   "g": 1,
+   "c": [
+    2.54,
+    3.43
+   ]
+  },
+  {
+   "e": "handle",
+   "p": "ˈhændl",
+   "m": "manivela, asa",
+   "d": "the part you hold to move or carry something",
+   "x": "Turn the [handle] to the right.",
+   "g": 1,
+   "c": [
+    3.77,
+    4.51
+   ]
+  },
+  {
+   "e": "attempt",
+   "p": "əˈtempt",
+   "m": "intento",
+   "d": "when you try to do something",
+   "x": "He passed the test at the second [attempt].",
+   "g": 1,
+   "c": [
+    4.85,
+    5.85
+   ]
+  },
+  {
+   "e": "sophisticated",
+   "p": "səˈfɪstɪkeɪtɪd",
+   "m": "sofisticado, complejo",
+   "d": "made in a clever and complicated way",
+   "x": "It is a very [sophisticated] machine.",
+   "g": 1,
+   "c": [
+    6.19,
+    7.69
+   ]
+  },
+  {
+   "e": "puzzle",
+   "p": "ˈpʌzl",
+   "m": "desconcertar",
+   "d": "to confuse someone",
+   "x": "These results [puzzle] the scientists.",
+   "g": 2,
+   "c": [
+    8.03,
+    8.88
+   ]
+  },
+  {
+   "e": "reminder",
+   "p": "rɪˈmaɪndə",
+   "m": "recordatorio",
+   "d": "something that makes you remember",
+   "x": "This photo is a [reminder] of that summer.",
+   "g": 1,
+   "c": [
+    9.22,
+    10.52
+   ]
+  },
+  {
+   "e": "ignore",
+   "p": "ɪɡˈnɔː",
+   "m": "ignorar, no hacer caso",
+   "d": "to pay no attention to something",
+   "x": "Don't [ignore] my messages.",
+   "c": [
+    10.86,
+    11.52
+   ]
+  },
+  {
+   "e": "knowledge",
+   "p": "ˈnɒlɪdʒ",
+   "m": "conocimiento",
+   "d": "what you know about a subject",
+   "x": "Her [knowledge] of history is amazing.",
+   "c": [
+    11.86,
+    13.03
+   ]
+  },
+  {
+   "e": "valuable",
+   "p": "ˈvæljuəbl",
+   "m": "valioso",
+   "d": "worth a lot of money, or very useful",
+   "x": "This ring is very [valuable].",
+   "c": [
+    13.37,
+    14.57
+   ]
+  },
+  {
+   "e": "predict",
+   "p": "prɪˈdɪkt",
+   "m": "predecir",
+   "d": "to say what will happen in the future",
+   "x": "Nobody can [predict] the result.",
+   "c": [
+    14.91,
+    15.99
+   ]
+  },
+  {
+   "e": "sink",
+   "p": "sɪŋk",
+   "m": "hundirse",
+   "d": "to go down below the surface of water",
+   "x": "The boat began to [sink].",
+   "c": [
+    16.33,
+    17.23
+   ]
+  },
+  {
+   "e": "steal",
+   "p": "stiːl",
+   "m": "robar",
+   "d": "to take something that is not yours",
+   "x": "Somebody tried to [steal] my bike.",
+   "c": [
+    17.57,
+    18.57
+   ]
+  },
+  {
+   "e": "trophy",
+   "p": "ˈtrəʊfi",
+   "m": "trofeo",
+   "d": "a cup you get for winning a competition",
+   "x": "The [trophy] is in the head teacher's office.",
+   "c": [
+    18.91,
+    20.0
+   ]
+  }
+ ]
 }

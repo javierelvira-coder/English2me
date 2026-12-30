@@ -597,5 +597,179 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1057779789?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "heating",
+   "p": "ˈhiːtɪŋ",
+   "m": "calefacción",
+   "d": "the system that makes a building warm",
+   "x": "Turn on the [heating], it's cold.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.15
+   ]
+  },
+  {
+   "e": "gym",
+   "p": "dʒɪm",
+   "m": "gimnasio",
+   "d": "a place where you do sport inside",
+   "x": "The [gym] opens at seven.",
+   "g": 1,
+   "c": [
+    1.49,
+    2.47
+   ]
+  },
+  {
+   "e": "succeed",
+   "p": "səkˈsiːd",
+   "m": "lograrlo, tener éxito",
+   "d": "to do what you wanted to do",
+   "x": "If you work hard, you will [succeed].",
+   "g": 2,
+   "c": [
+    2.81,
+    3.92
+   ]
+  },
+  {
+   "e": "bill",
+   "p": "bɪl",
+   "m": "factura, recibo",
+   "d": "a paper that tells you how much you must pay",
+   "x": "The phone [bill] is very high.",
+   "g": 1,
+   "c": [
+    4.26,
+    5.16
+   ]
+  },
+  {
+   "e": "measure",
+   "p": "ˈmeʒə",
+   "m": "medir",
+   "d": "to find out how big, long or heavy something is",
+   "x": "We need to [measure] the room.",
+   "g": 1,
+   "c": [
+    5.5,
+    6.51
+   ]
+  },
+  {
+   "e": "solar panel",
+   "p": "ˌsəʊlə ˈpænl",
+   "m": "placa solar",
+   "d": "it uses the sun to make electricity",
+   "x": "There is a [solar panel] on the roof.",
+   "g": 1,
+   "c": [
+    6.85,
+    8.33
+   ]
+  },
+  {
+   "e": "drums",
+   "p": "drʌmz",
+   "m": "batería (instrumento)",
+   "d": "a musical instrument that you hit with sticks",
+   "x": "My sister plays the [drums].",
+   "g": 1,
+   "c": [
+    8.67,
+    9.73
+   ]
+  },
+  {
+   "e": "half",
+   "p": "hɑːf",
+   "m": "la mitad",
+   "d": "one of two equal parts",
+   "x": "I only ate [half] of the pizza.",
+   "c": [
+    10.07,
+    10.93
+   ]
+  },
+  {
+   "e": "electricity",
+   "p": "ɪˌlekˈtrɪsəti",
+   "m": "electricidad",
+   "d": "the power that makes lights and machines work",
+   "x": "There was no [electricity] for two hours.",
+   "c": [
+    11.27,
+    12.73
+   ]
+  },
+  {
+   "e": "empty",
+   "p": "ˈempti",
+   "m": "vacío",
+   "d": "with nothing or nobody inside",
+   "x": "The classroom was [empty].",
+   "c": [
+    13.07,
+    14.11
+   ]
+  },
+  {
+   "e": "coat",
+   "p": "kəʊt",
+   "m": "abrigo",
+   "d": "you wear it over your clothes when it's cold",
+   "x": "Put on your [coat].",
+   "c": [
+    14.45,
+    15.32
+   ]
+  },
+  {
+   "e": "head teacher",
+   "p": "ˌhed ˈtiːtʃə",
+   "m": "director de un colegio",
+   "d": "the person who is in charge of a school",
+   "x": "The [head teacher] wants to see you.",
+   "c": [
+    15.66,
+    17.09
+   ]
+  },
+  {
+   "e": "lend",
+   "p": "lend",
+   "m": "prestar",
+   "d": "to give something to someone for a short time",
+   "x": "Can you [lend] me your pen?",
+   "c": [
+    17.43,
+    18.33
+   ]
+  },
+  {
+   "e": "rubbish",
+   "p": "ˈrʌbɪʃ",
+   "m": "basura",
+   "d": "things that people throw away",
+   "x": "We collected ten bags of [rubbish].",
+   "c": [
+    18.67,
+    19.65
+   ]
+  },
+  {
+   "e": "windy",
+   "p": "ˈwɪndi",
+   "m": "ventoso",
+   "d": "with a lot of wind",
+   "x": "It's too [windy] for an umbrella.",
+   "c": [
+    19.99,
+    20.91
+   ]
+  }
+ ]
 }

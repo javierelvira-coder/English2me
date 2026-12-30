@@ -604,5 +604,180 @@
     "w": "Stern = severo."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "unite",
+   "p": "juˈnaɪt",
+   "m": "unir",
+   "d": "to bring people together",
+   "x": "The project helped to [unite] the two teams.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.37
+   ]
+  },
+  {
+   "e": "bliss",
+   "p": "blɪs",
+   "m": "felicidad absoluta",
+   "d": "perfect happiness",
+   "x": "A day without meetings is [bliss].",
+   "g": 1,
+   "c": [
+    1.71,
+    2.64
+   ]
+  },
+  {
+   "e": "surface",
+   "p": "ˈsɜːfɪs",
+   "m": "aflorar, salir a la luz",
+   "d": "to become known after being hidden",
+   "x": "New problems began to [surface].",
+   "g": 1,
+   "c": [
+    2.98,
+    4.05
+   ]
+  },
+  {
+   "e": "staircase",
+   "p": "ˈsteəkeɪs",
+   "m": "escalera de un edificio",
+   "d": "a set of stairs with its sides, inside a building",
+   "x": "The [staircase] is made of glass.",
+   "g": 1,
+   "c": [
+    4.39,
+    5.64
+   ]
+  },
+  {
+   "e": "invisible",
+   "p": "ɪnˈvɪzəbl",
+   "m": "invisible",
+   "d": "that cannot be seen",
+   "x": "He felt [invisible] in the office.",
+   "g": 1,
+   "c": [
+    5.98,
+    7.33
+   ]
+  },
+  {
+   "e": "merely",
+   "p": "ˈmɪəli",
+   "m": "meramente",
+   "d": "only, simply",
+   "x": "It was [merely] a suggestion.",
+   "g": 2,
+   "c": [
+    7.67,
+    8.65
+   ]
+  },
+  {
+   "e": "contradict",
+   "p": "ˌkɒntrəˈdɪkt",
+   "m": "contradecir, llevar la contraria a",
+   "d": "to say the opposite of what someone has said",
+   "x": "Nobody dared to [contradict] her.",
+   "g": 1,
+   "c": [
+    8.99,
+    10.36
+   ]
+  },
+  {
+   "e": "sum up",
+   "p": "ˌsʌm ˈʌp",
+   "m": "resumir",
+   "d": "to give the main points in a few words",
+   "x": "Let me [sum up] what we have decided.",
+   "g": 1,
+   "c": [
+    10.7,
+    11.73
+   ]
+  },
+  {
+   "e": "purpose",
+   "p": "ˈpɜːpəs",
+   "m": "propósito, finalidad",
+   "d": "the reason for doing something",
+   "x": "What is the [purpose] of this call?",
+   "c": [
+    12.07,
+    13.15
+   ]
+  },
+  {
+   "e": "ban",
+   "p": "bæn",
+   "m": "prohibir",
+   "d": "to say officially that something is not allowed",
+   "x": "They want to [ban] phones in meetings.",
+   "c": [
+    13.49,
+    14.11
+   ]
+  },
+  {
+   "e": "equivalent",
+   "p": "ɪˈkwɪvələnt",
+   "m": "equivalente",
+   "d": "something that has the same value as something else",
+   "x": "That is the [equivalent] of a month's work.",
+   "c": [
+    14.45,
+    15.77
+   ]
+  },
+  {
+   "e": "employee",
+   "p": "ɪmˈplɔɪiː",
+   "m": "empleado",
+   "d": "a person who works for a company",
+   "x": "Every [employee] received a laptop.",
+   "c": [
+    16.11,
+    16.98
+   ]
+  },
+  {
+   "e": "enthusiastic",
+   "p": "ɪnˌθjuːziˈæstɪk",
+   "m": "entusiasta",
+   "d": "showing a lot of interest and excitement",
+   "x": "She was [enthusiastic] about the idea.",
+   "c": [
+    17.32,
+    19.16
+   ]
+  },
+  {
+   "e": "survey",
+   "p": "ˈsɜːveɪ",
+   "m": "encuesta",
+   "d": "a set of questions to find out what people think",
+   "x": "Please complete this short [survey].",
+   "c": [
+    19.5,
+    20.58
+   ]
+  },
+  {
+   "e": "warehouse",
+   "p": "ˈweəhaʊs",
+   "m": "almacén",
+   "d": "a large building where goods are kept",
+   "x": "The [warehouse] is outside the city.",
+   "c": [
+    20.92,
+    22.18
+   ]
+  }
+ ]
 }

@@ -581,5 +581,178 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1058140891?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "competition",
+   "p": "ˌkɒmpəˈtɪʃn",
+   "m": "competición",
+   "d": "an event where people try to win",
+   "x": "She won the [competition].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.69
+   ]
+  },
+  {
+   "e": "doorbell",
+   "p": "ˈdɔːbel",
+   "m": "timbre",
+   "d": "you press it when you visit someone",
+   "x": "The [doorbell] rang twice.",
+   "g": 1,
+   "c": [
+    2.03,
+    3.14
+   ]
+  },
+  {
+   "e": "overpriced",
+   "p": "ˌəʊvəˈpraɪst",
+   "m": "demasiado caro",
+   "d": "costing too much",
+   "x": "That café is [overpriced].",
+   "g": 2,
+   "c": [
+    3.48,
+    5.01
+   ]
+  },
+  {
+   "e": "mood",
+   "p": "muːd",
+   "m": "humor, estado de ánimo",
+   "d": "the way you feel at a particular time",
+   "x": "He is in a good [mood] today.",
+   "g": 1,
+   "c": [
+    5.35,
+    6.26
+   ]
+  },
+  {
+   "e": "despite",
+   "p": "dɪˈspaɪt",
+   "m": "a pesar de",
+   "d": "used to say that something does not change the result",
+   "x": "We went out [despite] the rain.",
+   "g": 1,
+   "c": [
+    6.6,
+    7.85
+   ]
+  },
+  {
+   "e": "suitcase",
+   "p": "ˈsuːtkeɪs",
+   "m": "maleta",
+   "d": "a large bag with a handle for travelling",
+   "x": "My [suitcase] is too heavy.",
+   "g": 1,
+   "c": [
+    8.19,
+    9.43
+   ]
+  },
+  {
+   "e": "journey",
+   "p": "ˈdʒɜːni",
+   "m": "viaje, trayecto",
+   "d": "when you travel from one place to another",
+   "x": "The [journey] takes three hours.",
+   "c": [
+    9.77,
+    10.62
+   ]
+  },
+  {
+   "e": "wedding",
+   "p": "ˈwedɪŋ",
+   "m": "boda",
+   "d": "when two people get married",
+   "x": "The [wedding] is in June.",
+   "c": [
+    10.96,
+    11.97
+   ]
+  },
+  {
+   "e": "agree",
+   "p": "əˈɡriː",
+   "m": "ponerse de acuerdo",
+   "d": "to have the same opinion",
+   "x": "They never [agree] on anything.",
+   "c": [
+    12.31,
+    13.3
+   ]
+  },
+  {
+   "e": "slightly",
+   "p": "ˈslaɪtli",
+   "m": "ligeramente",
+   "d": "a little",
+   "x": "This one is [slightly] bigger.",
+   "c": [
+    13.64,
+    14.7
+   ]
+  },
+  {
+   "e": "race",
+   "p": "reɪs",
+   "m": "carrera",
+   "d": "a competition to see who is the fastest",
+   "x": "Who won the [race]?",
+   "c": [
+    15.04,
+    15.97
+   ]
+  },
+  {
+   "e": "decent",
+   "p": "ˈdiːsnt",
+   "m": "decente, aceptable",
+   "d": "good enough",
+   "x": "Is there a [decent] hotel near here?",
+   "c": [
+    16.31,
+    17.27
+   ]
+  },
+  {
+   "e": "salesman",
+   "p": "ˈseɪlzmən",
+   "m": "vendedor",
+   "d": "a man whose job is to sell things",
+   "x": "The [salesman] was very honest.",
+   "c": [
+    17.61,
+    18.93
+   ]
+  },
+  {
+   "e": "whereas",
+   "p": "ˌweərˈæz",
+   "m": "mientras que",
+   "d": "used to compare two different facts",
+   "x": "I love tea, [whereas] my sister hates it.",
+   "c": [
+    19.27,
+    20.1
+   ]
+  },
+  {
+   "e": "backpack",
+   "p": "ˈbækpæk",
+   "m": "mochila",
+   "d": "a bag you carry on your back",
+   "x": "His [backpack] was full of books.",
+   "c": [
+    20.44,
+    21.52
+   ]
+  }
+ ]
 }

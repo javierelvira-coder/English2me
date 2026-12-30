@@ -587,5 +587,178 @@
     "w": "Trash es americano; en británico, rubbish."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "drill",
+   "p": "drɪl",
+   "m": "taladro",
+   "d": "a tool that makes holes in walls or wood",
+   "x": "I need a [drill] to put up this shelf.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.14
+   ]
+  },
+  {
+   "e": "sewing machine",
+   "p": "ˈsəʊɪŋ məˌʃiːn",
+   "m": "máquina de coser",
+   "d": "you use it to make or repair clothes",
+   "x": "My aunt has an old [sewing machine].",
+   "g": 1,
+   "c": [
+    1.48,
+    3.15
+   ]
+  },
+  {
+   "e": "ladder",
+   "p": "ˈlædə",
+   "m": "escalera de mano",
+   "d": "you climb it to reach high places",
+   "x": "He used a [ladder] to get on the roof.",
+   "g": 1,
+   "c": [
+    3.49,
+    4.43
+   ]
+  },
+  {
+   "e": "borrow",
+   "p": "ˈbɒrəʊ",
+   "m": "tomar prestado",
+   "d": "to take something and give it back later",
+   "x": "You can [borrow] three books a week.",
+   "g": 2,
+   "c": [
+    4.77,
+    5.37
+   ]
+  },
+  {
+   "e": "mayor",
+   "p": "meə",
+   "m": "alcalde",
+   "d": "the leader of a town or city",
+   "x": "The [mayor] opened the new park.",
+   "g": 1,
+   "c": [
+    5.71,
+    6.2
+   ]
+  },
+  {
+   "e": "rubbish",
+   "p": "ˈrʌbɪʃ",
+   "m": "basura",
+   "d": "things you throw away because you don't need them",
+   "x": "There is a lot of [rubbish] on the beach.",
+   "g": 1,
+   "c": [
+    6.54,
+    7.52
+   ]
+  },
+  {
+   "e": "return",
+   "p": "rɪˈtɜːn",
+   "m": "devolver",
+   "d": "to give something back",
+   "x": "I must [return] this book today.",
+   "c": [
+    7.86,
+    9.09
+   ]
+  },
+  {
+   "e": "cupboard",
+   "p": "ˈkʌbəd",
+   "m": "armario",
+   "d": "a piece of furniture with doors where you keep things",
+   "x": "The glasses are in the [cupboard].",
+   "c": [
+    9.43,
+    10.37
+   ]
+  },
+  {
+   "e": "tent",
+   "p": "tent",
+   "m": "tienda de campaña",
+   "d": "you sleep in it when you go camping",
+   "x": "We put up the [tent] in ten minutes.",
+   "c": [
+    10.71,
+    11.67
+   ]
+  },
+  {
+   "e": "careful",
+   "p": "ˈkeəfl",
+   "m": "cuidadoso",
+   "d": "thinking about what you do so nothing bad happens",
+   "x": "She is a very [careful] driver.",
+   "c": [
+    12.01,
+    12.94
+   ]
+  },
+  {
+   "e": "factory",
+   "p": "ˈfæktri",
+   "m": "fábrica",
+   "d": "a building where people make things with machines",
+   "x": "The [factory] makes bicycles.",
+   "c": [
+    13.28,
+    14.42
+   ]
+  },
+  {
+   "e": "metal",
+   "p": "ˈmetl",
+   "m": "metal",
+   "d": "hard material like iron or gold",
+   "x": "The box is made of [metal].",
+   "c": [
+    14.76,
+    15.49
+   ]
+  },
+  {
+   "e": "unless",
+   "p": "ənˈles",
+   "m": "a menos que",
+   "d": "except if",
+   "x": "I won't go [unless] you come too.",
+   "c": [
+    15.83,
+    16.94
+   ]
+  },
+  {
+   "e": "caretaker",
+   "p": "ˈkeəteɪkə",
+   "m": "conserje",
+   "d": "a person who looks after a school or a building",
+   "x": "The [caretaker] has all the keys.",
+   "c": [
+    17.28,
+    18.18
+   ]
+  },
+  {
+   "e": "agree",
+   "p": "əˈɡriː",
+   "m": "estar de acuerdo",
+   "d": "to have the same opinion",
+   "x": "I [agree] with you.",
+   "c": [
+    18.52,
+    19.51
+   ]
+  }
+ ]
 }

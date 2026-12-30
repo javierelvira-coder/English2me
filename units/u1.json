@@ -571,7 +571,7 @@
    "g": 1,
    "c": [
     0.2,
-    0.95
+    1.15
    ]
   },
   {
@@ -582,8 +582,8 @@
    "x": "The weather was [awful], so we stayed at home.",
    "g": 1,
    "c": [
-    1.33,
-    2.11
+    1.49,
+    2.48
    ]
   },
   {
@@ -594,8 +594,8 @@
    "x": "She [reached for] the light switch in the dark.",
    "g": 1,
    "c": [
-    2.49,
-    3.52
+    2.82,
+    3.99
    ]
   },
   {
@@ -606,8 +606,8 @@
    "x": "What do you do in your [spare] time?",
    "g": 1,
    "c": [
-    3.9,
-    4.67
+    4.33,
+    5.23
    ]
   },
   {
@@ -618,8 +618,8 @@
    "x": "You can only use one [device] at a time.",
    "g": 1,
    "c": [
-    5.05,
-    5.89
+    5.57,
+    6.76
    ]
   },
   {
@@ -630,8 +630,8 @@
    "x": "He [insists] that he told us the truth.",
    "g": 1,
    "c": [
-    6.27,
-    7.1
+    7.1,
+    8.31
    ]
   },
   {
@@ -642,8 +642,8 @@
    "x": "They managed to [repair] the old radio.",
    "g": 2,
    "c": [
-    7.48,
-    8.17
+    8.65,
+    9.64
    ]
   },
   {
@@ -653,8 +653,8 @@
    "d": "to see or hear something and become aware of it",
    "x": "Did you [notice] anything strange last night?",
    "c": [
-    8.55,
-    9.49
+    9.98,
+    11.1
    ]
   },
   {
@@ -664,8 +664,8 @@
    "d": "to tell people something officially",
    "x": "The teacher will [announce] the results tomorrow.",
    "c": [
-    9.87,
-    10.81
+    11.44,
+    12.45
    ]
   },
   {
@@ -675,8 +675,8 @@
    "d": "someone who is in the same class as you",
    "x": "I share my notes with a [classmate].",
    "c": [
-    11.19,
-    12.25
+    12.79,
+    14.05
    ]
   },
   {
@@ -686,8 +686,8 @@
    "d": "not fixed or fastened firmly",
    "x": "One of the buttons on my coat is [loose].",
    "c": [
-    12.63,
-    13.28
+    14.39,
+    14.93
    ]
   },
   {
@@ -697,8 +697,8 @@
    "d": "extremely small",
    "x": "There was a [tiny] hole in the bag.",
    "c": [
-    13.66,
-    14.31
+    15.27,
+    16.29
    ]
   },
   {
@@ -708,8 +708,8 @@
    "d": "to add your name to a list to do an activity",
    "x": "I want to [sign up for] the drama club.",
    "c": [
-    14.69,
-    15.79
+    16.63,
+    18.02
    ]
   },
   {
@@ -719,8 +719,8 @@
    "d": "causing damage or making people ill",
    "x": "Too much sun can be [harmful] to your skin.",
    "c": [
-    16.17,
-    17.13
+    18.36,
+    19.2
    ]
   },
   {
@@ -730,8 +730,8 @@
    "d": "to say officially that something is not allowed",
    "x": "Some schools have decided to [ban] mobile phones.",
    "c": [
-    17.51,
-    18.24
+    19.54,
+    20.17
    ]
   }
  ]

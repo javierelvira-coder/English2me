@@ -590,5 +590,177 @@
     "w": "Busy = con mucho movimiento."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "bench",
+   "p": "bentʃ",
+   "m": "banco para sentarse",
+   "d": "a long seat in a park",
+   "x": "There is an old man on the [bench].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "e": "parrot",
+   "p": "ˈpærət",
+   "m": "loro",
+   "d": "a bird with bright colours that can speak",
+   "x": "My aunt's [parrot] says my name.",
+   "g": 1,
+   "c": [
+    1.34,
+    2.36
+   ]
+  },
+  {
+   "e": "handsome",
+   "p": "ˈhænsəm",
+   "m": "guapo",
+   "d": "nice to look at; we say it about a man",
+   "x": "Your brother is very [handsome].",
+   "g": 1,
+   "c": [
+    2.7,
+    3.87
+   ]
+  },
+  {
+   "e": "square",
+   "p": "skweə",
+   "m": "cuadrado, plaza",
+   "d": "a shape with four equal sides, or an open place in a town",
+   "x": "We meet in the main [square].",
+   "g": 1,
+   "c": [
+    4.21,
+    5.17
+   ]
+  },
+  {
+   "e": "empty",
+   "p": "ˈempti",
+   "m": "vacío",
+   "d": "with nothing inside",
+   "x": "The bottle is [empty].",
+   "g": 2,
+   "c": [
+    5.51,
+    6.55
+   ]
+  },
+  {
+   "e": "skate",
+   "p": "skeɪt",
+   "m": "patinar",
+   "d": "to move on shoes with wheels",
+   "x": "You can [skate] in this park.",
+   "c": [
+    6.89,
+    7.88
+   ]
+  },
+  {
+   "e": "paint",
+   "p": "peɪnt",
+   "m": "pintar",
+   "d": "to make a picture with colours",
+   "x": "I like to [paint] animals.",
+   "c": [
+    8.22,
+    8.86
+   ]
+  },
+  {
+   "e": "castle",
+   "p": "ˈkɑːsl",
+   "m": "castillo",
+   "d": "a very old, big building with thick walls",
+   "x": "The [castle] is on a hill.",
+   "c": [
+    9.2,
+    10.23
+   ]
+  },
+  {
+   "e": "station",
+   "p": "ˈsteɪʃn",
+   "m": "estación",
+   "d": "the place where trains stop",
+   "x": "The [station] is near my house.",
+   "c": [
+    10.57,
+    11.77
+   ]
+  },
+  {
+   "e": "useful",
+   "p": "ˈjuːsfl",
+   "m": "útil",
+   "d": "it helps you to do something",
+   "x": "This map is very [useful].",
+   "c": [
+    12.11,
+    13.25
+   ]
+  },
+  {
+   "e": "slowly",
+   "p": "ˈsləʊli",
+   "m": "despacio",
+   "d": "not fast",
+   "x": "Please speak [slowly].",
+   "c": [
+    13.59,
+    14.72
+   ]
+  },
+  {
+   "e": "hear",
+   "p": "hɪə",
+   "m": "oír",
+   "d": "to notice sounds with your ears",
+   "x": "I can [hear] music.",
+   "c": [
+    15.06,
+    15.79
+   ]
+  },
+  {
+   "e": "drawing",
+   "p": "ˈdrɔːɪŋ",
+   "m": "dibujo",
+   "d": "a picture you make with a pencil",
+   "x": "This [drawing] is by my sister.",
+   "c": [
+    16.12,
+    17.01
+   ]
+  },
+  {
+   "e": "fountain",
+   "p": "ˈfaʊntɪn",
+   "m": "fuente",
+   "d": "water that goes up in the middle of a square",
+   "x": "There is a [fountain] in the park.",
+   "c": [
+    17.35,
+    18.56
+   ]
+  },
+  {
+   "e": "chemist",
+   "p": "ˈkemɪst",
+   "m": "farmacia, farmacéutico",
+   "d": "you go there to buy medicine",
+   "x": "Is there a [chemist] near here?",
+   "c": [
+    18.9,
+    19.98
+   ]
+  }
+ ]
 }

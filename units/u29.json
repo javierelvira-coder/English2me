@@ -605,5 +605,179 @@
     "w": "Bromea: es un comentario típico de alguien mayor."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "fridge",
+   "p": "frɪdʒ",
+   "m": "nevera",
+   "d": "a machine that keeps food cold",
+   "x": "The milk is in the [fridge].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.28
+   ]
+  },
+  {
+   "e": "vote",
+   "p": "vəʊt",
+   "m": "votar",
+   "d": "to choose something in a group, for example by putting your hand up",
+   "x": "Everybody can [vote] for a film.",
+   "g": 1,
+   "c": [
+    1.62,
+    2.28
+   ]
+  },
+  {
+   "e": "share",
+   "p": "ʃeə",
+   "m": "compartir",
+   "d": "to use or have something with another person",
+   "x": "I [share] a room with my sister.",
+   "g": 1,
+   "c": [
+    2.62,
+    3.43
+   ]
+  },
+  {
+   "e": "shout",
+   "p": "ʃaʊt",
+   "m": "gritar",
+   "d": "to speak very loudly",
+   "x": "Please don't [shout] at me.",
+   "g": 1,
+   "c": [
+    3.77,
+    4.66
+   ]
+  },
+  {
+   "e": "argument",
+   "p": "ˈɑːɡjumənt",
+   "m": "discusión",
+   "d": "an angry discussion",
+   "x": "We had an [argument] about money.",
+   "g": 2,
+   "c": [
+    5.0,
+    6.33
+   ]
+  },
+  {
+   "e": "admit",
+   "p": "ədˈmɪt",
+   "m": "admitir, reconocer",
+   "d": "to say that something is true when you don't want to",
+   "x": "I [admit] that I was wrong.",
+   "g": 1,
+   "c": [
+    6.67,
+    7.73
+   ]
+  },
+  {
+   "e": "disappear",
+   "p": "ˌdɪsəˈpɪə",
+   "m": "desaparecer",
+   "d": "to stop being there",
+   "x": "My keys always [disappear].",
+   "g": 1,
+   "c": [
+    8.07,
+    9.36
+   ]
+  },
+  {
+   "e": "suggest",
+   "p": "səˈdʒest",
+   "m": "sugerir, proponer",
+   "d": "to give an idea for other people to think about",
+   "x": "Can you [suggest] a good film?",
+   "c": [
+    9.7,
+    10.9
+   ]
+  },
+  {
+   "e": "sign",
+   "p": "saɪn",
+   "m": "firmar",
+   "d": "to write your name on a paper",
+   "x": "[Sign] here, please.",
+   "c": [
+    11.24,
+    12.2
+   ]
+  },
+  {
+   "e": "allow",
+   "p": "əˈlaʊ",
+   "m": "permitir",
+   "d": "to let someone do something",
+   "x": "They don't [allow] dogs here.",
+   "c": [
+    12.54,
+    13.55
+   ]
+  },
+  {
+   "e": "plate",
+   "p": "pleɪt",
+   "m": "plato",
+   "d": "you put your food on it",
+   "x": "Put your [plate] in the sink.",
+   "c": [
+    13.89,
+    14.77
+   ]
+  },
+  {
+   "e": "adult",
+   "p": "ˈædʌlt",
+   "m": "adulto",
+   "d": "a person who is more than eighteen years old",
+   "x": "You must come with an [adult].",
+   "c": [
+    15.11,
+    16.17
+   ]
+  },
+  {
+   "e": "choice",
+   "p": "tʃɔɪs",
+   "m": "elección",
+   "d": "when you can pick between two or more things",
+   "x": "You have a [choice]: tea or coffee.",
+   "c": [
+    16.51,
+    17.4
+   ]
+  },
+  {
+   "e": "borrow",
+   "p": "ˈbɒrəʊ",
+   "m": "coger prestado",
+   "d": "to take something and give it back later",
+   "x": "Can I [borrow] your bike?",
+   "c": [
+    17.74,
+    18.34
+   ]
+  },
+  {
+   "e": "noise",
+   "p": "nɔɪz",
+   "m": "ruido",
+   "d": "a sound that is loud or not nice",
+   "x": "What is that [noise]?",
+   "c": [
+    18.68,
+    19.79
+   ]
+  }
+ ]
 }

@@ -585,5 +585,179 @@
     "w": "Cover = informar sobre algo."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "envelope",
+   "p": "ˈenvələʊp",
+   "m": "sobre",
+   "d": "a paper cover for a letter",
+   "x": "Write the address on the [envelope].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.39
+   ]
+  },
+  {
+   "e": "prediction",
+   "p": "prɪˈdɪkʃn",
+   "m": "predicción",
+   "d": "a statement about what you think will happen",
+   "x": "His [prediction] was completely wrong.",
+   "g": 1,
+   "c": [
+    1.73,
+    2.98
+   ]
+  },
+  {
+   "e": "surgeon",
+   "p": "ˈsɜːdʒən",
+   "m": "cirujano",
+   "d": "a doctor who does operations",
+   "x": "The [surgeon] operated for six hours.",
+   "g": 1,
+   "c": [
+    3.32,
+    4.5
+   ]
+  },
+  {
+   "e": "faint",
+   "p": "feɪnt",
+   "m": "desmayarse",
+   "d": "to suddenly become unconscious for a short time",
+   "x": "I always [faint] when I see blood.",
+   "g": 1,
+   "c": [
+    4.84,
+    5.56
+   ]
+  },
+  {
+   "e": "forgive",
+   "p": "fəˈɡɪv",
+   "m": "perdonar",
+   "d": "to stop being angry with somebody",
+   "x": "Can you ever [forgive] me?",
+   "g": 2,
+   "c": [
+    5.9,
+    7.02
+   ]
+  },
+  {
+   "e": "retire",
+   "p": "rɪˈtaɪə",
+   "m": "jubilarse",
+   "d": "to stop working because of your age",
+   "x": "She plans to [retire] next year.",
+   "g": 1,
+   "c": [
+    7.36,
+    8.62
+   ]
+  },
+  {
+   "e": "colleague",
+   "p": "ˈkɒliːɡ",
+   "m": "compañero de trabajo",
+   "d": "a person you work with",
+   "x": "A [colleague] drove me home.",
+   "g": 1,
+   "c": [
+    8.96,
+    9.68
+   ]
+  },
+  {
+   "e": "likely",
+   "p": "ˈlaɪkli",
+   "m": "probable",
+   "d": "that will probably happen",
+   "x": "It is [likely] to rain tonight.",
+   "c": [
+    10.02,
+    11.08
+   ]
+  },
+  {
+   "e": "chemistry",
+   "p": "ˈkemɪstri",
+   "m": "química",
+   "d": "the science that studies what things are made of",
+   "x": "We did an experiment in [chemistry].",
+   "c": [
+    11.42,
+    12.71
+   ]
+  },
+  {
+   "e": "contain",
+   "p": "kənˈteɪn",
+   "m": "contener",
+   "d": "to have something inside",
+   "x": "These biscuits [contain] nuts.",
+   "c": [
+    13.05,
+    14.41
+   ]
+  },
+  {
+   "e": "hide",
+   "p": "haɪd",
+   "m": "esconder",
+   "d": "to put something where nobody can see it",
+   "x": "Where did you [hide] the presents?",
+   "c": [
+    14.75,
+    15.78
+   ]
+  },
+  {
+   "e": "replace",
+   "p": "rɪˈpleɪs",
+   "m": "sustituir",
+   "d": "to take the place of something",
+   "x": "Robots will [replace] some workers.",
+   "c": [
+    16.12,
+    17.31
+   ]
+  },
+  {
+   "e": "experience",
+   "p": "ɪkˈspɪəriəns",
+   "m": "experiencia",
+   "d": "something that happens to you",
+   "x": "It was an unforgettable [experience].",
+   "c": [
+    17.65,
+    19.06
+   ]
+  },
+  {
+   "e": "cry",
+   "p": "kraɪ",
+   "m": "llorar",
+   "d": "to have tears in your eyes because you are sad",
+   "x": "Sad films always make me [cry].",
+   "c": [
+    19.4,
+    20.35
+   ]
+  },
+  {
+   "e": "exactly",
+   "p": "ɪɡˈzæktli",
+   "m": "exactamente",
+   "d": "with every detail correct",
+   "x": "It is [exactly] two o'clock.",
+   "c": [
+    20.69,
+    21.95
+   ]
+  }
+ ]
 }

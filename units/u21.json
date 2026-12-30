@@ -591,5 +591,177 @@
     "w": "Eat out = comer fuera de casa."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "shelf",
+   "p": "ʃelf",
+   "m": "estante",
+   "d": "you put books or food on it",
+   "x": "The book is on the top [shelf].",
+   "g": 1,
+   "c": [
+    0.2,
+    0.78
+   ]
+  },
+  {
+   "e": "jar",
+   "p": "dʒɑː",
+   "m": "tarro",
+   "d": "a glass thing for jam or honey",
+   "x": "There is a [jar] of jam in the kitchen.",
+   "g": 1,
+   "c": [
+    1.12,
+    1.59
+   ]
+  },
+  {
+   "e": "honey",
+   "p": "ˈhʌni",
+   "m": "miel",
+   "d": "sweet yellow food that bees make",
+   "x": "I have [honey] on my bread.",
+   "g": 1,
+   "c": [
+    1.93,
+    2.83
+   ]
+  },
+  {
+   "e": "rule",
+   "p": "ruːl",
+   "m": "norma, regla",
+   "d": "something you must do or must not do",
+   "x": "This is our first [rule].",
+   "g": 2,
+   "c": [
+    3.17,
+    3.7
+   ]
+  },
+  {
+   "e": "strange",
+   "p": "streɪndʒ",
+   "m": "extraño",
+   "d": "not normal",
+   "x": "There is a [strange] noise.",
+   "g": 1,
+   "c": [
+    4.04,
+    5.29
+   ]
+  },
+  {
+   "e": "town",
+   "p": "taʊn",
+   "m": "ciudad pequeña, pueblo",
+   "d": "a place with streets and shops, smaller than a city",
+   "x": "We live in a small [town].",
+   "c": [
+    5.63,
+    6.68
+   ]
+  },
+  {
+   "e": "vegetables",
+   "p": "ˈvedʒtəblz",
+   "m": "verduras",
+   "d": "food from plants, like carrots",
+   "x": "Eat your [vegetables]!",
+   "c": [
+    7.02,
+    8.25
+   ]
+  },
+  {
+   "e": "price",
+   "p": "praɪs",
+   "m": "precio",
+   "d": "how much money something costs",
+   "x": "What is the [price] of this bag?",
+   "c": [
+    8.59,
+    9.6
+   ]
+  },
+  {
+   "e": "chicken",
+   "p": "ˈtʃɪkɪn",
+   "m": "gallina, pollo",
+   "d": "a bird that gives us eggs",
+   "x": "We have got a [chicken] in the garden.",
+   "c": [
+    9.94,
+    10.98
+   ]
+  },
+  {
+   "e": "egg",
+   "p": "eɡ",
+   "m": "huevo",
+   "d": "it comes from a chicken and you can eat it",
+   "x": "I have an [egg] for breakfast.",
+   "c": [
+    11.32,
+    11.94
+   ]
+  },
+  {
+   "e": "carrot",
+   "p": "ˈkærət",
+   "m": "zanahoria",
+   "d": "a long orange vegetable",
+   "x": "Horses like a [carrot].",
+   "c": [
+    12.28,
+    13.26
+   ]
+  },
+  {
+   "e": "teach",
+   "p": "tiːtʃ",
+   "m": "enseñar",
+   "d": "to help other people learn",
+   "x": "I [teach] English to children.",
+   "c": [
+    13.6,
+    14.28
+   ]
+  },
+  {
+   "e": "bring",
+   "p": "brɪŋ",
+   "m": "traer",
+   "d": "to come with something",
+   "x": "Can you [bring] your camera?",
+   "c": [
+    14.62,
+    15.6
+   ]
+  },
+  {
+   "e": "peach",
+   "p": "piːtʃ",
+   "m": "melocotón",
+   "d": "a soft orange fruit, good in summer",
+   "x": "This [peach] is very sweet.",
+   "c": [
+    15.94,
+    16.76
+   ]
+  },
+  {
+   "e": "strawberry",
+   "p": "ˈstrɔːbəri",
+   "m": "fresa",
+   "d": "a small red fruit",
+   "x": "I want a [strawberry] ice cream.",
+   "c": [
+    17.1,
+    18.35
+   ]
+  }
+ ]
 }

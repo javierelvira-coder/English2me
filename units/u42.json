@@ -582,5 +582,180 @@
     "w": "Hence = por lo tanto."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "port",
+   "p": "pɔːt",
+   "m": "puerto",
+   "d": "a town or area where ships arrive and leave",
+   "x": "The ferry leaves from the old [port].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.14
+   ]
+  },
+  {
+   "e": "dish",
+   "p": "dɪʃ",
+   "m": "plato, comida preparada",
+   "d": "food prepared in a particular way",
+   "x": "Paella is a famous Spanish [dish].",
+   "g": 1,
+   "c": [
+    1.48,
+    2.35
+   ]
+  },
+  {
+   "e": "employ",
+   "p": "ɪmˈplɔɪ",
+   "m": "dar empleo a",
+   "d": "to pay someone to work for you",
+   "x": "They [employ] thirty people.",
+   "g": 1,
+   "c": [
+    2.69,
+    3.94
+   ]
+  },
+  {
+   "e": "elsewhere",
+   "p": "ˌelsˈweə",
+   "m": "en otro lugar",
+   "d": "in or to another place",
+   "x": "The shop was shut, so we went [elsewhere].",
+   "g": 2,
+   "c": [
+    4.28,
+    5.38
+   ]
+  },
+  {
+   "e": "marriage",
+   "p": "ˈmærɪdʒ",
+   "m": "matrimonio",
+   "d": "the relationship between two people who are married",
+   "x": "Their [marriage] lasted fifty years.",
+   "g": 1,
+   "c": [
+    5.72,
+    6.78
+   ]
+  },
+  {
+   "e": "matter",
+   "p": "ˈmætə",
+   "m": "importar",
+   "d": "to be important",
+   "x": "It doesn't [matter] what they think.",
+   "g": 1,
+   "c": [
+    7.12,
+    7.77
+   ]
+  },
+  {
+   "e": "fairy tale",
+   "p": "ˈfeəri teɪl",
+   "m": "cuento de hadas",
+   "d": "a children's story with magic and usually a happy ending",
+   "x": "Real life is not a [fairy tale].",
+   "g": 1,
+   "c": [
+    8.11,
+    9.5
+   ]
+  },
+  {
+   "e": "ordinary",
+   "p": "ˈɔːdnri",
+   "m": "corriente, normal",
+   "d": "normal, not special",
+   "x": "It was just an [ordinary] day.",
+   "g": 2,
+   "c": [
+    9.84,
+    11.13
+   ]
+  },
+  {
+   "e": "chef",
+   "p": "ʃef",
+   "m": "chef, jefe de cocina",
+   "d": "the main cook in a restaurant",
+   "x": "The [chef] came out to greet us.",
+   "c": [
+    11.47,
+    12.32
+   ]
+  },
+  {
+   "e": "mixture",
+   "p": "ˈmɪkstʃə",
+   "m": "mezcla",
+   "d": "two or more different things together",
+   "x": "She speaks a [mixture] of Spanish and German.",
+   "c": [
+    12.66,
+    13.63
+   ]
+  },
+  {
+   "e": "translate",
+   "p": "trænzˈleɪt",
+   "m": "traducir",
+   "d": "to change words from one language into another",
+   "x": "Can you [translate] this sign?",
+   "c": [
+    13.97,
+    15.34
+   ]
+  },
+  {
+   "e": "corner",
+   "p": "ˈkɔːnə",
+   "m": "esquina",
+   "d": "the place where two streets or walls meet",
+   "x": "There is a café on the [corner].",
+   "c": [
+    15.68,
+    16.44
+   ]
+  },
+  {
+   "e": "hire",
+   "p": "ˈhaɪə",
+   "m": "contratar",
+   "d": "to give someone a job",
+   "x": "They want to [hire] a new cook.",
+   "c": [
+    16.78,
+    17.79
+   ]
+  },
+  {
+   "e": "aloud",
+   "p": "əˈlaʊd",
+   "m": "en voz alta",
+   "d": "so that other people can hear",
+   "x": "Please read the letter [aloud].",
+   "c": [
+    18.13,
+    19.25
+   ]
+  },
+  {
+   "e": "mild",
+   "p": "maɪld",
+   "m": "suave",
+   "d": "not strong, or not very cold",
+   "x": "This is a [mild] cheese.",
+   "c": [
+    19.59,
+    20.64
+   ]
+  }
+ ]
 }

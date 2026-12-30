@@ -583,5 +583,180 @@
     "w": "Inclined to = dispuesto a, con tendencia a."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "launch",
+   "p": "lɔːntʃ",
+   "m": "lanzamiento",
+   "d": "the moment when something new is officially started",
+   "x": "The [launch] of the app was a success.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.07
+   ]
+  },
+  {
+   "e": "beside",
+   "p": "bɪˈsaɪd",
+   "m": "al lado de",
+   "d": "next to",
+   "x": "She sat [beside] her brother.",
+   "g": 1,
+   "c": [
+    1.41,
+    2.62
+   ]
+  },
+  {
+   "e": "amateur",
+   "p": "ˈæmətə",
+   "m": "aficionado",
+   "d": "a person who does something for pleasure, not as a job",
+   "x": "He is only an [amateur], but he plays very well.",
+   "g": 2,
+   "c": [
+    2.96,
+    3.91
+   ]
+  },
+  {
+   "e": "priest",
+   "p": "priːst",
+   "m": "sacerdote",
+   "d": "a person who leads religious services in a church",
+   "x": "The [priest] kept the village records.",
+   "g": 1,
+   "c": [
+    4.25,
+    5.32
+   ]
+  },
+  {
+   "e": "scale",
+   "p": "skeɪl",
+   "m": "escala, magnitud",
+   "d": "the size or level of something",
+   "x": "Nobody imagined the [scale] of the problem.",
+   "g": 1,
+   "c": [
+    5.66,
+    6.7
+   ]
+  },
+  {
+   "e": "diary",
+   "p": "ˈdaɪəri",
+   "m": "diario",
+   "d": "a book where you write what happens each day",
+   "x": "She kept a [diary] during the war.",
+   "g": 1,
+   "c": [
+    7.04,
+    8.2
+   ]
+  },
+  {
+   "e": "doubtful",
+   "p": "ˈdaʊtfl",
+   "m": "dudoso, no convencido",
+   "d": "not certain, not convinced",
+   "x": "I am [doubtful] about his explanation.",
+   "g": 2,
+   "c": [
+    8.54,
+    9.61
+   ]
+  },
+  {
+   "e": "rarely",
+   "p": "ˈreəli",
+   "m": "rara vez",
+   "d": "almost never",
+   "x": "We [rarely] eat out during the week.",
+   "g": 1,
+   "c": [
+    9.95,
+    11.08
+   ]
+  },
+  {
+   "e": "shape",
+   "p": "ʃeɪp",
+   "m": "forma",
+   "d": "the outside form of something, like a circle",
+   "x": "The cloud had the [shape] of a horse.",
+   "c": [
+    11.42,
+    12.35
+   ]
+  },
+  {
+   "e": "researcher",
+   "p": "rɪˈsɜːtʃə",
+   "m": "investigador",
+   "d": "a person who studies something to discover new facts",
+   "x": "A [researcher] found the old letters.",
+   "c": [
+    12.69,
+    14.08
+   ]
+  },
+  {
+   "e": "train",
+   "p": "treɪn",
+   "m": "formar, entrenar",
+   "d": "to teach someone the skills for a job",
+   "x": "They [train] new pilots here.",
+   "c": [
+    14.42,
+    15.47
+   ]
+  },
+  {
+   "e": "trust",
+   "p": "trʌst",
+   "m": "confiar en",
+   "d": "to believe that someone is honest or reliable",
+   "x": "You can [trust] her completely.",
+   "c": [
+    15.81,
+    16.43
+   ]
+  },
+  {
+   "e": "publish",
+   "p": "ˈpʌblɪʃ",
+   "m": "publicar",
+   "d": "to make something available for people to read",
+   "x": "They will [publish] the results in May.",
+   "c": [
+    16.77,
+    17.71
+   ]
+  },
+  {
+   "e": "prize",
+   "p": "praɪz",
+   "m": "premio",
+   "d": "something you win for being the best",
+   "x": "She won a [prize] for her experiment.",
+   "c": [
+    18.05,
+    19.2
+   ]
+  },
+  {
+   "e": "regret",
+   "p": "rɪˈɡret",
+   "m": "arrepentirse de",
+   "d": "to feel sorry about something you did",
+   "x": "I [regret] not studying physics.",
+   "c": [
+    19.54,
+    20.66
+   ]
+  }
+ ]
 }

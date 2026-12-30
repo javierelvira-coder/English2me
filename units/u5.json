@@ -588,5 +588,179 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1058140758?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "bury",
+   "p": "ˈberi",
+   "m": "enterrar",
+   "d": "to put something under the ground",
+   "x": "Dogs like to [bury] bones.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.14
+   ]
+  },
+  {
+   "e": "lawn",
+   "p": "lɔːn",
+   "m": "césped",
+   "d": "an area of short grass in a garden",
+   "x": "Please keep off the [lawn].",
+   "g": 1,
+   "c": [
+    1.48,
+    2.13
+   ]
+  },
+  {
+   "e": "prediction",
+   "p": "prɪˈdɪkʃn",
+   "m": "predicción",
+   "d": "what you say you think will happen",
+   "x": "My [prediction] was wrong.",
+   "g": 1,
+   "c": [
+    2.47,
+    3.72
+   ]
+  },
+  {
+   "e": "gloomy",
+   "p": "ˈɡluːmi",
+   "m": "pesimista, sombrío",
+   "d": "without much hope",
+   "x": "Don't be so [gloomy] about the exam.",
+   "g": 2,
+   "c": [
+    4.06,
+    5.09
+   ]
+  },
+  {
+   "e": "unbearable",
+   "p": "ʌnˈbeərəbl",
+   "m": "insoportable",
+   "d": "too unpleasant to accept",
+   "x": "The heat was [unbearable].",
+   "g": 1,
+   "c": [
+    5.43,
+    6.83
+   ]
+  },
+  {
+   "e": "cheerful",
+   "p": "ˈtʃɪəfl",
+   "m": "alegre",
+   "d": "happy and positive",
+   "x": "She sounded very [cheerful] on the phone.",
+   "g": 1,
+   "c": [
+    7.17,
+    8.24
+   ]
+  },
+  {
+   "e": "dig up",
+   "p": "ˌdɪɡ ˈʌp",
+   "m": "levantar, cavar",
+   "d": "to make holes in the ground and break its surface",
+   "x": "They had to [dig up] the street.",
+   "g": 1,
+   "c": [
+    8.58,
+    9.63
+   ]
+  },
+  {
+   "e": "term",
+   "p": "tɜːm",
+   "m": "trimestre",
+   "d": "one of the parts of the school year",
+   "x": "Exams are at the end of [term].",
+   "c": [
+    9.97,
+    10.84
+   ]
+  },
+  {
+   "e": "certain",
+   "p": "ˈsɜːtn",
+   "m": "seguro",
+   "d": "completely sure",
+   "x": "Are you [certain] about that?",
+   "c": [
+    11.18,
+    12.17
+   ]
+  },
+  {
+   "e": "gardener",
+   "p": "ˈɡɑːdnə",
+   "m": "jardinero",
+   "d": "a person who looks after a garden",
+   "x": "The [gardener] planted some roses.",
+   "c": [
+    12.51,
+    13.46
+   ]
+  },
+  {
+   "e": "refuse",
+   "p": "rɪˈfjuːz",
+   "m": "negarse",
+   "d": "to say that you will not do something",
+   "x": "I [refuse] to answer that question.",
+   "c": [
+    13.8,
+    15.12
+   ]
+  },
+  {
+   "e": "label",
+   "p": "ˈleɪbl",
+   "m": "etiqueta",
+   "d": "a piece of paper with information about a product",
+   "x": "Read the [label] before you wash it.",
+   "c": [
+    15.46,
+    16.61
+   ]
+  },
+  {
+   "e": "print",
+   "p": "prɪnt",
+   "m": "imprimir",
+   "d": "to put words or pictures on paper with a machine",
+   "x": "Can you [print] this page for me?",
+   "c": [
+    16.95,
+    17.64
+   ]
+  },
+  {
+   "e": "volcano",
+   "p": "vɒlˈkeɪnəʊ",
+   "m": "volcán",
+   "d": "a mountain that can throw out hot rock and gas",
+   "x": "The [volcano] is still active.",
+   "c": [
+    17.98,
+    19.47
+   ]
+  },
+  {
+   "e": "prize",
+   "p": "praɪz",
+   "m": "premio",
+   "d": "something you win in a competition",
+   "x": "The first [prize] is a trip to London.",
+   "c": [
+    19.81,
+    20.96
+   ]
+  }
+ ]
 }

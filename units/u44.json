@@ -604,5 +604,181 @@
     "w": "Lax = poco estricto."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "invoice",
+   "p": "ˈɪnvɔɪs",
+   "m": "factura",
+   "d": "a document that says how much a client has to pay",
+   "x": "We sent the [invoice] last week.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.44
+   ]
+  },
+  {
+   "e": "due",
+   "p": "djuː",
+   "m": "con vencimiento, pagadero",
+   "d": "that must be paid or done by a certain date",
+   "x": "The payment is [due] on Friday.",
+   "g": 1,
+   "c": [
+    1.78,
+    2.44
+   ]
+  },
+  {
+   "e": "grateful",
+   "p": "ˈɡreɪtfl",
+   "m": "agradecido",
+   "d": "feeling that you want to thank someone",
+   "x": "I would be [grateful] for a quick answer.",
+   "g": 1,
+   "c": [
+    2.78,
+    3.89
+   ]
+  },
+  {
+   "e": "bank statement",
+   "p": "ˈbæŋk ˌsteɪtmənt",
+   "m": "extracto bancario",
+   "d": "a list of all the money going in and out of an account",
+   "x": "Check your [bank statement] every month.",
+   "g": 1,
+   "c": [
+    4.23,
+    5.59
+   ]
+  },
+  {
+   "e": "frankly",
+   "p": "ˈfræŋkli",
+   "m": "francamente",
+   "d": "used to say what you honestly think",
+   "x": "[Frankly], I expected more.",
+   "g": 1,
+   "c": [
+    5.93,
+    6.98
+   ]
+  },
+  {
+   "e": "prompt",
+   "p": "prɒmpt",
+   "m": "rápido, inmediato",
+   "d": "quick, without delay",
+   "x": "Thank you for your [prompt] answer.",
+   "g": 2,
+   "c": [
+    7.32,
+    8.25
+   ]
+  },
+  {
+   "e": "sharp",
+   "p": "ʃɑːp",
+   "m": "brusco, seco",
+   "d": "speaking in a way that is not kind",
+   "x": "Her reply was a bit [sharp].",
+   "g": 1,
+   "c": [
+    8.59,
+    9.52
+   ]
+  },
+  {
+   "e": "supplier",
+   "p": "səˈplaɪə",
+   "m": "proveedor",
+   "d": "a company that sells goods to another company",
+   "x": "We need a new [supplier].",
+   "g": 1,
+   "c": [
+    9.86,
+    11.13
+   ]
+  },
+  {
+   "e": "quote",
+   "p": "kwəʊt",
+   "m": "presupuesto",
+   "d": "a document that says how much a job will cost",
+   "x": "Could you send me a [quote]?",
+   "g": 1,
+   "c": [
+    11.47,
+    12.4
+   ]
+  },
+  {
+   "e": "apology",
+   "p": "əˈpɒlədʒi",
+   "m": "disculpa",
+   "d": "words you say or write to show you are sorry",
+   "x": "I owe you an [apology].",
+   "c": [
+    12.74,
+    13.96
+   ]
+  },
+  {
+   "e": "assign",
+   "p": "əˈsaɪn",
+   "m": "asignar",
+   "d": "to give something to a particular person",
+   "x": "They will [assign] you a desk.",
+   "c": [
+    14.3,
+    15.14
+   ]
+  },
+  {
+   "e": "attached",
+   "p": "əˈtætʃt",
+   "m": "adjunto",
+   "d": "sent together with an email",
+   "x": "Please see the [attached] file.",
+   "c": [
+    15.48,
+    16.61
+   ]
+  },
+  {
+   "e": "delay",
+   "p": "dɪˈleɪ",
+   "m": "retraso",
+   "d": "when something happens later than planned",
+   "x": "We are sorry for the [delay].",
+   "c": [
+    16.95,
+    18.02
+   ]
+  },
+  {
+   "e": "schedule",
+   "p": "ˈʃedjuːl",
+   "m": "calendario, programación",
+   "d": "a plan that says when things will happen",
+   "x": "The project is ahead of [schedule].",
+   "c": [
+    18.36,
+    19.56
+   ]
+  },
+  {
+   "e": "refund",
+   "p": "ˈriːfʌnd",
+   "m": "reembolso",
+   "d": "money that is given back to a customer",
+   "x": "The client asked for a [refund].",
+   "c": [
+    19.9,
+    20.84
+   ]
+  }
+ ]
 }

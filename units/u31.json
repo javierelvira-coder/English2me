@@ -584,5 +584,179 @@
     "w": "Pick = elegir."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "flour",
+   "p": "ˈflaʊə",
+   "m": "harina",
+   "d": "white powder we use to make bread and cakes",
+   "x": "Add the [flour] and two eggs.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.2
+   ]
+  },
+  {
+   "e": "storm",
+   "p": "stɔːm",
+   "m": "tormenta",
+   "d": "very bad weather with rain and strong wind",
+   "x": "The [storm] lasted all night.",
+   "g": 1,
+   "c": [
+    1.54,
+    2.68
+   ]
+  },
+  {
+   "e": "whale",
+   "p": "weɪl",
+   "m": "ballena",
+   "d": "the biggest animal in the sea",
+   "x": "We saw a [whale] from the boat.",
+   "g": 1,
+   "c": [
+    3.02,
+    3.68
+   ]
+  },
+  {
+   "e": "trick",
+   "p": "trɪk",
+   "m": "truco",
+   "d": "a clever way of doing something",
+   "x": "He taught me a [trick] to remember names.",
+   "g": 1,
+   "c": [
+    4.02,
+    4.97
+   ]
+  },
+  {
+   "e": "bone",
+   "p": "bəʊn",
+   "m": "hueso",
+   "d": "a hard white part inside your body",
+   "x": "The dog is eating a [bone].",
+   "g": 1,
+   "c": [
+    5.31,
+    5.94
+   ]
+  },
+  {
+   "e": "mop",
+   "p": "mɒp",
+   "m": "fregona",
+   "d": "you use it with water to clean the floor",
+   "x": "Where is the [mop]?",
+   "g": 1,
+   "c": [
+    6.28,
+    7.18
+   ]
+  },
+  {
+   "e": "notice",
+   "p": "ˈnəʊtɪs",
+   "m": "fijarse en, notar",
+   "d": "to see or hear something and pay attention to it",
+   "x": "Did you [notice] her new shoes?",
+   "g": 2,
+   "c": [
+    7.52,
+    8.64
+   ]
+  },
+  {
+   "e": "record",
+   "p": "rɪˈkɔːd",
+   "m": "grabar",
+   "d": "to keep sounds or pictures with a machine",
+   "x": "They are going to [record] a new song.",
+   "c": [
+    8.98,
+    9.83
+   ]
+  },
+  {
+   "e": "wet",
+   "p": "wet",
+   "m": "mojado",
+   "d": "covered with water; not dry",
+   "x": "My shoes are [wet].",
+   "c": [
+    10.17,
+    11.06
+   ]
+  },
+  {
+   "e": "heavy",
+   "p": "ˈhevi",
+   "m": "pesado",
+   "d": "difficult to lift",
+   "x": "This box is too [heavy] for me.",
+   "c": [
+    11.4,
+    12.31
+   ]
+  },
+  {
+   "e": "bath",
+   "p": "bɑːθ",
+   "m": "bañera",
+   "d": "a long thing full of water where you wash yourself",
+   "x": "The cat is asleep in the [bath].",
+   "c": [
+    12.65,
+    13.54
+   ]
+  },
+  {
+   "e": "point at",
+   "p": "ˈpɔɪnt ət",
+   "m": "señalar",
+   "d": "to show something with your finger",
+   "x": "It's rude to [point at] people.",
+   "c": [
+    13.88,
+    15.21
+   ]
+  },
+  {
+   "e": "shell",
+   "p": "ʃel",
+   "m": "cáscara, concha",
+   "d": "the hard outside part of an egg, a nut or a sea animal",
+   "x": "This [shell] is very hard to break.",
+   "c": [
+    15.55,
+    16.48
+   ]
+  },
+  {
+   "e": "set",
+   "p": "set",
+   "m": "plató",
+   "d": "the place where people make a film",
+   "x": "Nobody can speak on the [set].",
+   "c": [
+    16.82,
+    17.71
+   ]
+  },
+  {
+   "e": "pigeon",
+   "p": "ˈpɪdʒɪn",
+   "m": "paloma",
+   "d": "a grey bird that lives in cities",
+   "x": "A [pigeon] ate my sandwich.",
+   "c": [
+    18.05,
+    19.1
+   ]
+  }
+ ]
 }

@@ -588,5 +588,179 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1057774571?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "couple",
+   "p": "ˈkʌpl",
+   "m": "pareja",
+   "d": "two people who are married or in a relationship",
+   "x": "The [couple] live next door.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.13
+   ]
+  },
+  {
+   "e": "notebook",
+   "p": "ˈnəʊtbʊk",
+   "m": "cuaderno",
+   "d": "a book with empty pages for writing",
+   "x": "I write new words in my [notebook].",
+   "g": 1,
+   "c": [
+    1.47,
+    2.62
+   ]
+  },
+  {
+   "e": "cross",
+   "p": "krɒs",
+   "m": "cruzar",
+   "d": "to go from one side to the other",
+   "x": "We are going to [cross] the river.",
+   "g": 1,
+   "c": [
+    2.96,
+    3.94
+   ]
+  },
+  {
+   "e": "bear",
+   "p": "beə",
+   "m": "oso",
+   "d": "a big, strong animal with thick fur",
+   "x": "There is a [bear] in the forest.",
+   "g": 1,
+   "c": [
+    4.28,
+    5.2
+   ]
+  },
+  {
+   "e": "save",
+   "p": "seɪv",
+   "m": "ahorrar",
+   "d": "not to spend money",
+   "x": "I want to [save] money for a trip.",
+   "g": 2,
+   "c": [
+    5.54,
+    6.51
+   ]
+  },
+  {
+   "e": "admit",
+   "p": "ədˈmɪt",
+   "m": "admitir, reconocer",
+   "d": "to say that something is true when you don't want to",
+   "x": "I [admit] that I was scared.",
+   "g": 1,
+   "c": [
+    6.85,
+    7.9
+   ]
+  },
+  {
+   "e": "grandchildren",
+   "p": "ˈɡræntʃɪldrən",
+   "m": "nietos",
+   "d": "the children of your son or daughter",
+   "x": "They have four [grandchildren].",
+   "g": 1,
+   "c": [
+    8.24,
+    9.79
+   ]
+  },
+  {
+   "e": "between",
+   "p": "bɪˈtwiːn",
+   "m": "entre",
+   "d": "in the middle of two things",
+   "x": "The shop is [between] the bank and the café.",
+   "c": [
+    10.13,
+    11.2
+   ]
+  },
+  {
+   "e": "mountain",
+   "p": "ˈmaʊntən",
+   "m": "montaña",
+   "d": "a very high hill",
+   "x": "It is the highest [mountain] in Spain.",
+   "c": [
+    11.54,
+    12.75
+   ]
+  },
+  {
+   "e": "spend",
+   "p": "spend",
+   "m": "gastar",
+   "d": "to use money to pay for something",
+   "x": "How much did you [spend]?",
+   "c": [
+    13.09,
+    14.19
+   ]
+  },
+  {
+   "e": "almost",
+   "p": "ˈɔːlməʊst",
+   "m": "casi",
+   "d": "nearly, but not completely",
+   "x": "It's [almost] ten o'clock.",
+   "c": [
+    14.53,
+    15.66
+   ]
+  },
+  {
+   "e": "raincoat",
+   "p": "ˈreɪnkəʊt",
+   "m": "impermeable",
+   "d": "you wear it when it rains",
+   "x": "Don't forget your [raincoat].",
+   "c": [
+    16.0,
+    17.1
+   ]
+  },
+  {
+   "e": "umbrella",
+   "p": "ʌmˈbrelə",
+   "m": "paraguas",
+   "d": "you hold it over your head when it rains",
+   "x": "I left my [umbrella] on the bus.",
+   "c": [
+    17.44,
+    18.68
+   ]
+  },
+  {
+   "e": "bottle",
+   "p": "ˈbɒtl",
+   "m": "botella",
+   "d": "a container for water or other drinks",
+   "x": "She bought a [bottle] of water.",
+   "c": [
+    19.02,
+    19.55
+   ]
+  },
+  {
+   "e": "abroad",
+   "p": "əˈbrɔːd",
+   "m": "en el extranjero",
+   "d": "in or to another country",
+   "x": "My cousin lives [abroad].",
+   "c": [
+    19.89,
+    21.09
+   ]
+  }
+ ]
 }

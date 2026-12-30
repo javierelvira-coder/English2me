@@ -590,5 +590,177 @@
     "w": "Sweaty = sudado."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "baker",
+   "p": "ˈbeɪkə",
+   "m": "panadero",
+   "d": "a person who makes bread",
+   "x": "The [baker] gets up very early.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.21
+   ]
+  },
+  {
+   "e": "loaf",
+   "p": "ləʊf",
+   "m": "barra de pan",
+   "d": "a big piece of bread before you cut it",
+   "x": "I buy a [loaf] of bread every day.",
+   "g": 1,
+   "c": [
+    1.55,
+    2.32
+   ]
+  },
+  {
+   "e": "customer",
+   "p": "ˈkʌstəmə",
+   "m": "cliente",
+   "d": "a person who buys something in a shop",
+   "x": "The first [customer] comes at nine.",
+   "g": 1,
+   "c": [
+    2.66,
+    3.79
+   ]
+  },
+  {
+   "e": "quiet",
+   "p": "ˈkwaɪət",
+   "m": "silencioso, tranquilo",
+   "d": "with no noise",
+   "x": "The library is very [quiet].",
+   "g": 2,
+   "c": [
+    4.13,
+    5.2
+   ]
+  },
+  {
+   "e": "alarm clock",
+   "p": "əˈlɑːm klɒk",
+   "m": "despertador",
+   "d": "it makes a noise to wake you up",
+   "x": "My [alarm clock] rings at seven.",
+   "g": 1,
+   "c": [
+    5.54,
+    7.15
+   ]
+  },
+  {
+   "e": "newspaper",
+   "p": "ˈnjuːzpeɪpə",
+   "m": "periódico",
+   "d": "paper with the news of the day",
+   "x": "My dad reads the [newspaper].",
+   "c": [
+    7.49,
+    8.93
+   ]
+  },
+  {
+   "e": "bread",
+   "p": "bred",
+   "m": "pan",
+   "d": "food that we use to make sandwiches",
+   "x": "I eat [bread] with cheese.",
+   "c": [
+    9.27,
+    10.24
+   ]
+  },
+  {
+   "e": "cheese",
+   "p": "tʃiːz",
+   "m": "queso",
+   "d": "yellow or white food made from milk",
+   "x": "I like [cheese] on my pizza.",
+   "c": [
+    10.58,
+    11.48
+   ]
+  },
+  {
+   "e": "milk",
+   "p": "mɪlk",
+   "m": "leche",
+   "d": "a white drink that comes from cows",
+   "x": "He drinks a glass of [milk].",
+   "c": [
+    11.82,
+    12.75
+   ]
+  },
+  {
+   "e": "street",
+   "p": "striːt",
+   "m": "calle",
+   "d": "a road in a town, with houses",
+   "x": "We live in a small [street].",
+   "c": [
+    13.09,
+    14.08
+   ]
+  },
+  {
+   "e": "dark",
+   "p": "dɑːk",
+   "m": "oscuro",
+   "d": "with no light",
+   "x": "It's [dark] at night.",
+   "c": [
+    14.42,
+    15.03
+   ]
+  },
+  {
+   "e": "weather",
+   "p": "ˈweðə",
+   "m": "tiempo (atmosférico)",
+   "d": "sun, rain, wind or snow",
+   "x": "The [weather] is good today.",
+   "c": [
+    15.37,
+    16.27
+   ]
+  },
+  {
+   "e": "lunch",
+   "p": "lʌntʃ",
+   "m": "comida del mediodía",
+   "d": "the food you eat in the middle of the day",
+   "x": "We have [lunch] at two.",
+   "c": [
+    16.61,
+    17.44
+   ]
+  },
+  {
+   "e": "hungry",
+   "p": "ˈhʌŋɡri",
+   "m": "hambriento",
+   "d": "you want to eat",
+   "x": "I'm very [hungry] now.",
+   "c": [
+    17.78,
+    18.83
+   ]
+  },
+  {
+   "e": "sad",
+   "p": "sæd",
+   "m": "triste",
+   "d": "not happy",
+   "x": "Why are you [sad]?",
+   "c": [
+    19.17,
+    20.08
+   ]
+  }
+ ]
 }
