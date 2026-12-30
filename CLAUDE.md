@@ -1,7 +1,7 @@
 # English2me
 
 - **Todo cambio va primero a `dev` (preproducción) y pasa a `main` (producción) solo cuando el propietario lo valida.** También los arreglos pequeños.
-- **Solo el hilo «Despliegues» sube a `dev` y a `main`**, y solo él edita el registro de cambios y `js/version.js`. Si no eres ese hilo, no subas ni unas nada en esas ramas, tampoco arreglos pequeños: prepara el cambio en una rama `preparado/<tema>` creada desde lo último de `dev`, súbela y deja la ficha en el documento del proyecto `claude/entregas/<tema>.md`. Pasos: `claude/registro-de-cambios.md`, también en el proyecto.
+- **Solo el hilo «Despliegues» sube a `dev` y a `main`**, y solo él edita el registro de cambios y `js/version.js`. Si no eres ese hilo, no subas ni unas nada en esas ramas, tampoco arreglos pequeños: prepara el cambio en una rama `preparado/<tema>` creada desde lo último de `dev`, súbela y anota tu propuesta en la página del registro de cambios. Pasos: documento `claude/registro-de-cambios.md` del proyecto.
 - Antes de empezar, descarga lo último: hay más de un hilo trabajando en el repositorio.
 - `main` se publica en https://javierelvira-coder.github.io/English2me/ y `dev` en `/dev/`, con `.github/workflows/publicar.yml`.
 - `/dev/` pide una clave: es el secreto `DEV_CLAVE` del repositorio (Settings > Secrets and variables > Actions). No la escribas en ningún fichero. Para cambiarla, edita el secreto y lanza el proceso Publicar.
