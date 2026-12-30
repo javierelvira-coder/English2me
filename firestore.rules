@@ -67,9 +67,15 @@ service cloud.firestore {
         && num('w', 10000) && num('l', 10000) && num('t', 10000)
         && d.week is string && d.week.size() == 10 && d.last is string && d.last.size() == 10 && d.cd is string && d.cd.size() <= 10;
     }
+    // El nombre visible tiene que dar el mismo identificador que slugOf() en js/cloud.js. Solo letras latinas, números, espacio y . _ -
+    function slug(n) {
+      return n.replace('[áàâäãåÁÀÂÄÃÅ]', 'a').replace('[éèêëÉÈÊË]', 'e').replace('[íìîïÍÌÎÏ]', 'i').replace('[óòôöõÓÒÔÖÕ]', 'o')
+        .replace('[úùûüÚÙÛÜ]', 'u').replace('[ñÑ]', 'n').replace('[çÇ]', 'c').lower().replace('[^a-z0-9]', '');
+    }
+    function okNick(n, s) { return n.matches('[A-Za-z0-9áàâäãåÁÀÂÄÃÅéèêëÉÈÊËíìîïÍÌÎÏóòôöõÓÒÔÖÕúùûüÚÙÛÜñÑçÇ ._-]+') && slug(n) == s; }
     match /users/{s} {
       allow read: if member();
-      allow create: if (fresh(s) && okUser() && !exists(/databases/$(db)/documents/nicks/$(s)) && existsAfter(/databases/$(db)/documents/nicks/$(s)))
+      allow create: if (fresh(s) && okUser() && okNick(request.resource.data.nick, s) && !exists(/databases/$(db)/documents/nicks/$(s)) && existsAfter(/databases/$(db)/documents/nicks/$(s)))
         // Al desbloquear, el administrador devuelve la ficha tal como se guardó
         || (admin() && request.resource.data == get(/databases/$(db)/documents/blocks/$(s)).data.u);
       allow update: if own(s) && okUser() && request.resource.data.nick == resource.data.nick;
