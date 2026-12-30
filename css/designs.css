@@ -80,6 +80,22 @@
 [data-u=u13]{--land:url(../img/paisaje-u4.webp);--shade:70 34 34;--cloth:url(../img/tela-4.webp)}
 [data-u=u14]{--land:url(../img/paisaje-u2.webp);--shade:30 44 66;--cloth:url(../img/tela-2.webp)}
 [data-u=u15]{--land:url(../img/paisaje-u1.webp);--shade:64 48 18;--cloth:url(../img/tela-1.webp)}
+/* Unidades 49 a 110: repiten las 15 combinaciones anteriores */
+[data-u=u61],[data-u=u76],[data-u=u91],[data-u=u106]{--land:url(../img/paisaje-u1.webp);--shade:15 42 30;--cloth:url(../img/tela-1.webp)}
+[data-u=u62],[data-u=u77],[data-u=u92],[data-u=u107]{--land:url(../img/paisaje-u2.webp);--shade:28 58 72;--cloth:url(../img/tela-2.webp)}
+[data-u=u63],[data-u=u78],[data-u=u93],[data-u=u108]{--land:url(../img/paisaje-u3.webp);--shade:60 47 77;--cloth:url(../img/tela-3.webp)}
+[data-u=u49],[data-u=u64],[data-u=u79],[data-u=u94],[data-u=u109]{--land:url(../img/paisaje-u4.webp);--shade:77 47 24;--cloth:url(../img/tela-4.webp)}
+[data-u=u50],[data-u=u65],[data-u=u80],[data-u=u95],[data-u=u110]{--land:url(../img/paisaje-u2.webp);--shade:18 62 66;--cloth:url(../img/tela-2.webp)}
+[data-u=u51],[data-u=u66],[data-u=u81],[data-u=u96]{--land:url(../img/paisaje-u3.webp);--shade:74 34 58;--cloth:url(../img/tela-3.webp)}
+[data-u=u52],[data-u=u67],[data-u=u82],[data-u=u97]{--land:url(../img/paisaje-u1.webp);--shade:44 54 20;--cloth:url(../img/tela-1.webp)}
+[data-u=u53],[data-u=u68],[data-u=u83],[data-u=u98]{--land:url(../img/paisaje-u4.webp);--shade:20 58 60;--cloth:url(../img/tela-4.webp)}
+[data-u=u54],[data-u=u69],[data-u=u84],[data-u=u99]{--land:url(../img/paisaje-u1.webp);--shade:62 40 30;--cloth:url(../img/tela-1.webp)}
+[data-u=u55],[data-u=u70],[data-u=u85],[data-u=u100]{--land:url(../img/paisaje-u3.webp);--shade:22 52 82;--cloth:url(../img/tela-3.webp)}
+[data-u=u56],[data-u=u71],[data-u=u86],[data-u=u101]{--land:url(../img/paisaje-u2.webp);--shade:24 60 40;--cloth:url(../img/tela-2.webp)}
+[data-u=u57],[data-u=u72],[data-u=u87],[data-u=u102]{--land:url(../img/paisaje-u3.webp);--shade:44 34 70;--cloth:url(../img/tela-3.webp)}
+[data-u=u58],[data-u=u73],[data-u=u88],[data-u=u103]{--land:url(../img/paisaje-u4.webp);--shade:70 34 34;--cloth:url(../img/tela-4.webp)}
+[data-u=u59],[data-u=u74],[data-u=u89],[data-u=u104]{--land:url(../img/paisaje-u2.webp);--shade:30 44 66;--cloth:url(../img/tela-2.webp)}
+[data-u=u60],[data-u=u75],[data-u=u90],[data-u=u105]{--land:url(../img/paisaje-u1.webp);--shade:64 48 18;--cloth:url(../img/tela-1.webp)}
 
 /* 2. Escena: la imagen de fondo */
 .scene{position:absolute;z-index:-1;inset:0 0 auto;pointer-events:none;background-repeat:no-repeat;background-size:cover}
