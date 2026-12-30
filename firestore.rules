@@ -94,7 +94,7 @@ service cloud.firestore {
       function winner() { return resource.data.pa > resource.data.pb ? 'a' : (resource.data.pb > resource.data.pa ? 'b' : (resource.data.pa > 0 ? '=' : '')); }
       function rises(k) { return request.resource.data[k] is int && request.resource.data[k] > resource.data[k] && request.resource.data[k] <= 20000; }
       allow read: if member();
-      allow create: if member() && request.resource.data.keys().hasOnly(['a', 'b', 'h', 'st', 'pa', 'pb', 'at'])
+      allow create: if member() && id.matches('[A-Za-z0-9-]{1,40}') && request.resource.data.keys().hasOnly(['a', 'b', 'h', 'st', 'pa', 'pb', 'at'])
         && request.resource.data.a == me() && request.resource.data.b != me()
         && exists(/databases/$(db)/documents/users/$(request.resource.data.b))
         && request.resource.data.h in [1, 6, 24] && request.resource.data.st == 'pend'
