@@ -588,5 +588,180 @@
     "w": "Place weight on = dar mucha importancia a."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "allege",
+   "p": "əˈledʒ",
+   "m": "alegar, afirmar sin pruebas",
+   "d": "to say that something is true without giving proof",
+   "x": "They [allege] that the letter is a forgery.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.91
+   ]
+  },
+  {
+   "e": "stretch",
+   "p": "stretʃ",
+   "m": "tramo",
+   "d": "a continuous area of land or water",
+   "x": "This is a dangerous [stretch] of road.",
+   "g": 1,
+   "c": [
+    1.25,
+    1.95
+   ]
+  },
+  {
+   "e": "trainee",
+   "p": "ˌtreɪˈniː",
+   "m": "persona en formación",
+   "d": "someone who is learning to do a job",
+   "x": "The museum hired a [trainee] last month.",
+   "g": 1,
+   "c": [
+    2.29,
+    3.33
+   ]
+  },
+  {
+   "e": "immaculate",
+   "p": "ɪˈmækjələt",
+   "m": "impecable",
+   "d": "perfectly clean, tidy or correct",
+   "x": "Her notes were [immaculate].",
+   "g": 1,
+   "c": [
+    3.67,
+    5.0
+   ]
+  },
+  {
+   "e": "scholarship",
+   "p": "ˈskɒləʃɪp",
+   "m": "investigación académica, erudición",
+   "d": "serious study of an academic subject",
+   "x": "The book is a fine piece of [scholarship].",
+   "g": 1,
+   "c": [
+    5.34,
+    6.69
+   ]
+  },
+  {
+   "e": "dissenting",
+   "p": "dɪˈsentɪŋ",
+   "m": "discrepante",
+   "d": "expressing disagreement with most other people",
+   "x": "There was only one [dissenting] voice.",
+   "g": 1,
+   "c": [
+    7.03,
+    8.48
+   ]
+  },
+  {
+   "e": "resent",
+   "p": "rɪˈzent",
+   "m": "tomarse a mal",
+   "d": "to feel angry about something you think is unfair",
+   "x": "I [resent] being treated like a child.",
+   "g": 1,
+   "c": [
+    8.82,
+    9.76
+   ]
+  },
+  {
+   "e": "killjoy",
+   "p": "ˈkɪldʒɔɪ",
+   "m": "aguafiestas",
+   "d": "a person who spoils other people's enjoyment",
+   "x": "Don't be such a [killjoy].",
+   "g": 2,
+   "c": [
+    10.1,
+    11.16
+   ]
+  },
+  {
+   "e": "genuine",
+   "p": "ˈdʒenjuɪn",
+   "m": "auténtico",
+   "d": "real; exactly what it appears to be",
+   "x": "The signature turned out to be [genuine].",
+   "c": [
+    11.5,
+    12.66
+   ]
+  },
+  {
+   "e": "absence",
+   "p": "ˈæbsəns",
+   "m": "ausencia",
+   "d": "the fact of not being there",
+   "x": "Nobody noticed his [absence].",
+   "c": [
+    13.0,
+    14.03
+   ]
+  },
+  {
+   "e": "harbour",
+   "p": "ˈhɑːbə",
+   "m": "puerto",
+   "d": "a sheltered area of water where boats can stay safely",
+   "x": "The boats returned to the [harbour].",
+   "c": [
+    14.37,
+    15.06
+   ]
+  },
+  {
+   "e": "anchor",
+   "p": "ˈæŋkə",
+   "m": "ancla",
+   "d": "a heavy metal object that stops a boat from moving",
+   "x": "They dropped the [anchor] near the beach.",
+   "c": [
+    15.4,
+    16.09
+   ]
+  },
+  {
+   "e": "shelter",
+   "p": "ˈʃeltə",
+   "m": "refugiarse",
+   "d": "to stay somewhere protected from danger or bad weather",
+   "x": "We had to [shelter] under a tree.",
+   "c": [
+    16.43,
+    17.44
+   ]
+  },
+  {
+   "e": "commission",
+   "p": "kəˈmɪʃn",
+   "m": "encargar",
+   "d": "to officially ask someone to produce a piece of work",
+   "x": "The city will [commission] a new sculpture.",
+   "c": [
+    17.78,
+    18.95
+   ]
+  },
+  {
+   "e": "stain",
+   "p": "steɪn",
+   "m": "mancha",
+   "d": "a mark that is difficult to remove",
+   "x": "There was a wine [stain] on the canvas.",
+   "c": [
+    19.29,
+    20.33
+   ]
+  }
+ ]
 }

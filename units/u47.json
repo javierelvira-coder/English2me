@@ -602,5 +602,181 @@
     "w": "Incorporate = incorporar, incluir."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "speaker",
+   "p": "ˈspiːkə",
+   "m": "ponente",
+   "d": "a person who gives a talk",
+   "x": "The next [speaker] is from Oslo.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.22
+   ]
+  },
+  {
+   "e": "tap",
+   "p": "tæp",
+   "m": "grifo",
+   "d": "you turn it to get water",
+   "x": "Someone left the [tap] running.",
+   "g": 1,
+   "c": [
+    1.56,
+    2.36
+   ]
+  },
+  {
+   "e": "recording",
+   "p": "rɪˈkɔːdɪŋ",
+   "m": "grabación",
+   "d": "sounds or images that have been stored",
+   "x": "I'll send you the [recording] of the talk.",
+   "g": 1,
+   "c": [
+    2.7,
+    4.05
+   ]
+  },
+  {
+   "e": "remarkably",
+   "p": "rɪˈmɑːkəbli",
+   "m": "extraordinariamente",
+   "d": "in a way that is surprising",
+   "x": "The report is [remarkably] clear.",
+   "g": 1,
+   "c": [
+    4.39,
+    5.78
+   ]
+  },
+  {
+   "e": "consistent",
+   "p": "kənˈsɪstənt",
+   "m": "constante, coherente",
+   "d": "always the same in quality or behaviour",
+   "x": "Her results are very [consistent].",
+   "g": 1,
+   "c": [
+    6.12,
+    7.55
+   ]
+  },
+  {
+   "e": "endless",
+   "p": "ˈendləs",
+   "m": "interminable",
+   "d": "that seems to continue for ever",
+   "x": "The meeting felt [endless].",
+   "g": 2,
+   "c": [
+    7.89,
+    8.97
+   ]
+  },
+  {
+   "e": "board",
+   "p": "bɔːd",
+   "m": "junta directiva",
+   "d": "the group of people who control an organisation",
+   "x": "The [board] meets every month.",
+   "g": 1,
+   "c": [
+    9.31,
+    10.38
+   ]
+  },
+  {
+   "e": "budget",
+   "p": "ˈbʌdʒɪt",
+   "m": "presupuesto disponible",
+   "d": "the money that is available for something",
+   "x": "We don't have the [budget] for that.",
+   "g": 1,
+   "c": [
+    10.72,
+    11.79
+   ]
+  },
+  {
+   "e": "eventually",
+   "p": "ɪˈventʃuəli",
+   "m": "finalmente, con el tiempo",
+   "d": "in the end, after a long time",
+   "x": "They [eventually] accepted our offer.",
+   "g": 1,
+   "c": [
+    12.13,
+    13.56
+   ]
+  },
+  {
+   "e": "dozens",
+   "p": "ˈdʌznz",
+   "m": "docenas, montones",
+   "d": "a lot of; literally, groups of twelve",
+   "x": "We received [dozens] of applications.",
+   "c": [
+    13.9,
+    15.09
+   ]
+  },
+  {
+   "e": "graph",
+   "p": "ɡrɑːf",
+   "m": "gráfico",
+   "d": "a drawing that shows how numbers change",
+   "x": "This [graph] shows our sales.",
+   "c": [
+    15.43,
+    16.38
+   ]
+  },
+  {
+   "e": "on purpose",
+   "p": "ɒn ˈpɜːpəs",
+   "m": "a propósito",
+   "d": "not by accident",
+   "x": "She stopped talking [on purpose].",
+   "c": [
+    16.72,
+    18.13
+   ]
+  },
+  {
+   "e": "pause",
+   "p": "pɔːz",
+   "m": "pausa",
+   "d": "a short time when someone stops speaking",
+   "x": "After a [pause], he continued.",
+   "c": [
+    18.47,
+    19.32
+   ]
+  },
+  {
+   "e": "shift",
+   "p": "ʃɪft",
+   "m": "turno",
+   "d": "a period of work in a day",
+   "x": "I'm on the night [shift] this week.",
+   "c": [
+    19.66,
+    20.65
+   ]
+  },
+  {
+   "e": "audience",
+   "p": "ˈɔːdiəns",
+   "m": "público",
+   "d": "the people who watch or listen to something",
+   "x": "The [audience] asked good questions.",
+   "c": [
+    20.99,
+    22.13
+   ]
+  }
+ ]
 }

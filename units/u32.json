@@ -581,5 +581,180 @@
     "w": "Free, como verbo, es liberar."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "invention",
+   "p": "ɪnˈvenʃn",
+   "m": "invento",
+   "d": "a new thing that someone has made for the first time",
+   "x": "The wheel is a very old [invention].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.6
+   ]
+  },
+  {
+   "e": "stripe",
+   "p": "straɪp",
+   "m": "raya, franja",
+   "d": "a long line of a different colour",
+   "x": "My shirt has a red [stripe].",
+   "g": 1,
+   "c": [
+    1.94,
+    2.98
+   ]
+  },
+  {
+   "e": "can",
+   "p": "kæn",
+   "m": "lata",
+   "d": "a metal container for drinks or food",
+   "x": "I bought a [can] of lemonade.",
+   "g": 1,
+   "c": [
+    3.32,
+    3.96
+   ]
+  },
+  {
+   "e": "engineer",
+   "p": "ˌendʒɪˈnɪə",
+   "m": "ingeniero",
+   "d": "a person who designs machines, roads or bridges",
+   "x": "She works as an [engineer].",
+   "g": 1,
+   "c": [
+    4.3,
+    5.66
+   ]
+  },
+  {
+   "e": "dot",
+   "p": "dɒt",
+   "m": "punto",
+   "d": "a very small round mark",
+   "x": "There is a [dot] over the letter i.",
+   "g": 1,
+   "c": [
+    6.0,
+    6.97
+   ]
+  },
+  {
+   "e": "blind",
+   "p": "blaɪnd",
+   "m": "ciego",
+   "d": "not able to see",
+   "x": "The dog helps a [blind] man.",
+   "g": 2,
+   "c": [
+    7.31,
+    8.46
+   ]
+  },
+  {
+   "e": "sight",
+   "p": "saɪt",
+   "m": "vista",
+   "d": "the ability to see",
+   "x": "He is losing his [sight].",
+   "g": 1,
+   "c": [
+    8.8,
+    9.76
+   ]
+  },
+  {
+   "e": "annoyed",
+   "p": "əˈnɔɪd",
+   "m": "molesto, enfadado",
+   "d": "a little angry",
+   "x": "She was [annoyed] because I was late.",
+   "g": 1,
+   "c": [
+    10.1,
+    11.26
+   ]
+  },
+  {
+   "e": "design",
+   "p": "dɪˈzaɪn",
+   "m": "diseñar",
+   "d": "to plan and draw how something will be",
+   "x": "They [design] shoes for runners.",
+   "c": [
+    11.6,
+    12.84
+   ]
+  },
+  {
+   "e": "soldier",
+   "p": "ˈsəʊldʒə",
+   "m": "soldado",
+   "d": "a person who works in an army",
+   "x": "The [soldier] wrote a letter home.",
+   "c": [
+    13.18,
+    14.29
+   ]
+  },
+  {
+   "e": "well-known",
+   "p": "ˌwel ˈnəʊn",
+   "m": "conocido, famoso",
+   "d": "famous",
+   "x": "It is a [well-known] story.",
+   "c": [
+    14.63,
+    15.91
+   ]
+  },
+  {
+   "e": "complain",
+   "p": "kəmˈpleɪn",
+   "m": "quejarse",
+   "d": "to say that you are not happy with something",
+   "x": "They always [complain] about the food.",
+   "c": [
+    16.25,
+    17.55
+   ]
+  },
+  {
+   "e": "draw",
+   "p": "drɔː",
+   "m": "dibujar",
+   "d": "to make a picture with a pencil",
+   "x": "Can you [draw] a horse?",
+   "c": [
+    17.89,
+    18.85
+   ]
+  },
+  {
+   "e": "glue",
+   "p": "ɡluː",
+   "m": "pegamento",
+   "d": "you use it to stick two things together",
+   "x": "I need some [glue] for this photo.",
+   "c": [
+    19.19,
+    20.11
+   ]
+  },
+  {
+   "e": "weak",
+   "p": "wiːk",
+   "m": "débil",
+   "d": "not strong",
+   "x": "This coffee is very [weak].",
+   "c": [
+    20.45,
+    21.02
+   ]
+  }
+ ]
 }

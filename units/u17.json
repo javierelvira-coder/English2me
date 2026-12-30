@@ -593,5 +593,177 @@
     "w": "Smile = sonrisa."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "beard",
+   "p": "bɪəd",
+   "m": "barba",
+   "d": "the hair on a man's face",
+   "x": "My uncle has got a long [beard].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.19
+   ]
+  },
+  {
+   "e": "twins",
+   "p": "twɪnz",
+   "m": "gemelos",
+   "d": "two brothers or sisters who are born on the same day",
+   "x": "The [twins] have got the same face.",
+   "g": 2,
+   "c": [
+    1.53,
+    2.48
+   ]
+  },
+  {
+   "e": "curly",
+   "p": "ˈkɜːli",
+   "m": "rizado",
+   "d": "with lots of small circles; not straight",
+   "x": "She has got [curly] hair.",
+   "g": 1,
+   "c": [
+    2.82,
+    3.83
+   ]
+  },
+  {
+   "e": "voice",
+   "p": "vɔɪs",
+   "m": "voz",
+   "d": "the sound you make when you speak",
+   "x": "He has got a nice [voice].",
+   "g": 1,
+   "c": [
+    4.17,
+    5.18
+   ]
+  },
+  {
+   "e": "smile",
+   "p": "smaɪl",
+   "m": "sonrisa",
+   "d": "a happy look on your face",
+   "x": "She has got a big [smile].",
+   "g": 1,
+   "c": [
+    5.52,
+    6.63
+   ]
+  },
+  {
+   "e": "uncle",
+   "p": "ˈʌŋkl",
+   "m": "tío",
+   "d": "the brother of your mother or father",
+   "x": "My [uncle] has got a farm.",
+   "c": [
+    6.97,
+    7.55
+   ]
+  },
+  {
+   "e": "cousin",
+   "p": "ˈkʌzn",
+   "m": "primo",
+   "d": "the child of your aunt or uncle",
+   "x": "My [cousin] is ten years old.",
+   "c": [
+    7.89,
+    8.84
+   ]
+  },
+  {
+   "e": "parents",
+   "p": "ˈpeərənts",
+   "m": "padres",
+   "d": "your mother and father",
+   "x": "My [parents] are teachers.",
+   "c": [
+    9.18,
+    10.28
+   ]
+  },
+  {
+   "e": "children",
+   "p": "ˈtʃɪldrən",
+   "m": "niños, hijos",
+   "d": "boys and girls",
+   "x": "They have got three [children].",
+   "c": [
+    10.62,
+    11.75
+   ]
+  },
+  {
+   "e": "eyes",
+   "p": "aɪz",
+   "m": "ojos",
+   "d": "you see with them",
+   "x": "I have got brown [eyes].",
+   "c": [
+    12.09,
+    13.13
+   ]
+  },
+  {
+   "e": "short",
+   "p": "ʃɔːt",
+   "m": "corto, bajo",
+   "d": "not long or not tall",
+   "x": "My hair is very [short].",
+   "c": [
+    13.47,
+    14.44
+   ]
+  },
+  {
+   "e": "window",
+   "p": "ˈwɪndəʊ",
+   "m": "ventana",
+   "d": "glass in a wall that you can look through",
+   "x": "The [window] is open.",
+   "c": [
+    14.78,
+    15.89
+   ]
+  },
+  {
+   "e": "camera",
+   "p": "ˈkæmərə",
+   "m": "cámara",
+   "d": "you take photos with it",
+   "x": "My [camera] is new.",
+   "c": [
+    16.23,
+    16.97
+   ]
+  },
+  {
+   "e": "nurse",
+   "p": "nɜːs",
+   "m": "enfermero",
+   "d": "a person who helps doctors in a hospital",
+   "x": "She is a [nurse] in a big hospital.",
+   "c": [
+    17.31,
+    17.97
+   ]
+  },
+  {
+   "e": "expensive",
+   "p": "ɪkˈspensɪv",
+   "m": "caro",
+   "d": "it costs a lot of money",
+   "x": "This guitar is [expensive].",
+   "c": [
+    18.31,
+    19.72
+   ]
+  }
+ ]
 }

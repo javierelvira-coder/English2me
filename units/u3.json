@@ -544,5 +544,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1058142889?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "melt",
+   "p": "melt",
+   "m": "derretirse",
+   "d": "to become liquid because of heat",
+   "x": "The ice will [melt] in the sun.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.27
+   ]
+  },
+  {
+   "e": "wonder",
+   "p": "ˈwʌndə",
+   "m": "preguntarse",
+   "d": "to think about something and want to know more",
+   "x": "I [wonder] where they went.",
+   "g": 1,
+   "c": [
+    1.61,
+    2.64
+   ]
+  },
+  {
+   "e": "glue",
+   "p": "ɡluː",
+   "m": "pegamento",
+   "d": "a sticky substance used to join things",
+   "x": "This [glue] does not work on plastic.",
+   "g": 1,
+   "c": [
+    2.98,
+    3.9
+   ]
+  },
+  {
+   "e": "peel off",
+   "p": "ˌpiːl ˈɒf",
+   "m": "despegar",
+   "d": "to remove something thin from a surface",
+   "x": "You can [peel off] the label.",
+   "g": 1,
+   "c": [
+    4.24,
+    5.45
+   ]
+  },
+  {
+   "e": "fed up with",
+   "p": "ˌfed ˈʌp wɪð",
+   "m": "harto de",
+   "d": "tired of something and annoyed about it",
+   "x": "I am [fed up with] this noise.",
+   "g": 2,
+   "c": [
+    5.79,
+    7.11
+   ]
+  },
+  {
+   "e": "hymn",
+   "p": "hɪm",
+   "m": "himno religioso",
+   "d": "a song that people sing in church",
+   "x": "They sang a [hymn] at the wedding.",
+   "g": 1,
+   "c": [
+    7.45,
+    8.07
+   ]
+  },
+  {
+   "e": "useless",
+   "p": "ˈjuːsləs",
+   "m": "inútil",
+   "d": "not useful at all",
+   "x": "This old map is [useless].",
+   "g": 1,
+   "c": [
+    8.41,
+    9.42
+   ]
+  },
+  {
+   "e": "curiosity",
+   "p": "ˌkjʊəriˈɒsəti",
+   "m": "curiosidad",
+   "d": "the wish to know or learn about something",
+   "x": "She asked out of [curiosity].",
+   "g": 1,
+   "c": [
+    9.76,
+    11.32
+   ]
+  },
+  {
+   "e": "careful",
+   "p": "ˈkeəfl",
+   "m": "cuidadoso, meticuloso",
+   "d": "done with a lot of attention",
+   "x": "It needs [careful] planning.",
+   "c": [
+    11.66,
+    12.59
+   ]
+  },
+  {
+   "e": "enormous",
+   "p": "ɪˈnɔːməs",
+   "m": "enorme",
+   "d": "extremely big",
+   "x": "They live in an [enormous] house.",
+   "c": [
+    12.93,
+    14.23
+   ]
+  },
+  {
+   "e": "chemist",
+   "p": "ˈkemɪst",
+   "m": "químico",
+   "d": "a scientist who studies chemistry",
+   "x": "The [chemist] mixed the two liquids.",
+   "c": [
+    14.57,
+    15.66
+   ]
+  },
+  {
+   "e": "bookmark",
+   "p": "ˈbʊkmɑːk",
+   "m": "marcapáginas",
+   "d": "you put it in a book to find your page",
+   "x": "I use a train ticket as a [bookmark].",
+   "c": [
+    16.0,
+    17.13
+   ]
+  },
+  {
+   "e": "throw away",
+   "p": "ˌθrəʊ əˈweɪ",
+   "m": "tirar a la basura",
+   "d": "to get rid of something you don't want",
+   "x": "Don't [throw away] that box.",
+   "c": [
+    17.47,
+    18.87
+   ]
+  },
+  {
+   "e": "roof",
+   "p": "ruːf",
+   "m": "tejado",
+   "d": "the part that covers the top of a building",
+   "x": "There are solar panels on the [roof].",
+   "c": [
+    19.21,
+    19.71
+   ]
+  },
+  {
+   "e": "waste",
+   "p": "weɪst",
+   "m": "malgastar",
+   "d": "to use more of something than you need",
+   "x": "We should not [waste] water.",
+   "c": [
+    20.05,
+    20.8
+   ]
+  }
+ ]
 }

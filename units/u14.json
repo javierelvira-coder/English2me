@@ -596,5 +596,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1149850467?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "trip over",
+   "p": "ˌtrɪp ˈəʊvə",
+   "m": "tropezar con",
+   "d": "to hit something with your foot and nearly fall",
+   "x": "Mind you don't [trip over] that cable.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.49
+   ]
+  },
+  {
+   "e": "stick",
+   "p": "stɪk",
+   "m": "pegarse",
+   "d": "to stay fixed to a surface",
+   "x": "This label won't [stick].",
+   "g": 1,
+   "c": [
+    1.83,
+    2.49
+   ]
+  },
+  {
+   "e": "mould",
+   "p": "məʊld",
+   "m": "moho",
+   "d": "a soft green or grey substance that grows on old food",
+   "x": "There was [mould] on the cheese.",
+   "g": 1,
+   "c": [
+    2.83,
+    3.77
+   ]
+  },
+  {
+   "e": "footnote",
+   "p": "ˈfʊtnəʊt",
+   "m": "nota a pie de página, detalle menor",
+   "d": "a minor detail that few people would remember",
+   "x": "His role was reduced to a [footnote].",
+   "g": 2,
+   "c": [
+    4.11,
+    5.21
+   ]
+  },
+  {
+   "e": "serendipity",
+   "p": "ˌserənˈdɪpəti",
+   "m": "hallazgo afortunado",
+   "d": "finding something valuable when you were not looking for it",
+   "x": "They met through pure [serendipity].",
+   "g": 1,
+   "c": [
+    5.55,
+    7.01
+   ]
+  },
+  {
+   "e": "awkward",
+   "p": "ˈɔːkwəd",
+   "m": "incómodo, delicado",
+   "d": "difficult to deal with",
+   "x": "He asked an [awkward] question.",
+   "g": 1,
+   "c": [
+    7.35,
+    8.41
+   ]
+  },
+  {
+   "e": "cheque",
+   "p": "tʃek",
+   "m": "cheque",
+   "d": "a signed paper that tells a bank to pay someone",
+   "x": "She paid by [cheque].",
+   "g": 1,
+   "c": [
+    8.75,
+    9.68
+   ]
+  },
+  {
+   "e": "leisure",
+   "p": "ˈleʒə",
+   "m": "tiempo libre, ocio",
+   "d": "time when you are not working",
+   "x": "I read the report at my [leisure].",
+   "g": 1,
+   "c": [
+    10.02,
+    10.96
+   ]
+  },
+  {
+   "e": "fond of",
+   "p": "ˈfɒnd əv",
+   "m": "aficionado a, encariñado con",
+   "d": "liking someone or something very much",
+   "x": "I am very [fond of] this city.",
+   "c": [
+    11.3,
+    12.58
+   ]
+  },
+  {
+   "e": "spoil",
+   "p": "spɔɪl",
+   "m": "estropear",
+   "d": "to damage something or make it less good",
+   "x": "Don't [spoil] the surprise.",
+   "c": [
+    12.92,
+    13.95
+   ]
+  },
+  {
+   "e": "earn",
+   "p": "ɜːn",
+   "m": "ganarse, merecer",
+   "d": "to get something because you deserve it",
+   "x": "You have to [earn] their respect.",
+   "c": [
+    14.29,
+    15.5
+   ]
+  },
+  {
+   "e": "consequence",
+   "p": "ˈkɒnsɪkwəns",
+   "m": "consecuencia",
+   "d": "a result of something that has happened",
+   "x": "Every decision has a [consequence].",
+   "c": [
+    15.84,
+    17.2
+   ]
+  },
+  {
+   "e": "in advance",
+   "p": "ɪn ədˈvɑːns",
+   "m": "con antelación",
+   "d": "before something happens",
+   "x": "You should book [in advance].",
+   "c": [
+    17.54,
+    18.94
+   ]
+  },
+  {
+   "e": "summit",
+   "p": "ˈsʌmɪt",
+   "m": "cima",
+   "d": "the highest point of a mountain",
+   "x": "They reached the [summit] at dawn.",
+   "c": [
+    19.28,
+    20.21
+   ]
+  },
+  {
+   "e": "judgement",
+   "p": "ˈdʒʌdʒmənt",
+   "m": "criterio, juicio",
+   "d": "the ability to make sensible decisions",
+   "x": "I trust your [judgement].",
+   "c": [
+    20.55,
+    21.75
+   ]
+  }
+ ]
 }

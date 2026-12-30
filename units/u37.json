@@ -594,5 +594,180 @@
     "w": "Makeover = cambio de imagen."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "mend",
+   "p": "mend",
+   "m": "remendar, arreglar",
+   "d": "to repair something that is torn or broken",
+   "x": "Could you [mend] this pocket for me?",
+   "g": 1,
+   "c": [
+    0.2,
+    1.05
+   ]
+  },
+  {
+   "e": "zip",
+   "p": "zɪp",
+   "m": "cremallera",
+   "d": "two lines of metal or plastic teeth that open and close clothes or bags",
+   "x": "The [zip] on my jacket is stuck.",
+   "g": 1,
+   "c": [
+    1.39,
+    2.07
+   ]
+  },
+  {
+   "e": "apprentice",
+   "p": "əˈprentɪs",
+   "m": "aprendiz",
+   "d": "a person who is learning a job by doing it",
+   "x": "She started as an [apprentice] at sixteen.",
+   "g": 2,
+   "c": [
+    2.41,
+    3.73
+   ]
+  },
+  {
+   "e": "supervise",
+   "p": "ˈsuːpəvaɪz",
+   "m": "supervisar",
+   "d": "to watch people work to make sure they do it well",
+   "x": "Two teachers [supervise] the workshop.",
+   "g": 1,
+   "c": [
+    4.07,
+    5.51
+   ]
+  },
+  {
+   "e": "compete",
+   "p": "kəmˈpiːt",
+   "m": "competir",
+   "d": "to try to be more successful than others",
+   "x": "Small shops cannot [compete] with them.",
+   "g": 1,
+   "c": [
+    5.85,
+    6.62
+   ]
+  },
+  {
+   "e": "tool",
+   "p": "tuːl",
+   "m": "herramienta",
+   "d": "something you hold and use to do a job, like a hammer",
+   "x": "You need a special [tool] for this.",
+   "g": 1,
+   "c": [
+    6.96,
+    7.44
+   ]
+  },
+  {
+   "e": "gnome",
+   "p": "nəʊm",
+   "m": "gnomo",
+   "d": "a small figure of a little man with a pointed hat",
+   "x": "There is a [gnome] in their garden.",
+   "g": 1,
+   "c": [
+    7.78,
+    8.95
+   ]
+  },
+  {
+   "e": "knock off",
+   "p": "ˌnɒk ˈɒf",
+   "m": "tirar de un golpe",
+   "d": "to hit something so that it falls",
+   "x": "Be careful not to [knock off] that vase.",
+   "g": 1,
+   "c": [
+    9.29,
+    10.46
+   ]
+  },
+  {
+   "e": "cardboard",
+   "p": "ˈkɑːdbɔːd",
+   "m": "cartón",
+   "d": "thick, stiff paper used to make boxes",
+   "x": "The toys are in a [cardboard] box.",
+   "c": [
+    10.8,
+    12.03
+   ]
+  },
+  {
+   "e": "delivery",
+   "p": "dɪˈlɪvəri",
+   "m": "entrega, reparto",
+   "d": "the act of taking goods to a person's home",
+   "x": "The [delivery] took three days.",
+   "c": [
+    12.37,
+    13.53
+   ]
+  },
+  {
+   "e": "volunteer",
+   "p": "ˌvɒlənˈtɪə",
+   "m": "voluntario",
+   "d": "a person who works without being paid",
+   "x": "He works as a [volunteer] at the museum.",
+   "c": [
+    13.87,
+    15.23
+   ]
+  },
+  {
+   "e": "agreement",
+   "p": "əˈɡriːmənt",
+   "m": "acuerdo",
+   "d": "a decision that two or more people have accepted",
+   "x": "They finally reached an [agreement].",
+   "c": [
+    15.57,
+    16.66
+   ]
+  },
+  {
+   "e": "be worth",
+   "p": "bi ˈwɜːθ",
+   "m": "valer, tener un valor de",
+   "d": "to have a particular value in money",
+   "x": "The painting could [be worth] a lot.",
+   "c": [
+    17.0,
+    18.26
+   ]
+  },
+  {
+   "e": "heating",
+   "p": "ˈhiːtɪŋ",
+   "m": "calefacción",
+   "d": "the system that keeps a building warm",
+   "x": "The [heating] is not working.",
+   "c": [
+    18.6,
+    19.55
+   ]
+  },
+  {
+   "e": "lock",
+   "p": "lɒk",
+   "m": "cerradura",
+   "d": "you need a key to open it",
+   "x": "Somebody has broken the [lock].",
+   "c": [
+    19.89,
+    20.87
+   ]
+  }
+ ]
 }

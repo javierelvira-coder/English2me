@@ -589,5 +589,180 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1149851214?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "dull",
+   "p": "dʌl",
+   "m": "aburrido, soso",
+   "d": "not interesting",
+   "x": "It was a rather [dull] speech.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.84
+   ]
+  },
+  {
+   "e": "collapse",
+   "p": "kəˈlæps",
+   "m": "hundirse, venirse abajo",
+   "d": "to fail or fall down suddenly",
+   "x": "Without help, the business will [collapse].",
+   "g": 1,
+   "c": [
+    1.18,
+    2.06
+   ]
+  },
+  {
+   "e": "footfall",
+   "p": "ˈfʊtfɔːl",
+   "m": "afluencia de público",
+   "d": "the number of people who visit a shop or an area",
+   "x": "[Footfall] doubled after the street was closed to cars.",
+   "g": 1,
+   "c": [
+    2.4,
+    3.45
+   ]
+  },
+  {
+   "e": "quarrel",
+   "p": "ˈkwɒrəl",
+   "m": "disputa, desacuerdo",
+   "d": "an angry disagreement",
+   "x": "I have no [quarrel] with your plan.",
+   "g": 1,
+   "c": [
+    3.79,
+    4.57
+   ]
+  },
+  {
+   "e": "overwhelming",
+   "p": "ˌəʊvəˈwelmɪŋ",
+   "m": "abrumador",
+   "d": "so strong or so many that it cannot be doubted or resisted",
+   "x": "There was [overwhelming] support for the idea.",
+   "g": 1,
+   "c": [
+    4.91,
+    6.42
+   ]
+  },
+  {
+   "e": "scheme",
+   "p": "skiːm",
+   "m": "plan, programa",
+   "d": "an official plan",
+   "x": "The [scheme] helps families with low incomes.",
+   "g": 1,
+   "c": [
+    6.76,
+    7.79
+   ]
+  },
+  {
+   "e": "kerb",
+   "p": "kɜːb",
+   "m": "bordillo",
+   "d": "the edge of the pavement, next to the road",
+   "x": "She parked too close to the [kerb].",
+   "g": 1,
+   "c": [
+    8.13,
+    8.97
+   ]
+  },
+  {
+   "e": "scarce",
+   "p": "skeəs",
+   "m": "escaso",
+   "d": "not enough for everybody",
+   "x": "Water is [scarce] in this region.",
+   "g": 2,
+   "c": [
+    9.31,
+    10.12
+   ]
+  },
+  {
+   "e": "vanish",
+   "p": "ˈvænɪʃ",
+   "m": "esfumarse",
+   "d": "to disappear suddenly",
+   "x": "Those jobs will [vanish] in ten years.",
+   "c": [
+    10.46,
+    11.51
+   ]
+  },
+  {
+   "e": "unevenly",
+   "p": "ʌnˈiːvnli",
+   "m": "de forma desigual",
+   "d": "not equally",
+   "x": "Wealth is [unevenly] distributed.",
+   "c": [
+    11.85,
+    13.22
+   ]
+  },
+  {
+   "e": "consult",
+   "p": "kənˈsʌlt",
+   "m": "consultar",
+   "d": "to ask someone for their opinion or advice",
+   "x": "They should [consult] the residents first.",
+   "c": [
+    13.56,
+    14.51
+   ]
+  },
+  {
+   "e": "breathe",
+   "p": "briːð",
+   "m": "respirar",
+   "d": "to take air into your body and let it out",
+   "x": "It is hard to [breathe] up here.",
+   "c": [
+    14.85,
+    15.87
+   ]
+  },
+  {
+   "e": "forbid",
+   "p": "fəˈbɪd",
+   "m": "prohibir",
+   "d": "to order someone not to do something",
+   "x": "The rules [forbid] smoking inside.",
+   "c": [
+    16.21,
+    17.31
+   ]
+  },
+  {
+   "e": "luxury",
+   "p": "ˈlʌkʃəri",
+   "m": "lujo",
+   "d": "something expensive that is pleasant but not necessary",
+   "x": "A second car is a [luxury].",
+   "c": [
+    17.65,
+    18.79
+   ]
+  },
+  {
+   "e": "tactic",
+   "p": "ˈtæktɪk",
+   "m": "táctica",
+   "d": "a planned way of getting what you want",
+   "x": "Silence can be a useful [tactic].",
+   "c": [
+    19.13,
+    20.26
+   ]
+  }
+ ]
 }

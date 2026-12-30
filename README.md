@@ -26,6 +26,7 @@ Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e 
 
 1. Copia un fichero de `units/`, cambia `id` y el contenido. Cada ejercicio lleva `s` (1 a 3 estrellas) y `t`: `mc` opciones, con la correcta la primera; `gap` hueco; `re` reescribir. En gramática, `n` es el punto de teoría (0 a 3) que se repasa tras dos fallos. Son 12 expresiones por unidad, cada una con su transcripción fonética británica en `p`, sin barras.
 2. Añade sus audios en `audio/`. En `vocab`, `c` es el inicio y el fin de cada expresión, en segundos.
+   - `words` es opcional: 15 palabras con `e` (inglés), `p` (fonética), `m` (traducción), `d` (definición en inglés), `x` (ejemplo, con la palabra entre corchetes) y `c` (corte en `audio/uN-words.mp3`). Con `g:1` sale también en «Palabras difíciles» del reading; con `g:2`, solo al terminar sus preguntas, porque es la respuesta de una. Sin `words`, la unidad no enseña la sección Vocabulario.
    Las frases de gramática no llevan audio: las lee la voz inglesa del dispositivo.
 3. Crea su versión inglesa en `units/en/`: mismas posiciones que el original, con `[explicación, pista]` cuando el ejercicio lleva pista.
 4. Añade el identificador a su unidad en `js/paths.js`, los dos JSON a `FILES` en `sw.js` y sus imágenes (`data-u`) en `css/designs.css`, y sube `VERSION`. Los audios no van en `FILES`: la app guarda los del path activo.
@@ -49,3 +50,5 @@ En `/dev/` hay un modo revisión, activado de serie: abre todas las unidades, no
 ## Voces
 
 Sintetizadas con [Piper](https://github.com/OHF-Voice/piper1-gpl): `alba` (Centre for Speech Technology Research, Universidad de Edimburgo, CC BY 4.0), `cori` (grabaciones de LibriVox, dominio público) y los hablantes p226, p252, p274 y p300 de `vctk` ([corpus VCTK 0.92](https://datashare.ed.ac.uk/handle/10283/3443), CC BY 4.0). No uses `alan`: su licencia no es libre.
+
+Las palabras sueltas de Vocabulario (`audio/uN-words.mp3`) usan sobre todo [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) con voces británicas, porque Piper se come la primera consonante cuando la palabra va sola.

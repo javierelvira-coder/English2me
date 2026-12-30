@@ -590,5 +590,180 @@
     "w": "Tailor = adaptar a medida."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "attend",
+   "p": "əˈtend",
+   "m": "asistir a",
+   "d": "to go to an event",
+   "x": "Over a hundred people will [attend] the fair.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.97
+   ]
+  },
+  {
+   "e": "cloakroom",
+   "p": "ˈkləʊkruːm",
+   "m": "guardarropa",
+   "d": "a room where you leave your coat",
+   "x": "I left my umbrella in the [cloakroom].",
+   "g": 1,
+   "c": [
+    1.31,
+    2.15
+   ]
+  },
+  {
+   "e": "sympathise",
+   "p": "ˈsɪmpəθaɪz",
+   "m": "comprender, solidarizarse",
+   "d": "to understand and care about someone's problems",
+   "x": "I [sympathise], but I can't change the date.",
+   "g": 1,
+   "c": [
+    2.49,
+    3.97
+   ]
+  },
+  {
+   "e": "beat",
+   "p": "biːt",
+   "m": "superar, ganar a",
+   "d": "to be better than something or someone",
+   "x": "Nothing can [beat] a good product.",
+   "g": 1,
+   "c": [
+    4.31,
+    5.19
+   ]
+  },
+  {
+   "e": "intern",
+   "p": "ˈɪntɜːn",
+   "m": "becario, persona en prácticas",
+   "d": "a student who works for a short time to get experience",
+   "x": "The [intern] prepared the whole report.",
+   "g": 1,
+   "c": [
+    5.53,
+    6.44
+   ]
+  },
+  {
+   "e": "supply",
+   "p": "səˈplaɪ",
+   "m": "suministrar",
+   "d": "to provide a company with something it needs",
+   "x": "They [supply] us with paper.",
+   "g": 2,
+   "c": [
+    6.78,
+    7.94
+   ]
+  },
+  {
+   "e": "rye",
+   "p": "raɪ",
+   "m": "centeno",
+   "d": "a plant used to make dark bread",
+   "x": "I prefer [rye] bread.",
+   "g": 1,
+   "c": [
+    8.28,
+    8.99
+   ]
+  },
+  {
+   "e": "trade fair",
+   "p": "ˈtreɪd feə",
+   "m": "feria comercial",
+   "d": "a big event where companies show their products",
+   "x": "We met at a [trade fair] in Milan.",
+   "g": 1,
+   "c": [
+    9.33,
+    10.66
+   ]
+  },
+  {
+   "e": "buyer",
+   "p": "ˈbaɪə",
+   "m": "comprador",
+   "d": "a person whose job is to choose and buy goods for a company",
+   "x": "The [buyer] asked for a lower price.",
+   "c": [
+    11.0,
+    11.68
+   ]
+  },
+  {
+   "e": "polite",
+   "p": "pəˈlaɪt",
+   "m": "educado, cortés",
+   "d": "behaving in a way that shows respect",
+   "x": "It was a [polite] way to say no.",
+   "c": [
+    12.02,
+    13.13
+   ]
+  },
+  {
+   "e": "speech",
+   "p": "spiːtʃ",
+   "m": "discurso",
+   "d": "a formal talk to a group of people",
+   "x": "She gave a short [speech].",
+   "c": [
+    13.47,
+    14.51
+   ]
+  },
+  {
+   "e": "business card",
+   "p": "ˈbɪznəs kɑːd",
+   "m": "tarjeta de visita",
+   "d": "a small card with your name, job and contact details",
+   "x": "Here is my [business card].",
+   "c": [
+    14.85,
+    16.47
+   ]
+  },
+  {
+   "e": "packaging",
+   "p": "ˈpækɪdʒɪŋ",
+   "m": "embalaje, envase",
+   "d": "the materials used to wrap a product",
+   "x": "We are changing our [packaging].",
+   "c": [
+    16.81,
+    17.95
+   ]
+  },
+  {
+   "e": "sustainability",
+   "p": "səˌsteɪnəˈbɪləti",
+   "m": "sostenibilidad",
+   "d": "using resources in a way that does not harm the future",
+   "x": "[Sustainability] is one of our priorities.",
+   "c": [
+    18.29,
+    19.98
+   ]
+  },
+  {
+   "e": "partnership",
+   "p": "ˈpɑːtnəʃɪp",
+   "m": "colaboración, alianza",
+   "d": "an arrangement where two companies work together",
+   "x": "We are interested in a [partnership].",
+   "c": [
+    20.32,
+    21.74
+   ]
+  }
+ ]
 }

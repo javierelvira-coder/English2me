@@ -579,5 +579,178 @@
    }
   ],
   "embed": "https://player.vimeo.com/video/1057779874?dnt=1"
- }
+ },
+ "words": [
+  {
+   "e": "suitcase",
+   "p": "ˈsuːtkeɪs",
+   "m": "maleta",
+   "d": "a large bag with a handle for travelling",
+   "x": "She is packing her [suitcase].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.43
+   ]
+  },
+  {
+   "e": "enormous",
+   "p": "ɪˈnɔːməs",
+   "m": "enorme",
+   "d": "very, very big",
+   "x": "They have an [enormous] dog.",
+   "g": 1,
+   "c": [
+    1.77,
+    3.07
+   ]
+  },
+  {
+   "e": "joke",
+   "p": "dʒəʊk",
+   "m": "broma, chiste",
+   "d": "something you say or do to make people laugh",
+   "x": "It was only a [joke].",
+   "g": 1,
+   "c": [
+    3.41,
+    3.92
+   ]
+  },
+  {
+   "e": "by mistake",
+   "p": "baɪ mɪˈsteɪk",
+   "m": "por error",
+   "d": "without wanting to do it",
+   "x": "I took your coat [by mistake].",
+   "c": [
+    4.26,
+    5.72
+   ]
+  },
+  {
+   "e": "immediately",
+   "p": "ɪˈmiːdiətli",
+   "m": "inmediatamente",
+   "d": "at once, without waiting",
+   "x": "Please call me [immediately].",
+   "g": 2,
+   "c": [
+    6.06,
+    7.59
+   ]
+  },
+  {
+   "e": "biscuit",
+   "p": "ˈbɪskɪt",
+   "m": "galleta",
+   "d": "a small, flat, dry cake",
+   "x": "Would you like a [biscuit] with your tea?",
+   "g": 1,
+   "c": [
+    7.93,
+    9.02
+   ]
+  },
+  {
+   "e": "ribbon",
+   "p": "ˈrɪbən",
+   "m": "cinta",
+   "d": "a long piece of coloured material for presents or hair",
+   "x": "She has a red [ribbon] in her hair.",
+   "g": 1,
+   "c": [
+    9.36,
+    10.16
+   ]
+  },
+  {
+   "e": "wet",
+   "p": "wet",
+   "m": "mojado",
+   "d": "with water on it; not dry",
+   "x": "My hair is still [wet].",
+   "c": [
+    10.5,
+    11.38
+   ]
+  },
+  {
+   "e": "dress",
+   "p": "dres",
+   "m": "vestido",
+   "d": "a piece of clothing that girls and women wear",
+   "x": "She wore a green [dress].",
+   "c": [
+    11.72,
+    12.71
+   ]
+  },
+  {
+   "e": "invite",
+   "p": "ɪnˈvaɪt",
+   "m": "invitar",
+   "d": "to ask someone to come to a party or an event",
+   "x": "They want to [invite] all the class.",
+   "c": [
+    13.05,
+    14.23
+   ]
+  },
+  {
+   "e": "hold",
+   "p": "həʊld",
+   "m": "sujetar, tener en la mano",
+   "d": "to have something in your hands",
+   "x": "Can you [hold] this for a minute?",
+   "c": [
+    14.57,
+    15.56
+   ]
+  },
+  {
+   "e": "shelf",
+   "p": "ʃelf",
+   "m": "estante",
+   "d": "you put books on it",
+   "x": "The dictionary is on the bottom [shelf].",
+   "c": [
+    15.9,
+    16.48
+   ]
+  },
+  {
+   "e": "upstairs",
+   "p": "ˌʌpˈsteəz",
+   "m": "arriba, en el piso de arriba",
+   "d": "on a higher floor of a building",
+   "x": "The bathroom is [upstairs].",
+   "c": [
+    16.82,
+    18.09
+   ]
+  },
+  {
+   "e": "librarian",
+   "p": "laɪˈbreəriən",
+   "m": "bibliotecario",
+   "d": "a person who works in a library",
+   "x": "The [librarian] helped me to find the book.",
+   "c": [
+    18.43,
+    19.94
+   ]
+  },
+  {
+   "e": "shout",
+   "p": "ʃaʊt",
+   "m": "gritar",
+   "d": "to speak in a very loud voice",
+   "x": "You don't need to [shout].",
+   "c": [
+    20.28,
+    21.17
+   ]
+  }
+ ]
 }

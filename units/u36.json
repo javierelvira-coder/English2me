@@ -594,5 +594,179 @@
     "w": "Decent = aceptable, bastante bueno."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "flexibility",
+   "p": "ˌfleksəˈbɪləti",
+   "m": "flexibilidad",
+   "d": "the possibility of changing something easily",
+   "x": "This job gives me a lot of [flexibility].",
+   "g": 1,
+   "c": [
+    0.2,
+    1.62
+   ]
+  },
+  {
+   "e": "rise",
+   "p": "raɪz",
+   "m": "subida, aumento",
+   "d": "an increase in pay, prices or numbers",
+   "x": "She asked for a pay [rise].",
+   "g": 1,
+   "c": [
+    1.96,
+    3.09
+   ]
+  },
+  {
+   "e": "discount",
+   "p": "ˈdɪskaʊnt",
+   "m": "descuento",
+   "d": "a lower price than usual",
+   "x": "Students get a ten per cent [discount].",
+   "g": 2,
+   "c": [
+    3.43,
+    4.71
+   ]
+  },
+  {
+   "e": "scratched",
+   "p": "skrætʃt",
+   "m": "rayado",
+   "d": "with thin lines or marks on the surface",
+   "x": "My phone screen is [scratched].",
+   "g": 1,
+   "c": [
+    5.05,
+    6.1
+   ]
+  },
+  {
+   "e": "refuse",
+   "p": "rɪˈfjuːz",
+   "m": "negar, rechazar",
+   "d": "to say no to a request",
+   "x": "They may [refuse] to give you your money back.",
+   "g": 1,
+   "c": [
+    6.44,
+    7.76
+   ]
+  },
+  {
+   "e": "confident",
+   "p": "ˈkɒnfɪdənt",
+   "m": "seguro de sí mismo",
+   "d": "sure about yourself and your abilities",
+   "x": "You look very [confident] today.",
+   "g": 1,
+   "c": [
+    8.1,
+    9.39
+   ]
+  },
+  {
+   "e": "otherwise",
+   "p": "ˈʌðəwaɪz",
+   "m": "si no, de lo contrario",
+   "d": "if not; if the situation is different",
+   "x": "Hurry up, [otherwise] we will be late.",
+   "g": 1,
+   "c": [
+    9.73,
+    10.97
+   ]
+  },
+  {
+   "e": "negotiate",
+   "p": "nɪˈɡəʊʃieɪt",
+   "m": "negociar",
+   "d": "to discuss something in order to reach an agreement",
+   "x": "You can [negotiate] the price.",
+   "c": [
+    11.31,
+    12.91
+   ]
+  },
+  {
+   "e": "politely",
+   "p": "pəˈlaɪtli",
+   "m": "educadamente",
+   "d": "in a way that shows good manners",
+   "x": "She [politely] said no.",
+   "c": [
+    13.25,
+    14.49
+   ]
+  },
+  {
+   "e": "hire",
+   "p": "ˈhaɪə",
+   "m": "contratar",
+   "d": "to give someone a job",
+   "x": "They want to [hire] two more nurses.",
+   "c": [
+    14.83,
+    15.85
+   ]
+  },
+  {
+   "e": "uncomfortable",
+   "p": "ʌnˈkʌmftəbl",
+   "m": "incómodo",
+   "d": "not relaxed, or not pleasant to use",
+   "x": "This chair is very [uncomfortable].",
+   "c": [
+    16.19,
+    17.65
+   ]
+  },
+  {
+   "e": "yearly",
+   "p": "ˈjɪəli",
+   "m": "anual",
+   "d": "happening once a year",
+   "x": "The museum charges a [yearly] fee.",
+   "c": [
+    17.99,
+    18.95
+   ]
+  },
+  {
+   "e": "solve",
+   "p": "sɒlv",
+   "m": "resolver",
+   "d": "to find the answer to a problem",
+   "x": "We need to [solve] this quickly.",
+   "c": [
+    19.29,
+    19.98
+   ]
+  },
+  {
+   "e": "voucher",
+   "p": "ˈvaʊtʃə",
+   "m": "vale",
+   "d": "a piece of paper you can use instead of money",
+   "x": "I have a [voucher] for a free meal.",
+   "c": [
+    20.32,
+    21.36
+   ]
+  },
+  {
+   "e": "waiter",
+   "p": "ˈweɪtə",
+   "m": "camarero",
+   "d": "a man who serves food in a restaurant",
+   "x": "The [waiter] brought the wrong dish.",
+   "c": [
+    21.7,
+    22.36
+   ]
+  }
+ ]
 }

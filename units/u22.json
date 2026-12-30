@@ -589,5 +589,177 @@
     "w": "Miss somebody = echar de menos a alguien."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "timetable",
+   "p": "ˈtaɪmteɪbl",
+   "m": "horario",
+   "d": "a list with the times of your classes",
+   "x": "Maths is not on my [timetable] today.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.64
+   ]
+  },
+  {
+   "e": "rucksack",
+   "p": "ˈrʌksæk",
+   "m": "mochila",
+   "d": "a bag you carry on your back",
+   "x": "My [rucksack] is very heavy.",
+   "g": 1,
+   "c": [
+    1.98,
+    2.84
+   ]
+  },
+  {
+   "e": "worried",
+   "p": "ˈwʌrid",
+   "m": "preocupado",
+   "d": "not calm, thinking about a problem",
+   "x": "Are you [worried] about the exam?",
+   "g": 2,
+   "c": [
+    3.18,
+    4.25
+   ]
+  },
+  {
+   "e": "break",
+   "p": "breɪk",
+   "m": "recreo",
+   "d": "free time between two classes",
+   "x": "We play football at [break].",
+   "g": 1,
+   "c": [
+    4.59,
+    5.56
+   ]
+  },
+  {
+   "e": "strange",
+   "p": "streɪndʒ",
+   "m": "raro",
+   "d": "not normal",
+   "x": "That is a [strange] question.",
+   "g": 1,
+   "c": [
+    5.9,
+    7.15
+   ]
+  },
+  {
+   "e": "twelve",
+   "p": "twelv",
+   "m": "doce",
+   "d": "the number after eleven",
+   "x": "There are [twelve] boys in my class.",
+   "c": [
+    7.49,
+    8.27
+   ]
+  },
+  {
+   "e": "list",
+   "p": "lɪst",
+   "m": "lista",
+   "d": "names or things, one under the other",
+   "x": "Your name is on the [list].",
+   "c": [
+    8.61,
+    9.36
+   ]
+  },
+  {
+   "e": "young",
+   "p": "jʌŋ",
+   "m": "joven",
+   "d": "not old",
+   "x": "Our teacher is very [young].",
+   "c": [
+    9.7,
+    10.61
+   ]
+  },
+  {
+   "e": "mistake",
+   "p": "mɪˈsteɪk",
+   "m": "error",
+   "d": "something that is not right",
+   "x": "There is a [mistake] in your homework.",
+   "c": [
+    10.95,
+    12.18
+   ]
+  },
+  {
+   "e": "be good at",
+   "p": "bi ˈɡʊd ət",
+   "m": "ser bueno en",
+   "d": "to do something well",
+   "x": "I want to [be good at] maths.",
+   "c": [
+    12.52,
+    13.81
+   ]
+  },
+  {
+   "e": "birthday",
+   "p": "ˈbɜːθdeɪ",
+   "m": "cumpleaños",
+   "d": "the day you are born, every year",
+   "x": "My [birthday] is in May.",
+   "c": [
+    14.15,
+    15.41
+   ]
+  },
+  {
+   "e": "present",
+   "p": "ˈpreznt",
+   "m": "regalo",
+   "d": "something you give to a person on a special day",
+   "x": "This [present] is for my sister.",
+   "c": [
+    15.75,
+    16.88
+   ]
+  },
+  {
+   "e": "boots",
+   "p": "buːts",
+   "m": "botas",
+   "d": "big shoes for cold weather or rain",
+   "x": "My [boots] are black.",
+   "c": [
+    17.22,
+    18.16
+   ]
+  },
+  {
+   "e": "colour",
+   "p": "ˈkʌlə",
+   "m": "color",
+   "d": "red, blue and green, for example",
+   "x": "What [colour] is your bag?",
+   "c": [
+    18.5,
+    19.12
+   ]
+  },
+  {
+   "e": "classroom",
+   "p": "ˈklɑːsruːm",
+   "m": "aula",
+   "d": "a room in a school where you have lessons",
+   "x": "Our [classroom] is big.",
+   "c": [
+    19.46,
+    20.56
+   ]
+  }
+ ]
 }

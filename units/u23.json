@@ -584,5 +584,178 @@
     "w": "En la pausa pasea con su perro por el parque."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "lighthouse",
+   "p": "ˈlaɪthaʊs",
+   "m": "faro",
+   "d": "a tall building near the sea with a light for ships",
+   "x": "You can see the [lighthouse] from the beach.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.46
+   ]
+  },
+  {
+   "e": "harbour",
+   "p": "ˈhɑːbə",
+   "m": "puerto",
+   "d": "the place where boats stop",
+   "x": "The boats are in the [harbour].",
+   "g": 2,
+   "c": [
+    1.8,
+    2.49
+   ]
+  },
+  {
+   "e": "cheat",
+   "p": "tʃiːt",
+   "m": "hacer trampas",
+   "d": "to break the rules to win a game",
+   "x": "Don't [cheat] in the exam!",
+   "g": 1,
+   "c": [
+    2.83,
+    3.7
+   ]
+  },
+  {
+   "e": "seal",
+   "p": "siːl",
+   "m": "foca",
+   "d": "a grey or black animal that lives in cold seas",
+   "x": "There is a [seal] on the beach.",
+   "g": 1,
+   "c": [
+    4.04,
+    4.97
+   ]
+  },
+  {
+   "e": "island",
+   "p": "ˈaɪlənd",
+   "m": "isla",
+   "d": "land with water all around it",
+   "x": "They live on a small [island].",
+   "g": 1,
+   "c": [
+    5.31,
+    6.47
+   ]
+  },
+  {
+   "e": "I don't mind",
+   "p": "aɪ ˌdəʊnt ˈmaɪnd",
+   "m": "no me importa",
+   "d": "it isn't a problem for me",
+   "x": "You can sit here, [I don't mind].",
+   "g": 1,
+   "c": [
+    6.81,
+    8.4
+   ]
+  },
+  {
+   "e": "clean",
+   "p": "kliːn",
+   "m": "limpio",
+   "d": "not dirty",
+   "x": "My room is [clean] now.",
+   "c": [
+    8.74,
+    9.9
+   ]
+  },
+  {
+   "e": "aunt",
+   "p": "ɑːnt",
+   "m": "tía",
+   "d": "the sister of your mother or father",
+   "x": "My [aunt] makes great cakes.",
+   "c": [
+    10.24,
+    11.38
+   ]
+  },
+  {
+   "e": "winter",
+   "p": "ˈwɪntə",
+   "m": "invierno",
+   "d": "the cold time of the year",
+   "x": "It snows here in [winter].",
+   "c": [
+    11.72,
+    12.75
+   ]
+  },
+  {
+   "e": "count",
+   "p": "kaʊnt",
+   "m": "contar",
+   "d": "to say numbers: one, two, three",
+   "x": "I can [count] to a hundred in English.",
+   "c": [
+    13.09,
+    13.78
+   ]
+  },
+  {
+   "e": "bored",
+   "p": "bɔːd",
+   "m": "aburrido",
+   "d": "not happy because you have nothing to do",
+   "x": "I get [bored] on Sundays.",
+   "c": [
+    14.12,
+    15.19
+   ]
+  },
+  {
+   "e": "win",
+   "p": "wɪn",
+   "m": "ganar",
+   "d": "to be the first or the best in a game",
+   "x": "We never [win] at football.",
+   "c": [
+    15.53,
+    15.97
+   ]
+  },
+  {
+   "e": "smell",
+   "p": "smel",
+   "m": "olor",
+   "d": "you notice it with your nose",
+   "x": "I love the [smell] of bread.",
+   "c": [
+    16.31,
+    17.29
+   ]
+  },
+  {
+   "e": "laugh",
+   "p": "lɑːf",
+   "m": "reírse",
+   "d": "you do it when something is funny",
+   "x": "My friends always [laugh] at my jokes.",
+   "c": [
+    17.63,
+    18.54
+   ]
+  },
+  {
+   "e": "salt",
+   "p": "sɔːlt",
+   "m": "sal",
+   "d": "it is white and you put it on food",
+   "x": "This soup needs [salt].",
+   "c": [
+    18.88,
+    19.47
+   ]
+  }
+ ]
 }

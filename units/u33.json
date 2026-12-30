@@ -592,5 +592,179 @@
     "w": "Be desperate to = morirse de ganas de."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "land",
+   "p": "lænd",
+   "m": "aterrizar",
+   "d": "to come down from the air onto the ground",
+   "x": "Our plane will [land] at noon.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.23
+   ]
+  },
+  {
+   "e": "opera house",
+   "p": "ˈɒprə haʊs",
+   "m": "teatro de la ópera",
+   "d": "a theatre where operas are performed",
+   "x": "We walked past the [opera house].",
+   "g": 1,
+   "c": [
+    1.57,
+    3.01
+   ]
+  },
+  {
+   "e": "bargain",
+   "p": "ˈbɑːɡən",
+   "m": "ganga",
+   "d": "something that costs less than usual",
+   "x": "This jacket was a real [bargain].",
+   "g": 2,
+   "c": [
+    3.35,
+    4.02
+   ]
+  },
+  {
+   "e": "retired",
+   "p": "rɪˈtaɪəd",
+   "m": "jubilado",
+   "d": "no longer working because of your age",
+   "x": "My neighbour is a [retired] doctor.",
+   "g": 1,
+   "c": [
+    4.36,
+    5.73
+   ]
+  },
+  {
+   "e": "jumper",
+   "p": "ˈdʒʌmpə",
+   "m": "jersey",
+   "d": "a warm piece of clothing for the top of your body",
+   "x": "Take a [jumper] with you.",
+   "g": 1,
+   "c": [
+    6.07,
+    7.1
+   ]
+  },
+  {
+   "e": "hire",
+   "p": "ˈhaɪə",
+   "m": "alquilar",
+   "d": "to pay to use something for a short time",
+   "x": "Let's [hire] a car for the weekend.",
+   "g": 1,
+   "c": [
+    7.44,
+    8.45
+   ]
+  },
+  {
+   "e": "staff",
+   "p": "stɑːf",
+   "m": "personal, plantilla",
+   "d": "all the people who work in a place",
+   "x": "The [staff] were extremely kind.",
+   "g": 1,
+   "c": [
+    8.79,
+    9.7
+   ]
+  },
+  {
+   "e": "coast",
+   "p": "kəʊst",
+   "m": "costa",
+   "d": "the land next to the sea",
+   "x": "They live on the [coast].",
+   "c": [
+    10.04,
+    11.07
+   ]
+  },
+  {
+   "e": "compare",
+   "p": "kəmˈpeə",
+   "m": "comparar",
+   "d": "to look at how two or more things are different",
+   "x": "You should [compare] prices first.",
+   "c": [
+    11.41,
+    12.44
+   ]
+  },
+  {
+   "e": "suddenly",
+   "p": "ˈsʌdnli",
+   "m": "de repente",
+   "d": "quickly, when you are not expecting it",
+   "x": "[Suddenly] the lights went out.",
+   "c": [
+    12.78,
+    13.84
+   ]
+  },
+  {
+   "e": "pack",
+   "p": "pæk",
+   "m": "hacer la maleta, meter en la maleta",
+   "d": "to put things in a bag before a trip",
+   "x": "Don't forget to [pack] your charger.",
+   "c": [
+    14.18,
+    15.05
+   ]
+  },
+  {
+   "e": "wedding",
+   "p": "ˈwedɪŋ",
+   "m": "boda",
+   "d": "the ceremony when two people get married",
+   "x": "They invited us to their [wedding].",
+   "c": [
+    15.39,
+    16.4
+   ]
+  },
+  {
+   "e": "frightened",
+   "p": "ˈfraɪtnd",
+   "m": "asustado",
+   "d": "feeling afraid",
+   "x": "She was too [frightened] to move.",
+   "c": [
+    16.74,
+    17.97
+   ]
+  },
+  {
+   "e": "carry",
+   "p": "ˈkæri",
+   "m": "llevar, cargar con",
+   "d": "to hold something and take it somewhere",
+   "x": "Can you [carry] this bag for me?",
+   "c": [
+    18.31,
+    18.94
+   ]
+  },
+  {
+   "e": "halfway",
+   "p": "ˌhɑːfˈweɪ",
+   "m": "a mitad de camino",
+   "d": "in the middle between two places or moments",
+   "x": "We stopped [halfway] to rest.",
+   "c": [
+    19.28,
+    20.4
+   ]
+  }
+ ]
 }

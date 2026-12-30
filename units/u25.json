@@ -587,5 +587,178 @@
     "w": "For example = por ejemplo."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "bin",
+   "p": "bɪn",
+   "m": "cubo de basura",
+   "d": "the place where you throw things you don't want",
+   "x": "Put the paper in the [bin].",
+   "g": 2,
+   "c": [
+    0.2,
+    0.94
+   ]
+  },
+  {
+   "e": "canteen",
+   "p": "kænˈtiːn",
+   "m": "comedor escolar",
+   "d": "the place where you eat at school",
+   "x": "We have lunch in the [canteen].",
+   "g": 1,
+   "c": [
+    1.28,
+    2.61
+   ]
+  },
+  {
+   "e": "complaint",
+   "p": "kəmˈpleɪnt",
+   "m": "queja",
+   "d": "you make it when you are not happy with something",
+   "x": "There was only one [complaint] about the food.",
+   "g": 1,
+   "c": [
+    2.95,
+    4.18
+   ]
+  },
+  {
+   "e": "recipe",
+   "p": "ˈresəpi",
+   "m": "receta",
+   "d": "it tells you how to cook something",
+   "x": "This is my grandmother's [recipe].",
+   "g": 1,
+   "c": [
+    4.52,
+    5.78
+   ]
+  },
+  {
+   "e": "ugly",
+   "p": "ˈʌɡli",
+   "m": "feo",
+   "d": "not nice to look at",
+   "x": "These shoes are [ugly].",
+   "g": 1,
+   "c": [
+    6.12,
+    7.05
+   ]
+  },
+  {
+   "e": "local",
+   "p": "ˈləʊkl",
+   "m": "del barrio, local",
+   "d": "from the place where you live",
+   "x": "We buy fruit in a [local] shop.",
+   "g": 1,
+   "c": [
+    7.39,
+    8.41
+   ]
+  },
+  {
+   "e": "save",
+   "p": "seɪv",
+   "m": "ahorrar, salvar",
+   "d": "to use less of something",
+   "x": "We want to [save] water.",
+   "c": [
+    8.75,
+    9.72
+   ]
+  },
+  {
+   "e": "rice",
+   "p": "raɪs",
+   "m": "arroz",
+   "d": "small white food that you cook in water",
+   "x": "I love [rice] with chicken.",
+   "c": [
+    10.06,
+    11.08
+   ]
+  },
+  {
+   "e": "meat",
+   "p": "miːt",
+   "m": "carne",
+   "d": "food that comes from animals",
+   "x": "She doesn't eat [meat].",
+   "c": [
+    11.42,
+    12.32
+   ]
+  },
+  {
+   "e": "try",
+   "p": "traɪ",
+   "m": "probar",
+   "d": "to eat a little to see if you like it",
+   "x": "Do you want to [try] my soup?",
+   "c": [
+    12.66,
+    13.65
+   ]
+  },
+  {
+   "e": "terrible",
+   "p": "ˈterəbl",
+   "m": "terrible",
+   "d": "very bad",
+   "x": "The weather is [terrible] today.",
+   "c": [
+    13.99,
+    15.05
+   ]
+  },
+  {
+   "e": "candle",
+   "p": "ˈkændl",
+   "m": "vela",
+   "d": "you put it on a birthday cake",
+   "x": "There is one [candle] on the cake.",
+   "c": [
+    15.39,
+    16.14
+   ]
+  },
+  {
+   "e": "crisps",
+   "p": "krɪsps",
+   "m": "patatas fritas de bolsa",
+   "d": "thin pieces of potato in a bag",
+   "x": "He eats [crisps] at the cinema.",
+   "c": [
+    16.48,
+    17.47
+   ]
+  },
+  {
+   "e": "tuna",
+   "p": "ˈtjuːnə",
+   "m": "atún",
+   "d": "a big fish; you can buy it in a tin",
+   "x": "I have a [tuna] sandwich for lunch.",
+   "c": [
+    17.81,
+    18.82
+   ]
+  },
+  {
+   "e": "juice",
+   "p": "dʒuːs",
+   "m": "zumo",
+   "d": "a drink made from fruit",
+   "x": "I drink orange [juice] in the morning.",
+   "c": [
+    19.16,
+    20.15
+   ]
+  }
+ ]
 }

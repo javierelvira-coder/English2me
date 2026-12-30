@@ -595,5 +595,178 @@
     "w": "Middle = centro."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "flat",
+   "p": "flæt",
+   "m": "piso",
+   "d": "a home that is part of a bigger building",
+   "x": "Our [flat] has two bedrooms.",
+   "g": 1,
+   "c": [
+    0.2,
+    1.1
+   ]
+  },
+  {
+   "e": "building",
+   "p": "ˈbɪldɪŋ",
+   "m": "edificio",
+   "d": "a place with walls and a roof, like a house or a school",
+   "x": "There are ten flats in this [building].",
+   "g": 1,
+   "c": [
+    1.44,
+    2.52
+   ]
+  },
+  {
+   "e": "neighbour",
+   "p": "ˈneɪbə",
+   "m": "vecino",
+   "d": "a person who lives near you",
+   "x": "Our [neighbour] has got a dog.",
+   "g": 1,
+   "c": [
+    2.86,
+    3.86
+   ]
+  },
+  {
+   "e": "photographer",
+   "p": "fəˈtɒɡrəfə",
+   "m": "fotógrafo",
+   "d": "a person whose job is to take photos",
+   "x": "My aunt is a [photographer].",
+   "g": 1,
+   "c": [
+    4.2,
+    5.64
+   ]
+  },
+  {
+   "e": "dentist",
+   "p": "ˈdentɪst",
+   "m": "dentista",
+   "d": "a person who looks after your teeth",
+   "x": "The [dentist] is very nice.",
+   "g": 1,
+   "c": [
+    5.98,
+    7.2
+   ]
+  },
+  {
+   "e": "friendly",
+   "p": "ˈfrendli",
+   "m": "simpático",
+   "d": "nice and kind to other people",
+   "x": "My teacher is very [friendly].",
+   "g": 2,
+   "c": [
+    7.54,
+    8.6
+   ]
+  },
+  {
+   "e": "kitchen",
+   "p": "ˈkɪtʃɪn",
+   "m": "cocina",
+   "d": "the room where you cook",
+   "x": "Mum is in the [kitchen].",
+   "c": [
+    8.94,
+    10.02
+   ]
+  },
+  {
+   "e": "yellow",
+   "p": "ˈjeləʊ",
+   "m": "amarillo",
+   "d": "the colour of the sun",
+   "x": "My bag is [yellow].",
+   "c": [
+    10.36,
+    11.41
+   ]
+  },
+  {
+   "e": "box",
+   "p": "bɒks",
+   "m": "caja",
+   "d": "a square thing where you put other things",
+   "x": "What is in the [box]?",
+   "c": [
+    11.75,
+    12.58
+   ]
+  },
+  {
+   "e": "door",
+   "p": "dɔː",
+   "m": "puerta",
+   "d": "you open it to go into a room",
+   "x": "Open the [door], please.",
+   "c": [
+    12.92,
+    13.89
+   ]
+  },
+  {
+   "e": "letter",
+   "p": "ˈletə",
+   "m": "carta",
+   "d": "a message on paper that comes in the post",
+   "x": "There is a [letter] for you.",
+   "c": [
+    14.23,
+    15.12
+   ]
+  },
+  {
+   "e": "cake",
+   "p": "keɪk",
+   "m": "tarta",
+   "d": "sweet food for a birthday",
+   "x": "It's a chocolate [cake].",
+   "c": [
+    15.46,
+    16.42
+   ]
+  },
+  {
+   "e": "happy",
+   "p": "ˈhæpi",
+   "m": "contento",
+   "d": "feeling good, with a smile",
+   "x": "I'm [happy] today.",
+   "c": [
+    16.76,
+    17.75
+   ]
+  },
+  {
+   "e": "cook",
+   "p": "kʊk",
+   "m": "cocinero",
+   "d": "a person who makes food in a restaurant",
+   "x": "My brother is a [cook].",
+   "c": [
+    18.09,
+    18.84
+   ]
+  },
+  {
+   "e": "clock",
+   "p": "klɒk",
+   "m": "reloj de pared",
+   "d": "a thing that shows you the time",
+   "x": "The [clock] is on the wall.",
+   "c": [
+    19.18,
+    20.05
+   ]
+  }
+ ]
 }

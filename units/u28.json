@@ -601,5 +601,178 @@
     "w": "You name it = lo que se te ocurra."
    }
   ]
- }
+ },
+ "words": [
+  {
+   "e": "stamp",
+   "p": "stæmp",
+   "m": "sello",
+   "d": "a small piece of paper you stick on a letter before you send it",
+   "x": "I need a [stamp] for this letter.",
+   "g": 1,
+   "c": [
+    0.2,
+    0.93
+   ]
+  },
+  {
+   "e": "climb",
+   "p": "klaɪm",
+   "m": "subir a, escalar",
+   "d": "to go up something, like a mountain",
+   "x": "We are going to [climb] that hill.",
+   "g": 1,
+   "c": [
+    1.27,
+    2.35
+   ]
+  },
+  {
+   "e": "promise",
+   "p": "ˈprɒmɪs",
+   "m": "prometer",
+   "d": "to say that you will certainly do something",
+   "x": "I [promise] to call you tonight.",
+   "g": 1,
+   "c": [
+    2.69,
+    3.75
+   ]
+  },
+  {
+   "e": "spokesman",
+   "p": "ˈspəʊksmən",
+   "m": "portavoz",
+   "d": "a man who speaks for a company or a group",
+   "x": "The [spokesman] answered our questions.",
+   "g": 1,
+   "c": [
+    4.09,
+    5.25
+   ]
+  },
+  {
+   "e": "deliver",
+   "p": "dɪˈlɪvə",
+   "m": "repartir, entregar",
+   "d": "to take letters or packages to a person's house",
+   "x": "They [deliver] the post at ten.",
+   "g": 2,
+   "c": [
+    5.59,
+    6.63
+   ]
+  },
+  {
+   "e": "sailor",
+   "p": "ˈseɪlə",
+   "m": "marinero",
+   "d": "a person who works on a ship",
+   "x": "Her father was a [sailor].",
+   "g": 1,
+   "c": [
+    6.97,
+    7.98
+   ]
+  },
+  {
+   "e": "postcard",
+   "p": "ˈpəʊstkɑːd",
+   "m": "postal",
+   "d": "a card with a picture that you send on holiday",
+   "x": "She sent me a [postcard] from Rome.",
+   "c": [
+    8.32,
+    9.81
+   ]
+  },
+  {
+   "e": "receive",
+   "p": "rɪˈsiːv",
+   "m": "recibir",
+   "d": "to get something that someone sends you",
+   "x": "Did you [receive] my message?",
+   "c": [
+    10.15,
+    11.06
+   ]
+  },
+  {
+   "e": "forget",
+   "p": "fəˈɡet",
+   "m": "olvidar",
+   "d": "not to remember",
+   "x": "Don't [forget] your passport.",
+   "c": [
+    11.4,
+    12.44
+   ]
+  },
+  {
+   "e": "alive",
+   "p": "əˈlaɪv",
+   "m": "vivo",
+   "d": "not dead",
+   "x": "The fish is still [alive].",
+   "c": [
+    12.78,
+    13.97
+   ]
+  },
+  {
+   "e": "cave",
+   "p": "keɪv",
+   "m": "cueva",
+   "d": "a big hole in the side of a mountain",
+   "x": "They slept in a [cave].",
+   "c": [
+    14.31,
+    15.22
+   ]
+  },
+  {
+   "e": "insect",
+   "p": "ˈɪnsekt",
+   "m": "insecto",
+   "d": "a very small animal with six legs",
+   "x": "There is an [insect] in my soup.",
+   "c": [
+    15.56,
+    16.67
+   ]
+  },
+  {
+   "e": "mushroom",
+   "p": "ˈmʌʃrʊm",
+   "m": "champiñón, seta",
+   "d": "a small plant without leaves that you can sometimes eat",
+   "x": "I ordered a [mushroom] pizza.",
+   "c": [
+    17.01,
+    18.18
+   ]
+  },
+  {
+   "e": "taste",
+   "p": "teɪst",
+   "m": "saber, tener sabor",
+   "d": "to have a flavour in your mouth",
+   "x": "These apples [taste] great.",
+   "c": [
+    18.52,
+    19.33
+   ]
+  },
+  {
+   "e": "nuts",
+   "p": "nʌts",
+   "m": "frutos secos",
+   "d": "dry fruit with a hard shell",
+   "x": "He can't eat [nuts].",
+   "c": [
+    19.67,
+    20.62
+   ]
+  }
+ ]
 }

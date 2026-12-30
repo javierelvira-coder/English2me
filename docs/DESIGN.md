@@ -52,7 +52,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 | `#path-b1` | Unidades de otro path |
 | `#guia`, `#guia-b1` | Ficha y reglas. La primera vez que se entra en un path sale en Hoy, con «Entendido» |
 | `#u1` … `#u15` | Estado de la unidad, siguiente paso y repaso por dificultad |
-| `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words` | Secciones |
+| `#u1-grammar`, `-reading`, `-listening`, `-video`, `-words`, `-cards` | Secciones. `-cards` es Vocabulario: da puntos, pero no cuenta para superar la unidad |
 | `#ranking` | Semana, total y reto del día |
 | `#retos` | Reto en curso, recibidos, enviado, nuevo e historial |
 | `#ajustes` | Idioma (español o inglés), diseño (Vietnam por defecto, Escocia o Paisajes) y tema (sistema, claro u oscuro). También sin sesión, desde el icono de la cabecera |
