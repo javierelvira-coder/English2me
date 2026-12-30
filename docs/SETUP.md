@@ -30,6 +30,8 @@ Estos valores son públicos por diseño. El código de invitación, en cambio, n
 
 Las reglas no se publican solas. Cuando cambie `firestore.rules`, repite el paso 4 en cada proyecto de Firebase (pruebas y producción) **antes** de publicar la versión de la app que las necesita. Las reglas nuevas funcionan también con la versión anterior de la app.
 
+Los PIN nuevos llevan 6 cifras o más, y el del administrador, 8 o más. Quien tenga uno de 4 puede seguir usándolo y cambiarlo en Ajustes, menos el administrador, que lo cambia al entrar. Lo comprueba la app, no Firebase.
+
 Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija. Hasta que lo haga, la cuenta queda abierta, así que conviene hacerlo en el momento.
 
 ## Privacidad
