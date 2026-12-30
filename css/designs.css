@@ -277,6 +277,7 @@
   .hero .next{width:min(86%,560px);min-height:min(400px,56svh);display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
   .hero .next{position:relative;isolation:isolate;overflow:hidden;background:var(--land) 35% 0/cover}.hero .next>:first-child{position:relative}
   .hero .next>:first-child::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-100px -800px -900px;background:linear-gradient(rgb(var(--shade)/0),rgb(var(--shade)/.84) 96px,rgb(var(--shade)/.9) 400px)}
+  .hero .row .big:not(.primary){background:rgb(var(--shade)/.35);border-color:rgb(255 255 255/.75);color:#fff}
   .hero .next p{margin-bottom:14px}.hero .segs i{background:rgb(255 255 255/.3)}.hero .segs .past{background:#fff}.hero .segs .now{background:var(--mark)}.hero .big{background:#fff;color:#15271d;border-color:#fff}
   .peek{width:136px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:16px 16px 24px;text-decoration:none;font-weight:600;line-height:1.3;background-position:0 0,42% 50%!important}.peek b{font-size:24px}
   .goalbox{padding-block:var(--s3) var(--s2)}
