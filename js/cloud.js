@@ -19,7 +19,9 @@ export async function start(){if(!on)return null;F=await import('../vendor/fireb
  if(cfg.emulator){F.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});F.connectFirestoreEmulator(db,'127.0.0.1',8080)}
  await Promise.all([auth.authStateReady(),limits()]);return me()}
 export const me=()=>auth?.currentUser?.email?.split('.')[0]||null;
-async function join(slug,nick,invite,sum){const s=await F.getDocs(F.collection(db,'slots')),used=new Set(s.docs.map(d=>d.id));let n=1;await limits();while(used.has(String(n)))n++;if(n>MAX||used.size>=MAX)throw fail(L(`No quedan plazas (máximo de usuarios: ${MAX}). Pide al administrador que libere una.`,`There are no places left (maximum number of users: ${MAX}). Ask the administrator to free one.`));
+// Las reglas dejan ver una plaza libre y niegan la lectura de una ocupada.
+const taken=async n=>{try{return(await F.getDoc(ref('slots',n))).exists()}catch(e){if(denied(e))return true;throw e}};
+async function join(slug,nick,invite,sum){const all=Array.from({length:TOP},(_,i)=>String(i+1)),busy=await Promise.all(all.map(taken)),used=new Set(all.filter((_,i)=>busy[i]));let n=1;await limits();while(used.has(String(n)))n++;if(n>MAX||used.size>=MAX)throw fail(L(`No quedan plazas (máximo de usuarios: ${MAX}). Pide al administrador que libere una.`,`There are no places left (maximum number of users: ${MAX}). Ask the administrator to free one.`));
  const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
 export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s+/g,' ');const slug=slugOf(nick);
  if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
