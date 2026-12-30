@@ -54,7 +54,11 @@ export async function users(){return(await F.getDocs(F.collection(db,'users'))).
 const ms=t=>t?.toMillis?.()||0,H=36e5;
 export async function duels(){const q=F.query(F.collection(db,'duels'),F.where('at','>',F.Timestamp.fromMillis(Date.now()-14*24*H)),F.orderBy('at','desc'),F.limit(200));
  return(await F.getDocs(q)).docs.map(d=>{const x=d.data(),at=ms(x.at),s=ms(x.start);return{...x,id:d.id,at,start:s,end:s?s+x.h*H:0,st:x.st=='pend'&&Date.now()>at+24*H?'late':x.st}})}
-export const challenge=(a,b,h)=>F.addDoc(F.collection(db,'duels'),{a,b,h,st:'pend',pa:0,pb:0,at:F.serverTimestamp()}).catch(e=>{throw say(e)});
+// El identificador lleva usuario, día (UTC) y número de orden, como en los reportes: las reglas no admiten más de PERDAY retos al día.
+const PERDAY=20;
+export async function challenge(a,b,h){try{const day=a+'-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-',used=new Set((await F.getDocs(F.query(F.collection(db,'duels'),F.where('a','==',a)))).docs.map(d=>d.id));let k=1;while(used.has(day+k))k++;
+  if(k>PERDAY)throw fail(L(`Has llegado al límite de ${PERDAY} retos por día. Inténtalo mañana.`,`You have reached the limit of ${PERDAY} duels a day. Try again tomorrow.`));
+  const w=F.writeBatch(db);w.set(ref('duels',day+k),{a,b,h,st:'pend',pa:0,pb:0,at:F.serverTimestamp()});await w.commit()}catch(e){throw say(e)}}
 export const reply=(id,yes)=>F.updateDoc(ref('duels',id),yes?{st:'on',start:F.serverTimestamp()}:{st:'no'}).catch(e=>{throw say(e)});
 export const points=(id,k,n)=>F.updateDoc(ref('duels',id),{[k]:n});
 // Los retos de hace más de 30 días se borran: la app solo enseña los de los últimos 14.

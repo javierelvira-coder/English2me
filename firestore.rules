@@ -44,7 +44,8 @@ service cloud.firestore {
         && request.resource.data.s == me() && fresh(me())
         && !exists(/databases/$(db)/documents/nicks/$(me()))
         && getAfter(/databases/$(db)/documents/nicks/$(me())).data.slot == int(n);
-      allow delete: if own(resource.data.s) || admin();
+      // La plaza, la ficha y el usuario se borran siempre juntos
+      allow delete: if (own(resource.data.s) || admin()) && !existsAfter(/databases/$(db)/documents/nicks/$(resource.data.s));
     }
     match /nicks/{s} {
       allow get: if true;
@@ -56,7 +57,7 @@ service cloud.firestore {
         && existsAfter(/databases/$(db)/documents/users/$(s));
       allow update: if (admin() && changed().hasOnly(['v', 'open']) && request.resource.data.v == resource.data.v + 1 && request.resource.data.open == true)
         || (own(s) && changed().hasOnly(['open']) && resource.data.open == true && request.resource.data.open == false);
-      allow delete: if own(s) || admin();
+      allow delete: if (own(s) || admin()) && !existsAfter(/databases/$(db)/documents/slots/$(string(resource.data.slot))) && !existsAfter(/databases/$(db)/documents/users/$(s));
     }
     function num(k, top) { return request.resource.data[k] is int && request.resource.data[k] >= 0 && request.resource.data[k] <= top; }
     function okUser() {
@@ -79,7 +80,7 @@ service cloud.firestore {
         // Al desbloquear, el administrador devuelve la ficha tal como se guardó
         || (admin() && request.resource.data == get(/databases/$(db)/documents/blocks/$(s)).data.u);
       allow update: if own(s) && okUser() && request.resource.data.nick == resource.data.nick;
-      allow delete: if own(s) || admin();
+      allow delete: if admin() || (own(s) && !existsAfter(/databases/$(db)/documents/nicks/$(s)));
     }
     match /progress/{s} {
       allow read: if own(s);
@@ -102,7 +103,11 @@ service cloud.firestore {
       function winner() { return resource.data.pa > resource.data.pb ? 'a' : (resource.data.pb > resource.data.pa ? 'b' : (resource.data.pa > 0 ? '=' : '')); }
       function rises(k) { return request.resource.data[k] is int && request.resource.data[k] > resource.data[k] && request.resource.data[k] <= 20000; }
       allow read: if member();
-      allow create: if member() && id.matches('[A-Za-z0-9-]{1,40}') && request.resource.data.keys().hasOnly(['a', 'b', 'h', 'st', 'pa', 'pb', 'at'])
+      // El identificador lleva usuario, día (UTC) y número de orden: 20 retos al día y ninguno nuevo mientras el anterior espera respuesta
+      function turn() { return int(id.split('-')[2]); }
+      function free() { return turn() == 1 || get(/databases/$(db)/documents/duels/$(me() + '-' + id.split('-')[1] + '-' + string(turn() - 1))).data.st != 'pend'; }
+      allow create: if member() && id.matches(me() + '-' + string(request.time.year() * 10000 + request.time.month() * 100 + request.time.day()) + '-[1-9][0-9]?') && turn() <= 20 && free()
+        && request.resource.data.keys().hasOnly(['a', 'b', 'h', 'st', 'pa', 'pb', 'at'])
         && request.resource.data.a == me() && request.resource.data.b != me()
         && exists(/databases/$(db)/documents/users/$(request.resource.data.b))
         && request.resource.data.h in [1, 6, 24] && request.resource.data.st == 'pend'
