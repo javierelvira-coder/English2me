@@ -233,6 +233,12 @@ audio{width:100%;margin-block:var(--s2)}
   .split:has(.deck)>aside{order:1}.deck{padding-block:12px 16px}.deck h2{margin-top:4px}
 }
 .defs{font-family:var(--font)}.defs dl{margin:0}.defs dl div{padding:10px 0;border-top:1px solid var(--line)}.defs dt{font:600 19px/1.3 var(--serif)}.defs dd{margin:2px 0 0;font:400 17px/1.45 var(--serif)}.defs p{text-align:left}
+/* Vocabulario en el móvil: tarjeta, práctica y, al final, la lista completa */
+@media (max-width:759px){
+  .split:has(.deck){gap:0;margin-top:12px}.split:has(.deck)>.body{display:contents}.split:has(.deck)>aside{margin-top:var(--s2)}.split:has(.deck) .how{order:2}
+  .split:has(.deck)>aside>h2{display:block!important}.levels.two{grid-template-columns:1fr 1fr!important;margin-block:12px var(--s2)}.levels.two button:last-child{grid-column:auto!important;min-height:64px!important}
+  .deck{padding:8px 20px 12px!important}.deck h2{margin-top:0!important}.deck .ipa{margin:0}.deck .say{margin-top:8px}.deck .back{min-height:120px;padding:4px 0}.deck .back p{margin-bottom:4px}
+}
 /* Reportes y administración */
 .flag{display:block;min-height:44px;margin-top:var(--s2);padding:10px 0;border:0;background:none;box-shadow:none;color:var(--muted);font-size:14px;font-weight:400;text-decoration:underline;text-underline-offset:3px}
 .report{width:min(100% - 24px,520px);max-height:calc(100dvh - 24px);margin:auto;padding:24px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--text);overscroll-behavior:contain}.report::backdrop{background:rgb(0 0 0/.5)}
