@@ -24,11 +24,14 @@ const taken=async n=>{try{return(await F.getDoc(ref('slots',n))).exists()}catch(
 async function join(slug,nick,invite,sum){const all=Array.from({length:TOP},(_,i)=>String(i+1)),busy=await Promise.all(all.map(taken)),used=new Set(all.filter((_,i)=>busy[i]));let n=1;await limits();while(used.has(String(n)))n++;if(n>MAX||used.size>=MAX)throw fail(L(`No quedan plazas (máximo de usuarios: ${MAX}). Pide al administrador que libere una.`,`There are no places left (maximum number of users: ${MAX}). Ask the administrator to free one.`));
  const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
 // Los mismos caracteres que admite okNick() en firestore.rules.
+// PIN: los nuevos, de 6 cifras o más (8 el administrador). Los de 4 de antes siguen valiendo para entrar.
+export const PIN=6,PINADMIN=8;
+const isPin=(p,n)=>/^\d{4,12}$/.test(p)&&p.length>=n,few=n=>fail(L(`El PIN debe tener entre ${n} y 12 cifras.`,`The PIN must have ${n} to 12 digits.`));
 const NICK=/^[a-z0-9áàâäãåéèêëíìîïóòôöõúùûüñç ._-]+$/i;
 export async function register(nick,pin,invite,sum){nick=nick.normalize('NFC').trim().replace(/\s+/g,' ');const slug=slugOf(nick);
  if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
  if(!NICK.test(nick))throw fail(L('El nickname solo puede llevar letras, números, espacios, puntos y guiones.','The nickname can only have letters, numbers, spaces, dots and hyphens.'));
- if(!/^\d{4}$/.test(pin))throw fail(L('El PIN debe tener 4 cifras.','The PIN must have 4 digits.'));if(!invite.trim())throw fail(L('Falta el código de invitación.','The invitation code is missing.'));
+ if(!isPin(pin,PIN))throw few(PIN);if(!invite.trim())throw fail(L('Falta el código de invitación.','The invitation code is missing.'));
  let made=null;try{
   if((await F.getDoc(ref('nicks',slug))).exists())throw fail(L('Ese nickname ya existe. Elige otro o entra con tu PIN.','That nickname already exists. Choose another or log in with your PIN.'));
   try{made=(await F.createUserWithEmailAndPassword(auth,mail(slug,1),pass(slug,pin))).user}
@@ -37,10 +40,10 @@ export async function register(nick,pin,invite,sum){nick=nick.normalize('NFC').t
   return slug}
  catch(e){try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw say(e)}}
 // Tras restablecer el PIN, el código de un solo uso que da el administrador forma parte de la cuenta interna nueva: sin él no se puede crear.
-export async function login(nick,pin,once=''){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!/^\d{4}$/.test(pin))throw fail(L('El PIN debe tener 4 cifras.','The PIN must have 4 digits.'));
+export async function login(nick,pin,once=''){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!isPin(pin,4))throw few(4);
  try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail(L('No existe ningún usuario con ese nickname.','There is no user with that nickname.'));const{v,open}=n.data();
   if(open){const c=once.replace(/\D/g,'');if(!c)throw Object.assign(fail(L('El administrador ha restablecido tu PIN. Elige uno nuevo y escribe el código que te ha dado.','The administrator has reset your PIN. Choose a new one and enter the code they gave you.')),{reset:1});
-   const wrong=()=>Object.assign(fail(L('El código no es correcto. Pide otro al administrador si lo has perdido.','The code is not correct. Ask the administrator for another one if you have lost it.')),{reset:1});if(!/^[1-9]\d{11}$/.test(c))throw wrong();
+   const wrong=()=>Object.assign(fail(L('El código no es correcto. Pide otro al administrador si lo has perdido.','The code is not correct. Ask the administrator for another one if you have lost it.')),{reset:1});if(!/^[1-9]\d{11}$/.test(c))throw wrong();if(!isPin(pin,PIN))throw Object.assign(few(PIN),{reset:1});
    let made=null;try{made=(await F.createUserWithEmailAndPassword(auth,mail(slug,c),pass(slug,pin))).user}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,c),pass(slug,pin))}
    try{const b=F.writeBatch(db);b.update(ref('nicks',slug),{v:+c,open:false});b.delete(ref('resets',slug));await b.commit()}catch(e){if(!denied(e))throw e;try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw wrong()}}
   else await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));
@@ -85,6 +88,11 @@ async function wipe(s,slot,byAdmin){const b=F.writeBatch(db);if(byAdmin)b.delete
  if(await agreed(s))b.delete(ref('consents',s));
  if((await block(s)).r!=null)b.delete(ref('blocks',s));for(const c of['progress','users','joins','nicks'])b.delete(ref(c,s));b.delete(ref('slots',String(slot)));await b.commit()}
 export async function removeMe(s,pin){try{const n=(await F.getDoc(ref('nicks',s))).data();const u=(await F.signInWithEmailAndPassword(auth,mail(s,n.v),pass(s,pin))).user;await wipe(s,n.slot);await F.deleteUser(u)}catch(e){throw say(e)}}
+// Cambiar el PIN cierra las demás sesiones de ese usuario. Se entra otra vez con el nuevo para seguir en este dispositivo.
+export async function changePin(s,old,pin,min=PIN){if(!isPin(pin,min))throw few(min);if(pin==old)throw fail(L('El PIN nuevo es igual que el actual.','The new PIN is the same as the current one.'));
+ try{const m=mail(s,(await F.getDoc(ref('nicks',s))).data().v),u=(await F.signInWithEmailAndPassword(auth,m,pass(s,old))).user;
+  const r=await fetch(`${cfg.emulator?'http://127.0.0.1:9099/identitytoolkit.googleapis.com':'https://identitytoolkit.googleapis.com'}/v1/accounts:update?key=${cfg.apiKey}`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({idToken:await u.getIdToken(),password:pass(s,pin),returnSecureToken:false})});
+  if(!r.ok)throw new Error('pin');await F.signInWithEmailAndPassword(auth,m,pass(s,pin))}catch(e){throw say(e)}}
 const putLimits=x=>{const b=F.writeBatch(db);b.set(ref('config','limits'),x);return b.commit()};
 export const admin={
  async code(){try{return(await F.getDoc(ref('config','invite'))).data()?.code??null}catch{return null}},
