@@ -7,7 +7,9 @@ service cloud.firestore {
     function me() { return request.auth.token.email.split('[.]')[0]; }
     function nick(s) { return get(/databases/$(db)/documents/nicks/$(s)).data; }
     function conf() { return get(/databases/$(db)/documents/config/invite).data; }
-    function ident(s) { return signed() && request.auth.token.email == mail(s, nick(s).v); }
+    function ident(s) { return signed() && request.auth.token.email == mail(s, nick(s).v) && nick(s).open == false; }
+    // Al restablecer un PIN, resets/{nick} guarda un código de un solo uso que solo ve el administrador. Hasta usarlo no entra nadie
+    function claims(s) { return signed() && request.auth.token.email == mail(s, get(/databases/$(db)/documents/resets/$(s)).data.v); }
     // Bloqueos: blocks/{nick} con a (acceso) y r (reportes). Sin acceso no se puede leer ni guardar nada
     function off(s, k) { return exists(/databases/$(db)/documents/blocks/$(s)) && get(/databases/$(db)/documents/blocks/$(s)).data[k]; }
     function own(s) { return ident(s) && !off(s, 'a'); }
@@ -55,9 +57,17 @@ service cloud.firestore {
         && getAfter(/databases/$(db)/documents/joins/$(s)).data.code == conf().code
         && getAfter(/databases/$(db)/documents/slots/$(string(request.resource.data.slot))).data.s == s
         && existsAfter(/databases/$(db)/documents/users/$(s));
-      allow update: if (admin() && changed().hasOnly(['v', 'open']) && request.resource.data.v == resource.data.v + 1 && request.resource.data.open == true)
-        || (own(s) && changed().hasOnly(['open']) && resource.data.open == true && request.resource.data.open == false);
+      allow update: if (admin() && s != me() && changed().hasOnly(['open']) && request.resource.data.open == true && existsAfter(/databases/$(db)/documents/resets/$(s)))
+        || (resource.data.open == true && claims(s) && changed().hasOnly(['v', 'open']) && request.resource.data.open == false
+          && request.resource.data.v == get(/databases/$(db)/documents/resets/$(s)).data.v && !existsAfter(/databases/$(db)/documents/resets/$(s)));
       allow delete: if (own(s) || admin()) && !existsAfter(/databases/$(db)/documents/slots/$(string(resource.data.slot))) && !existsAfter(/databases/$(db)/documents/users/$(s));
+    }
+    match /resets/{s} {
+      allow get: if admin();
+      allow create, update: if admin() && s != me() && request.resource.data.keys().hasOnly(['v']) && request.resource.data.v is int
+        && request.resource.data.v >= 100000000000 && request.resource.data.v < 1000000000000
+        && getAfter(/databases/$(db)/documents/nicks/$(s)).data.open == true;
+      allow delete: if admin() || (claims(s) && getAfter(/databases/$(db)/documents/nicks/$(s)).data.open == false);
     }
     function num(k, top) { return request.resource.data[k] is int && request.resource.data[k] >= 0 && request.resource.data[k] <= top; }
     function okUser() {

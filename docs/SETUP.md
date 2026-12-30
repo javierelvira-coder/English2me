@@ -30,7 +30,7 @@ Estos valores son públicos por diseño. El código de invitación, en cambio, n
 
 Las reglas no se publican solas. Cuando cambie `firestore.rules`, repite el paso 4 en cada proyecto de Firebase (pruebas y producción) **antes** de publicar la versión de la app que las necesita. Las reglas nuevas funcionan también con la versión anterior de la app.
 
-Al restablecer un PIN, el usuario entra con su nickname y el PIN nuevo que elija. Hasta que lo haga, la cuenta queda abierta, así que conviene hacerlo en el momento.
+Al restablecer un PIN, Admin enseña un código de 12 cifras que sirve una vez. El usuario entra con su nickname, el PIN nuevo que elija y ese código. Hasta que lo haga no puede entrar nadie con ese nickname. Si se pierde el código, se restablece otra vez.
 
 ## Privacidad
 

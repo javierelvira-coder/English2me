@@ -19,6 +19,6 @@ const nicks=new Map();for(let p='';;){const d=await api('leer los usuarios',`${D
 // Siempre queda al menos el administrador. Si no aparece nadie, algo va mal y no se toca nada.
 if(accounts.length&&!nicks.size)stop('No aparece ningún usuario en la base de datos: por seguridad no se borra nada.');
 // Solo se tocan las cuentas creadas por la app (nickname.versión) y con más de una hora, por si hay un registro a medias.
-const spare=accounts.filter(a=>{const m=/^([a-z0-9]{3,16})\.(\d+)@english2me\.example\.com$/.exec(a.email||'');return m&&Date.now()-a.createdAt>=ESPERA_MIN*6e4&&!(nicks.has(m[1])&&+m[2]>=nicks.get(m[1]))});
+const spare=accounts.filter(a=>{const m=/^([a-z0-9]{3,16})\.(\d+)@english2me\.example\.com$/.exec(a.email||'');return m&&Date.now()-a.createdAt>=ESPERA_MIN*6e4&&!(nicks.has(m[1])&&+m[2]===nicks.get(m[1]))});
 for(const a of spare)await api('borrar una cuenta',`${AUTH_URL}/v1/projects/${PROYECTO}/accounts:delete`,{localId:a.localId});
 console.log(`Cuentas revisadas: ${accounts.length}. Usuarios: ${nicks.size}. Cuentas borradas: ${spare.length}.`);
