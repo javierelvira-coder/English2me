@@ -3,13 +3,13 @@ import {L} from './i18n.js';
 // Versión del texto. Súbela solo si cambia lo que se guarda, para qué o quién lo ve: todos los usuarios tendrán que aceptarlo de nuevo.
 export const TERMS='2026-12-29';
 // Fecha que se enseña al pie. Cambia con cualquier retoque del texto y no pide aceptarlo de nuevo.
-const DATE='2026-12-30';
+const DATE='2027-01-01';
 // Persona responsable de los datos. La ley pide identificarla: no valen las iniciales.
 const OWNER='Javier Elvira Camara';
 export const MAIL='support@untidydesk.com';
 const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`,ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 const day=()=>new Date(DATE+'T12:00').toLocaleDateString(L('es','en-GB'),{day:'numeric',month:'long',year:'numeric'});
-const privacy=()=>`<p><b>${L('English2me es una app personal, gratuita y sin ánimo de lucro.','English2me is a personal, free, non-profit app.')}</b> ${L('El registro es solo por invitación y para mayores de 14 años.','Sign-up is by invitation only and for people aged 14 or over.')}</p>
+const privacy=()=>`<p><b>${L('Untidy English es una app personal, gratuita y sin ánimo de lucro.','Untidy English is a personal, free, non-profit app.')}</b> ${L('El registro es solo por invitación y para mayores de 14 años.','Sign-up is by invitation only and for people aged 14 or over.')}</p>
  <p>${L('Tus datos no se venden, no se ceden ni se explotan. No hay publicidad, ni perfiles comerciales, ni herramientas de análisis o seguimiento. Solo se guarda lo necesario para que la app funcione.','Your data is not sold, shared or exploited. There is no advertising, no commercial profiling and no analytics or tracking tools. Only what the app needs to work is stored.')}</p>
  <h3>${L('Responsable','Who is responsible')}</h3><p>${OWNER}. ${L('Para consultas sobre tus datos','For questions about your data')}: ${mail}. ${L('Los problemas de la app se reportan desde Perfil.','Problems with the app are reported from Profile.')}</p>
  <h3>${L('Qué se guarda','What is stored')}</h3>${ul([
@@ -34,7 +34,7 @@ const credits=()=>ul([
   `<b>${L('Imágenes','Images')}:</b> ${L('las fotos de Vietnam y Escocia están creadas con inteligencia artificial.','the photos of Vietnam and Scotland were made with artificial intelligence.')}`,
   `<b>${L('Tipografías','Typefaces')}:</b> Schibsted Grotesk ${L('y','and')} Source Serif 4 (SIL Open Font License).`,
   `<b>Software:</b> Firebase, ${L('de','by')} Google (Apache 2.0).`])+
- `<p>${L('English2me no tiene relación con Cambridge ni con Trinity College London, ni cuenta con su aprobación. Sus nombres solo indican el nivel o el examen.','English2me is not affiliated with or endorsed by Cambridge or Trinity College London. Their names only indicate the level or the exam.')}</p>`;
+ `<p>${L('Untidy English no tiene relación con Cambridge ni con Trinity College London, ni cuenta con su aprobación. Sus nombres solo indican el nivel o el examen.','Untidy English is not affiliated with or endorsed by Cambridge or Trinity College London. Their names only indicate the level or the exam.')}</p>`;
 export const page=()=>`<h1>${L('Privacidad y créditos','Privacy and credits')}</h1><div class="legal">${privacy()}<h2>${L('Créditos','Credits')}</h2>${credits()}</div>`;
 // Las dos casillas del registro. Nunca salen marcadas.
 export const boxes=()=>`<label class="tick"><input type="checkbox" id="age" required><span>${L('Tengo 14 años o más.','I am 14 or over.')}</span></label><label class="tick"><input type="checkbox" id="agree" required><span>${L('He leído la','I have read the')} <a href="#privacidad" data-privacy>${L('información de privacidad','privacy information')}</a> ${L('y acepto que se usen mis datos como se explica en ella.','and agree to my data being used as it explains.')}</span></label>`;
