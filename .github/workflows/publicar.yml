@@ -31,9 +31,9 @@ jobs:
       name: github-pages
       url: ${{ steps.web.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: main, path: web, persist-credentials: false }
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: dev, path: web/dev, persist-credentials: false }
       - run: rm -rf web/.git web/.github web/dev/.git web/dev/.github
       # Cierra /dev/ con la clave del secreto DEV_CLAVE. Solo se publica su huella; sin clave válida, queda cerrada.
@@ -52,7 +52,7 @@ jobs:
               d = hashlib.pbkdf2_hmac('sha256', clave.encode(), sal.encode(), vueltas).hex()
               json.dump({'sal': sal, 'vueltas': vueltas, 'huella': hashlib.sha256(d.encode()).hexdigest()}, open('web/dev/clave.json', 'w'))
           PY
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with: { path: web }
       - id: web
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
