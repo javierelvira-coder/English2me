@@ -1,7 +1,7 @@
 // Funcionamiento sin conexión. Sube VERSION al cambiar un audio, un icono, una fuente o vendor/.
 // La versión de pruebas (/dev/) tiene su propia caché y la real no toca sus ficheros.
 const BASE=new URL('./',self.location).pathname,DEV=BASE.endsWith('/dev/'),PRE=DEV?'dev-e2-':'e2-';
-const VERSION=PRE+'14';
+const VERSION=PRE+'15';
 // Los audios de las unidades no van aquí: app.js guarda los del path activo (warm), igual que su contenido. u1 es el de la portada.
 const FILES=[
  "./",
@@ -44,9 +44,9 @@ const FILES=[
  "img/tela-4.webp",
  "img/vietnam-w.webp",
  "img/vietnam.webp",
- "icons/icon-192.png",
- "icons/icon-512.png",
- "icons/favicon.svg"
+ "icons/untidy-192.png",
+ "icons/untidy-512.png",
+ "icons/untidy.svg"
 ];
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // Al cambiar de versión se conserva el contenido ya descargado, para que el path siga funcionando sin conexión.

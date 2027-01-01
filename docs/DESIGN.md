@@ -36,7 +36,7 @@ Cortes: 760 px (tableta) y 960 px (ordenador, menú arriba).
 - `css/styles.css`: tipografía, espacio y componentes comunes a los tres diseños.
 - `css/designs.css`: variables de color y radio de cada diseño, imagen de fondo y composición propia (secciones 6, 7 y 8).
 - `img/`: `vietnam`, `arrozal` y `escocia` (fotos creadas con IA; `-w` es la versión apaisada), `paisaje-u1…u4` (unidades 1 a 4; las demás las reutilizan con otro tono), `tela-1…4` (tejidos de Escocia) y `mini-*` (muestras de Ajustes).
-- Logo: un bocadillo sobre dos folios, de la familia del icono de UntidyDesk. En la cabecera va dibujado en `index.html`, delante del nombre, y cambia con el tema. `icons/favicon.svg` es la pestaña; los PNG, el icono del móvil.
+- Logo: un bocadillo sobre dos folios, de la familia del icono de UntidyDesk. En la cabecera va dibujado en `index.html`, delante del nombre, y cambia con el tema. `icons/untidy.svg` es la pestaña; los PNG, el icono del móvil.
 - `js/app.js`: el HTML de cada pantalla está en su función: `landing`, `access`, `home`, `units`, `unit`, `ranking`, `challenges`, `profile`, `ask`, `resolve`, `finish`.
 - `js/paths.js`: textos de los paths.
 - No hace falta tocar `store.js`, `cloud.js` ni `firestore.rules`.
