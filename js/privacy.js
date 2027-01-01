@@ -33,7 +33,7 @@ const by=`<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"
 const credits=()=>ul([
   `<b>${L('Vídeos','Videos')}:</b> <a href="https://elllo.org" target="_blank" rel="noopener">elllo.org</a>. ${L('Se ven en el reproductor de Vimeo o YouTube y pertenecen a sus autores.','They play in the Vimeo or YouTube player and belong to their authors.')}`,
   `<b>${L('Voces','Voices')}:</b> ${L('sintéticas, creadas con Piper a partir de grabaciones de Alba y del corpus VCTK 0.92, de la Universidad de Edimburgo','synthetic, made with Piper from the Alba recordings and the VCTK 0.92 corpus, by the University of Edinburgh')} (${by}), ${L('y de Cori, de LibriVox (dominio público). Las del vocabulario, con Kokoro-82M (licencia Apache 2.0).','and from Cori, by LibriVox (public domain). Vocabulary words, with Kokoro-82M (Apache 2.0 licence).')}`,
-  `<b>${L('Imágenes','Images')}:</b> ${L('las fotos de Vietnam y Escocia están creadas con inteligencia artificial.','the photos of Vietnam and Scotland were made with artificial intelligence.')}`,
+  `<b>${L('Imágenes','Images')}:</b> ${L('las de los diseños Vietnam, Escocia y Paisajes están creadas con inteligencia artificial.','those in the Vietnam, Scotland and Landscapes designs were made with artificial intelligence.')}`,
   `<b>${L('Textos y ejercicios','Texts and exercises')}:</b> ${L('preparados con ayuda de inteligencia artificial.','prepared with the help of artificial intelligence.')}`,
   `<b>${L('Tipografías','Typefaces')}:</b> Schibsted Grotesk ${L('y','and')} Source Serif 4 (SIL Open Font License).`,
   `<b>Software:</b> Firebase, ${L('de','by')} Google (Apache 2.0).`])+
