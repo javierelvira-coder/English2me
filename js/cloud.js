@@ -23,10 +23,10 @@ export const me=()=>auth?.currentUser?.email?.split('.')[0]||null;
 const taken=async n=>{try{return(await F.getDoc(ref('slots',n))).exists()}catch(e){if(denied(e))return true;throw e}};
 async function join(slug,nick,invite,sum){const all=Array.from({length:TOP},(_,i)=>String(i+1)),busy=await Promise.all(all.map(taken)),used=new Set(all.filter((_,i)=>busy[i]));let n=1;await limits();while(used.has(String(n)))n++;if(n>MAX||used.size>=MAX)throw fail(L(`No quedan plazas (máximo de usuarios: ${MAX}). Pide al administrador que libere una.`,`There are no places left (maximum number of users: ${MAX}). Ask the administrator to free one.`));
  const b=F.writeBatch(db);b.set(ref('joins',slug),{code:invite});b.set(ref('slots',String(n)),{s:slug});b.set(ref('nicks',slug),{v:1,open:false,slot:n});b.set(ref('users',slug),{nick,...sum});await b.commit()}
+// Los mismos caracteres que admite okNick() en firestore.rules.
 // PIN: los nuevos, de 6 cifras o más (8 el administrador). Los de 4 de antes siguen valiendo para entrar.
 export const PIN=6,PINADMIN=8;
 const isPin=(p,n)=>/^\d{4,12}$/.test(p)&&p.length>=n,few=n=>fail(L(`El PIN debe tener entre ${n} y 12 cifras.`,`The PIN must have ${n} to 12 digits.`));
-// Los mismos caracteres que admite okNick() en firestore.rules.
 const NICK=/^[a-z0-9áàâäãåéèêëíìîïóòôöõúùûüñç ._-]+$/i;
 export async function register(nick,pin,invite,sum){nick=nick.normalize('NFC').trim().replace(/\s+/g,' ');const slug=slugOf(nick);
  if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
@@ -39,11 +39,15 @@ export async function register(nick,pin,invite,sum){nick=nick.normalize('NFC').t
   try{await join(slug,nick,invite.trim(),sum)}catch(e){if(!denied(e))throw e;try{await join(slug,nick,invite.trim(),sum)}catch(x){throw denied(x)?fail(L('El código de invitación no es correcto.','The invitation code is not correct.')):x}}
   return slug}
  catch(e){try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw say(e)}}
-export async function login(nick,pin){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!isPin(pin,4))throw few(4);
+// Tras restablecer el PIN, el código de un solo uso que da el administrador forma parte de la cuenta interna nueva: sin él no se puede crear.
+export async function login(nick,pin,once=''){const slug=slugOf(nick);if(slug.length<3)throw fail(L('Escribe tu nickname.','Enter your nickname.'));if(!isPin(pin,4))throw few(4);
  try{const n=await F.getDoc(ref('nicks',slug));if(!n.exists())throw fail(L('No existe ningún usuario con ese nickname.','There is no user with that nickname.'));const{v,open}=n.data();
-  const enter=async()=>{if((await block(slug)).a){await F.signOut(auth);throw fail(BLOCKED())}};
-  if(open){if(!isPin(pin,PIN))throw few(PIN);try{await F.createUserWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin))}await enter();await F.updateDoc(ref('nicks',slug),{open:false})}
-  else{await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));await enter()}return slug}catch(e){throw say(e)}}
+  if(open){const c=once.replace(/\D/g,'');if(!c)throw Object.assign(fail(L('El administrador ha restablecido tu PIN. Elige uno nuevo y escribe el código que te ha dado.','The administrator has reset your PIN. Choose a new one and enter the code they gave you.')),{reset:1});
+   const wrong=()=>Object.assign(fail(L('El código no es correcto. Pide otro al administrador si lo has perdido.','The code is not correct. Ask the administrator for another one if you have lost it.')),{reset:1});if(!/^[1-9]\d{11}$/.test(c))throw wrong();if(!isPin(pin,PIN))throw Object.assign(few(PIN),{reset:1});
+   let made=null;try{made=(await F.createUserWithEmailAndPassword(auth,mail(slug,c),pass(slug,pin))).user}catch(e){if(!/email-already/.test(code(e)))throw e;await F.signInWithEmailAndPassword(auth,mail(slug,c),pass(slug,pin))}
+   try{const b=F.writeBatch(db);b.update(ref('nicks',slug),{v:+c,open:false});b.delete(ref('resets',slug));await b.commit()}catch(e){if(!denied(e))throw e;try{made?await F.deleteUser(made):await F.signOut(auth)}catch{}throw wrong()}}
+  else await F.signInWithEmailAndPassword(auth,mail(slug,v),pass(slug,pin));
+  if((await block(slug)).a){await F.signOut(auth);throw fail(BLOCKED())}return slug}catch(e){throw say(e)}}
 export const BLOCKED=()=>L('Tu acceso está bloqueado.','Your access is blocked.');
 // Bloqueos propios: a, acceso; r, reportes. Si no se pueden leer, no hay bloqueo que mostrar: las reglas mandan igualmente.
 export const block=async s=>{try{const d=await F.getDoc(ref('blocks',s));return d.exists()?d.data():{}}catch{return{}}};
@@ -77,7 +81,7 @@ export async function report(s,x){const go=async()=>{const day=s+'-'+new Date().
  // Si dos usuarios reportan a la vez, el segundo pierde el número y lo intenta de nuevo.
  for(let i=0;;i++)try{return await go()}catch(e){if(!denied(e)||i>1)throw say(e);if((await block(s)).r)throw fail(MUTED())}}
 export const MUTED=()=>L('El envío de reportes está desactivado para tu usuario.','Sending reports is turned off for your user.');
-async function wipe(s,slot){const b=F.writeBatch(db);let own=[];try{own=await written(s)}catch(e){if(!denied(e))throw e}for(const d of own)b.delete(ref('issues',d.id));
+async function wipe(s,slot,byAdmin){const b=F.writeBatch(db);if(byAdmin)b.delete(ref('resets',s));let own=[];try{own=await written(s)}catch(e){if(!denied(e))throw e}for(const d of own)b.delete(ref('issues',d.id));
  // Sus retos también llevan el nickname, igual que el contador si el último reporte fue suyo.
  const mine=await Promise.all(['a','b'].map(k=>F.getDocs(F.query(F.collection(db,'duels'),F.where(k,'==',s)))));for(const q of mine)for(const d of q.docs)b.delete(d.ref);
  const last=await F.getDoc(ref('counters','issues'));if(last.data()?.id?.startsWith(s+'-'))b.update(ref('counters','issues'),{id:''});
@@ -96,8 +100,9 @@ export const admin={
  // En pruebas se admiten 50 reportes al día, para poder revisar contenido.
  async testLimits(){if(DAILY>=50)return;try{await putLimits({max:MAX,rep:50});DAILY=50}catch{}},
  setCode:c=>F.updateDoc(ref('config','invite'),{code:c}).catch(e=>{throw say(e)}),
- async resetPin(s){try{const n=(await F.getDoc(ref('nicks',s))).data();await F.updateDoc(ref('nicks',s),{v:n.v+1,open:true})}catch(e){throw say(e)}},
- async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot)}catch(e){throw say(e)}},
+ // Devuelve el código de un solo uso, de 12 cifras. Restablecer otra vez anula el anterior.
+ async resetPin(s){try{const[x,y]=crypto.getRandomValues(new Uint32Array(2)),v=1e11+((x&0xfffff)*2**32+y)%9e11,b=F.writeBatch(db);b.set(ref('resets',s),{v});b.update(ref('nicks',s),{open:true});await b.commit();return String(v).replace(/(\d{4})(?=\d)/g,'$1 ')}catch(e){throw say(e)}},
+ async remove(s){try{await wipe(s,(await F.getDoc(ref('nicks',s))).data().slot,true)}catch(e){throw say(e)}},
  async issues(){return newest((await F.getDocs(F.collection(db,'issues'))).docs.map(asIssue))},
  // Los issues se numeran sin huecos: los borrados son los números que ya no existen.
  async total(){try{return(await F.getDoc(ref('counters','issues'))).data()?.n||0}catch{return null}},
