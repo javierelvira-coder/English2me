@@ -26,8 +26,11 @@ async function join(slug,nick,invite,sum){const all=Array.from({length:TOP},(_,i
 // PIN: los nuevos, de 6 cifras o más (8 el administrador). Los de 4 de antes siguen valiendo para entrar.
 export const PIN=6,PINADMIN=8;
 const isPin=(p,n)=>/^\d{4,12}$/.test(p)&&p.length>=n,few=n=>fail(L(`El PIN debe tener entre ${n} y 12 cifras.`,`The PIN must have ${n} to 12 digits.`));
-export async function register(nick,pin,invite,sum){nick=nick.trim().replace(/\s+/g,' ');const slug=slugOf(nick);
+// Los mismos caracteres que admite okNick() en firestore.rules.
+const NICK=/^[a-z0-9áàâäãåéèêëíìîïóòôöõúùûüñç ._-]+$/i;
+export async function register(nick,pin,invite,sum){nick=nick.normalize('NFC').trim().replace(/\s+/g,' ');const slug=slugOf(nick);
  if(nick.length<3||nick.length>16||slug.length<3)throw fail(L('El nickname debe tener entre 3 y 16 caracteres, con al menos 3 letras o números.','The nickname must have 3 to 16 characters, with at least 3 letters or numbers.'));
+ if(!NICK.test(nick))throw fail(L('El nickname solo puede llevar letras, números, espacios, puntos y guiones.','The nickname can only have letters, numbers, spaces, dots and hyphens.'));
  if(!isPin(pin,PIN))throw few(PIN);if(!invite.trim())throw fail(L('Falta el código de invitación.','The invitation code is missing.'));
  let made=null;try{
   if((await F.getDoc(ref('nicks',slug))).exists())throw fail(L('Ese nickname ya existe. Elige otro o entra con tu PIN.','That nickname already exists. Choose another or log in with your PIN.'));
