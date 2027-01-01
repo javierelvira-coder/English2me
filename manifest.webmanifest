@@ -10,13 +10,13 @@
  "theme_color": "#d9c9bd",
  "icons": [
   {
-   "src": "icons/untidy-192.png",
+   "src": "icons/untidy-app-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any maskable"
   },
   {
-   "src": "icons/untidy-512.png",
+   "src": "icons/untidy-app-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any maskable"
