@@ -1,4 +1,4 @@
-# English2me
+# Untidy English
 
 Web app para practicar inglés por paths, del A1 al C1, con ESO, Bachillerato e inglés profesional: gramática, reading, listening, vídeo y expresiones, con ejercicios de una a tres estrellas, ranking y retos. El administrador fija el máximo de usuarios, 15 de serie y 40 como tope. Sin compilación: GitHub Pages publica `main` (producción) y `dev` (preproducción, en `/dev/`) con `.github/workflows/publicar.yml`.
 

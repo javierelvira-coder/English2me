@@ -10,7 +10,7 @@ export async function abrir(){let c=null,saved=load();
  try{const r=await fetch('clave.json',{cache:'no-store'});if(r.ok)c=await r.json()}catch{if(saved)return}
  if(c&&saved&&await print(saved)==c.huella)return;
  document.body.classList.add('focus');const V=document.querySelector('#view');
- V.innerHTML=`<h1>${L('Versión de pruebas','Test version')}</h1><p>${L('Aquí se prueban los cambios antes de publicarlos. Tus puntos y tus amigos están en la app.','Changes are tested here before they are released. Your points and friends are in the app.')}</p><p style="margin-top:16px"><a class="button primary" href="../">${L('Ir a English2me','Go to English2me')}</a></p>
+ V.innerHTML=`<h1>${L('Versión de pruebas','Test version')}</h1><p>${L('Aquí se prueban los cambios antes de publicarlos. Tus puntos y tus amigos están en la app.','Changes are tested here before they are released. Your points and friends are in the app.')}</p><p style="margin-top:16px"><a class="button primary" href="../">${L('Ir a Untidy English','Go to Untidy English')}</a></p>
  ${c?`<form class="form" id="f-clave" style="margin-top:40px"><label>${L('Clave de acceso','Access password')}<input id="clave" type="password" autocomplete="current-password" required></label><p class="error" role="alert"></p><button>${L('Entrar en pruebas','Enter test version')}</button></form>`:`<p class="muted" style="margin-top:40px">${L('El acceso está cerrado.','Access is closed.')}</p>`}`;
  if(!c)return new Promise(()=>{});
  return new Promise(ok=>{const f=V.querySelector('form'),b=f.querySelector('button');f.addEventListener('submit',async e=>{e.preventDefault();e.stopPropagation();b.disabled=true;const d=await derive(f.clave.value,c);
