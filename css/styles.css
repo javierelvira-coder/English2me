@@ -36,7 +36,10 @@ main{padding-block:var(--s3) calc(var(--nav) + 40px + env(safe-area-inset-bottom
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* 3. Cabecera y menú: abajo en móvil y tableta, arriba en ordenador */
 .top-in{display:flex;align-items:center;gap:var(--s3);min-height:60px}
-.brand{font-weight:700;font-size:18px;color:var(--text);text-decoration:none;margin-right:auto;padding-block:10px}
+.brand{font-weight:700;font-size:18px;color:var(--text);text-decoration:none;margin-right:auto;padding-block:10px;display:inline-flex;align-items:center;gap:8px}
+/* El logo toma el color del texto y el coral de UntidyDesk, en claro y en oscuro */
+.brand{flex:none;white-space:nowrap}.brand svg{flex:none}.brand .k{fill:light-dark(#ef5030,#ff7354)}
+@media (max-width:389px){.top-in{gap:12px}.status{white-space:nowrap}}
 .env{display:inline-block;padding:2px 8px;border-radius:99px;background:var(--text);color:var(--bg);font-size:13px;font-weight:600;letter-spacing:0;vertical-align:2px}
 .status{margin:0;font-size:16px;color:var(--muted)}
 .gear{display:grid;place-items:center;width:44px;height:44px;margin-left:-12px;margin-right:-10px;border-radius:var(--radius);color:var(--muted)}.gear:hover,.gear[aria-current]{color:var(--accent)}
